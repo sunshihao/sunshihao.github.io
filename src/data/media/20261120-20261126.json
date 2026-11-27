@@ -1,0 +1,72 @@
+{
+ "issue": "20261120-20261126",
+ "issue_no": 5,
+ "date": "2026-11-27",
+ "stats": "60 条 · 6 类 · T1/T2 87%",
+ "summary": "黄仁勋归来：十一天里董事会先拒绝后同意，国会同日排两张传票——这一周的决定是被按下去的，不是流程走出来的。",
+ "storage": "assets/img/20261120-20261126/；命名规则 <条目id小写>.jpg|svg，hero 为 hero.jpg；每张图在此登记 credit / link / caption；HTML 内一律相对路径，禁止热链远程图片。",
+ "hero": {
+  "src": "assets/img/20261120-20261126/hero.jpg",
+  "credit": "Getty Images / CNBC",
+  "link": "https://www.cnbc.com/2026/11/24/jensen-huang-nvidia-congress-gtc.html",
+  "caption": "11 月 23 日，黄仁勋重返英伟达位于圣克拉拉的总部；当日公司股价收涨 31%，市值增加约 9,500 亿美元"
+ },
+ "gallery": [
+  {
+   "src": "assets/img/20261120-20261126/huang-hq.jpg",
+   "credit": "澎湃新闻（视频截图）",
+   "link": "https://www.thepaper.cn/newsDetail_forward_34544674",
+   "caption": "黄仁勋在总部走廊对员工说「我回来了，要去工作了」，同事列队鼓掌"
+  },
+  {
+   "src": "assets/img/20261120-20261126/gtc.jpg",
+   "credit": "Getty Images / CNBC",
+   "link": "https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html",
+   "caption": "黄仁勋在 GTC 大会上的资料照片；复职当天他在圣克拉拉总部说「我回来了，要去工作了」"
+  }
+ ],
+ "sections": {
+  "政治": {
+   "type": "numcard",
+   "big": "2",
+   "unit": "人",
+   "label": "科威特无人机袭击死亡人数",
+   "note": "意大利莱茵金属技术人员，伊朗否认责任"
+  },
+  "财经": {
+   "type": "numcard",
+   "big": "3.8",
+   "unit": "%",
+   "label": "美国 10 月 PCE 同比",
+   "note": "核心 PCE 3.3%，12 月加息已完全定价"
+  },
+  "科技": {
+   "type": "numcard",
+   "big": "98.3",
+   "unit": "%",
+   "label": "谷歌量子处理器魔方胜率",
+   "note": "经典策略上限 88.9%，105 个量子比特"
+  },
+  "AI": {
+   "type": "numcard",
+   "big": "1,195",
+   "unit": "亿美元",
+   "label": "Anthropic 上市募资总额",
+   "note": "含超额配售与产业资本私募 260 亿美元"
+  },
+  "国内股市": {
+   "type": "numcard",
+   "big": "3476.47",
+   "unit": "点",
+   "label": "上证指数 11-25 收盘",
+   "note": "跌 2.03%，两市成交 13831 亿元"
+  },
+  "期货与商品": {
+   "type": "numcard",
+   "big": "9438",
+   "unit": "元/千克",
+   "label": "沪银 ag2702 收盘",
+   "note": "较前结算价跌 8.34%，创阶段新低"
+  }
+ }
+}

@@ -1,0 +1,54 @@
+# Report: Artificial Intelligence – the Australian way
+        
+        – Parliament of Australia
+URL: https://www.aph.gov.au/Parliamentary_Business/Committees/Joint/Artificial_Intelligence/ArtificialIntelligence/Report
+Published: 2026-11-24
+Author: corporateName=Commonwealth Parliament, address=Parliament House, Canberra, ACT, 2600
+
+Report: Artificial Intelligence – the Australian way – Parliament of Australia 
+
+# Report: Artificial Intelligence – the Australian way
+
+ REPORT - November 2026 
+
+## Recommendations
+
+Recommendation 1
+
+8.1 The JSCAI recommends the establishment of an ongoing Parliamentary Joint Standing Committee to provide ongoing accountability to this dynamic and emerging industry.
+
+Recommendation 2
+
+8.2 The JSCAI recommends that the Australian Government urgently consider and deliver on the need to provide additional funding to the AI Safety Institute (AISI) in recognition of the fast-paced growth of, and risks associated with, developing frontier capabilities.
+
+Recommendation 3
+
+8.3 The JSCAI recommends that the Australian Government establish a proportionate, risk-based framework setting standards for the development and deployment of AI systems, incorporating appropriate requirements for model evaluation, safety testing, cybersecurity, transparency, accountability, human oversight and ongoing monitoring. This framework should also include a robust compliance and penalties mechanism for breaches.
+
+Recommendation 4
+
+8.4 The JSCAI recommends that the Australian Government require frontier labs to monitor and report incidents to the Australian Government in a timely manner. This should include an obligation or duty to monitor risks and clear reporting deadlines.
+
+Recommendation 5
+
+8.5 The JSCAI recommends that the Australian Government mandate arrangements for the establishment of independent evaluation and auditing for frontier labs that operate in Australia.
+
+Recommendation 6
+
+8.6 The JSCAI recommends the expansion of the 'Limited Use Protections' as available under the Intelligence Services Act 2001 and the Cyber Security Act 2024, ensuring that, in complying with requirements to furnish certain government authorities with information about potential unauthorised activity, regulatory authorities cannot use that information to apply penalties.
+
+Recommendation 7
+
+8.7 The JSCAI recommends that the Australian Government mandate, as a part of any arrangement facilitating the operation of frontier lab training activity in Australia, early access to new models be provided to relevant agencies such as the Australian Signals Directorate (ASD) and the AI Safety Institute (AISI).
+
+Recommendation 8
+
+8.8 The JSCAI recommends that the Australian Government ensure the Protective Security Policy Framework (PSPF) 002-2026 stocktake direction is used to ensure that appropriate safeguards and protections are in place, especially with regard to critical and sensitive information or information related to national security.
+
+Recommendation 9
+
+8.9 The JSCAI recommends that the Australian Government ensures that Australian AI Safety Standards, critical incident reporting and early model access requirements are internationally interoperable and, wherever appropriate, aligned with recognised international technical standards and assurance frameworks.
+
+Recommendation 10
+
+8.10 The JSC

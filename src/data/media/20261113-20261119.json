@@ -1,0 +1,72 @@
+{
+ "issue": "20261113-20261119",
+ "issue_no": 4,
+ "date": "2026-11-20",
+ "stats": "60 条 · 6 类 · T1/T2 90%",
+ "summary": "APEC 把「宣言」改叫「展望」，英伟达董事会把创始人挡在门外，美联储把加息钉在十二月——这一周，场面还在，余地变小了。",
+ "storage": "assets/img/20261113-20261119/；命名规则 <条目id小写>.jpg|svg，hero 为 hero.jpg；每张图在此登记 credit / link / caption；HTML 内一律相对路径，禁止热链远程图片。",
+ "hero": {
+  "src": "assets/img/20261113-20261119/hero.jpg",
+  "credit": "APEC Secretariat",
+  "link": "https://www.apec.org/press/news-releases/2026/1119_AELM_PR",
+  "caption": "11 月 19 日，亚太经合组织第三十三次领导人非正式会议在深圳举行，会议由习近平主持，21 个成员经济体领导人及代表出席"
+ },
+ "gallery": [
+  {
+   "src": "assets/img/20261113-20261119/huang-kress.jpg",
+   "credit": "CNBC",
+   "link": "https://www.cnbc.com/2026/11/18/nvidia-kress-jensen-huang-return.html",
+   "caption": "黄仁勋（左）与临时 CEO Colette Kress。11 月 18 日首次全员会上，Kress 称「这是英伟达的新时代」"
+  },
+  {
+   "src": "assets/img/20261113-20261119/nvda-ir.jpg",
+   "credit": "NVIDIA",
+   "link": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/default.aspx",
+   "caption": "11 月 17 日发布的 FY2027 第三财季业绩：营收 1158 亿美元，数据中心 1076 亿美元，Vera Rubin NVL72 已出货"
+  }
+ ],
+ "sections": {
+  "政治": {
+   "type": "numcard",
+   "big": "113",
+   "unit": "项",
+   "label": "欧盟对俄新增制裁",
+   "note": "12 名个人 + 101 个实体，含近 50 家银行"
+  },
+  "财经": {
+   "type": "numcard",
+   "big": "95",
+   "unit": "%",
+   "label": "12 月加息定价",
+   "note": "CME FedWatch，10 月纪要几乎全员支持加息"
+  },
+  "科技": {
+   "type": "numcard",
+   "big": "26",
+   "unit": "颗",
+   "label": "星舰第 15 次试飞部署卫星",
+   "note": "飞船上面级首次返回并被发射塔捕获"
+  },
+  "AI": {
+   "type": "numcard",
+   "big": "61",
+   "unit": "分",
+   "label": "Gemini 4 Neon 智能指数",
+   "note": "定价 3 美元/百万输入 token"
+  },
+  "国内股市": {
+   "type": "numcard",
+   "big": "3577.62",
+   "unit": "点",
+   "label": "上证指数 11-19 收盘",
+   "note": "跌 0.28%，成交 1.31 万亿元创年内地量"
+  },
+  "期货与商品": {
+   "type": "numcard",
+   "big": "576.9",
+   "unit": "元/桶",
+   "label": "INE 原油 2701 结算价",
+   "note": "11-13 至 19 日累计跌 4.97%"
+  }
+ }
+}

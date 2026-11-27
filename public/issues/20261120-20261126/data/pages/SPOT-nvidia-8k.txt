@@ -1,0 +1,75 @@
+# NVIDIA CORP Form 8-K filed November 23, 2026
+URL: https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm
+Published: 2026-11-23
+
+nvda-20261122
+
+WASHINGTON, DC 20549
+
+CURRENT REPORT
+
+PURSUANT TO SECTION 13 OR 15(d) OF
+
+THE SECURITIES EXCHANGE ACT OF 1934
+
+Date of Report (Date of earliest event reported): November 22, 2026 
+
+NVIDIA CORP ORATION
+
+(Exact name of registrant as specified in its charter)
+
+| Delaware | 0-23985 | 94-3177549 |
+| --- | --- | --- |
+| (State or other jurisdiction | (Commission | (IRS Employer |
+| of incorporation) | File Number) | Identification No.) |
+
+2788 San Tomas Expressway, Santa Clara, CA 95051 
+
+(Address of principal executive offices) (Zip Code)
+
+Registrant’s telephone number, including area code: (408) 486-2000 
+
+Not Applicable
+
+(Former name or former address, if changed since last report)
+
+Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions:
+
+☐ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)
+
+☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)
+
+☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))
+
+☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))
+
+Securities registered pursuant to Section 12(b) of the Act:
+
+| Title of each class | Trading Symbol(s) | Name of each exchange on which registered |
+| --- | --- | --- |
+| Common Stock, $0.001 par value per share | NVDA | The Nasdaq Global Select Market |
+
+Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter). 
+
+ Emerging Growth Company ☐ 
+
+If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐
+
+Item 5.02. Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers; Compensatory Arrangements of Certain Officers.
+
+On November 22, 2026, the Board of Directors of NVIDIA Corporation reinstated Jen-Hsun Huang as NVIDIA’s President, Chief Executive Officer and member of the Board of Directors, effective immediately. 
+
+Following the reinstatement of Mr. Huang, Ms. Kress will continue to serve as NVIDIA’s Executive Vice President and Chief Financial Officer.
+
+A copy of the press release announcing the above is attached as Exhibit 99.1 to this Current Report on Form 8-K.
+
+(d) Exhibits
+
+| Exhibit | Description |
+| --- | --- |
+| 99.1 | Press Release, dated November 23, 2026 |
+| 104 | The cover page of this Current Report on Form 8-K, formatted in inline XBRL (included as Exhibit 101) |
+
+SIGNATURE
+
+Pursuant to the requirements of the Securities Exchange Act of 1934, the registrant has duly caused this r

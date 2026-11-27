@@ -1,0 +1,40 @@
+# Data center construction costs soar 13% in 2026
+URL: https://www.cnbc.com/2026/11/20/data-center-construction-costs-soar-13-percent-in-2026.html
+Published: 2026-11-20
+Author: Diana Olick
+
+Data center construction costs soar 13% in 2026
+
+# Data center construction costs soar 13% in 2026
+
+Published Fri, Nov 20 2026 11:00 AM EST Updated Fri, Nov 20 2026 11:52 AM EST
+
+Diana Olick@in/dianaolick@DianaOlickCNBC@DianaOlick
+
+Key Points
+
+- The demand for large-scale data centers in the U.S. this year grew well beyond the supply of powered land and the labor to build these structures.
+- The demand was driven by the need for computing power for artificial intelligence.
+- Costs rose 13% year-over-year to more than twice the global rate, according to a new report from Turner & Townsend, a global project management company.
+
+Saline, Michigan, Construction of a $16 billion data center, developed by Related Digital for Oracle and OpenAI. 
+
+Jim West | Universal Images Group | Getty Images
+
+A version of this article first appeared in the CNBC Property Play newsletter with Diana Olick. Property Play covers new and evolving opportunities for the real estate investor, from individuals to venture capitalists, private equity funds, family offices, institutional investors and large public companies. Sign up to receive future editions, straight to your inbox.
+
+The demand for large-scale data centers in the U.S. this year, driven by the need for computing power for artificial intelligence, grew well beyond the supply of powered land and the labor to build these structures. It also pushed timelines and risk for contractors.
+
+All that resulted in costs rising 13% year-over-year to more than twice the global rate, according to a new report from Turner & Townsend, a global project management company. The gain this year was about three times the last ten-year average.
+
+The report looked at over 500 live or recently completed projects in 62 global markets. It also included a survey of 400 experts in the global data center industry. 
+
+While there was some stabilization in cost inflation this year, it was not enough to offset the huge growth in not just demand but speed of construction and delivery.
+
+"More aggressive schedules tie to contractors in particular and subcontractors baking in more risk allowances in their pricing," said Paul Barry, North America data center lead for Turner & Townsend. "So whether that's acceleration allowances, whether that's more overtime and labor attraction allowances, even just higher fees for taking on the risk of delivering at a faster pace than what they would traditionally take on."
+
+All of those things, combined with the spike in demand and the strain on the supply chain, translate into higher costs, he added.
+
+Capital expenditure on global data centers is projected to rise from about $800 billion this year to $1.8 trillion per year in 2050, according to a recent report from PwC. The U.S. is expected to capture almost half of all global investment in AI infrastructure, which includes both data centers and chips.
+
+Power is, of course, key to all data centers, and 56% of those surveyed by Turner & Townsend globally said it was a

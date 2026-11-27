@@ -1,0 +1,42 @@
+Are you ready for personal agents? [Read the whitepaper →](https://sierra.ai/whitepaper/personal-agents-enterprise)
+[](https://sierra.ai/)
+* [Customers](https://sierra.ai/customers)
+  [](https://sierra.ai/)
+1. [News & Blog](https://sierra.ai/blog)
+2. Building the digital front door
+
+...
+
+# Building the digital front door
+## Share
+* [](mailto:?body=https://sierra.ai/blog/series-f-30b)
+* [](https://x.com/intent/tweet?text=https://sierra.ai/blog/series-f-30b)
+* [](https://www.facebook.com/sharer/sharer.php?u=https://sierra.ai/blog/series-f-30b)
+* [](https://www.linkedin.com/sharing/share-offsite?url=https://sierra.ai/blog/series-f-30b)
+November 23, 2026
+
+...
+
+## Subscribe to the Sierra blog
+We’re raising $1.75 billion at a valuation of $30 billion, led by Greenoaks and Lightspeed Venture Partners. It’s especially exciting that all our previous lead investors — Benchmark, Sequoia, Greenoaks, GV, and Tiger Global — are doubling down on Sierra.
+
+...
+
+## AI beyond the Valley
+[Santander](https://x.com/AnaBotin/status/2077392299860926837) (1857), [Sutter Health](https://sierra.ai/customers/sutter-health) (1858), [Guardian](https://sierra.ai/customers/guardian) (1860), [Next](https://www.linkedin.com/posts/brettaylor_how-next-transforms-global-customer-service-activity-7432479457241681920-j-9Y) (1864), [HSBC](https://sierra.ai/uk/sierra-summit-2026-london-register) (1865), [ScottsMiracle-Gro](https://sierra.ai/customers/scottsmiraclegro)
+(1868), [ADT](https://sierra.ai/customers/adt) (1874), [Prudential Financial](https://www.linkedin.com/feed/update/urn:li:activity:7440820554510516224/) (1875), [BISSELL](https://www.fastcompany.com/91598417/pacesetters-2026) (1876), [Singtel](https://sierra.ai/customers/singtel) (1879), and [Cox Automotive](https://www.linkedin.com/posts/justin-leamer-5670b352_this-week-our-team-at-cox-automotive-inc-share-7420573732445790208-qFPV/) (1898).
+
+...
+
+## Your digital front door
+We founded Sierra in the belief that AI agents would become the digital front door for every company, deepening their relationships with customers and opening up new growth opportunities. And we’ve become the leader in this space — reaching [over $400M in ARR](https://sierra.ai/blog/our-customers-ambition-is-accelerating-our-growth) in just over two and a half years — for three primary reasons.
+* **_We [charge for outcomes](https://sierra.ai/blog/outcomemaxxing) , not usage or tokens_** — a problem resolved, a loan originated, a driver onboarded, an insurance claim paid, a subscriber saved. This keeps our interests aligned and Sierra focused on delivering measurable business impact for your company.
+* **_Our platform enables any team to build sophisticated agents_** — you define the goals and guardrails and [Ghostwriter](https://sierra.ai/blog/ghostwriter-ai-tool-to-teammate) (our AI to build AI) will build, test, and deploy your agents. It also improves them over time: reviewing conversations, spotting opportunities, and suggesting new experiments just like your best teammates.
+* **_Our partnership model is highly adaptable_** — because every enterprise is different. Your company’s deep domain expertise combined with our experience deploying AI at scale means agents can go live in weeks. And our [constellation of models](https://sierra.ai/blog/constellation-of-models) keeps businesses at the frontier without you having to worry about which model to use or your token spend.
+
+...
+
+## Related posts
+[Sierra hits $400M in ARR ### Our customers’ ambition is accelerating our growth We launched Sierra just over two and a half years ago. This week, we hit $400M+ in ARR, adding $150M+ in ARR in Q3 alone. That’s more ARR in one quarter than we generated all of last year. October 30, 2026](https://sierra.ai/blog/our-customers-ambition-is-accelerating-our-growth)
+["Sharing a draft of Personal Agent Protocol" on a blurry green background ### Releasing Personal Agent Protocol 1.0 Today we're releasing version 1.0 of Personal Agent Protocol (Poppy). It's on for everyone who uses Muse, Meta's AI agent, enabled for every merchant on Shopify, and live with multiple design partners. November 13, 2026](https://sierra.ai/blog/releasing-poppy)
+[Better Customer Experiences Built on Sierra ### Better customer experiences. Built on Sierra We’re raising $950 million from new and existing investors, at a valuation of over $15 billion. May 4, 2026](https://sierra.ai/blog/better-customer-experiences-built-on-sierra)

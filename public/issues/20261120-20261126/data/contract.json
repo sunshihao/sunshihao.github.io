@@ -1,0 +1,61 @@
+{
+  "brief_date": "2026-11-27",
+  "issue": "20261120-20261126",
+  "issue_no": 5,
+  "as_of": "2026-11-27T10:10:00+08:00",
+  "timezone": "Asia/Shanghai",
+  "trigger": "用户口头请求：生成 2026-11-20 至 2026-11-26 的见闻周刊（第 5 期），将黄仁勋回归英伟达作为专题",
+  "coverage": {
+    "start_local": "2026-11-20T00:00:00+08:00",
+    "end_local": "2026-11-26T23:59:59+08:00",
+    "start_utc": "2026-11-19T16:00:00Z",
+    "end_utc": "2026-11-26T15:59:59Z"
+  },
+  "spotlights": [
+    "黄仁勋回归英伟达：11-12 辞职 → 11-23 复职 → 11-24 全员会道歉 → 下周国会听证"
+  ],
+  "categories": {
+    "foreign_politics": {
+      "label": "国外政治",
+      "quota": 10,
+      "window_days": 7.5,
+      "min_tier12_share": 0.6,
+      "region_policy": "foreign_only"
+    },
+    "foreign_markets": {
+      "label": "国外财经/股市",
+      "quota": 10,
+      "window_days": 7.5,
+      "min_tier12_share": 0.6,
+      "region_policy": "foreign_only"
+    },
+    "foreign_tech": {
+      "label": "国外科技",
+      "quota": 10,
+      "window_days": 7.5,
+      "min_tier12_share": 0.6,
+      "region_policy": "foreign_only"
+    },
+    "foreign_ai": {
+      "label": "国外 AI",
+      "quota": 10,
+      "window_days": 7.5,
+      "min_tier12_share": 0.6,
+      "region_policy": "foreign_only"
+    },
+    "cn_markets": {
+      "label": "国内股市",
+      "quota": 10,
+      "window_days": 7.5,
+      "min_tier12_share": 0.6,
+      "region_policy": "any"
+    },
+    "futures": {
+      "label": "期货/大宗商品",
+      "quota": 10,
+      "window_days": 7.5,
+      "min_tier12_share": 0.6,
+      "region_policy": "any"
+    }
+  }
+}

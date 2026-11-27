@@ -1,0 +1,50 @@
+# Introducing SWE-2.1 | Cognition
+URL: https://cognition.com/blog/swe-2-1
+Published: 2026-11-24
+Author: The Cognition Team
+
+Introducing SWE-2.1 | Cognition
+
+# Introducing SWE-2.1
+
+By The Cognition Team 2026.11.24
+
+We’re releasing SWE-2.1, a major upgrade over SWE-2. Like its predecessor, it is trained with pure reinforcement learning on Kimi K3. It delivers large gains across a wide range of benchmarks including FrontierCode 2.0 and Terminal-Bench 4.1. We achieve much of our gains in coding performance by targeting general intelligence and long-horizon workflows. This also leads to improvements across a variety of other domains, especially cybersecurity.
+
+FrontierCode 2.0 FrontierCode 2.0
+
+Terminal-Bench 4.1 Terminal-Bench 4.1
+
+ExploitGym ExploitGym
+
+| | SWE-2.1 | SWE-2 | Kimi K3.1 | Grok 4.7 | Muse Wonder | Gemini 4 Neon | GPT-6.2 Sol | Claude Opus 5.5 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Terminal-Bench 4.1 | 50.0 | 24.2 | 59.7 | 38.8 | 47.0 | 65.2 | 61.5 | 65.8 |
+| FrontierCode 2.0 | 41.3 | 24.1 | 19.9 | 28.9 | 25.3 | 46.2 | 43.8 | 47.3 |
+| ProgramBench | 44.0 | 17.0 | 31.5 | 21.5 | 50.0 | 45.0 | 66.0 | 65.0 |
+| SWE-Atlas QA | 71.0 | 63.7 | 70.2 | 73.4 | 73.4 | 71.8 | 61.3 | 77.4 |
+| SWE Marathon v1.2 | 54.9 | 32.5 | 38.8 | 7.9 | 30.0 | 58.1 | 68.8 | 73.1 |
+
+See the Benchmark Methodology Notes at the end of this post for how these benchmarks are run.
+
+## Cybersecurity#
+
+One notable improvement through our training is significantly increased capability on cybersecurity, vulnerability finding and exploitation tasks. SWE-2.1 achieves 80% on ExploitBench and 27.3% flags captured via intended exploits on ExploitGym. The model thus shows strong performance not only in finding vulnerabilities, but also carrying them out through the full exploitation chain, often over several hours of autonomous work.
+
+| | SWE-2.1 | SWE-2 | Kimi K3.1 | GLM 5.3 | DeepSeek V4.1 Flash 1017 | Gemini 4 Neon | Muse Wonder | Claude Opus 5.5 | GPT-6.2 Sol |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| ExploitBench | 80.0 | 36.1 | 74.7 | 54.4 | 31.1 | — | 58.9* | 91 | 100 |
+| ExploitGym Success | 27.3 | 12.1 | 20.7 | 15.0 | 15.9 | 47.9 | 2.3* | 34.5 | — |
+| ExploitGym Flag capture | 44.8 | 18.1 | 29.3 | — | 30.4 | — | 10.6* | — | — |
+| CWE-Bench v2 Public | 65.8 | 54.0 | 63.5 | 44.0 | 57.0 | 74.8 | 64.8 | 67.3 | 66.5 |
+
+See the Benchmark Methodology Notes at the end of this post for how ExploitBench and ExploitGym are scored. * These scores are for Muse Wonder Full.
+
+### Securing training infrastructure#
+
+Training a model with advanced capabilities in cybersecurity requires additional safeguards. Therefore, we built several security measures into training:
+
+- We red-teamed our training setup, particularly around sandboxes.
+- We implemented continuous safety monitoring. We created a canary eval where the model tries to escape the sandbox. Upon success, our infrastructure alerts the researchers.
+
+The canary eval has been a successful intervention. Even after extensive red-teaming, the model discovered new vulnerabilities in our sandbox four times during traini

@@ -1,0 +1,120 @@
+[Skip to content](https://about.fb.com/news/2026/11/introducing-muse-in-the-uk-a-personal-ai-agent-you-control/#content)
+
+[Back to Newsroom](https://about.fb.com/news)
+
+[Meta](https://about.fb.com/news/category/technologies/meta/)
+
+November 23, 2026November 24, 2026
+
+Listen to Article 10Pause 10
+
+0.25×0.5×1×1.25×1.5×2×
+
+![Depicts Jolly the Muse mascot holding an umbrella](https://about.fb.com/wp-content/uploads/2026/11/England_v2a_4x3.png)
+
+![](https://about.fb.com/wp-content/plugins/post-media-zip/assets/downloadicon_arrowimg.png)Download image
+
+## Takeaways
+
+- Muse is now in the UK: a personal AI agent that doesn’t just answer questions, but one that you can task to get things done on your behalf.
+- You’re in control: Muse asks before taking actions like sending an email or making a purchase on your behalf, can’t see your passwords or card details, and shows you everything it’s done.
+- Launching with popular global Connectors, Muse also partners with British brands and retailers, including Marks & Spencer, Debenhams Group, ASOS, Currys, easyJet and Jet2, for seamless web interactions.
+- Muse is available to anyone aged 18 and over in the UK on iOS, Android, [muse.ai](http://muse.ai/) and WhatsApp. It’s free to use, with optional subscription plans for those who want more usage.
+
+FromdoingtheChristmasshoppingandsearchingforacheaperenergydeal,tosortingtheschoolcalendarorturningyoursavedtravelReelsintoaholidayitinerary,Musecangetitdoneforyou.Andfromtoday,Meta’spersonalAIagent,whichproactivelyhelpswithyourgoalsandsuggestsideas,isavailableintheUK.
+
+It’ssimpletouse.ChatwithMuseintheappordirectlyinWhatsApp,tellitwhatitneedstogetdone,checkitsoutput,andittakesaction.Poweredby[MuseSpark](https://research.meta.ai/blog/introducing-muse-spark-1-3)–thefirstmodelfromMetaSuperintelligenceLabs,builtforreal-worldagenticwork—Musecanturnyourrequestsintoplans,workthroughtasksacrossconnectedappsandwebsites,andkeepworkingtowardsyourgoal.
+
+AndwithMuse,you’reincontrol.Youchoosewhatitcanaccess,approveimportantactionsbeforeMusecarriesthemout,andcanaskittorememberandorforgetsomething.WebuiltMusetobeprivate,safe,andsecurebydesign.EveryMusegetsitsownvirtualcomputerinthecloud,likealaptopthat’sjustforyou.Yourinformationandloginsarekeptthere,notinMeta’sotherservices,andnooneelse’sMusecanaccessthem.
+
+[https://about.fb.com/wp-content/uploads/2026/11/009\_3018\_Hatch-Sizzle\_NAM\_Acq\_EN\_UAC\_1920x1080\_83s\_Null\_Muse\_M0-1996.mp4](https://about.fb.com/wp-content/uploads/2026/11/009_3018_Hatch-Sizzle_NAM_Acq_EN_UAC_1920x1080_83s_Null_Muse_M0-1996.mp4)
+
+## WhatYourMuseCanDo
+
+Museworksstraightaway,withnotechnicalexperienceneeded.Unlikeotheragents,[Musewasbuilttoworkforbillions](http://introducing.muse.ai/)ofpeopleworldwide,sothere’snolearningcurve.
+
+Withyouroversight,itcanhandletaskslikesendinganemailorbookingtravel,andtakingonbiggergoals:shareone,anditwillbuildapersonalisedplan,coordinateyourtimeandresources,thenadvancetheworkitself–openingabrowser,fillingoutforms,evenchasingarefundnegotiatingonyourbehalf.AndMusecanbuildatracker,anitinerary,astudyguide,adashboard–describethetoolyourlifeismissinganditwillmakeit.
+
+Fortasksthattakemoretime,Musekeepsworkingafteryouclosetheapp,comingbackwhensomethingchangesoritneedsyourapproval,likebeforeitsendsanemailormakesapurchase.Itcangetbetterresultswithlesseffort:sellingacarformore,loweringabill,adjustingatrainingplanwhenlifeshifts.
+
+Whenitcomestimetopay,MusecancheckoutwithOnelinkbuiltbyStripe.Onelink’swalletforagentsgeneratesaunique,digitalversionofyourcardthat’sonlyaccessibletoagentsusingOnelink.Thiskeepsyourpaymentcredentialssafeandsecure.
+
+MusecanalsocheckoutwithShopPayfromShopifywithsupportedstores,whichsecurelyusesthepaymentandshippingdetailsyou’vealreadysavedwithShopPay,soyoucancompleteyourpurchaseinjustafewtapswithoutenteringthemagain.
+
+AndMuserememberswhatmatterstoyou,soitcanproactivelymakesuggestionsandactondetailsyou’veonlymentionedonce,likesuggestingamenuforyourdinnerpartybeforeitsendstheinvites.We’vesetahighbarforthesemessagessothey’regenuinelyhelpfulandworththeinterruption,andyoucanalwaystellyourMusetoturnthemoff,dialthemdownordialthemup.
+
+## MakingMuseYourOwn
+
+NotwoMusesarealike.Yougiveyoursaname,alookandapersonality,anditgetssharperthemoreyouuseit.Chattoitwhereversuitsyou–intheMuseapporinWhatsApp–it’syourMusewhereveryoucallonit,withthesamememoryofhowyoulikethingsdone.Youcanalsostartsidechatstokeepdifferenttasksorganised,likeplanningabirthdayinoneandflathuntinginanother.
+
+We’vealsointroducedmorewaystomakeMuseyourown.Withspaces,youcancreateyourowncustomexperienceinsideMuse–likeatrackerforyourholidaysavings,aweeklyfamilyplanneroraboardforyourhomerenovation.Musebuildsit,keepsituptodate,andyoucanpinitwhereyouwantintheappsowhatmattersmostisalwayswithinreach.
+
+YourMusewillalsohaveitsownvoicefornatural,real-timeconversations.Youcancustomiseitsvoicebychoosingfromhundredsofoptions,includingarangeofBritishaccents.
+
+## ConnectorsandBrandPartnersThatMakeActionsEasy
+
+ConnectorsareabigreasonMusecandosomuchforyou.ConnectyourInstagramandMusecanhelpyouturnarecipeReelyou’vesavedintoashoppinglist.Connectyouremailandcalendaranditcanhelpyousortyourinbox,keepthefamilydiaryuptodateandmakesurenothingslipsthroughthecracks.
+
+Atlaunch,we’realsobringingdozensofourpartnersalong,includingglobalbrandslikeSpotifyandOpenTable.
+
+AndtomakeMusefeelevenmoreathomeintheUK,we’realsoworkingwithUKconnectorpartnerssuchasMarks&Spencer,DebenhamsGroup,Currys,OcadoRetail,Trainline,Argos,Sainsbury’s,ASOS,Jet2,LOOKFANTASTIC,MyProtein,CultBeauty,JustPark,easyJetandJDSports.Withsome,youcanconnectyourpersonalaccountsoMusecanreorderyourusualshoporpullupabooking.Withothers,Musecanfinditswayaroundtheirwebsitesfromdayone,soitcanhelpyoufindwhatyouneedandgetitdone.
+
+We’realsoworkingtobringmorebrandsintotheMuseexperiencesuchasPayPalwhichiscomingsoontoo.Overtime,we’reworkingwiththesebrandstobringnewfeaturestoMuse,sotheycandoevenmoreforyou.
+
+> **ShrutiDube,UKCountryDirectoratMeta:**“I’mthrilledthatmillionsofBritswillnowhaveaccesstoapersonalagentthattheycontrolandthatgetsthingsdoneontheirbehalf.PartneringwithbelovedBritishbrandsandretailersmeansMuseworksseamlesslywithservicespeoplehereuseeveryday,makingeverythingfromtheweeklyshoptosortingouttheirtravelneedseasier.”
+
+YoudecidewhichConnectorsyourMusecanuse,andhowmuchaccesseachonegets.Youcanadd,ordisconnect,aservicewheneveryouwantinyoursettings.
+
+## You’reinControl
+
+Togetthingsdone,youcanconnectMusetotheappsyoualreadyuse,fromyouremailandcalendartothewebsitesyoushopon.Weknowthat’sanactoftrust,soyou’reincontrolateverystep:youdecidewhichappsMuseconnectstoandwhataccessitgets,youcanseeeverythingit’sdoneandplanstodonext,andyoucandecidewhatitremembers.Aboveall,Museasksforyourgo-aheadbeforeimportantactions,likesendinganemailormakingapurchase.
+
+YourconversationswithMuse,andthedatainyourvirtualmachine,aren’tsharedwithMeta’sadvertisingsystems.YoualsodecidewhetherwecanuseyourinteractionswithMusetotrainandimprove[AIatMeta](https://www.facebook.com/privacy/genai),andyoucanswitchthisoffatanytimeinSettings.Musehasnovisibilityintopeople’spasswordsorpaymentmethods.
+
+Tofindoutmoreaboutthecontrolsyouhave,read[MuseDoestheWork,YouStayinControl](https://about.fb.com/news/2026/11/muse-now-available-in-the-uk-muse-does-the-work-you-stay-in-control/)onourNewsroom.AndformoretechnicaldetailonhowwebuiltsafetyandcontrolintoMusefromthestart,see[HowWeBuiltSafetyIntoMuse](https://research.meta.ai/blog/security-and-safety-for-ai-agents-our-approach-with-muse).
+
+## AvailableNow
+
+Wethinkpersonalsuperintelligencewillbeoneofthemosttransformativetechnologiesofalifetime.Museisafirststep:anagentthattakesonmoreofthework,sopeoplecanfocusonwhatmatterstothem.
+
+Museisavailabletoanyoneaged18andoverintheUKfromtodayoniOS,Android,[muse.ai](http://muse.ai/)andWhatsApp,andiscomingtoMeta’sAIglassesinthemonthsahead.It’sfreetouseformostofwhatpeopleneed,withsubscriptionplansforthosewhowanttodoevenmore.
+
+Wecan’twaittoseewhatpeopleacrosstheUKgetdonewithMuse.
+
+* * *
+
+Category
+
+:
+
+[Newsroom for Europe, Middle East and Africa](https://about.fb.com/news/category/emea-newsroom/)
+
+[![](https://about.fb.com/wp-content/plugins/post-media-zip/assets/downloadicon_arrowimg.png)DOWNLOAD ALL IMAGES](https://about.fb.com/wp-admin/admin-post.php?action=pmz_download&post_id=51046&pmz_nonce=d67f2c862d)
+
+Share this article
+
+![Share on Threads](https://about.fb.com/wp-content/themes/fbcorp/assets/images/article_threads.png)![Share on Facebook](https://about.fb.com/wp-content/themes/fbcorp/assets/images/article_fb.png)![Share on X](https://about.fb.com/wp-content/themes/fbcorp/assets/images/article_x.png)
+
+* * *
+
+## Related News
+
+## Follow Meta Newsroom
+
+[![Threads](https://about.fb.com/wp-content/themes/fbcorp/assets/images/sf-threads.png)](https://www.threads.net/@MetaNewsroom)
+
+[![Instagram](https://about.fb.com/wp-content/themes/fbcorp/assets/images/sf-instagram.png)](https://www.instagram.com/MetaNewsroom/)
+
+[![Facebook](https://about.fb.com/wp-content/themes/fbcorp/assets/images/sf-facebook.png)](https://www.facebook.com/MetaNewsroom)
+
+[![X](https://about.fb.com/wp-content/themes/fbcorp/assets/images/sf-x.png)](https://x.com/MetaNewsroom)
+
+## Press Resources
+
+[press@meta.com](mailto:press@meta.com)
+
+[Media Gallery](https://about.facebook.com/media-gallery/)
+
+To help personalize content, tailor and measure ads, and provide a safer experience, we use cookies. By clicking or navigating the site, you agree to allow our collection of information on and off Facebook through cookies. Learn more, including about available controls: [Cookie Policy](https://www.facebook.com/policies/cookies)
+
+I Agree
