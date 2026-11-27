@@ -28,7 +28,7 @@ const description = issue.summary || '';
   <div class="wrap narrow">
     <Fragment set:html={heroFigure(media.hero)} />
     <h1>{issue.title}</h1>
-    <p class="meta-row"><span>{issue.date}</span><span>{issue.stats}</span><span>60 条 / 正文 18 条</span></p>
+    <p class="meta-row"><span>{issue.date}</span><span>{issue.stats}</span></p>
     <div set:html={html} />
     <p class="meta-row" style="border:0;margin:0;padding:0">
       <a href={`/issues/${issue.id}/brief.html`}>审计层：60 条全量 + 逐字引用 →</a>
