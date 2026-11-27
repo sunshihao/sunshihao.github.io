@@ -1,0 +1,116 @@
+Talk to an expert
+Back to all
+QuEra Computing Joins Harvard-Led, $12 Million DOE Project to Design AI-Driven Error Correction for Fault-Tolerant Quantum Computing
+November 23, 2026
+6 min read
+
+The ASQC project, one of 12 Phase II awards under the Department of Energy's Genesis Mission, will test AI-designed codes and decoders on hardware at QuEra, Harvard, and MIT.
+
+BOSTON, MA (November 24, 2026): QuEra Computing, the leader in fault-tolerant quantum computing, today announced that it is a collaborating partner in ASQC (Application-Aware Error Correction Codesign for Scientific Quantum Computing), a Harvard-led project that received $12 million from the U.S. Department of Energy (DOE). ASQC is one of 12 Phase II awards DOE announced on October 9, 2026 under the Genesis Mission, and it will use AI to design error correction matched to the scientific problems DOE cares about, with the goal of bringing useful fault-tolerant quantum computation sooner.
+
+The project brings together multiple organizations including Los Alamos National Laboratory; Lawrence Berkeley National Laboratory; Sandia National Laboratories. Harvard, MIT, Cornell University, NVIDIA, Anthropic and QuEra Computing.
+
+The Genesis Mission, launched in November 2025, aims to integrate the nation's supercomputers, experimental facilities and AI systems to advance American research. The Phase II awards are administered by DOE's Advanced Scientific Computing Research (ASCR) division. Harvard announced ASQC's project details on November 20, 2026, in the Harvard Gazette.
+
+Error correction is what separates today's quantum machines from fault-tolerant ones, and the number of physical qubits and operations it consumes largely sets how soon a machine can do useful work. ASQC takes aim at that overhead by tailoring error correction to specific scientific workloads, rather than treating every error and every application the same way.
+
+What ASQC Will Build
+
+Train AI models to find the errors that matter most. The models will learn which errors have the greatest effect on specific DOE science problems, including quantum simulation, materials science, chemistry and nuclear science.
+
+Use AI to design codes and decoders. Error-correcting codes and the decoders that interpret them will be tailored to those problems.
+
+Assemble an AI-driven error correction system. The goal is a fault-tolerant quantum error correction system that can adapt to DOE scientific workloads.
+
+Test on real hardware. Results will be tested on QuEra's neutral-atom systems and on lab systems at Harvard and MIT.
+
+A Team Built on Published Results
+
+The principal investigator is Mikhail Lukin, Joshua and Beth Friedman University Professor at Harvard and co-director of the Harvard Quantum Initiative, who is also QuEra's co-founder and Chief Science Officer. The team includes Markus Greiner (QuEra’s co-founder) and Susanne Yelin (Harvard); Vladan Vuletić (QuEra co-founder and CTO), Soonwon Choi and Harry Zhou (MIT); Eun-Ah Kim (Cornell); researchers from Los Alamos, Lawrence Berkeley and Sandia national laboratories; Nathan Gemelke and Michael Gullans (QuEra); Krysta Svore (NVIDIA); and Alek Kemeny (Anthropic).
+
+The project builds on earlier work from the team. Previously published results suppressed errors enough that adding qubits reduced logical errors (errors in an error-corrected qubit built from many atoms) rather than increasing them. An April 2026 preprint by Lukin, Yelin and colleagues described a neural-network decoder that reduced error rates by up to 17x compared with existing decoders and ran thousands of times faster. Recent work with QuEra and Anthropic also used large language models to discover state-of-the-art quantum circuits for chemistry, optimization, simulation, numerical computation and number theory. In August 2026, QuEra reported that Anthropic's Claude, working through Anthropic's Model Hardware Standard research preview, developed control software that recovered a drifted laser lock in 695 of 700 trials on a dedicated testbed, typically in seconds rather than the minutes an expert needs.
+
+In Harvard's announcement, Prof. Lukin described the aim of the project: “This is really an attempt to establish scientific foundations for useful fault-tolerant quantum computers.”
+
+Why It Matters for QuEra's Path to Fault Tolerance
+
+QuEra is building fault-tolerant quantum computers for real world, high-value use cases, from elements already demonstrated in peer-reviewed research. Libra, QuEra's fault-tolerant system, is planned for Amazon Braket, from AWS, in early 2028. Co-design of error correction with applications, in which QuEra works on the application and the hardware together, supports that roadmap directly and has the potential to accelerate that roadmap: the less overhead error correction requires, the more useful work a fault-tolerant quantum computer can do.
+
+“Error correction overhead decides how soon fault-tolerant machines can start doing useful work. Designing codes and decoders around the problems scientists actually need to solve is a direct way to lower that overhead, and it strengthens and has the potential to accelerate the path we are building toward Libra and our successor Gigaquop quantum computer on AWS,” said Andy Ory, CEO of QuEra Computing.
+
+The project also fits the environment the Genesis Mission describes, in which supercomputers, experimental facilities and AI systems work together. QuEra designs its systems for existing HPC and data-center environments, with QuEra Gemini deployed on premises since 2025 and QuEra Aquila available on Amazon Braket since 2022.
+
+“Hardware testing is where a design meets reality. We will work with our Harvard and MIT colleagues to run AI-designed codes and decoders on our neutral-atom systems, so the results reflect how real machines behave,” said Nathan Gemelke, co-founder and Chief Technology Strategist at QuEra Computing.
+Learn More
+
+Read Harvard's announcement of ASQC in the Harvard Gazette: https://news.harvard.edu/gazette/story/2026/11/harvard-led-team-receives-12-million-in-federal-funds-to-advance-quantum-computing-with-ai/
+
+Read how Claude learned to lock and tune QuEra's lasers: https://www.quera.com/blog-posts/holding-the-light-teaching-an-ai-to-lock-and-tune-our-quantum-computers-lasers
+
+Explore QuEra's work with government programs: quera.com/national-programs
+
+Explore QuEra's roadmap, covering Libra on Amazon Braket (AWS) in 2028: quera.com/our-quantum-roadmap
+
+Continue reading
+PRESS RELEASE
+November 17, 2026
+QuEra Computing and Lawrence Berkeley National Laboratory Publish Nature Study of Quantum Dynamics on Up to 180 Qubits
+PRESS RELEASE
+November 10, 2026
+Harvard, Anthropic, and QuEra Breakthrough Research Uniquely Shows AI Can Reduce the Resources Quantum Applications Need, Significantly Accelerating the Era of Useful Quantum Computing
+PRESS RELEASE
+October 15, 2026
+QuEra Scientists Named Co-Principal Investigators on Three of Nine Teams in Department of Energy’s Quantum Chemistry Program, Now Underway
+Sign up for our newsletters
+All newsletters
+Sign up
+Systems
+Roadmap
+Libra
+Gemini
+Aquila
+Neutral-atom technology
+Error correction
+Access
+Amazon Braket and Premium Access
+On-premises deployment
+FTQC Founders Circle
+Co-design
+Solutions
+HPC centers
+Government programs
+Enterprise R&D
+Developers
+Bloqade SDK
+Documentation
+Tsim
+GitHub
+Community Slack
+Resources
+Resource library
+Blog
+News and events
+Videos
+Podcast
+Glossary
+Q&A
+Ask our scientists
+Ask AI about QuEra
+Company
+About and leadership
+Vision and mission
+Quantum Alliance
+Careers
+Contact
+Request a consultation
+Media kit
+Store
+Terms of use & Privacy policy
+AI Info
+
+© QuEra Computing Inc. All rights reserved
+
+1380 Soldiers Field Road Boston, MA 02135 USA
+
++1 617-588-7207
+info@quera.com

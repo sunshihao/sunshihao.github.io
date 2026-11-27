@@ -1,0 +1,129 @@
+# CrowdStrike to Acquire Zscaler, Bringing Network Security and Zero Trust to the Falcon Platform | CrowdStrike Holdings, Inc.
+URL: https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-acquire-zscaler-bringing-network-security-and-zero/
+Published: 2026-11-23
+
+CrowdStrike to Acquire Zscaler, Bringing Network Security and Zero Trust to the Falcon Platform | CrowdStrike Holdings, Inc.
+
+# Press Release
+
+CrowdStrike to Acquire Zscaler, Bringing Network Security and Zero Trust to the Falcon Platform
+
+November 23, 2026
+
+- Acquisition will unite the leaders in securing every device and every connection 
+- Zscaler
+
+ will expand CrowdStrike’s total addressable market by more than 
+
+$185 billion
+- Will provide a path to cross-sell the 
+
+CrowdStrike
+
+ platform to approximately 8,000 
+
+Zscaler
+
+ customers 
+- Will deliver 
+
+Zero Trust for AI Safety
+
+, securing the last mile of agentic AI 
+- Combined company is expected to begin with more than 
+
+$10 billion
+
+ in combined annual recurring revenue 
+
+AUSTIN, Texas
+
+ & 
+
+SANTA CLARA, Calif.
+
+--(BUSINESS WIRE)--Nov. 23, 2026-- 
+
+CrowdStrike
+
+ (NASDAQ: CRWD) and 
+
+Zscaler
+
+ (NASDAQ: ZS) today announced that they have entered into a definitive agreement under which 
+
+CrowdStrike
+
+ will acquire 
+
+Zscaler
+
+ in an all-stock transaction that values 
+
+Zscaler
+
+ at approximately 
+
+$43.9 billion
+
+. Under the terms of the agreement, 
+
+ shareholders will receive 1.135 shares of 
+
+CrowdStrike
+
+ common stock for each share of 
+
+Zscaler
+
+ common stock they own. 
+
+ Network Security on the CrowdStrike Falcon Platform 
+
+ With 
+
+Zscaler
+
+CrowdStrike
+
+ will enter network security, cybersecurity’s largest single addressable market segment. Users, applications, and now AI agents connect directly to the cloud, and that traffic never comes back through the data center. Firewalls and VPNs built to guard the data center can’t see, inspect, or stop that traffic, the threats coming in, or the data going out. Zscaler’s SSE is purpose-built for the AI era, with the Zscaler Zero Trust Exchange sitting inline between every user, agent, and application to enforce zero trust on every connection. SASE builds on that foundation to bring security and the network together, creating zero trust everywhere. 
+
+CrowdStrike
+
+ is a leader in securing the endpoint, the workload, the identity, and the data. 
+
+ is a leader in securing the connections between them. After closing, 
+
+CrowdStrike
+
+ will unite endpoint security with Zero Trust SASE to deliver a unified platform that puts both controls in the adversary’s path to stop breaches. 
+
+ “Security used to be about keeping the adversary out. Today, safety is required to let AI in,” said 
+
+George Kurtz
+
+, CEO and founder of 
+
+CrowdStrike
+
+. “The network used to connect people to places. Now it connects agents to data. With 
+
+, we’re building cybersecurity’s operating system: a single control plane to deploy AI, control AI, and enable any agentic application to run safely. We see a path to become the largest AI safety and security company the world has ever seen.” 
+
+ “We built 
+
+ to bring a new approach to the cybersecurity industry and that is a 
+
+Zero Trust
+
+ architecture,” said 
+
+Jay Chaudhry
+
+, CEO, chairman, and founder of 
+
+. “In the AI era, 
+
+Zero Trust
+
+ secu

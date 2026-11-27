@@ -1,0 +1,482 @@
+[Skip to content](https://techcrunch.com/2026/11/23/sierra-doubles-valuation-to-30b-within-six-months-as-demand-for-ai-in-cx-takes-off/#wp--skip-link--target)
+
+![Co-CEO of Salesforce, Bret Taylor, speaks at the Vivatech show in Paris, France, June 15, 2022.](https://techcrunch.com/wp-content/uploads/2022/10/AP22166762816752.jpg?w=1024)**Image Credits:** Thibault Camus / AP Photo
+
+[Enterprise](https://techcrunch.com/category/enterprise/)
+
+[Share on Facebook](https://www.facebook.com/sharer.php?u=https%3A%2F%2Ftechcrunch.com%2F2026%2F11%2F23%2Fsierra-doubles-valuation-to-30b-within-six-months-as-demand-for-ai-in-cx-takes-off%2F)[Share on X](https://twitter.com/intent/tweet?url=https%3A%2F%2Ftechcrunch.com%2F2026%2F11%2F23%2Fsierra-doubles-valuation-to-30b-within-six-months-as-demand-for-ai-in-cx-takes-off%2F&text=Sierra+doubles+valuation+to+%2430B+within+six+months+as+demand+for+AI+in+CX+takes+off&via=techcrunch)[Share on LinkedIn](https://www.linkedin.com/shareArticle?url=https%3A%2F%2Ftechcrunch.com%2F2026%2F11%2F23%2Fsierra-doubles-valuation-to-30b-within-six-months-as-demand-for-ai-in-cx-takes-off%2F&title=Sierra+doubles+valuation+to+%2430B+within+six+months+as+demand+for+AI+in+CX+takes+off&summary=Enterprise+customer+experience+company+Sierra%2C+co-founded+by+former+Salesforce+co-CEO+Bret+Taylor%2C+said+on+Monday+that+it+has+raised+%241.75+billion+in+a+Series+F+round.&mini=1&source=TechCrunch)[Share on Reddit](https://www.reddit.com/submit?url=https%3A%2F%2Ftechcrunch.com%2F2026%2F11%2F23%2Fsierra-doubles-valuation-to-30b-within-six-months-as-demand-for-ai-in-cx-takes-off%2F&title=Sierra+doubles+valuation+to+%2430B+within+six+months+as+demand+for+AI+in+CX+takes+off)[Share over Email](mailto:?subject=Sierra+doubles+valuation+to+%2430B+within+six+months+as+demand+for+AI+in+CX+takes+off&body=Article%3A+https%3A%2F%2Ftechcrunch.com%2F2026%2F11%2F23%2Fsierra-doubles-valuation-to-30b-within-six-months-as-demand-for-ai-in-cx-takes-off%2F)[Copy Share Link](https://techcrunch.com/2026/11/23/sierra-doubles-valuation-to-30b-within-six-months-as-demand-for-ai-in-cx-takes-off/)
+
+# Sierra doubles valuation to $30B within six months as demand for AI in CX takes off
+
+[Ivan Mehta](https://techcrunch.com/author/ivan-mehta/)
+
+6:43 AM PST · November 23, 2026
+
+[Share on Facebook](https://www.facebook.com/sharer.php?u=https%3A%2F%2Ftechcrunch.com%2F2026%2F11%2F23%2Fsierra-doubles-valuation-to-30b-within-six-months-as-demand-for-ai-in-cx-takes-off%2F)[Share on X](https://twitter.com/intent/tweet?url=https%3A%2F%2Ftechcrunch.com%2F2026%2F11%2F23%2Fsierra-doubles-valuation-to-30b-within-six-months-as-demand-for-ai-in-cx-takes-off%2F&text=Sierra+doubles+valuation+to+%2430B+within+six+months+as+demand+for+AI+in+CX+takes+off&via=techcrunch)[Share on LinkedIn](https://www.linkedin.com/shareArticle?url=https%3A%2F%2Ftechcrunch.com%2F2026%2F11%2F23%2Fsierra-doubles-valuation-to-30b-within-six-months-as-demand-for-ai-in-cx-takes-off%2F&title=Sierra+doubles+valuation+to+%2430B+within+six+months+as+demand+for+AI+in+CX+takes+off&summary=Enterprise+customer+experience+company+Sierra%2C+co-founded+by+former+Salesforce+co-CEO+Bret+Taylor%2C+said+on+Monday+that+it+has+raised+%241.75+billion+in+a+Series+F+round.&mini=1&source=TechCrunch)[Share on Reddit](https://www.reddit.com/submit?url=https%3A%2F%2Ftechcrunch.com%2F2026%2F11%2F23%2Fsierra-doubles-valuation-to-30b-within-six-months-as-demand-for-ai-in-cx-takes-off%2F&title=Sierra+doubles+valuation+to+%2430B+within+six+months+as+demand+for+AI+in+CX+takes+off)[Share over Email](mailto:?subject=Sierra+doubles+valuation+to+%2430B+within+six+months+as+demand+for+AI+in+CX+takes+off&body=Article%3A+https%3A%2F%2Ftechcrunch.com%2F2026%2F11%2F23%2Fsierra-doubles-valuation-to-30b-within-six-months-as-demand-for-ai-in-cx-takes-off%2F)[Copy Share Link](https://techcrunch.com/2026/11/23/sierra-doubles-valuation-to-30b-within-six-months-as-demand-for-ai-in-cx-takes-off/)
+
+Enterprise customer experience company [Sierra](https://sierra.ai/), co-founded by former Salesforce co-CEO Bret Taylor, said on Monday that it has raised $1.75 billion in a Series F round that doubles the company’s valuation to $30 billion. The new raise comes within six months of its previous round, which [valued the company at $15 billion](https://techcrunch.com/2026/05/04/sierra-raises-950m-as-the-race-to-own-enterprise-ai-gets-serious/).
+
+The new round was led by Greenoaks and Lightspeed Venture Partners, with participation from existing investors who have led previous rounds, including Benchmark, Sequoia, Greenoaks, GV, and Tiger Global.
+
+Enterprise automation is among the few areas where AI has seen rapid adoption. Sierra said that it currently serves almost 50% of Fortune 50 companies, and its clients include BNY, HSBC, Singtel, Wells Fargo, JPMorganChase, Pearson, Next, and Cox Automotive. The company late last month said its outcome-based pricing model has helped it double its run-rate revenue to [$400 million within five months](https://sierra.ai/blog/our-customers-ambition-is-accelerating-our-growth).
+
+That said, Sierra is working along similar lines as other customer experience players in the market, which is [creating a platform to build agents and partner](https://techcrunch.com/2026/04/09/sierras-bret-taylor-says-the-era-of-clicking-buttons-is-over/) with model developers to provide choices to enterprises. As personal and work agents interact with enterprise systems, Sierra is also working on [creating protocol definitions](https://sierra.ai/blog/poppy) for agents with companies like Meta, Stripe, and Walmart.
+
+Sierra will use the fresh cash build to its technology stack to layer agents for servicing and hire more sales folks to sign and maintain enterprise contracts faster than its rivals.
+
+Startups operating in the CX space have seen multimillion-dollar rounds come their way with soaring valuations. Voice AI company ElevenLabs is now valued at $22 billion; [Decagon is valued at $4.5 billion](https://techcrunch.com/2026/03/04/decagon-completes-first-tender-offer-at-4-5b-valuation/); [Wonderful is valued at $5 billion](https://techcrunch.com/2026/09/02/wonderful-more-than-doubles-its-valuation-to-5b-in-under-6-months/); and [Parloa is valued at $3 billion](https://techcrunch.com/2026/01/15/parloa-triples-its-valuation-in-8-months-to-3b-with-350m-raise/). Multiple other startups have scored investments of more than $100 million.
+
+During the HumanX conference in Amsterdam in September, Sierra co-founder Clay Bavor argued that despite the popular belief that AI-powered CX companies are replacing humans in contact centers, a majority of its customers are reassigning roles to existing employees.
+
+Why the data center you dread might never even be built \| Equity Podcast
+
+0 seconds of 31 minutes, 45 secondsVolume 0%
+
+Press shift question mark to access a list of keyboard shortcuts
+
+Keyboard ShortcutsEnabledDisabled
+
+Shortcuts Open/Close/ or ?
+
+Play/PauseSPACE
+
+Increase Volume↑
+
+Decrease Volume↓
+
+Seek Forward→
+
+Seek Backward←
+
+Captions On/Offc
+
+Fullscreen/Exit Fullscreenf
+
+Mute/Unmutem
+
+Decrease Caption Size-
+
+Increase Caption Size\+ or =
+
+Seek %0-9
+
+Live
+
+00:00
+
+31:45
+
+31:45
+
+This video file cannot be played.(Error Code: 232011)
+
+Topics
+
+[AI](https://techcrunch.com/category/artificial-intelligence/), [Bret Taylor](https://techcrunch.com/tag/bret-taylor/), [customer experience](https://techcrunch.com/tag/customer-experience/), [Enterprise](https://techcrunch.com/category/enterprise/), [Fundraising](https://techcrunch.com/category/fundraising/), [sierra](https://techcrunch.com/tag/sierra/)
+
+_When you purchase through links in our articles, [we may earn a small commission](https://techcrunch.com/techcrunch-affiliate-monetization-standards/). This doesn’t affect our editorial independence._
+
+[Share on Facebook](https://www.facebook.com/sharer.php?u=https%3A%2F%2Ftechcrunch.com%2F2026%2F11%2F23%2Fsierra-doubles-valuation-to-30b-within-six-months-as-demand-for-ai-in-cx-takes-off%2F)[Share on X](https://twitter.com/intent/tweet?url=https%3A%2F%2Ftechcrunch.com%2F2026%2F11%2F23%2Fsierra-doubles-valuation-to-30b-within-six-months-as-demand-for-ai-in-cx-takes-off%2F&text=Sierra+doubles+valuation+to+%2430B+within+six+months+as+demand+for+AI+in+CX+takes+off&via=techcrunch)[Share on LinkedIn](https://www.linkedin.com/shareArticle?url=https%3A%2F%2Ftechcrunch.com%2F2026%2F11%2F23%2Fsierra-doubles-valuation-to-30b-within-six-months-as-demand-for-ai-in-cx-takes-off%2F&title=Sierra+doubles+valuation+to+%2430B+within+six+months+as+demand+for+AI+in+CX+takes+off&summary=Enterprise+customer+experience+company+Sierra%2C+co-founded+by+former+Salesforce+co-CEO+Bret+Taylor%2C+said+on+Monday+that+it+has+raised+%241.75+billion+in+a+Series+F+round.&mini=1&source=TechCrunch)[Share on Reddit](https://www.reddit.com/submit?url=https%3A%2F%2Ftechcrunch.com%2F2026%2F11%2F23%2Fsierra-doubles-valuation-to-30b-within-six-months-as-demand-for-ai-in-cx-takes-off%2F&title=Sierra+doubles+valuation+to+%2430B+within+six+months+as+demand+for+AI+in+CX+takes+off)[Share over Email](mailto:?subject=Sierra+doubles+valuation+to+%2430B+within+six+months+as+demand+for+AI+in+CX+takes+off&body=Article%3A+https%3A%2F%2Ftechcrunch.com%2F2026%2F11%2F23%2Fsierra-doubles-valuation-to-30b-within-six-months-as-demand-for-ai-in-cx-takes-off%2F)[Copy Share Link](https://techcrunch.com/2026/11/23/sierra-doubles-valuation-to-30b-within-six-months-as-demand-for-ai-in-cx-takes-off/)
+
+![Ivan Mehta](https://techcrunch.com/wp-content/uploads/2024/09/723b22a81ff6a760c4520b963b43451e.png?w=150)
+
+Ivan Mehta
+
+[Ivan Mehta on Twitter](https://x.com/IndianIdle)[Ivan Mehta on Linkedin](https://www.linkedin.com/in/ivan-mehta/)
+
+Ivan covers global consumer tech developments at TechCrunch. He is based out of India and has previously worked at publications including Huffington Post and The Next Web.
+
+You can contact or verify outreach from Ivan by emailing [im@ivanmehta.com](mailto:im@ivanmehta.com) or via encrypted message at ivan.42 on Signal.
+
+[View Bio](https://techcrunch.com/author/ivan-mehta/)
+
+2027
+
+**San Francisco**
+
+**Get an Early Peek at the Next TechCrunch Disrupt**
+
+Disrupt, Startup Battlefield, and more will return next year, and you can be at the front of the line.
+
+**Sign up for our waitlist**
+
+[**Register Now**](https://techcrunch.com/events/techcrunch-disrupt/#h-join-the-disrupt-2027-waitlist)
+
+## Most Popular
+
+- ### [The canceled Tesla Cybertruck is the fastest-selling used truck in America](https://techcrunch.com/2026/11/25/the-canceled-tesla-cybertruck-is-the-fastest-selling-used-truck-in-america/)
+
+
+
+
+
+  - [Kirsten Korosec](https://techcrunch.com/author/kirsten-korosec/)
+
+- ### [Figma employee sues, alleging company forced her to confront harassers](https://techcrunch.com/2026/11/23/figma-employee-sues-alleging-company-forced-her-to-confront-harassers/)
+
+
+
+
+
+  - [Dominic-Madori Davis](https://techcrunch.com/author/dominic-madori-davis/)
+
+- ### [Anthropic launches Claude Ship, letting AI agents review, fix, and approve code changes](https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes/)
+
+
+
+
+
+  - [Sarah Perez](https://techcrunch.com/author/sarah-perez/)
+
+- ### [Can a TV be too large? An investigation](https://techcrunch.com/2026/11/22/can-a-tv-be-too-large-an-investigation/)
+
+
+
+
+
+  - [Lucas Ropek](https://techcrunch.com/author/lucas-ropek/)
+
+- ### [A tale of two Nvidias](https://techcrunch.com/2026/11/21/a-tale-of-two-nvidias/)
+
+
+
+
+
+  - [Anthony Ha](https://techcrunch.com/author/anthony-ha/)
+
+- ### [Startup sues Apple in India over tap-to-share contacts feature](https://techcrunch.com/2026/11/20/startup-sues-apple-in-india-over-tap-to-share-contacts-feature/)
+
+
+
+
+
+  - [Jagmeet Singh](https://techcrunch.com/author/jagmeet-singh/)
+
+- ### [AI claimed a solution to the 167-year-old Riemann hypothesis — and a human did, too](https://techcrunch.com/2026/11/20/ai-claimed-a-solution-to-the-167-year-old-riemann-hypothesis-and-a-human-did-too/)
+
+
+
+
+
+  - [Tim Fernholz](https://techcrunch.com/author/tim-fernholz/)
+
+Keep reading
+
+![Todoist](https://techcrunch.com/wp-content/uploads/2026/11/Todoist-feat.jpg?w=1024)**Image Credits:** Todoist
+
+[Security](https://techcrunch.com/category/security/)
+
+[Share on Facebook](https://www.facebook.com/sharer.php?u=https%3A%2F%2Ftechcrunch.com%2F2026%2F11%2F25%2Ftodoist-confirms-6-of-customers-details-were-stolen-in-data-breach%2F)[Share on X](https://twitter.com/intent/tweet?url=https%3A%2F%2Ftechcrunch.com%2F2026%2F11%2F25%2Ftodoist-confirms-6-of-customers-details-were-stolen-in-data-breach%2F&text=Todoist+confirms+6%25+of+customers%E2%80%99+details+were+stolen+in+data+breach&via=techcrunch)[Share on LinkedIn](https://www.linkedin.com/shareArticle?url=https%3A%2F%2Ftechcrunch.com%2F2026%2F11%2F25%2Ftodoist-confirms-6-of-customers-details-were-stolen-in-data-breach%2F&title=Todoist+confirms+6%25+of+customers%E2%80%99+details+were+stolen+in+data+breach&summary=Todoist+said+a+hacker+gained+access+to+its+production+systems+and+stole+customer+data%2C+including+email+IDs%2C+password+hashes%2C+and+account+creation+dates.+&mini=1&source=TechCrunch)[Share on Reddit](https://www.reddit.com/submit?url=https%3A%2F%2Ftechcrunch.com%2F2026%2F11%2F25%2Ftodoist-confirms-6-of-customers-details-were-stolen-in-data-breach%2F&title=Todoist+confirms+6%25+of+customers%E2%80%99+details+were+stolen+in+data+breach)[Share over Email](mailto:?subject=Todoist+confirms+6%25+of+customers%E2%80%99+details+were+stolen+in+data+breach&body=Article%3A+https%3A%2F%2Ftechcrunch.com%2F2026%2F11%2F25%2Ftodoist-confirms-6-of-customers-details-were-stolen-in-data-breach%2F)[Copy Share Link](https://techcrunch.com/2026/11/25/todoist-confirms-6-of-customers-details-were-stolen-in-data-breach/)
+
+# Todoist confirms 6% of customers’ details were stolen in data breach
+
+[Ivan Mehta](https://techcrunch.com/author/ivan-mehta/)
+
+6:20 AM PST · November 25, 2026
+
+Task management app Todoist [said](https://www.todoist.com/help/todoist/get-started/security-incident-in-november-2026-cG0EIACNU) on Tuesday that a hacker gained access to its production systems and stole customer data, including email IDs, password hashes, and account creation dates. The company said around 6% of its customers were affected and blamed stolen credentials for the breach.
+
+Todoist said the attacker used stolen credentials to access the company’s version control system and source code between November 22 and 23. The hacker then changed employee access controls and reached the app’s cloud infrastructure via an employee’s work account.
+
+The hacker downloaded credentials of early Todoist users whose passwords were stored using an older hashing method, but didn’t change any source code, the company said. Todoist said it has blocked the attack path and reset passwords as a mitigation step, as well as disabled the Todoist for Outlook email add-on.
+
+For a small number of people, about 0.001% of its userbase, the hacker also searched through tasks, comments, and attachment names to look for credentials for other services, like API keys and access tokens.
+
+The hacker also pulled Todoist API tokens and Slack integration tokens, and looked for emails, addresses, and attachment file names through the Todoist for Outlook extension if it was connected to accounts and had permission to read emails.
+
+The company said it has sent a notice to those affected and asked them to reset their credentials and change their login details in other places with the same password. The company is asking users to also update API tokens, reconnect integrations, and revoke or replace any access keys, recovery phrases, or credentials they had stored in Todoist comments.
+
+Todoist said it has also reset its internal access structure and how remote command execution works in its cloud environment to prevent such incidents in the future.
+
+Why the data center you dread might never even be built \| Equity Podcast
+
+0 seconds of 31 minutes, 45 secondsVolume 0%
+
+Press shift question mark to access a list of keyboard shortcuts
+
+Keyboard ShortcutsEnabledDisabled
+
+Shortcuts Open/Close/ or ?
+
+Play/PauseSPACE
+
+Increase Volume↑
+
+Decrease Volume↓
+
+Seek Forward→
+
+Seek Backward←
+
+Captions On/Offc
+
+Fullscreen/Exit Fullscreenf
+
+Mute/Unmutem
+
+Decrease Caption Size-
+
+Increase Caption Size\+ or =
+
+Seek %0-9
+
+Live
+
+00:00
+
+31:45
+
+31:45
+
+This video file cannot be played.(Error Code: 232011)
+
+Todoist’s founder and CEO Amir Salihefendić apologized to users about the incident [on X](https://x.com/amix3k/status/2125449691739328535), and said the company will take a closer look at why it happened.
+
+The to-do app’s data breach is the latest in a burgeoning list of data breaches in which hackers use stolen credentials to access data and systems at enterprises. So far this year, we’ve seen several companies fall victim to this form of attack, including [Uber](https://techcrunch.com/2026/11/16/uber-confirms-hackers-stole-thousands-of-drivers-license-information-in-data-breach/) and [Klue](https://techcrunch.com/2026/06/23/klue-says-hackers-stole-credential-from-2022-that-led-to-customer-data-breaches/).
+
+Topics
+
+[cybersecurty](https://techcrunch.com/tag/cybersecurty/), [data breach](https://techcrunch.com/tag/data-breach/), [Security](https://techcrunch.com/category/security/), [todoist](https://techcrunch.com/tag/todoist/)
+
+_When you purchase through links in our articles, [we may earn a small commission](https://techcrunch.com/techcrunch-affiliate-monetization-standards/). This doesn’t affect our editorial independence._
+
+[Share on Facebook](https://www.facebook.com/sharer.php?u=https%3A%2F%2Ftechcrunch.com%2F2026%2F11%2F25%2Ftodoist-confirms-6-of-customers-details-were-stolen-in-data-breach%2F)[Share on X](https://twitter.com/intent/tweet?url=https%3A%2F%2Ftechcrunch.com%2F2026%2F11%2F25%2Ftodoist-confirms-6-of-customers-details-were-stolen-in-data-breach%2F&text=Todoist+confirms+6%25+of+customers%E2%80%99+details+were+stolen+in+data+breach&via=techcrunch)[Share on LinkedIn](https://www.linkedin.com/shareArticle?url=https%3A%2F%2Ftechcrunch.com%2F2026%2F11%2F25%2Ftodoist-confirms-6-of-customers-details-were-stolen-in-data-breach%2F&title=Todoist+confirms+6%25+of+customers%E2%80%99+details+were+stolen+in+data+breach&summary=Todoist+said+a+hacker+gained+access+to+its+production+systems+and+stole+customer+data%2C+including+email+IDs%2C+password+hashes%2C+and+account+creation+dates.+&mini=1&source=TechCrunch)[Share on Reddit](https://www.reddit.com/submit?url=https%3A%2F%2Ftechcrunch.com%2F2026%2F11%2F25%2Ftodoist-confirms-6-of-customers-details-were-stolen-in-data-breach%2F&title=Todoist+confirms+6%25+of+customers%E2%80%99+details+were+stolen+in+data+breach)[Share over Email](mailto:?subject=Todoist+confirms+6%25+of+customers%E2%80%99+details+were+stolen+in+data+breach&body=Article%3A+https%3A%2F%2Ftechcrunch.com%2F2026%2F11%2F25%2Ftodoist-confirms-6-of-customers-details-were-stolen-in-data-breach%2F)[Copy Share Link](https://techcrunch.com/2026/11/25/todoist-confirms-6-of-customers-details-were-stolen-in-data-breach/)
+
+![Ivan Mehta](https://techcrunch.com/wp-content/uploads/2024/09/723b22a81ff6a760c4520b963b43451e.png?w=150)
+
+Ivan Mehta
+
+[Ivan Mehta on Twitter](https://x.com/IndianIdle)[Ivan Mehta on Linkedin](https://www.linkedin.com/in/ivan-mehta/)
+
+Ivan covers global consumer tech developments at TechCrunch. He is based out of India and has previously worked at publications including Huffington Post and The Next Web.
+
+You can contact or verify outreach from Ivan by emailing [im@ivanmehta.com](mailto:im@ivanmehta.com) or via encrypted message at ivan.42 on Signal.
+
+[View Bio](https://techcrunch.com/author/ivan-mehta/)
+
+### Newsletters
+
+[See More](https://techcrunch.com/newsletters/)
+
+Subscribe for the industry’s biggest tech news
+
+##### TechCrunch Daily News
+
+Every weekday and Sunday, you can get the best of TechCrunch’s coverage.
+Add TechCrunch Daily News to your subscription choices
+
+##### Startups Weekly
+
+Startups are the core of TechCrunch, so get our best coverage delivered weekly.
+Add Startups Weekly to your subscription choices
+
+##### TechCrunch Week in Review
+
+Get the best of our coverage, delivered to your inbox every Saturday.
+Add TechCrunch Week in Review to your subscription choices
+
+##### TechCrunch Mobility
+
+TechCrunch Mobility is your destination for transportation news and insight.
+Add TechCrunch Mobility to your subscription choices
+
+No newsletters selected.
+
+Subscribe
+
+By submitting your email, you agree to our [Terms](https://techcrunch.com/terms-of-service/) and [Privacy Notice](https://techcrunch.com/privacy-policy/).
+
+Keep reading
+
+![Tidal](https://techcrunch.com/wp-content/uploads/2026/06/tidal-brand.jpg?w=720)**Image Credits:** TIDAL
+
+[Media & Entertainment](https://techcrunch.com/category/media-entertainment/)
+
+[Share on Facebook](https://www.facebook.com/sharer.php?u=https%3A%2F%2Ftechcrunch.com%2F2026%2F11%2F24%2Ftidal-to-ban-and-remove-millions-of-ai-generated-tracks-as-ai-slop-inundates-music-streaming%2F)[Share on X](https://twitter.com/intent/tweet?url=https%3A%2F%2Ftechcrunch.com%2F2026%2F11%2F24%2Ftidal-to-ban-and-remove-millions-of-ai-generated-tracks-as-ai-slop-inundates-music-streaming%2F&text=Tidal+to+ban+and+remove+millions+of+AI-generated+tracks+as+AI+slop+inundates+music+streaming&via=techcrunch)[Share on LinkedIn](https://www.linkedin.com/shareArticle?url=https%3A%2F%2Ftechcrunch.com%2F2026%2F11%2F24%2Ftidal-to-ban-and-remove-millions-of-ai-generated-tracks-as-ai-slop-inundates-music-streaming%2F&title=Tidal+to+ban+and+remove+millions+of+AI-generated+tracks+as+AI+slop+inundates+music+streaming&summary=The+company+said+it+will+still+accept+songs+that+were+made+with+AI+assistance%2C+but+not+fully+generated.&mini=1&source=TechCrunch)[Share on Reddit](https://www.reddit.com/submit?url=https%3A%2F%2Ftechcrunch.com%2F2026%2F11%2F24%2Ftidal-to-ban-and-remove-millions-of-ai-generated-tracks-as-ai-slop-inundates-music-streaming%2F&title=Tidal+to+ban+and+remove+millions+of+AI-generated+tracks+as+AI+slop+inundates+music+streaming)[Share over Email](mailto:?subject=Tidal+to+ban+and+remove+millions+of+AI-generated+tracks+as+AI+slop+inundates+music+streaming&body=Article%3A+https%3A%2F%2Ftechcrunch.com%2F2026%2F11%2F24%2Ftidal-to-ban-and-remove-millions-of-ai-generated-tracks-as-ai-slop-inundates-music-streaming%2F)[Copy Share Link](https://techcrunch.com/2026/11/24/tidal-to-ban-and-remove-millions-of-ai-generated-tracks-as-ai-slop-inundates-music-streaming/)
+
+# Tidal to ban and remove millions of AI-generated tracks as AI slop inundates music streaming
+
+[Ivan Mehta](https://techcrunch.com/author/ivan-mehta/)
+
+8:46 AM PST · November 24, 2026
+
+Music streaming service Tidal [said](https://x.com/TIDAL/status/2125233598714487170) on Tuesday that it will start banning and removing songs generated fully with AI in a bid to stem the flood of submissions to its platform. The company said that over the past 90 days, more than 43% of tracks uploaded to its platform were generated by AI, and that was a major reason driving this decision.
+
+Tidal said it will start removing fully AI-generated music on December 9, and the process will result in more than 29 million songs being deleted from the platform by the end of the year. With the new rules in place, the platform said it will be rejecting roughly 80,000-85,000 tracks per day.
+
+Tidal is also banning distribution services from delivering 100% AI-generated tracks, and will reject submissions if songs’ metadata says they are made fully using AI.
+
+The company said it will still accept songs that were made with AI assistance, but not fully generated.
+
+The move comes as AI-generated music inundates streaming services across the board. Tidal is one of the first major platforms after [Bandcamp to ban AI music outright](https://techcrunch.com/2026/01/14/bandcamp-takes-a-stand-against-ai-music-banning-it-from-the-platform/). Deezer, [which also provides detection tools to other streaming services](https://techcrunch.com/2026/06/11/deezers-new-tool-can-identify-ai-music-from-spotify-apple-music-and-others/), said that it will introduce [a toggle to let users filter out AI music](https://techcrunch.com/2026/10/14/deezer-will-soon-let-you-filter-out-ai-generated-music/). Larger platforms like [Spotify](https://techcrunch.com/2026/08/11/spotify-will-label-ai-persona-profiles-and-exclude-their-music-from-recommendations/) and [YouTube Music](https://techcrunch.com/2026/10/14/youtube-music-launches-new-labels-as-ai-generated-music-floods-streaming-platforms/) have adopted a milder approach to this issue, choosing to label AI-generated music instead of offering filters or taking stronger measures.
+
+Tidal started [de-monetizing songs made using AI](https://techcrunch.com/2026/06/29/tidal-cracks-down-on-ai-music-by-cutting-off-monetization/) in June, but that did not prove enough of a deterrent, Tidal Music’s lead, Robert Anderson, said on X.
+
+> A few months ago, [@Tidal](https://x.com/TIDAL?ref_src=twsrc%5Etfw) tagged and demonetized all wholly AI-generated tracks to protect the authenticity of real artists. But that’s enough, as 43% of tracks distributed to us in the last 90 days have been detected as AI-generated. Something more drastic needs to be done…
+>
+> — rsa (@rsa) [November 24, 2026](https://x.com/rsa/status/2125227948890563014?ref_src=twsrc%5Etfw)
+
+The company said that 27 million, or 6.3% of tracks on the platform, are fully AI-generated, but 96% of those have no streams.
+
+Why the data center you dread might never even be built \| Equity Podcast
+
+0 seconds of 31 minutes, 45 secondsVolume 0%
+
+Press shift question mark to access a list of keyboard shortcuts
+
+Keyboard ShortcutsEnabledDisabled
+
+Shortcuts Open/Close/ or ?
+
+Play/PauseSPACE
+
+Increase Volume↑
+
+Decrease Volume↓
+
+Seek Forward→
+
+Seek Backward←
+
+Captions On/Offc
+
+Fullscreen/Exit Fullscreenf
+
+Mute/Unmutem
+
+Decrease Caption Size-
+
+Increase Caption Size\+ or =
+
+Seek %0-9
+
+Live
+
+00:00
+
+31:45
+
+31:45
+
+This video file cannot be played.(Error Code: 232011)
+
+“It’s true that not all songs catch on immediately, and artists should have time to build their fanbases. But this situation is different – at this scale, the authentic music and artists that Tidal subscribers are looking to listen to and discover get buried,” the company [said in a post](https://x.com/TIDAL/status/2125233598714487170).
+
+Meanwhile, music labels are trying to make money by partnering with [platforms](https://techcrunch.com/2026/05/26/universal-music-group-and-tiktok-renew-agreement-to-combat-unauthorized-ai-music/) and [AI model makers](https://elevenlabs.io/blog/umg) to sell their catalog for training or remixing features. [Goldman Sachs](https://www.goldmansachs.com/pdfs/insights/goldman-sachs-research/music-in-the-air-10-years-on/report.pdf#:~:text=Market%20share%20dilution%20of%20royalty%20payouts%20as,to%20optimize%20catalog%20assets%20and%20improve%20discovery.) estimates that by 2035, AI-related licensing tools and new monetization opportunities have the potential to improve record labels’ revenue by 10%.
+
+Topics
+
+[AI](https://techcrunch.com/category/artificial-intelligence/), [ai music](https://techcrunch.com/tag/ai-music/), [ai slop](https://techcrunch.com/tag/ai-slop/), [Apps](https://techcrunch.com/category/apps/), [Media & Entertainment](https://techcrunch.com/category/media-entertainment/), [music streaming](https://techcrunch.com/tag/music-streaming/), [tidal](https://techcrunch.com/tag/tidal/)
+
+_When you purchase through links in our articles, [we may earn a small commission](https://techcrunch.com/techcrunch-affiliate-monetization-standards/). This doesn’t affect our editorial independence._
+
+[Share on Facebook](https://www.facebook.com/sharer.php?u=https%3A%2F%2Ftechcrunch.com%2F2026%2F11%2F24%2Ftidal-to-ban-and-remove-millions-of-ai-generated-tracks-as-ai-slop-inundates-music-streaming%2F)[Share on X](https://twitter.com/intent/tweet?url=https%3A%2F%2Ftechcrunch.com%2F2026%2F11%2F24%2Ftidal-to-ban-and-remove-millions-of-ai-generated-tracks-as-ai-slop-inundates-music-streaming%2F&text=Tidal+to+ban+and+remove+millions+of+AI-generated+tracks+as+AI+slop+inundates+music+streaming&via=techcrunch)[Share on LinkedIn](https://www.linkedin.com/shareArticle?url=https%3A%2F%2Ftechcrunch.com%2F2026%2F11%2F24%2Ftidal-to-ban-and-remove-millions-of-ai-generated-tracks-as-ai-slop-inundates-music-streaming%2F&title=Tidal+to+ban+and+remove+millions+of+AI-generated+tracks+as+AI+slop+inundates+music+streaming&summary=The+company+said+it+will+still+accept+songs+that+were+made+with+AI+assistance%2C+but+not+fully+generated.&mini=1&source=TechCrunch)[Share on Reddit](https://www.reddit.com/submit?url=https%3A%2F%2Ftechcrunch.com%2F2026%2F11%2F24%2Ftidal-to-ban-and-remove-millions-of-ai-generated-tracks-as-ai-slop-inundates-music-streaming%2F&title=Tidal+to+ban+and+remove+millions+of+AI-generated+tracks+as+AI+slop+inundates+music+streaming)[Share over Email](mailto:?subject=Tidal+to+ban+and+remove+millions+of+AI-generated+tracks+as+AI+slop+inundates+music+streaming&body=Article%3A+https%3A%2F%2Ftechcrunch.com%2F2026%2F11%2F24%2Ftidal-to-ban-and-remove-millions-of-ai-generated-tracks-as-ai-slop-inundates-music-streaming%2F)[Copy Share Link](https://techcrunch.com/2026/11/24/tidal-to-ban-and-remove-millions-of-ai-generated-tracks-as-ai-slop-inundates-music-streaming/)
+
+![Ivan Mehta](https://techcrunch.com/wp-content/uploads/2024/09/723b22a81ff6a760c4520b963b43451e.png?w=150)
+
+Ivan Mehta
+
+[Ivan Mehta on Twitter](https://x.com/IndianIdle)[Ivan Mehta on Linkedin](https://www.linkedin.com/in/ivan-mehta/)
+
+Ivan covers global consumer tech developments at TechCrunch. He is based out of India and has previously worked at publications including Huffington Post and The Next Web.
+
+
+[... middle omitted — see footer ...]
+
+
+And this is not, by the way, just a blue or red state issue. We already have 14 GOP senators who’ve already come out against this, and very prominent conservatives, like Pete Ricketts and Josh Hawley and Tom Cotton and John Cornyn. Those are some issues that may help explain why Nvidia’s stock is tumbling today.
+
+**Might the board say, “We saw the classified intelligence findings, and they assure us Jensen will be absolved of wrongdoing”?**
+
+They haven’t seen those findings, and we also haven’t seen what will be the result of the Senate Intelligence Committee, the Senate Special Committee on Investigations, the Senate Banking Committee, and all their House counterparts. The board hasn’t seen any of that, and even if they saw it, which they have not yet, that still wouldn’t matter.
+
+**Do you think the Commerce Department will continue to tighten its chip export controls to keep China from accessing so much compute or walk back some of those [recent moves](https://techcrunch.com/2026/11/16/us-tightens-ai-chip-export-controls-to-deter-chinese-companies-from-accessing-compute-remotely/)?**
+
+We already see that Megaspeed has finally been [put on the sanctions list](https://techcrunch.com/2026/11/23/megaspeed-the-company-at-the-center-of-the-jensen-huang-scandal-appears-headed-for-a-u-s-blacklist/), as it should have been before. And we have documentation now that Nvidia, rather than a champion of U.S. global industrial might, is actually a detriment to U.S. global industrial might, because their chips have now turned out to be in the hands and in the systems of not just the [Chinese military](https://www.yahoo.com/news/politics/articles/trump-administration-approved-sale-580-154926296.html), as they got channeled to Northwestern Polytechnical University, which is a military institution — this is going into weapons that will, of course, be funneled to Iran and Russia, and they didn’t have access to that a year ago. \[Editor’s note: China has long denied supplying weapons to either country. Nvidia chips have been found in [Russian drones](https://www.nytimes.com/2026/08/24/world/europe/ukraine-war-nvidia-ai-autonomous-drones.html), however, and the U.S. ambassador to China said in September that President Trump had [discussed selling arms to China](https://apnews.com/article/trump-xi-china-arms-sales-weapons-b5df7c498d2165c646a559799116786b), an account Trump has denied.\]
+
+The open source models that people have celebrated and marveled at — that China somehow has this ingenuity to be creating their own chips, so that Kimi and DeepSeek and these other celebrated open source models were producing a miracle of Anthropic-like results — turns out we know why. They are pirating it. They are “distilling it” from Anthropic using high-end Nvidia chips.
+
+**Nvidia has [denied](https://www.theinformation.com/articles/deepseek-using-banned-nvidia-chips-race-build-next-model?rc=omehqc) reports that its most advanced chips have been [smuggled into China](https://www.theinformation.com/briefings/nvidias-powerful-b300-chips-spotted-chinese-state-owned-network?rc=omehqc).**
+
+There’s an Israeli company, Lava, that just three weeks ago showed \[dozens of\] Blackwell chips are in China. We’re seeing, with the return of Jensen Huang, Anthropic plummet. Why would that be? Of course, this is because it’s hurting OpenAI. It’s hurting Grok. It’s hurting Perplexity. It’s hurting Gemini. And you’ve seen none of these tech titans celebrate this. We have the misogynist tech bros holding locker-room-type rallies about Jensen Huang’s return, but nobody else has spoken out in favor of this. \[You’re not hearing from\] the CEOs of Microsoft or IBM or J.P. Morgan or Walmart or General Motors or Caterpillar. Nobody thinks that this is a good move.
+
+**You don’t think Nvidia needed Huang back?**
+
+He was not the guy designing the chips. It’s important to point out that that’s a guy named Chris Malachowsky, a co-founder who’s still there who designed these GPUs and has a whole team of next-generation people like Jonah Alben doing the chip design. As for the great software that has leveraged these chips, that’s also not Jensen Huang. That’s a guy named Ian Buck, who’s been very much celebrated in the last two weeks. He’s the one who designed the CUDA software that leverages the chips. Those people weren’t going anywhere, and wherever Jensen Huang is has nothing to do with them.
+
+**Some are trying to make Huang’s forced resignation about the extramarital affairs to which he has admitted, calling it HR policy gone wild.**
+
+A CEO who doesn’t stand by his own code of conduct makes it completely unenforceable.
+
+**Wired quoted an Nvidia employee who said they’d never take an [HR training course](https://www.wired.com/story/inside-nvidia-not-everyone-is-celebrating-jensen-huangs-return/) again if Huang was reinstated.**
+
+This thing is a sexual affair with a subordinate — whether it’s coercion, or even if it truly was somehow consensual, it’s not fair. Every decision on resource allocation, on staffing, on product decisions, is not objective. It’s either favoritism, or, if the relationship fails, retribution. All the other people on that team rise and fall with a sexual relationship; it’s something they have no control over.
+
+Topics
+
+[AI](https://techcrunch.com/category/artificial-intelligence/), [Jensen Huang](https://techcrunch.com/tag/jensen-huang/), [nvidia](https://techcrunch.com/tag/nvidia/)
+
+_When you purchase through links in our articles, [we may earn a small commission](https://techcrunch.com/techcrunch-affiliate-monetization-standards/). This doesn’t affect our editorial independence._
+
+[Share on Facebook](https://www.facebook.com/sharer.php?u=https%3A%2F%2Ftechcrunch.com%2F2026%2F11%2F24%2Fyales-sonnenfeld-nvidia-is-a-detriment-to-u-s-industrial-might-not-a-champion%2F)[Share on X](https://twitter.com/intent/tweet?url=https%3A%2F%2Ftechcrunch.com%2F2026%2F11%2F24%2Fyales-sonnenfeld-nvidia-is-a-detriment-to-u-s-industrial-might-not-a-champion%2F&text=Yale%E2%80%99s+Sonnenfeld%3A+Nvidia+is+a+%E2%80%98detriment%E2%80%99+to+US+industrial+might+%E2%80%94+not+a+champion&via=techcrunch)[Share on LinkedIn](https://www.linkedin.com/shareArticle?url=https%3A%2F%2Ftechcrunch.com%2F2026%2F11%2F24%2Fyales-sonnenfeld-nvidia-is-a-detriment-to-u-s-industrial-might-not-a-champion%2F&title=Yale%E2%80%99s+Sonnenfeld%3A+Nvidia+is+a+%E2%80%98detriment%E2%80%99+to+US+industrial+might+%E2%80%94+not+a+champion&summary=Yale%27s+Jeffrey+Sonnenfeld+warns+that+what+the+market+cheered+Monday%2C+Jensen+Huang%27s+White+House%E2%80%93backed+return+as+Nvidia%27s+CEO+and+board+member%2C+could+prove+a+giant+mistake%2C+exposing+the+directors+to+%22historic%22+personal+liability+from+a+growing+pile+of+lawsuits+and+raising+the+question+of+whether+the+country+is+celebrating+a+company+that+has+helped+put+advanced+chips+in+its+adversaries%27+hands.&mini=1&source=TechCrunch)[Share on Reddit](https://www.reddit.com/submit?url=https%3A%2F%2Ftechcrunch.com%2F2026%2F11%2F24%2Fyales-sonnenfeld-nvidia-is-a-detriment-to-u-s-industrial-might-not-a-champion%2F&title=Yale%E2%80%99s+Sonnenfeld%3A+Nvidia+is+a+%E2%80%98detriment%E2%80%99+to+US+industrial+might+%E2%80%94+not+a+champion)[Share over Email](mailto:?subject=Yale%E2%80%99s+Sonnenfeld%3A+Nvidia+is+a+%E2%80%98detriment%E2%80%99+to+US+industrial+might+%E2%80%94+not+a+champion&body=Article%3A+https%3A%2F%2Ftechcrunch.com%2F2026%2F11%2F24%2Fyales-sonnenfeld-nvidia-is-a-detriment-to-u-s-industrial-might-not-a-champion%2F)[Copy Share Link](https://techcrunch.com/2026/11/24/yales-sonnenfeld-nvidia-is-a-detriment-to-u-s-industrial-might-not-a-champion/)
+
+![Connie Loizos](https://techcrunch.com/wp-content/uploads/2025/01/Connie-Loizos-1.jpg?w=150)
+
+Connie Loizos
+
+Editor in Chief & General Manager
+
+[Connie Loizos on Twitter](http://twitter.com/Cookie)[Connie Loizos on Bluesky](https://bsky.app/profile/connieloizos.bsky.social)[Connie Loizos on Linkedin](http://www.linkedin.com/pub/connie-loizos/0/282/380)[Connie Loizos's site](https://techcrunch.com/)
+
+Loizos has been reporting on Silicon Valley since the late ’90s, when she joined the original Red Herring magazine. Previously the Silicon Valley Editor of TechCrunch, she was named Editor in Chief and General Manager of TechCrunch in September 2023. She’s also the founder of StrictlyVC, a daily e-newsletter and lecture series acquired by Yahoo in August 2023 and now operated as a sub brand of TechCrunch.
+
+You can contact or verify outreach from Connie by emailing [connie@strictlyvc.com](mailto:connie@strictlyvc.com) or [connie@techcrunch.com](mailto:connie@techcrunch.com), or via encrypted message at ConnieLoizos.53 on Signal.
+
+
+[View Bio](https://techcrunch.com/author/connie-loizos/)
+
+### Newsletters
+
+[See More](https://techcrunch.com/newsletters/)
+
+Subscribe for the industry’s biggest tech news
+
+##### TechCrunch Daily News
+
+Every weekday and Sunday, you can get the best of TechCrunch’s coverage.
+Add TechCrunch Daily News to your subscription choices
+
+##### Startups Weekly
+
+Startups are the core of TechCrunch, so get our best coverage delivered weekly.
+Add Startups Weekly to your subscription choices
+
+##### TechCrunch Week in Review
+
+Get the best of our coverage, delivered to your inbox every Saturday.
+Add TechCrunch Week in Review to your subscription choices
+
+##### TechCrunch Mobility
+
+TechCrunch Mobility is your destination for transportation news and insight.
+Add TechCrunch Mobility to your subscription choices
+
+No newsletters selected.
+
+Subscribe
+
+By submitting your email, you agree to our [Terms](https://techcrunch.com/terms-of-service/) and [Privacy Notice](https://techcrunch.com/privacy-policy/).
+
+Loading the next article
+
+Error loading the next article
+
+✕
+
+Some areas of this page may shift around if you resize the browser window. Be sure to check heading and document order.
+
+──────── [TRUNCATED] ────────
+Showing 29,878 chars (head) + 9,876 chars (tail) of 64,643 total clean characters.
+Full text saved to: /Users/ssh/.hermes/cache/web/techcrunch.com-10ed8c9647.md
+To read the omitted middle: read_file path="/Users/ssh/.hermes/cache/web/techcrunch.com-10ed8c9647.md" offset=383 limit=200  (the file is the complete page; raise/lower offset to page through it).
+─────────────────────────────

@@ -1,0 +1,191 @@
+Skip to main content
+Join Tom’s Hardware today
+EXPLORE
+Choose how you want to join Tom’s Hardware
+MEMBER
+
+Get started with free access to reviews, badges and discussions.
+
+BECOME A MEMBER
+PREMIUM MEMBER
+
+Unlock exclusive tools and insights for enthusiasts who want more.
+
+Bench Database
+Exclusive Features
+Roadmaps
+Deep Analysis
+BECOME A PREMIUM MEMBER
+Tom's Hardware
+US Edition
+Sign in
+Best Picks
+CPUs
+GPUs
+PC Components
+News
+Laptops
+Desktops
+Software & AI
+Coupons
+Premium
+Forums
+TRENDING
+Ad-free THP
+Black Friday
+Gift Guides
+RTX Spark Deals
+AI Data Centers
+TH App
+AMD Venice
+Nova Lake
+Vera Rubin
+RAM Shortage
+Tom's 30th Anniversary
+RAM Combo Deals
+Tech Industry
+Policy
+TSMC reportedly pauses shipments to Chinese designers after U.S. export rules flag decade-old 16nm and 14nm nodes — new BIS controls threaten smartphone, TV, and automotive chips
+News
+By Jowi Morales
+Published November 22, 2026
+
+Chips designers have to prove that their semiconductors do not break U.S. export control rules.
+
+When you purchase through links on our site, we may earn an affiliate commission. Here’s how it works.
+
+(Image credit: Getty Images / Bloomberg)
+Share this article
+1
+Join the conversation
+Add us as a preferred source on Google
+Newsletter
+Subscribe to our newsletter
+
+The U.S. Bureau of Industry and Security (BIS) has released an interim final rule (IFR) [PDF] that will prevent Chinese AI companies from leasing data compute outside of China to access advanced U.S. chips like Nvidia Blackwell AI GPUs. However, Nikkei Asia reports that the new regulations have also affected foundries making chips for consumers and the automotive industry, as TSMC has put several shipments to both Chinese and non-Chinese chip designers on hold as it reviews their compliance with the changes to U.S.
+
+Washington’s previous export controls only focused on high-performance AI chips like Nvidia’s Blackwell and upcoming Vera Rubin chips. The new rules expand it to include all chips, with front-end fabricators (chip foundries) or OSATs (outsourced semiconductor assembly and test companies), also known as packaging and testing companies, required to assume that semiconductors with a 16nm or 14nm node are automatically classified as export-controlled advanced computing chips. The ruling even mentioned that even if the designed chip has less than 30 billion transistors and has no HBM, it cannot be assumed that the chips aren’t built for high-performance computing.
+
+The 16nm and 14nm nodes have been around for around 10 years now, and they could even be found inside consumer devices like smartphones and TVs, as well as in automotive applications. This new rule means that designers making chips using 16nm or newer nodes, even if they’re not specifically built for data centers, must secure documentation from an approved designer certifying the chip’s Total Processing Performance or performance density if they want to avoid additional scrutiny from the fab.
+
+Latest Videos From
+Tom's Hardware
+
+"The new rule is very strict this time, and the affecting scope is far beyond only chips for data centers but covers smartphone processors, autonomous driving and other types of chips for consumer electronics as well as others if they are using nodes that are 14nm or 16nm or more advanced tech," a source told the publication. "The move would delay shipments to many chip developers worldwide before they can clear compliance and hit many emerging startups in many Asian nations."
+
+Aside from this, the U.S. also now requires export licenses to ship advanced AI chips to the following countries: Indonesia, Malaysia, Singapore, Brazil, and Thailand. The IFR says that these countries are often used as transshipment points for chips that are being diverted to China, as evidenced by the Supermicro and Megaspeed investigations, which used one of these countries as the destination of the Nvidia servers they ordered, before sending them forward to their final destination in China.
+
+YOU MAY LIKE
+New US rules aim to restrict Chinese firms’ remote access to AI servers and infrastructure
+New US export controls reportedly target Chinese access to remote AI servers
+China threatens 'countermeasures' in the face of new AI GPU rental and export restrictions
+
+Chip smuggling has long been a simmering issue in the United States, but it seemingly has bubbled over after the revelation of Jensen Huang’s affair with Megaspeed executive Alice Huang, who’s also suspected of being instrumental in diverting $7.5 billion worth of Nvidia chips and passing on information to Chinese intelligence. While his alleged relationship with a direct subordinate was the apparent primary cause of his departure from Nvidia, sources say that the real reason behind his ousting is the mass smuggling of 1.5 million Nvidia AI GPUs that happened right under his nose.
+
+Download the Tom's Hardware app for up-to-the-minute updates on iOS and Android. Also follow Tom's Hardware on Google News, or add us as a preferred source, to get our latest news, analysis, & reviews in your feeds.
+
+Stay On the Cutting Edge: Get the Tom's Hardware Newsletter
+
+Get Tom's Hardware's best news and in-depth reviews, straight to your inbox.
+
+ Contact me with news and offers from other Future brands
+ Receive email from us on behalf of our trusted partners or sponsors
+By submitting your information you agree to the Terms & Conditions and Privacy Policy and are aged 16 or over.
+TOPICS
+Chip
+ SEE ALL COMMENTS (1)
+Jowi Morales
+Contributing Writer
+
+Jowi Morales is a tech enthusiast with years of experience working in the industry. He’s been writing with several tech publications since 2021, where he’s been interested in tech hardware and consumer electronics.
+
+READ MORE
+Policy
+New US export controls reportedly target Chinese access to remote AI servers
+ 
+ 
+GPUs
+China threatens 'countermeasures' in the face of new AI GPU rental and export restrictions
+ 
+ 
+Artificial Intelligence
+Investigative report details how export-restricted Nvidia AI chips reach China
+ 
+ 
+Policy
+Nvidia warns customers of new US rule that could expose them to lawsuits for serving Chinese clients
+ 
+ 
+Artificial Intelligence
+Two Chinese companies cleared to buy banned Nvidia AI chips have empty offices and unknown addresses
+ 
+ 
+Big Tech
+Nvidia tightens tracking of AI GPUs in Southeast Asia as Chinese chip smuggling draws scrutiny, report claims
+ 
+ 
+LATEST IN POLICY
+Policy
+Reinstated Nvidia CEO Jensen Huang must still face China congressional and Senate Banking committees
+ 
+ 
+Policy
+Trump pressured Nvidia to bring Jensen back, called into board meeting to push reinstatement, reports claim
+ 
+ 
+Policy
+Jensen Huang question gets reporter ejected from Trump-Xi-Putin summit
+ 
+ 
+Policy
+Nvidia warns customers of new US rule that could expose them to lawsuits for serving Chinese clients
+ 
+ 
+Policy
+Nvidia board establishes National Security and Export Control Oversight Committee in wake of Jensen Huang scandal
+ 
+ 
+Policy
+Congress could issue subpoena to Nvidia CEO Jensen Huang if he doesn’t respond by today to request for a ‘joint, closed-door briefing’
+ 
+ 
+LATEST IN NEWS
+Big Tech
+Jensen Huang denies special government treatment at first Nvidia all-hands since return
+ 
+ 
+Gift Guides and Seasonal Sales
+RAM price tracking 2026
+ 
+ 
+Cybersecurity
+US DOJ touts "largest-ever" crackdown on scammers across the globe as it seizes 14,000 devices and $17 billion in illicit funds
+ 
+ 
+Artificial Intelligence
+Frontier AI employees alarmed that unseen Open AI and Anthropic models are too powerful to release, report claims
+ 
+ 
+Artificial Intelligence
+Saudi OpenAI eavesdropper who bugged company office had hundreds of private recordings
+ 
+ 
+Policy
+Reinstated Nvidia CEO Jensen Huang must still face China congressional and Senate Banking committees
+ 
+ 
+
+Tom's Hardware is part of Future US Inc, an international media group and leading digital publisher. Visit our corporate site.
+
+Add as a preferred source on Google
+Terms and conditions
+Contact Future's experts
+Privacy policy
+Cookies policy
+Accessibility Statement
+Advertise with us
+About us
+Coupons
+Careers
+
+© Future US, Inc. Full 7th Floor, 130 West 42nd Street, New York, NY 10036.
