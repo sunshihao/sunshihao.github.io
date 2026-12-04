@@ -1,0 +1,17 @@
+The [Dow Jones Industrial Average](https://www.cnbc.com/quotes/.DJI/) rose on Wednesday, while the [Nasdaq Composite](https://www.cnbc.com/quotes/.IXIC/) fell as selling pressure resumed in key stocks related to the artificial intelligence trade.
+
+The 30-stock Dow was up 321.99 points, or 0.63%, to close at 51,257.32. It was the seventh straight winning session for the 30-stock index, marking its longest positive streak since May 2025. The tech-heavy Nasdaq slid 0.45% to end at 24,689.01, and the [S&P 500](https://www.cnbc.com/quotes/.SPX/) inched down 0.04% to 7,401.26.
+
+Gains in healthcare and financial stocks boosted the Dow as investors rotated away from technology stocks. [Amgen](https://www.cnbc.com/quotes/AMGN/) and [UnitedHealth](https://www.cnbc.com/quotes/UNH/) rose 3% and 2%, respectively, while [Visa](https://www.cnbc.com/quotes/V/) advanced nearly 2%.
+
+Conversely, [Nvidia](https://www.cnbc.com/quotes/NVDA/) shares were 3% lower. The slide came after CEO Jensen Huang appeared before members of Congress on Tuesday, where he acknowledged that [some of the company's chips had been diverted to China](https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html).
+
+In prepared remarks before his testimony, he said [he did not believe](https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html) Megaspeed executive Alice Huang was a Chinese intelligence asset or spy during his "interactions" with her.
+
+"Nvidia is a focus at present, and that could continue to weigh on sentiment as we look to the end of the year," said Terry Sandven, chief equity strategist at U.S. Bank Asset Management Group. "To a large degree, as tech goes, so too will the broad market," he also said.
+
+Some chipmakers fell alongside Nvidia on Wednesday. [Qualcomm](https://www.cnbc.com/quotes/QCOM/) dropped more than 2%, while [Intel](https://www.cnbc.com/quotes/INTC/) shed 3%. Shares of memory company [Sandisk](https://www.cnbc.com/quotes/SNDK/) declined 4%. Other AI-related stocks saw losses as well, with [Oracle](https://www.cnbc.com/quotes/ORCL/) losing almost 2%.
+
+However, Sandven emphasized that there is strength among sectors beyond technology, and he anticipates that the rotation trade will be here to stay for quite a bit, though he believes there could be "more rotation within sectors as opposed to out of it."
+
+Equities should "trend generally sideways with an upside bias, and that's driven by still strong expectations for earnings growth in the new year," he said.

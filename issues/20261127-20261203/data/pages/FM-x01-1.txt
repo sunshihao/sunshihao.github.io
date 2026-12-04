@@ -1,0 +1,79 @@
+[Nvidia](https://www.cnbc.com/quotes/NVDA/) CEO [Jensen Huang](https://www.cnbc.com/jensen-huang/)'s public thrashing in the Senate banking committee is over, but the [bruising hearing](https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html) showed that Congress, even before Democrats take over in January, isn't going to go easy on him.
+
+Huang, a close ally of President [Donald Trump](https://www.cnbc.com/donald-trump/), faced aggressive questioning from lawmakers of both parties that rarely let up throughout the three-hour hearing. Senators signaled the hearing was the beginning of their inquiry into Huang and Nvidia rather than the end.
+
+Here are the top takeaways from the hearing:
+
+## No quarter from Trump's allies
+
+There's a common dynamic in politically charged public hearings: One political party aggressively grills a witness, while the other either defends them or provides space to share their responses unchallenged.
+
+Huang received no such respite. Senate banking Chairman [Tim Scott](https://www.cnbc.com/tim-scott/), R-S.C., set the tone by cutting Huang off in the middle of his opening statement, then called the prospect of selling advanced chips to China a "colossal" mistake.
+
+Other Republicans hammered Huang harder, pressing him repeatedly for yes-or-no answers and expressing impatience with his frequent resistance to doing so and his attempts to repeat prepared lines.
+
+Sen. Katie Britt, R-Ala., also a close Trump ally, concluded late in the hearing that Huang's mistakes leading Nvidia were due to his "arrogance."
+
+Huang's treatment from the GOP was especially stunning in light of his continued support from Trump, who chimed in mid-hearing from Truth Social to praise the CEO and push back on the harsh questioning.
+
+## Senators balk as Huang claims naivete on Megaspeed paramour
+
+Huang admitted cheating on his wife with both a senior Nvidia employee and with Alice Huang, the Megaspeed executive who is suspected of being a Chinese spy. And for the first time he laid out a timeline for when they were romantically involved, saying the relationship began in the second half of 2024 and continued until "early" 2026.
+
+Jensen Huang previously stated he did not believe Alice Huang was a Chinese asset during his relationship with her, and he expressed carelessness about the affair. But his answers left some senators openly incredulous — especially Sen. [John Kennedy](https://www.cnbc.com/john-kennedy/), R-La.
+
+"You want us to believe you're this naive?" Kennedy bluntly asked Huang at one point.
+
+"I don't mean any disrespect, but do you think Elvis is still alive?" he quipped. "Do you think you can land on the sun if you go at night?"
+
+Huang denied Kennedy's accusation that he gave Alice Huang "unsupervised access" to his phone and computer, but added, "I needed to be more careful."
+
+"Ya think?" Kennedy shot back. "What was the first clue, Sherlock?"
+
+## Huang testimony sets tough table for Lutnick
+
+Huang's combative hearing set the stage for the next major event in the Nvidia investigations: public testimony from Commerce Secretary [Howard Lutnick](https://www.cnbc.com/howard-lutnick/), who is set to appear before the banking committee Dec. 17.
+
+Democrats have already made clear they see the Nvidia controversy as a two-pronged scandal that centers on potential corruption by Trump administration officials as much as it is about national security concerns over AI chip diversion.
+
+Lutnick, whose department is in charge of U.S. export controls, has drawn mounting scrutiny for reportedly slow-walking efforts to clamp down on Megaspeed.
+
+Lutnick has also faced questions about the Nvidia holdings of Cantor Fitzgerald, his former investment firm that is now run by his sons.
+
+"Lutnick and the Trump administration had the tools to stop these chips from going to China. So why didn't they?" ranking member [Elizabeth Warren](https://www.cnbc.com/elizabeth-warren/), D-Mass., asked in her opening statement.
+
+The banking committee at the end of Thursday's hearing voted to authorize its chairman to subpoena Lutnick if he fails to show up to the Dec. 17 hearing, in light of his previous reversals, [including several flip-flops](https://www.cnbc.com/2026/12/02/howard-lutnick-nvidia-china-senate-banking.html) this week.
+
+## Congress is expanding its investigation
+
+The banking panel signaled it may issue subpoenas to Nvidia's board members, who unanimously voted to reinstate Huang just 11 days after his resignation.
+
+The prior evening, House Foreign Affairs Committee ranking member Gregory Meeks, D-N.Y., suggested after hearing from [Nvidia general counsel Tim Teter](https://www.cnbc.com/2026/12/02/nvidia-tim-teter-jensen-huang-china-congress.html) that more of the company's employees will be asked to speak with congressional investigators.
+
+"Today is just the first step," Warren told CNBC before Huang's hearing began. "A serious investigation is not a one and done. It's not a flashy hearing ... a serious investigation is about books and records. It's about pulling in more people, people in government and people in the company and people also in the ecosystem, to get a better understanding of what's happened, what went wrong, and how much ongoing risk there is."
+
+## Huang promises to be a 'better CEO'
+
+Huang said he's learned "painful lessons," but insisted they will make him a "better CEO going forward."
+
+Nvidia's employees seem convinced. In sharp contrast with Thursday's pummeling, Huang got a standing ovation when he returned to his company's headquarters as CEO, and he [was warmly received](https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-gtc.html) at Nvidia's developer conference in Washington on Wednesday.
+
+Huang told senators that Nvidia has taken steps in the wake of the scandals, including the creation of a new chief compliance officer role that will extend "well beyond" oversight of export controls.
+
+That person, as well as Nvidia's chief security officer, will report directly to Huang, who already has dozens of direct reports. Huang's personal oversight over those officers has spurred questions from lawmakers.
+
+Huang added that Nvidia, for the first time, will have a "global intelligence national security team" comprising veterans of the U.S. intelligence community, who will "share information with the U.S. government."
+
+"If we build our company like every other company, we would achieve the same thing as every other company," Huang said. "We have to have representation from different expertise across the technology spectrum in order to create what we create."
+
+## 'Very complicated' supply chain makes it hard to track smuggling
+
+Huang acknowledged one instance of Nvidia's AI chips being found in China, and he said more broadly that he believes "computers are being smuggled with our chips in it."
+
+Huang blamed a "very complicated" supply chain for the "leakages."
+
+"The complexity, sir, is that Nvidia sells chips, and even though we comply fully with export control, we sell it to computer companies. They and we require that they fully comply with export control. But then they sell those computers to data centers," he told Sen. [Mike Crapo](https://www.cnbc.com/mike-crapo/), R-Idaho.
+
+"Some of them are just data centers, and some of them are cloud service providers. That supply chain is fairly large and complex, and the reason for that is because the world's computer industry is a few trillion dollars large," Huang said.
+
+— *CNBC's Ashley Capoot and Isabel O'Brien contributed to this report.*

@@ -1,0 +1,29 @@
+# Mistral releases its first open multimodal embedding model and it rivals systems six times its size
+
+**Mistral Multimodal Embed, internally called Clipstral, is a new open embedding model from the French AI company that maps images, videos, and text into a shared vector space.** A search query can be a sentence, a photo, or a video clip, and results come back across all three formats. The model can also detect duplicates and sort images into free-form categories without any extra training.
+
+Clipstral combines a Vision Transformer, a video encoder, and a text model into a total of 1.24 billion parameters. It processes images and videos at their original resolution and aspect ratio, and handles text of any length. Mistral benchmarked Clipstral across 37 tests against 14 open models. On retrieval tasks, only [Qwen3-VL-Embedding](https://the-decoder.com/why-ai-still-cant-find-that-one-concert-photo-youre-looking-for/), which is much larger at eight billion parameters, scored higher. Across 35 additional languages, Clipstral reportedly matches its English performance.
+
+![Schema mit englischen, französischen und italienischen Bildbeschreibungen sowie einem Katzenvideo und einem Pixelart-Bild, die über Text- und Vision-Tower von Clipstral in einen gemeinsamen Embedding-Raum gelangen.](https://the-decoder.com/wp-content/uploads/2026/12/clipstral-02-overview.jpg)Image: Mistral
+
+Clipstral places text in multiple languages alongside images and videos with matching content close together in the vector space.Weights, code, and the technical report are available under Apache 2.0 on [Hugging Face](https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B). Mistral says the model runs on a single Nvidia H100 or H200, making self-hosted deployment practical. Through Mistral Forge, the company fine-tunes the model on individual companies' data.
+
+Until now, Mistral only offered embedding models through its API. The most recent was [Codestral Embed](https://the-decoder.com/mistral-code-is-an-enterprise-focused-vibe-coding-assistant/) for source code, released in May 2025. Clipstral is Mistral's first open embedding model and its first multimodal one. Google released [Gemini Embedding 2](https://the-decoder.com/google-unifies-text-image-video-and-audio-in-a-single-vector-space-with-gemini-embedding-2/) for text, image, video, and audio back in March, then followed up in October with the open [EmbeddingGemma 2](https://the-decoder.com/google-claims-embeddinggemma-2-outperforms-rival-embedding-models-twice-its-size/), which lags behind on benchmarks.
+
+THE DECODER+
+
+## AI News Without the Hype – Curated by Humans
+
+- Every Plus article and the full archive
+- No ad banners
+- Frontier Radar: 6 deep dives a year
+
+[What is included →](https://the-decoder.com/subscription/)
+
+[First month −50% Monthly $4.99 for the first month Then $9.99 a month. Cancel any time. Subscribe monthly](https://the-decoder.com/subscription/checkout/?plan=monthly&from=https%3A%2F%2Fthe-decoder.com%2Fmistral-releases-its-first-open-multimodal-embedding-model-and-it-rivals-systems-six-times-its-size%2F)
+
+[Best value Yearly $8.25 a month $99 once a year. Subscribe yearly](https://the-decoder.com/subscription/checkout/?plan=yearly&from=https%3A%2F%2Fthe-decoder.com%2Fmistral-releases-its-first-open-multimodal-embedding-model-and-it-rivals-systems-six-times-its-size%2F)
+
+Already a subscriber? [Sign in](https://the-decoder.com/sign-in/?redirect_to=https%3A%2F%2Fthe-decoder.com%2Fmistral-releases-its-first-open-multimodal-embedding-model-and-it-rivals-systems-six-times-its-size%2F)
+
+[Mistral](https://mistral.ai/news/mistral-multimodal-embed/)

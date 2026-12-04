@@ -1,0 +1,32 @@
+[Salesforce](https://www.cnbc.com/quotes/CRM/) shares dropped 10% in extended trading on Wednesday after the cloud software vendor issued quarterly guidance that fell short of analysts' estimates.
+
+Here's how the company did relative to LSEG consensus:
+
+- **Earnings per share:** $4.14 adjusted vs. $3.44 expected
+- **Revenue:** $11.63 billion vs. $11.47 billion expected
+
+Revenue increased 13% year over year in the quarter, which ended on Oct. 31, Salesforce said in a [statement](https://www.businesswire.com/news/home/20261202602810/en/Salesforce-Delivers-Record-Third-Quarter-Fiscal-2027-Results). The company recorded net income of $2.03 billion, or $2.47 a share, compared to $2.09 billion, or $2.19 per share, a year ago.
+
+For the fiscal fourth quarter, Salesforce said it expects earnings per share of $3.39 to $3.41 on $12.14 billion to $12.29 billion in revenue, implying growth of 8% to 10%. Analysts polled by LSEG had expected $3.55 in earnings per share on $12.34 billion in revenue. Management flagged about $50 million in negative impact from exchange rates.
+
+"In the near-term, the debate is if CRM can accelerate in F2H27," Cantor Fitzgerald said in a Monday note to clients. They recommend buying the stock.
+
+Also on Wednesday, Salesforce introduced ChatGPTforce, a plugin that will allow ChatGPT to leverage sales and marketing data. The plugin will connect to OpenAI's dots AI agents, and is compatible with the artificial intelligence lab's voice mode, giving users the ability to plan client meetings and update pipelines by speaking to ChatGPT.
+
+Salesforce has previously announced integrations with [Anthropic's](https://www.cnbc.com/quotes/ANT/) Claude and the [Microsoft](https://www.cnbc.com/quotes/MSFT/) 365 Copilot.
+
+"Because this experience is all built in Salesforce, the permissions, the workflows, the controls that companies have already established carry through, and that's what really enables us to move from having a conversation to actually getting business done," Desiree Motamedi, Salesforce's chief product marketing officer, told reporters in a briefing.
+
+Free cash flow, at $1.47 billion for the fiscal third quarter, came in lighter than StreetAccount's $1.94 billion consensus. During the quarter, Salesforce completed its [$3.6 billion acquisition](https://www.cnbc.com/2026/06/15/salesforce-ai-customer-service-fin-acquistion.html) of customer service startup Fin, formerly known as Intercom, and the company revealed plans to buy marketing company [Braze](https://www.cnbc.com/quotes/BRZE/) for [$5.66 billion](https://www.salesforce.com/news/press-releases/2026/10/20/salesforce-signs-definitive-agreement-to-acquire-braze/).
+
+Salesforce sees 9% growth in fiscal fourth-quarter current remaining performance obligation, a measure of contracted but not recognized revenue. Analysts polled by StreetAccount had anticipated about 11%.
+
+As of Wednesday's close, the stock had come down about 27% year to date, while the S&P 500 index has gained 8%.
+
+Executives will discuss the results with analysts on a conference call starting at 5 p.m. ET.
+
+*— CNBC's Ashley Capoot contributed to this report.*
+
+**WATCH:** [Julia Spina sees an opportunity to play Salesforce into earnings](https://www.cnbc.com/video/2026/12/01/julia-spina-sees-an-opportunity-to-play-salesforce-into-earnings.html)
+
+![Julia Spina sees an opportunity to play Salesforce into earnings](https://image.cnbcfm.com/api/v1/image/108353411-1787591101647-gettyimages-2271704570-US_STOCKS.jpeg?v=1791803914&w=750&h=422&vtcrop=y)

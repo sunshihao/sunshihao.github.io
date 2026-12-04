@@ -1,0 +1,296 @@
+[](https://www.nvidia.com/en-us)[](https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs#)
+
+[](https://nvidianews.nvidia.com/search)
+
+PLATFORMS
+
+[![Image 1: Autonomous Machines](https://www.nvidia.com/content/dam/en-zz/Solutions/navigation/intelligent-machines.png)Autonomous Machines](https://www.nvidia.com/en-us/autonomous-machines/)
+
+[![Image 2: Cloud & Data Center](https://www.nvidia.com/content/dam/en-zz/Solutions/navigation/data-center.png)Cloud & Data Center](https://www.nvidia.com/en-us/data-center/)
+
+[![Image 3: Deep Learning & Ai](https://www.nvidia.com/content/dam/en-zz/Solutions/navigation/ai-deeplearning.png)Deep Learning & Ai](https://www.nvidia.com/en-us/deep-learning-ai/)
+
+[![Image 4: Design & Pro Visualization](https://www.nvidia.com/content/dam/en-zz/Solutions/navigation/design-visualization.png)Design & Pro Visualization](https://www.nvidia.com/en-us/design-visualization/)
+
+[![Image 5: Healthcare](https://www.nvidia.com/content/dam/en-zz/Solutions/navigation/healthcare.jpg)Healthcare](https://www.nvidia.com/en-us/healthcare/)
+
+[![Image 6: High Performance Computing](https://www.nvidia.com/content/dam/en-zz/Solutions/navigation/hpc-nvidia-mega-menu-image-hpc-188x106.jpg)High Performance Computing](https://www.nvidia.com/en-us/high-performance-computing/)
+
+[![Image 7: Self-Driving Cars](https://www.nvidia.com/content/dam/en-zz/Solutions/navigation/self-driving-cars.png)Self-Driving Cars](https://www.nvidia.com/en-us/self-driving-cars/)
+
+[![Image 8: Gaming & Entertainment](https://www.nvidia.com/content/dam/en-zz/Solutions/navigation/geforce.png)Gaming & Entertainment](https://www.nvidia.com/en-us/geforce/)
+
+other links
+
+*   [Developers](https://developer.nvidia.com/)
+*   [Industries](https://www.nvidia.com/en-us/industries/)
+*   [Shop](https://www.nvidia.com/en-us/shop/)
+*   [Drivers](https://www.nvidia.com/Download/index.aspx?lang=en-us)
+*   [Support](https://www.nvidia.com/object/support.html)
+*   [About NVIDIA](https://www.nvidia.com/en-us/about-nvidia/)
+
+*   [View All Products](https://www.nvidia.com/page/products.html)
+*   [GPU TECHNOLOGY CONFERENCE](https://www.nvidia.com/en-us/gtc/)
+*   [NVIDIA Blog](https://blogs.nvidia.com/)
+*   [Community](https://www.nvidia.com/object/nvidia-communities.html)
+*   [Careers](https://www.nvidia.com/en-us/about-nvidia/careers/)
+*   [TECHNOLOGIES](https://www.nvidia.com/en-us/technologies/)
+
+[Newsroom](https://nvidianews.nvidia.com/)
+
+[Exec Bios](https://nvidianews.nvidia.com/bios)
+
+[NVIDIA Blog](https://blogs.nvidia.com/)
+
+[Podcast](https://blogs.nvidia.com/ai-podcast/)
+
+[Media Assets](https://nvidianews.nvidia.com/multimedia)
+
+[In the News](https://nvidianews.nvidia.com/in-the-news)
+
+[Press Contacts](https://nvidianews.nvidia.com/contacts)
+
+[Online Press Kits](https://nvidianews.nvidia.com/online-press-kit)
+
+[](https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs# "Menu")
+
+*   [Exec Bios](https://nvidianews.nvidia.com/bios)
+*   [NVIDIA Blog](https://blogs.nvidia.com/)
+*   [Podcast](https://blogs.nvidia.com/ai-podcast/)
+*   [Media Assets](https://nvidianews.nvidia.com/multimedia)
+*   [In the News](https://nvidianews.nvidia.com/in-the-news)
+*   [Press Contacts](https://nvidianews.nvidia.com/contacts)
+*   [Online Press Kits](https://nvidianews.nvidia.com/online-press-kit)
+
+Press Release 
+
+Share
+
+[Tweet Twitter](http://twitter.com/share?text=NVIDIA%20Announces%20Expanded%20National%20Security%20and%20Export%20Controls%20Compliance%20Programs&url=https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs)
+
+[Share LinkedIn](https://www.linkedin.com/shareArticle?mini=true&url=https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs)
+
+[Share Facebook](http://www.facebook.com/sharer.php?u=https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs)
+
+[Email](mailto:?subject=NVIDIA%20Announces%20Expanded%20National%20Security%20and%20Export%20Controls%20Compliance%20Programs=https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs)
+
+# NVIDIA Announces Expanded National Security and Export Controls Compliance Programs
+
+ November 30, 2026 
+
+NVIDIA (NASDAQ: NVDA) today announced an expansion of its national security and export control compliance programs to strengthen oversight of how its technology is sold, deployed and accessed worldwide. These new programs will enhance NVIDIAs end-to-end compliance programs, training and operations, enabling deep integration with the customer, partner and sales, operations and finance teams’ functions globally.
+
+“Protecting U.S. national security and advancing U.S. technological leadership are core priorities for NVIDIA,” said Jensen Huang, President and CEO of NVIDIA. “We are expanding our compliance programs and safeguards while working with Congress and the Administration to protect American technology and sustain America’s ability to compete and lead.”
+
+**Supporting America First-and-Best Supply**  
+ NVIDIA has always supported first and best access to leading U.S. chips for customers in the U.S. and allied countries. We have confidence in Congress, working with the Administration, to establish appropriate limits – including which chips can be exported to countries of concern and in what quantities – and to adapt those limits as technology advances to protect national security and sustain America’s ability to compete and lead.
+
+**Deploying Fleet Intelligence: Technology to Combat Smuggling and Diversion**  
+ To help combat the complex issue of possible smuggling and diversion, NVIDIA will require Fleet Intelligence, a secure tool that enables customers to verify the identity and location of their products for BIS audits, for non-US Neocloud providers. Introduced in 2025, Fleet Intelligence today covers over 100,000 datacenter GPUs in the field and the number is growing. We look forward to working with Congress and the Administration to combat smuggling and diversion.
+
+NVIDIA will continue conducting post-shipment verifications at customer sites to ensure that products remain where they are permitted to be.
+
+**Implementing Remote Cloud Access Protections**  
+ NVIDIA is implementing the U.S. Department of Commerce’s new remote access rules worldwide. NVIDIA will work across the industry to comply with the evolving rules regarding cloud services, while competing to build American infrastructure in every approved region. NVIDIA supports efforts by Congress to pass legislation to provide statutory authorization for the new remote access rules.
+
+**Elevating Compliance, Security and National Security Leadership**  
+ Building on the Board’s creation of the National Security and Export Control Oversight Committee, NVIDIA is announcing new compliance and security senior leadership roles:
+
+*   Chief Compliance Officer: NVIDIA has created a new role, chief compliance officer, who will report to the CEO and Board of Directors and oversee company-wide compliance including export controls and trade compliance. NVIDIA is evaluating external candidates for the role.
+*   Chief Security Officer: NVIDIA’s chief security officer will report directly to the CEO.
+*   Vice President of Global Intelligence/National Security (GINS): NVIDIA has a new vice president for global intelligence, reporting to the CEO, to lead a new National Security focused team. The GINS team, with deep experience from prior government positions, will engage stakeholders in the Intelligence and National Security community and conduct national security risk evaluation of products, services and customers.
+
+**About NVIDIA**  
+[NVIDIA](https://www.nvidia.com/) (NASDAQ: NVDA) is the world leader in super intelligence and accelerated computing.
+
+Certain statements in this press release including, but not limited to, statements as to: expectations with respect to NVIDIA’s expanded national security and export control compliance programs and compliance, security and national security leadership; and other statements that are not historical facts are forward-looking statements within the meaning of Section 27A of the Securities Act of 1933, as amended, and Section 21E of the Securities Exchange Act of 1934, as amended, which are subject to the “safe harbor” created by those sections based on management’s beliefs and assumptions and on information currently available to management and are subject to risks and uncertainties that could cause results to be materially different than expectations. Important factors that could cause actual results to differ materially include: global economic and political conditions; NVIDIA’s reliance on third parties to manufacture, assemble, package and test NVIDIA’s products; the impact of technological development and competition; development of new products and technologies or enhancements to NVIDIA’s existing products and technologies; market acceptance of NVIDIA’s products or NVIDIA’s partners’ products; design, manufacturing or software defects; changes in consumer preferences or demands; changes in industry standards and interfaces; unexpected loss of performance of NVIDIA’s products or technologies when integrated into systems; NVIDIA’s ability to realize the potential benefits of business investments or acquisitions; and changes in applicable laws and regulations, as well as other factors detailed from time to time in the most recent reports NVIDIA files with the Securities and Exchange Commission, or SEC, including, but not limited to, its Annual Report on Form 10-K and Quarterly Reports on Form 10-Q. Copies of reports filed with the SEC are posted on NVIDIA’s website and are available from NVIDIA without charge. These forward-looking statements are not guarantees of future performance and speak only as of the date hereof, and, except as required by law, NVIDIA disclaims any obligation to update these forward-looking statements to reflect future events or circumstances.
+
+## Media Contacts
+
+Corporate Communications
+
+NVIDIA Corporation 
+
+[press@nvidia.com](mailto:press@nvidia.com)
+
+## Downloads
+
+*   [Download Press Release](https://nvidianews.nvidia.com/_gallery/download_pdf/6b0d81c23d63320f9dc6e391/)
+
+## More News
+
+![Image 9](https://nvidianews.nvidia.com/media/themes/64d081263d633229694ae3db/images/NVIDIA-logo-BL.jpg)
+
+### [NVIDIA Board Reinstates Jensen Huang as President, CEO and Board Director](https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director)
+
+November 23, 2026
+
+![Image 10](https://nvidianews.nvidia.com/media/themes/64d081263d633229694ae3db/images/NVIDIA-logo-BL.jpg)
+
+### [NVIDIA Announces Upcoming Event for Financial Community](https://nvidianews.nvidia.com/news/nvidia-announces-upcoming-event-for-financial-community-6929322)
+
+November 19, 2026
+
+![Image 11](https://iprsoftwaremedia.com/219/files/202611/84535693a1e9e3e78bc4527fb059d368/6afcc4ea3d6332640221300a_nvidia-supply-chain-partners/nvidia-supply-chain-partners_mid.jpg?v=0254b9a9-6c2c-455b-9cfa-df7b2323fa95)
+
+### [NVIDIA Expands Commitments With Supply Chain Partners to Support AI Infrastructure Buildout](https://nvidianews.nvidia.com/news/nvidia-expands-commitments-with-supply-chain-partners-to-support-ai-infrastructure-buildout)
+
+November 17, 2026
+
+![Image 12](https://iprsoftwaremedia.com/219/files/20224/628c2a47b3aed32797213f6c_voyager-exterior-sign-2/voyager-exterior-sign-2_mid.jpg?v=1829ac3c-85ac-4929-8c67-5994c15c70c9)
+
+### [NVIDIA Announces Financial Results for Third Quarter Fiscal 2027](https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027)
+
+November 17, 2026
+
+![Image 13](https://iprsoftwaremedia.com/219/files/20263/1672a5edc9337862c37728b0ad98a2db/69f276273d63321cbbd1a559_nvidia-logo/nvidia-logo_mid.jpg?v=fdf310fe-5ee3-4e1e-b5dd-edfe71ecd038)
+
+### [NVIDIA Board of Directors Establishes National Security and Export Control Oversight Committee](https://nvidianews.nvidia.com/news/nvidia-board-of-directors-establishes-national-security-and-export-control-oversight-committee)
+
+November 17, 2026
+
+**About NVIDIA**  
+[NVIDIA](https://www.nvidia.com/) (NASDAQ: NVDA) is the world leader in super intelligence and accelerated computing.
+
+Certain statements in this press release including, but not limited to, statements as to: expectations with respect to NVIDIA’s expanded national security and export control compliance programs and compliance, security and national security leadership; and other statements that are not historical facts are forward-looking statements within the meaning of Section 27A of the Securities Act of 1933, as amended, and Section 21E of the Securities Exchange Act of 1934, as amended, which are subject to the “safe harbor” created by those sections based on management’s beliefs and assumptions and on information currently available to management and are subject to risks and uncertainties that could cause results to be materially different than expectations. Important factors that could cause actual results to differ materially include: global economic and political conditions; NVIDIA’s reliance on third parties to manufacture, assemble, package and test NVIDIA’s products; the impact of technological development and competition; development of new products and technologies or enhancements to NVIDIA’s existing products and technologies; market acceptance of NVIDIA’s products or NVIDIA’s partners’ products; design, manufacturing or software defects; changes in consumer preferences or demands; changes in industry standards and interfaces; unexpected loss of performance of NVIDIA’s products or technologies when integrated into systems; NVIDIA’s ability to realize the potential benefits of business investments or acquisitions; and changes in applicable laws and regulations, as well as other factors detailed from time to time in the most recent reports NVIDIA files with the Securities and Exchange Commission, or SEC, including, but not limited to, its Annual Report on Form 10-K and Quarterly Reports on Form 10-Q. Copies of reports filed with the SEC are posted on NVIDIA’s website and are available from NVIDIA without charge. These forward-looking statements are not guarantees of future performance and speak only as of the date hereof, and, except as required by law, NVIDIA disclaims any obligation to update these forward-looking statements to reflect future events or circumstances.
+
+## Media Contacts
+
+Global contacts for media inquiries.
+
+[All Contacts](https://nvidianews.nvidia.com/contacts)
+
+## Stay Informed
+
+Newsroom updates delivered to your inbox.
+
+[Subscribe](https://nvidianews.nvidia.com/alerts)
+
+Corporate Information
+
+*   [About NVIDIA](https://www.nvidia.com/en-us/about-nvidia/)
+*   [Corporate Overview](https://www.nvidia.com/en-us/about-nvidia/ai-computing/)
+*   [Technologies](https://www.nvidia.com/en-us/technologies/)
+*   [NVIDIA Research](https://www.nvidia.com/en-us/research/)
+*   [Investors](https://investor.nvidia.com/home/default.aspx)
+*   [Social Responsibility](https://www.nvidia.com/en-us/csr/)
+*   [NVIDIA Foundation](https://www.nvidia.com/en-us/foundation/)
+
+Get Involved
+
+*   [Forums](https://www.nvidia.com/en-us/forums/)
+*   [Careers](https://www.nvidia.com/en-us/about-nvidia/careers/)
+*   [Developer Home](https://developer.nvidia.com/)
+*   [Join the Developer Program](https://developer.nvidia.com/join)
+*   [NVIDIA Partner Network](https://www.nvidia.com/en-us/about-nvidia/partners/)
+*   [NVIDIA Inception](https://www.nvidia.com/en-us/deep-learning-ai/startups/)
+*   [Resources for Venture Capitalists](https://www.nvidia.com/en-us/deep-learning-ai/startups/venture-capital/)
+*   [Venture Capital (NVentures)](https://www.nventures.ai/)
+*   [Technical Training](https://www.nvidia.com/en-us/training/)
+*   [Training for IT Professionals](https://academy.nvidia.com/en/)
+*   [Professional Services for Data Science](https://www.nvidia.com/en-us/ai-data-science/professional-services/)
+
+News & Events
+
+*   [Newsroom](https://nvidianews.nvidia.com/)
+*   [NVIDIA Blog](https://blogs.nvidia.com/)
+*   [NVIDIA Technical Blog](https://developer.nvidia.com/blog/)
+*   [Webinars](https://www.nvidia.com/en-us/about-nvidia/webinar-portal/)
+*   [Stay Informed](https://www.nvidia.com/en-us/preferences/email-signup/)
+*   [Events Calendar](https://www.nvidia.com/en-us/events/)
+*   [NVIDIA GTC](https://www.nvidia.com/en-us/gtc/)
+*   [NVIDIA On-Demand](https://www.nvidia.com/en-us/on-demand/)
+
+Sign Up for NVIDIA News
+
+[Subscribe](https://www.nvidia.com/en-us/preferences/email-signup/)
+
+Follow NVIDIA
+
+[](https://www.facebook.com/NVIDIA)[](https://twitter.com/nvidia)[](https://www.linkedin.com/company/nvidia)[](https://www.instagram.com/nvidia/?hl=en)[](https://www.youtube.com/user/nvidia)
+
+[USA - United States](https://www.nvidia.com/en-us/location-selector/)
+
+*   [Privacy Policy](https://www.nvidia.com/en-us/about-nvidia/privacy-policy/)
+*   [Your Privacy Choices](https://www.nvidia.com/en-us/about-nvidia/privacy-center/)
+*   Manage Settings
+*   [Terms of Service](https://www.nvidia.com/en-us/about-nvidia/terms-of-service/)
+*   [Accessibility](https://www.nvidia.com/en-us/about-nvidia/accessibility/)
+*   [Corporate Policies](https://www.nvidia.com/en-us/about-nvidia/company-policies/)
+*   [Product Security](https://www.nvidia.com/en-us/product-security/)
+*   [Contact](https://www.nvidia.com/en-us/contact/)
+
+Copyright © 2026 NVIDIA Corporation
+
+NVIDIA uses cookies to improve your experience on our web site. We and our third-party partners also use cookies and other tools to collect and record information you provide as well as information about your interactions with our websites for performance improvement, analytics, and to assist in marketing efforts. By clicking "Accept All", you consent to our use of cookies and other tools as described in our [Cookie Policy](https://www.nvidia.com/en-us/about-nvidia/cookie-policy/). You can manage your cookie settings by clicking on "Manage Settings." By continuing to use this site or by clicking one of the buttons below, you agree to our [Terms of Service](https://www.nvidia.com/en-us/about-nvidia/terms-of-service/) (which contains important waivers). Please see our [Privacy Policy](https://www.nvidia.com/en-us/about-nvidia/privacy-policy/) for more information on our privacy practices.
+
+We have detected the Global Privacy Control (GPC) signal and recorded your rejection of all optional cookies on this site for this browser. You can manage your cookie settings by clicking on "Manage Settings". Please see our [Cookie Policy](https://www.nvidia.com/en-us/about-nvidia/cookie-policy/) for more information. To opt out of non-cookie personal information "sales" / "sharing" for targeted advertising purposes, please visit the [NVIDIA Preference Center](https://www.nvidia.com/en-us/about-nvidia/privacy-center/). Please see our [Privacy Policy](https://www.nvidia.com/en-us/about-nvidia/privacy-policy/) for more information on our privacy practices.
+
+We have detected the Global Privacy Control Signal (GPC) and have opted you out of all optional cookies on this browser. You can manage your cookie settings by clicking on "Manage Settings". Please see our [Cookie Policy](https://www.nvidia.com/en-us/about-nvidia/cookie-policy/) for more information. We have also opted you out of "sharing"/"sales" of personal information outside of cookies. You can manage these settings in the NVIDIA [NVIDIA Preference Center](https://www.nvidia.com/en-us/privacy-center/). Please see our [Privacy Policy](https://www.nvidia.com/en-us/about-nvidia/privacy-policy/) for more information.
+
+We have detected the Global Privacy Control Signal (GPC) and have opted you out of all optional cookies on this browser. You can manage your cookie settings by clicking on "Manage Settings". Please see our [Cookie Policy](https://www.nvidia.com/en-us/about-nvidia/cookie-policy/) for more information. We have also opted you out of "sharing"/"sales" of personal information outside of cookies which overrides at least one of your previous settings. You can manage them in the [NVIDIA Preference Center](https://www.nvidia.com/en-us/privacy-center/). Please see our [Privacy Policy](https://www.nvidia.com/en-us/about-nvidia/privacy-policy/) for more information.
+
+Manage Settings
+
+Reject Optional Accept All
+
+![Image 14: Company Logo](https://cdn.cookielaw.org/logos/10ddf4ca-c072-45d0-b3ac-eead0ed93db0/6e17f6e4-c77b-4a11-9f34-c107c42e4bfc/7981.png)
+
+Cookie Settings
+
+We and our third-party partners (including social media, advertising, and analytics partners) use cookies and other tracking technologies to collect, store, monitor, and process certain information about you when you visit our website. The information collected might relate to you, your preferences, or your device. We use that information to make the site work, analyze performance and traffic on our website, provide a more personalized web experience, and assist in our marketing efforts.  
+  
+Under certain privacy laws, you have the right to direct us not to "sell" or "share" your personal information for targeted advertising. To opt-out of the "sale" and "sharing" of personal information through cookies, you must opt-out of optional cookies using the toggles below. To opt out of the "sale" and "sharing" of data collected by other means (e.g., online forms) you must also update your data sharing preferences through the [NVIDIA Preference Center](https://www.nvidia.com/en-us/about-nvidia/privacy-center/).  
+  
+Click on the different category headings below to find out more and change the settings according to your preference. You cannot opt out of Required Cookies as they are deployed to ensure the proper functioning of our website (such as prompting the cookie banner and remembering your settings, etc.). By clicking "Save and Accept" or "Decline All" at the bottom, you consent to the use of cookies and other tools as described in our [Cookie Policy](https://www.nvidia.com/en-us/about-nvidia/cookie-policy/) in accordance with your settings and accept our [Terms of Service](https://www.nvidia.com/en-us/about-nvidia/terms-of-service/) (which contains important waivers). For more information about our privacy practices, please see our [Privacy Policy](https://www.nvidia.com/en-us/about-nvidia/privacy-policy/).
+
+Required Cookies
+
+Always Active
+
+These cookies enable core functionality such as security, network management, and accessibility. These cookies are required for the site to function and cannot be turned off.
+
+Cookies Details
+
+Performance Cookies
+
+- [x] Performance Cookies 
+
+These cookies are used to provide quantitative measures of our website visitors, such as the number of times you visit, time on page, your mouse movements, scrolling, clicks and keystroke activity on the websites; other browsing, search, or product research behavior; and what brought you to our site. These cookies may store a unique ID so that our system will remember you when you return. Information collected with these cookies is used to measure and find ways to improve website performance.
+
+Cookies Details
+
+Personalization Cookies
+
+- [x] Personalization Cookies 
+
+These cookies collect data about how you have interacted with our website to help us improve your web experience, such as which pages you have visited. These cookies may store a unique ID so that our system will remember you when you return. They may be set by us or by third party providers whose services we have added to our pages. These cookies enable us to provide enhanced website functionality and personalization as well as make the marketing messages we send to you more relevant to your interests. If you do not allow these cookies, then some or all of these services may not function properly.
+
+Cookies Details
+
+Advertising Cookies
+
+- [x] Advertising Cookies 
+
+These cookies record your visit to our websites, the pages you have visited and the links you have followed to influence the advertisements that you see on other websites. These cookies and the information they collect may be managed by other companies, including our advertising partners, and may be used to build a profile of your interests and show you relevant advertising on other sites. We and our advertising partners will use this information to make our websites and the advertising displayed on it, more relevant to your interests.
+
+Cookies Details
+
+Cookie List
+
+Clear
+*   - [x] checkbox label label 
+
+Apply Cancel
+
+Consent Leg.Interest
+
+- [x] checkbox label label
+
+- [x] checkbox label label
+
+- [x] checkbox label label
+
+Decline All Save and Accept
+
+[![Image 15: Powered by Onetrust](https://cdn.cookielaw.org/logos/static/powered_by_logo.svg)](https://www.onetrust.com/solutions/consent-and-preferences/)

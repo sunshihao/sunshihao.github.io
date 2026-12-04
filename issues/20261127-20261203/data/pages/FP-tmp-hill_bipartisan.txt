@@ -1,0 +1,115 @@
+# Why Jensen Huang is uniting Democrats and Republicans
+
+![Sen. Tim Scott (R-S.C.) speaks with Sen. Elizabeth Warren (D-Mass.) at the start of a hearing with Nvidia CEO Jensen Huang in the Senate Committee on Banking, Housing, and Urban Affairs on Capitol Hill in Washington, Thursday, Dec. 3, 2026. (Greg Nash)](https://i0.wp.com/thehill.com/wp-content/uploads/sites/2/2026/12/huangjensen4_120326_GN.jpeg?w=2000&ssl=1)
+
+Nvidia CEO Jensen Huang’s testimony before the Senate Banking Committee [on Thursday](https://thehill.com/homenews/administration/6255842-live-updates-trump-jensen-huang-senate/) brought [bipartisan scrutiny](https://thehill.com/policy/technology/6254889-nvidia-ceo-jensen-huang-senate-testimony/), a rare sight but one indicative of how serious lawmakers are taking the smuggling of his company’s chips to China.
+
+Republican and Democratic lawmakers [grilled Huang](https://thehill.com/homenews/senate/6257006-warren-grills-nvidia-ceo-huang/) for roughly three hours on Capitol Hill, asking him for [specifics](https://thehill.com/policy/technology/6255763-lawmakers-skeptical-huang-nvidia-counsel/) regarding Megaspeed’s alleged diversion of chips to Beijing.
+
+Sen. Lisa Blunt Rochester (D-Del.) told The Hill there was an “overall consensus” from lawmakers that Huang gave “unacceptable” answers to the committee.
+
+“There was almost either, ‘You are naive,’ or ‘You’re lying,’” the Banking panel member said. “And so there seemed to be consensus across parties.”
+
+Sen. Tim Scott (R-S.C.), the chair of the committee, summed up the tone of Thursday’s hearing in his opening statement.
+
+“For those looking for bipartisanship in a broken political environment, you have found it,” the South Carolina Republican said. “This is it. We are of one mind when it comes to U.S. national security and respect for the rule of law.”
+
+Once the hearing got underway, lawmakers held Huang’s feet to the fire, often following up when the Nvidia CEO said he did not “recall” various details panel members sought.
+
+One of those instances regarded when Huang became aware of the Commerce Department’s investigation into [Megaspeed](https://thehill.com/policy/technology/6238594-commerce-blacklists-megaspeed-nvidia/).
+
+After the Nvidia CEO said it was “around 2025,” GOP Sen. Mike Rounds (S.D.) tied it back to the company’s decision to halt chip sales to Megaspeed in June of that year.
+
+“At that point, I’m assuming that you were made aware sometime in that time period that they were no longer going to be receiving chips from your company,” Rounds told Huang.
+
+Huang “regretfully” acknowledged Thursday that his company’s [chips](https://thehill.com/homenews/house/6243925-trump-nvidia-ai-policy-clash/) have made their way [to China](https://thehill.com/policy/technology/6248544-nvidia-tightens-export-control-program/) via computers.
+
+The Nvidia CEO chalked that up to a complex supply chain — one in which his company sells chips to computer companies, and computer companies sell hardware to data centers and cloud service providers.
+
+“That supply chain is complicated and vast. Along the path, there are sources of leakages,” Huang told Scott.
+
+Why lawmakers were united on Thursday was clear. Whether it was Scott or Sen. Elizabeth Warren (D-Mass.), the panel’s top Democrat, senators frequently raised concerns about whether Nvidia’s partnership with Megaspeed benefitted China at the expense of [American national security](https://thehill.com/homenews/senate/6255404-howard-lutnick-senate-republicans-nvidia-scandal/).
+
+“There’s always been a very hawkish segment of the Republican Caucus against China, not everywhere, but against China,” Democratic Sen. Jack Reed (R.I.) told The Hill.
+
+Reed, a member of the Banking panel and the top Democrat on the Senate Armed Services Committee, added he thinks the issue has become bipartisan — a sentiment he argued could continue into the [next Congress](https://thehill.com/the-120/6243488-democrats-plan-congressional-priorities/), when Democrats [take control](https://thehill.com/homenews/senate/6199596-congressional-majorities-trump-challenges/).
+
+Scott sounded particularly hawkish on Nvidia chips going to China in his opening statement, saying “that door must be slammed shut” and “locked,” with the key “thrown away.”
+
+The South Carolina Republican was not alone among his Republican colleagues. Sen. Katie Britt (R-Ala.) said after the hearing Huang’s answers left her “with more questions than answers” on what Nvidia is doing to comply with U.S. export controls.
+
+“I have deep concerns that Nvidia isn’t taking the proper steps to ensure that our adversaries don’t get their hands on its chips,” Britt [wrote on X](https://x.com/SenKatieBritt/status/2128568057123725358?a=qQgiMI0c8K5hdeO1gJI&s=20).
+
+Sen. Pete Ricketts (R-Neb.) sought to expand the committee’s inquiry into the matter, calling on Scott to subpoena Nvidia board members — a request the Banking chair said he and Warren supported.
+
+After the hearing, Ricketts argued Huang’s actions “threaten to undermine American leadership and our military,” [adding on X](https://x.com/SenatorRicketts/status/2128588660643594368?a=q75txKQYN2uTR2q-reI&s=20), “Further investigation is warranted.”
+
+But Sen. Chris Van Hollen (D-Mass.), who sits on the Banking panel, said Thursday the “jury’s still out” on whether lawmakers are fully aligned on continuing their probe into the Huang-Megaspeed issue.
+
+Yet the Maryland Democrat, coming off an [unsuccessful bid](https://thehill.com/homenews/senate/6251171-schumer-wins-senate-democrat-leader-van-hollen/) for Senate Democratic leader, said the hearing shows that “hope is a little bit alive.”
+
+Outside observers of Thursday’s hearing had similar takeaways. Jon Ralston, the CEO of the Nevada Independent, [wrote on X](https://x.com/RalstonReports/status/2128540680423411713?a=wmcs2DtionzbYLzXkZk&s=20) that Huang “has brought bipartisanship to Capitol Hill.”
+
+Amanda Fischer, a former Capitol Hill staffer and one-time chief of staff at the Securities and Exchange Commission, [wrote on X](https://x.com/amandalfischer/status/2128548133567152562?a=g-_DxNRDL8OW1lCA6sU&s=20) that Thursday’s hearing was likely the “most bruising for an executive” since the 2008 financial crisis.
+
+“Usually there’s at least a handful of members that lob softballs and let the CEO talk about their redemption arc. Not so much today,” added Fischer, now the policy director at nonprofit economic advocacy organization Better Markets.
+
+Before Thursday’s hearing, Warren said the bipartisan reaction to Huang’s connection to Megaspeed through his [affair](https://thehill.com/homenews/senate/6256985-kennedy-nvidia-ceo-senate-hearing/) with former executive Alice Huang was “striking, and yet it’s not.”
+
+The Massachusetts Democrat referenced three bills that would tighten [export controls](https://thehill.com/policy/technology/6253087-nvidia-ceo-house-hearing-national-security/) on Nvidia chips, adding those pieces of legislation require that “every chip that leaves the United States should be tagged so we can tell where it ends up.”
+
+Warren added, “All three of those bills have been around now for about a year and a half. They’re bipartisan.”
+
+Warren did give credit to Scott, who is set to [hand her the gavel](https://thehill.com/business/6214139-warren-targets-corporate-america-senate-banking/) in January, for holding the hearing in the first place.
+
+“I commend \[Scott], who brought Mr. Huang in, insisted that Mr. Huang testify openly in front of the American people and has launched this investigation for the United States Senate,” she remarked.
+
+*Miranda Nazzaro and Julia Shapero contributed reporting.*
+
+[Elizabeth Warren](https://thehill.com/people/elizabeth-warren/)
+
+[Lisa Blunt Rochester](https://thehill.com/people/lisa-blunt-rochester/)
+
+[Mike Rounds](https://thehill.com/people/mike-rounds/)
+
+[Tim Scott](https://thehill.com/people/tim-scott/)
+
+Copyright 2026 Nexstar Media Inc. All rights reserved. This material may not be published, broadcast, rewritten, or redistributed.
+
+## More Technology News
+
+![](https://thehill.com/wp-content/uploads/sites/2/2026/12/huangjensen13_120326_GN.jpeg?w=320&h=180&crop=1)
+
+[Administration](https://thehill.com/homenews/administration/)
+
+![](https://thehill.com/wp-content/uploads/sites/2/2026/12/AP17170743524204-e1796322341799.jpg?w=320&h=180&crop=1)
+
+[Technology](https://thehill.com/policy/technology/)
+
+![](https://thehill.com/wp-content/uploads/sites/2/2026/04/lutnickhoward_042326gn04_w.jpg?w=320&h=180&crop=1)
+
+[Senate](https://thehill.com/homenews/senate/)
+
+![](https://thehill.com/wp-content/uploads/sites/2/2026/11/AP26281716796876-e1796317631384.jpg?w=320&h=180&crop=1)
+
+[Administration](https://thehill.com/homenews/administration/)
+
+[See All](https://thehill.com/policy/technology/)
+
+## Video/Hill.TV
+
+![](https://thehill.com/wp-content/uploads/sites/2/2026/12/a-block-thumb-12326.jpg?w=640&h=360&crop=1)
+
+[THE HILL TV](https://thehill.com/hilltv/)
+
+![](https://thehill.com/wp-content/uploads/sites/2/2026/12/a-block-thumb-12226.jpg?w=320&h=180&crop=1)
+
+[THE HILL TV](https://thehill.com/hilltv/)
+
+![](https://thehill.com/wp-content/uploads/sites/2/2026/12/a-block-thumb-12126.jpg?w=320&h=180&crop=1)
+
+[THE HILL TV](https://thehill.com/hilltv/)
+
+[See all Hill.TV](https://thehill.com/hilltv)
+
+[See all Video](https://thehill.com/video)
