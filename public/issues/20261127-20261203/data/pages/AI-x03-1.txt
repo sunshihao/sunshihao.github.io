@@ -1,0 +1,43 @@
+## At a glance
+
+**Read time:**1 min read
+
+On 1 December 2026, Anthropic published research, produced with the help of unreleased AI models, describing a new theoretical attack on lattice-based post-quantum cryptography.
+
+AI will have a significant effect on cryptography, as it is having across cyber security. Used responsibly, it allows cryptographic foundations to be tested faster and more thoroughly than ever before.
+
+Organisations should continue and, where possible, accelerate their transition to post-quantum cryptography (PQC) while building cryptographic agility, so they can change algorithms quickly as threats and standards evolve. This blog is intended for government entities, critical infrastructure operators, technology vendors and large organisations.
+
+## Anthropic’s findings in context
+
+On 1 December 2026, Anthropic [released four theoretical papers on lattice cryptography](https://x.com/AnthropicAI/status/2127538548119339339). Lattices are the mathematics behind many post-quantum cryptographic algorithms, including the standards that ASD recommends in the Information Security Manual.
+
+As stated by Anthropic, these findings "do not have practical, real-world consequences for today's security systems".
+
+Before publication, Anthropic responsibly shared its findings with the [Cryptography Incident Review Group (CIRG)](https://cirg.org/statements/1/), a newly formed panel of 21 independent cryptographers. The CIRG's initial assessment found, among other findings, that the attack requires a large-scale quantum computer, and computation that is far beyond practical reach today.
+
+The CIRG also noted that the speedup does not directly apply to the way ML-KEM and ML-DSA, the NIST post-quantum standards, are designed.
+
+## AI is accelerating cryptographic research
+
+These developments are not unexpected. In July 2026, [Anthropic reported](https://www.anthropic.com/research/discovering-cryptographic-weaknesses) that its Claude Mythos Preview model identified new weaknesses in HAWK, a candidate post-quantum signature scheme, and in a reduced-round version of the Advanced Encryption Standard (AES). As we noted in [Frontier models and their impact on cyber security](https://www.cyber.gov.au/blog/frontier-models-and-their-impact-on-cyber-security), AI is lowering the cost, effort and expertise required to find weaknesses. Cryptography is no exception.
+
+This is the system working as intended. Cryptographic algorithms earn trust by withstanding sustained public scrutiny. Weaknesses identified in theory, responsibly disclosed and independently reviewed lead to stronger standards.
+
+We should expect AI to find more of these weaknesses. By ensuring these findings are used to strengthen algorithms before they can be exploited, the end result is more secure cryptography.
+
+## Continue your transition to post-quantum cryptography
+
+Organisations should continue and, where possible accelerate for high risk use cases, their transition to post-quantum encryption to prepare for future cryptography developments. Organisations should follow ASD’s [Information security manual (ISM)](https://www.cyber.gov.au/ism) to review up to date advice on adopting ASD-approved post-quantum cryptographic algorithms.
+
+The CIRG advise that delaying the transition would prolong reliance on algorithms that can be broken with far fewer quantum resources than this new attack requires.
+
+ASD’s [Planning for post-quantum cryptography](https://www.cyber.gov.au/publication/planning-for-post-quantum-cryptography) guidance introduces the LATICE framework, providing a practical starting point.
+
+As cryptographic research is enhanced with AI, the need to change algorithms may come sooner, and more often, than organisations expect. As organisations and vendors transition to post-quantum cryptography, they should build cryptographic agility: the ability to replace algorithms quickly without disrupting operations. Our Post-quantum questions to ask your vendors publication can help test vendor readiness.
+
+## Conclusion
+
+ASD's assessment is consistent with that of the [National Cyber Security Centre (NCSC) in the United Kingdom](https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research), which has stated that Anthropic's research does not represent a threat to deployed post-quantum cryptographic standards and that organisations should continue preparing for the transition to post-quantum cryptography. Like ASD, the NCSC emphasises that cryptographic agility remains an important part of managing evolving technologies and threats.
+
+By harnessing AI to identify weaknesses before they can be exploited, we will be able to achieve more secure outcomes. ASD will continue to monitor developments in AI and cryptography in close consultation with Five Eyes partners, and will update the ISM as cryptographic algorithms undergo scrutiny.

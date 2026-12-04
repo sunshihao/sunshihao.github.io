@@ -1,0 +1,67 @@
+{
+ "issue": "20261127-20261203",
+ "issue_no": 6,
+ "date": "2026-12-04",
+ "stats": "精选 19 条 · 6 类",
+ "summary": "国务院常务会议通稿给汇金定下「国家队」名分，A 股当天放量暴涨；华盛顿那边，黄仁勋在参议院面对芯片流向的追问。",
+ "storage": "assets/img/20261127-20261203/；命名规则 <条目id小写>.jpg|svg，hero 为 hero.jpg；每张图在此登记 credit / link / caption；HTML 内一律相对路径，禁止热链远程图片。",
+ "hero": {
+  "src": "assets/img/20261127-20261203/hero.jpg",
+  "credit": "Getty Images / CNBC",
+  "link": "https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html",
+  "caption": "12 月 3 日，黄仁勋抵达参议院银行委员会听证会，摄影记者在走廊围拍"
+ },
+ "gallery": [
+  {
+   "src": "assets/img/20261127-20261203/hearing.jpg",
+   "credit": "Getty Images / CNBC",
+   "link": "https://www.cnbc.com/2026/12/03/nvidia-jensen-huang-congress-stock.html",
+   "caption": "听证开始前，黄仁勋在随行人员陪同下走向听证室"
+  }
+ ],
+ "sections": {
+  "政治": {
+   "type": "numcard",
+   "big": "132",
+   "unit": "席",
+   "label": "西班牙人民党众议院席次",
+   "note": "西班牙大选点票至 99.8%，人民党拿下 132 席，Vox 增至 52 席，社工党 116 席。"
+  },
+  "财经": {
+   "type": "numcard",
+   "big": "5.07",
+   "unit": "%",
+   "label": "10 年期美债收益率（12-02 收盘）",
+   "note": "12 月 2 日收盘，10 年期美债收益率升至 5.066%，交易员给 12 月 9 日加息 25bp 的定价超过 90%。"
+  },
+  "科技": {
+   "type": "numcard",
+   "big": "125,000",
+   "unit": "份",
+   "label": "加拿大出口管制系统被盗文件",
+   "note": "加拿大政府网络遭未授权访问，出口管制系统至少 125,000 份含军事与商业信息的文件被盗。"
+  },
+  "AI": {
+   "type": "numcard",
+   "big": "1.1",
+   "unit": "万亿",
+   "label": "Amazon Ergo 总参数",
+   "note": "AWS 在 re:Invent 发布开放权重模型 Amazon Ergo，总参数 1.1 万亿，每 token 激活 550 亿。"
+  },
+  "国内股市": {
+   "type": "numcard",
+   "big": "3667.76",
+   "unit": "点",
+   "label": "上证指数 12 月 2 日收盘",
+   "note": "上证指数 12 月 2 日收于 3667.76 点，涨 0.40%，此前一日高位科技股集体退潮。"
+  },
+  "期货与商品": {
+   "type": "numcard",
+   "big": "94.79",
+   "unit": "美元/桶",
+   "label": "布伦特 2 月合约结算价",
+   "note": "布伦特 2 月合约结算价 94.79 美元/桶，单日涨 4.81%，WTI 1 月合约同日涨 4.87%。"
+  }
+ },
+ "audit_stats": "57 条 · 6 类 · T1/T2 84% · 109 个来源 · 60 家媒体"
+}

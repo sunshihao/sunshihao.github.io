@@ -1,0 +1,559 @@
+[Skip to main content](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/#jump-content)
+
+[![Image 1](https://blog.google/static/blogv2/images/super-g-aurora.svg?version=pr20261202-2024)](https://blog.google/ "News from Google")
+Introducing Gemini 4 Live and Gemini 4 Live Translate
+
+*    Innovation & AI 
+*    Products & platforms 
+*    Company news 
+*   [Feed](https://blog.google/feed)
+
+[Newsletter](https://blog.google/newsletter-subscribe/)
+
+ Back 
+### Innovation & AI
+
+[See all in Innovation & AI](https://blog.google/innovation-and-ai/)
+*    Models & Research 
+    *   [Google DeepMind](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/)
+    *   [Google Research](https://blog.google/innovation-and-ai/models-and-research/google-research/)
+    *   [Google Labs](https://blog.google/innovation-and-ai/models-and-research/google-labs/)
+    *   [Gemini models](https://blog.google/innovation-and-ai/models-and-research/gemini-models/)
+    *   [Quantum computing](https://blog.google/innovation-and-ai/models-and-research/quantum-computing/)
+    *   [See all](https://blog.google/innovation-and-ai/models-and-research/)
+
+*    Products 
+    *   [Developer tools](https://blog.google/innovation-and-ai/technology/developers-tools/)
+    *   [Gemini app](https://blog.google/innovation-and-ai/products/gemini-app/)
+    *   [Gemini Notebook](https://blog.google/innovation-and-ai/products/gemini-notebook/)
+    *   [See all](https://blog.google/innovation-and-ai/products/)
+
+*    Infrastructure & cloud 
+    *   [Global network](https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/)
+    *   [Google Cloud](https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/)
+    *   [See all](https://blog.google/innovation-and-ai/infrastructure-and-cloud/)
+
+*    Technology 
+    *   [Safety & Security](https://blog.google/innovation-and-ai/technology/safety-security/)
+    *   [Health](https://blog.google/innovation-and-ai/technology/health/)
+    *   [See all](https://blog.google/innovation-and-ai/technology/)
+
+* * *
+
+Learn more:
+
+*   [Google DeepMind blog](https://deepmind.google/blog/)
+*   [Google Research blog](https://research.google/blog/)
+*   [Google Developers blog](https://developers.googleblog.com/)
+*   [Google Cloud blog](https://cloud.google.com/blog)
+
+ Back 
+### Products & platforms
+
+[See all in Products & platforms](https://blog.google/products-and-platforms/)
+*    Products 
+    *   [Search](https://blog.google/products-and-platforms/products/search/)
+    *   [Maps](https://blog.google/products-and-platforms/products/maps/)
+    *   [Chrome](https://blog.google/products-and-platforms/products/chrome/)
+    *   [Google Health](https://blog.google/products-and-platforms/products/google-health/)
+    *   [Google Workspace](https://blog.google/products-and-platforms/products/workspace/)
+    *   [Learning & Education](https://blog.google/products-and-platforms/products/education/)
+    *   [Shopping](https://blog.google/products-and-platforms/products/shopping/)
+    *   [See all](https://blog.google/products-and-platforms/products/)
+
+*    Platforms 
+    *   [Android](https://blog.google/products-and-platforms/platforms/android/)
+    *   [Google Play](https://blog.google/products-and-platforms/platforms/google-play/)
+    *   [Wear OS](https://blog.google/products-and-platforms/platforms/wear-os/)
+    *   [See all](https://blog.google/products-and-platforms/platforms/)
+
+*    Devices 
+    *   [Pixel](https://blog.google/products-and-platforms/devices/pixel/)
+    *   [Google Nest](https://blog.google/products-and-platforms/devices/google-nest/)
+    *   [Fitbit](https://blog.google/products-and-platforms/devices/fitbit/)
+    *   [Chromebook](https://blog.google/products-and-platforms/devices/chromebooks/)
+    *   [Googlebook](https://blog.google/products-and-platforms/devices/googlebook/)
+    *   [See all](https://blog.google/products-and-platforms/devices/)
+
+* * *
+
+Learn more:
+
+*   [Google Ads & Commerce blog](https://blog.google/products/ads-commerce/)
+*   [Waze blog](https://blog.google/waze/)
+
+ Back 
+### Company news
+
+[See all in Company news](https://blog.google/company-news/)
+*    Outreach & initiatives 
+    *   [Creating opportunity](https://blog.google/company-news/outreach-and-initiatives/creating-opportunity/)
+    *   [Safety & security](https://blog.google/innovation-and-ai/technology/safety-security/)
+    *   [Google.org](https://blog.google/company-news/outreach-and-initiatives/google-org/)
+    *   [Public policy](https://blog.google/company-news/outreach-and-initiatives/public-policy/)
+    *   [Sustainability](https://blog.google/company-news/outreach-and-initiatives/sustainability/)
+    *   [Health](https://blog.google/innovation-and-ai/technology/health/)
+    *   [See all](https://blog.google/company-news/outreach-and-initiatives/)
+
+*    Leadership 
+    *   [Sundar Pichai, CEO](https://blog.google/authors/sundar-pichai/)
+    *   [More authors](https://blog.google/authors/)
+    *   [See all](https://blog.google/authors/)
+
+*    Inside Google 
+    *   [Around the globe](https://blog.google/company-news/inside-google/around-the-globe/)
+    *   [Life at Google](https://blog.google/company-news/inside-google/life-at-google/)
+    *   [See all](https://blog.google/company-news/inside-google/)
+
+* * *
+
+Learn more:
+
+*   [Google Security blog](https://blog.google/security/)
+
+*    Innovation & AI 
+
+### Innovation & AI
+
+[See all in Innovation & AI](https://blog.google/innovation-and-ai/) 
+
+    *   Models & Research
+
+        *   [Google DeepMind](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/)
+        *   [Google Research](https://blog.google/innovation-and-ai/models-and-research/google-research/)
+        *   [Google Labs](https://blog.google/innovation-and-ai/models-and-research/google-labs/)
+        *   [Gemini models](https://blog.google/innovation-and-ai/models-and-research/gemini-models/)
+        *   [Quantum computing](https://blog.google/innovation-and-ai/models-and-research/quantum-computing/)
+        *   [See all](https://blog.google/innovation-and-ai/models-and-research/ "See all Models & Research articles")
+
+    *   Products
+
+        *   [Developer tools](https://blog.google/innovation-and-ai/technology/developers-tools/)
+        *   [Gemini app](https://blog.google/innovation-and-ai/products/gemini-app/)
+        *   [Gemini Notebook](https://blog.google/innovation-and-ai/products/gemini-notebook/)
+        *   [See all](https://blog.google/innovation-and-ai/products/ "See all Products articles")
+
+    *   Infrastructure & cloud
+
+        *   [Global network](https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/)
+        *   [Google Cloud](https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/)
+        *   [See all](https://blog.google/innovation-and-ai/infrastructure-and-cloud/ "See all Infrastructure & cloud articles")
+
+    *   Technology
+
+        *   [Safety & Security](https://blog.google/innovation-and-ai/technology/safety-security/)
+        *   [Health](https://blog.google/innovation-and-ai/technology/health/)
+        *   [See all](https://blog.google/innovation-and-ai/technology/ "See all Technology articles")
+
+Learn more:
+
+[Google DeepMind blog](https://deepmind.google/blog/)[Google Research blog](https://research.google/blog/)[Google Developers blog](https://developers.googleblog.com/)[Google Cloud blog](https://cloud.google.com/blog)
+
+*    Products & platforms 
+
+### Products & platforms
+
+[See all in Products & platforms](https://blog.google/products-and-platforms/) 
+
+    *   Products
+
+        *   [Search](https://blog.google/products-and-platforms/products/search/)
+        *   [Maps](https://blog.google/products-and-platforms/products/maps/)
+        *   [Chrome](https://blog.google/products-and-platforms/products/chrome/)
+        *   [Google Health](https://blog.google/products-and-platforms/products/google-health/)
+        *   [Google Workspace](https://blog.google/products-and-platforms/products/workspace/)
+        *   [Learning & Education](https://blog.google/products-and-platforms/products/education/)
+        *   [Shopping](https://blog.google/products-and-platforms/products/shopping/)
+        *   [See all](https://blog.google/products-and-platforms/products/ "See all Products articles")
+
+    *   Platforms
+
+        *   [Android](https://blog.google/products-and-platforms/platforms/android/)
+        *   [Google Play](https://blog.google/products-and-platforms/platforms/google-play/)
+        *   [Wear OS](https://blog.google/products-and-platforms/platforms/wear-os/)
+        *   [See all](https://blog.google/products-and-platforms/platforms/ "See all Platforms articles")
+
+    *   Devices
+
+        *   [Pixel](https://blog.google/products-and-platforms/devices/pixel/)
+        *   [Google Nest](https://blog.google/products-and-platforms/devices/google-nest/)
+        *   [Fitbit](https://blog.google/products-and-platforms/devices/fitbit/)
+        *   [Chromebook](https://blog.google/products-and-platforms/devices/chromebooks/)
+        *   [Googlebook](https://blog.google/products-and-platforms/devices/googlebook/)
+        *   [See all](https://blog.google/products-and-platforms/devices/ "See all Devices articles")
+
+Learn more:
+
+[Google Ads & Commerce blog](https://blog.google/products/ads-commerce/)[Waze blog](https://blog.google/waze/)
+
+*    Company news 
+
+### Company news
+
+[See all in Company news](https://blog.google/company-news/) 
+
+    *   Outreach & initiatives
+
+        *   [Creating opportunity](https://blog.google/company-news/outreach-and-initiatives/creating-opportunity/)
+        *   [Safety & security](https://blog.google/innovation-and-ai/technology/safety-security/)
+        *   [Google.org](https://blog.google/company-news/outreach-and-initiatives/google-org/)
+        *   [Public policy](https://blog.google/company-news/outreach-and-initiatives/public-policy/)
+        *   [Sustainability](https://blog.google/company-news/outreach-and-initiatives/sustainability/)
+        *   [Health](https://blog.google/innovation-and-ai/technology/health/)
+        *   [See all](https://blog.google/company-news/outreach-and-initiatives/ "See all Outreach & initiatives articles")
+
+    *   Leadership
+
+        *   [Sundar Pichai, CEO](https://blog.google/authors/sundar-pichai/)
+        *   [More authors](https://blog.google/authors/)
+        *   [See all](https://blog.google/authors/ "See all Leadership articles")
+
+    *   Inside Google
+
+        *   [Around the globe](https://blog.google/company-news/inside-google/around-the-globe/)
+        *   [Life at Google](https://blog.google/company-news/inside-google/life-at-google/)
+        *   [See all](https://blog.google/company-news/inside-google/ "See all Inside Google articles")
+
+Learn more:
+
+[Google Security blog](https://blog.google/security/)
+
+*   [Feed](https://blog.google/feed)
+
+Introducing Gemini 4 Live and Gemini 4 Live Translate
+
+[Share](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/)
+
+[x.com](https://twitter.com/intent/tweet?text=Introducing%20Gemini%204%20Live%20and%20Gemini%204%20Live%20Translate%20%40google&url=https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/)[Facebook](https://www.facebook.com/sharer/sharer.php?caption=Introducing%20Gemini%204%20Live%20and%20Gemini%204%20Live%20Translate&u=https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/)[LinkedIn](https://www.linkedin.com/shareArticle?mini=true&url=https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/&title=Introducing%20Gemini%204%20Live%20and%20Gemini%204%20Live%20Translate)[Mail](mailto:?subject=Introducing%20Gemini%204%20Live%20and%20Gemini%204%20Live%20Translate&body=Check%20out%20this%20article%20on%20the%20Keyword:%0A%0AIntroducing%20Gemini%204%20Live%20and%20Gemini%204%20Live%20Translate%0A%0AGemini%204%20Live%20and%20Gemini%204%20Live%20Translate%20bring%20faster%20audio%20and%20live%20translation,%202,000+%20voices,%20proactive%20video,%20and%20intelligent%20eyewear.%0A%0Ahttps://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/)
+
+Copy link
+
+ [] 
+
+Preferences
+*     
+*   Dark mode
+
+Links
+*   [Images](https://blog.google/image-library/ "Images")
+*   [RSS feed](https://blog.google/rss/)
+
+*   [x.com](https://twitter.com/intent/tweet?text=Introducing%20Gemini%204%20Live%20and%20Gemini%204%20Live%20Translate%20%40google&url=https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/)
+*   [Facebook](https://www.facebook.com/sharer/sharer.php?caption=Introducing%20Gemini%204%20Live%20and%20Gemini%204%20Live%20Translate&u=https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/)
+*   [LinkedIn](https://www.linkedin.com/shareArticle?mini=true&url=https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/&title=Introducing%20Gemini%204%20Live%20and%20Gemini%204%20Live%20Translate)
+*   [Mail](mailto:?subject=Introducing%20Gemini%204%20Live%20and%20Gemini%204%20Live%20Translate&body=Check%20out%20this%20article%20on%20the%20Keyword:%0A%0AIntroducing%20Gemini%204%20Live%20and%20Gemini%204%20Live%20Translate%0A%0AGemini%204%20Live%20and%20Gemini%204%20Live%20Translate%20bring%20faster%20audio%20and%20live%20translation,%202,000+%20voices,%20proactive%20video,%20and%20intelligent%20eyewear.%0A%0Ahttps://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/)
+*   Copy link 
+
+Newsletter
+
+Breadcrumb
+1.   [Home](https://blog.google/ "News from Google")
+2.   [Innovation & AI](https://blog.google/innovation-and-ai/)
+3.   [Models & research](https://blog.google/innovation-and-ai/models-and-research/)
+4.   [Gemini Models](https://blog.google/innovation-and-ai/models-and-research/gemini-models/)
+
+# Introducing Gemini 4 Live and Gemini 4 Live Translate
+
+Dec 02, 2026
+
+|
+15 min read
+
+*   [x.com](https://twitter.com/intent/tweet?text=Introducing%20Gemini%204%20Live%20and%20Gemini%204%20Live%20Translate%20%40google&url=https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/)
+*   [Facebook](https://www.facebook.com/sharer/sharer.php?caption=Introducing%20Gemini%204%20Live%20and%20Gemini%204%20Live%20Translate&u=https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/)
+*   [LinkedIn](https://www.linkedin.com/shareArticle?mini=true&url=https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/&title=Introducing%20Gemini%204%20Live%20and%20Gemini%204%20Live%20Translate)
+*   [Mail](mailto:?subject=Introducing%20Gemini%204%20Live%20and%20Gemini%204%20Live%20Translate&body=Check%20out%20this%20article%20on%20the%20Keyword:%0A%0AIntroducing%20Gemini%204%20Live%20and%20Gemini%204%20Live%20Translate%0A%0AGemini%204%20Live%20and%20Gemini%204%20Live%20Translate%20bring%20faster%20audio%20and%20live%20translation,%202,000+%20voices,%20proactive%20video,%20and%20intelligent%20eyewear.%0A%0Ahttps://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/)
+*   Copy link 
+
+Gemini 4 Live and Gemini 4 Live Translate deliver faster, higher-quality, real-time audio experiences with proactive video and live translation across 70+ languages and over 2,000 expressive voices.
+
+* * *
+
+Bo Li
+
+Principal Research Scientist
+
+Evan Crew
+
+Member of Technical Staff, On behalf of the Gemini Audio Team
+
+ Share 
+
+*   [x.com](https://twitter.com/intent/tweet?text=Introducing%20Gemini%204%20Live%20and%20Gemini%204%20Live%20Translate%20%40google&url=https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/)
+*   [Facebook](https://www.facebook.com/sharer/sharer.php?caption=Introducing%20Gemini%204%20Live%20and%20Gemini%204%20Live%20Translate&u=https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/)
+*   [LinkedIn](https://www.linkedin.com/shareArticle?mini=true&url=https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/&title=Introducing%20Gemini%204%20Live%20and%20Gemini%204%20Live%20Translate)
+*   [Mail](mailto:?subject=Introducing%20Gemini%204%20Live%20and%20Gemini%204%20Live%20Translate&body=Check%20out%20this%20article%20on%20the%20Keyword:%0A%0AIntroducing%20Gemini%204%20Live%20and%20Gemini%204%20Live%20Translate%0A%0AGemini%204%20Live%20and%20Gemini%204%20Live%20Translate%20bring%20faster%20audio%20and%20live%20translation,%202,000+%20voices,%20proactive%20video,%20and%20intelligent%20eyewear.%0A%0Ahttps://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/)
+*   Copy link 
+
+* * *
+
+![Image 2: Text reading: Introducing Gemini 4 Live & Gemini 4 Live Translate](https://storage.googleapis.com/gweb-uniblog-publish-prod/images/A2A__S2ST_Bundle__blog_header__li.width-200.format-webp.webp)
+
+ Read AI-generated summary 
+
+We’re introducing Gemini 4 Live and Gemini 4 Live Translate to provide faster, more natural real-time voice interactions and speech translation. These models reduce latency and improve reasoning, helping you communicate and complete tasks more effectively across languages and devices. You can try these updates today in the Gemini app, Google Translate, and Google AI Studio, or look for them in our upcoming intelligent eyewear launching on December 10.
+
+ Summaries were generated by Google AI. Generative AI is experimental. 
+
+*   We're introducing Gemini 4 Live and Gemini 4 Live Translate to provide faster, more natural voice interactions.
+*   Gemini 4 Live cuts audio latency by over 3x and offers adjustable thinking levels for complex tasks.
+*   Gemini 4 Live Translate reduces wait times for live speech translation across more than 70 languages.
+*   Developers can access over 2,000 preset voices, custom voice replication, and proactive video in Google AI Studio.
+*   These models are rolling out to the Gemini app, Search, Google Translate, Google Meet, and intelligent eyewear.
+
+ Summaries were generated by Google AI. Generative AI is experimental. 
+
+We’re introducing Gemini 4 Live and Gemini 4 Live Translate to make your voice conversations and language translations faster and more natural. These models significantly reduce wait times, allowing you to chat or translate speech in over 70 languages with better accuracy and rhythm. You’ll find these updates in the Gemini app, Google Translate, Google Meet, and our new intelligent eyewear, helping you communicate, learn, and work more effectively in your daily life.
+
+ Summaries were generated by Google AI. Generative AI is experimental. 
+
+#### Explore other styles:
+
+*    General summary 
+*    Bullet points 
+*    Basic explainer 
+
+Today we're announcing Gemini 4 Live and Gemini 4 Live Translate. Building on the capabilities of [Gemini 3.8 Live](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-8-live-gemini-3-8-live-extended-thinking/) and [Gemini 3.5 Live Translate](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-3-5-translate/), these new models deliver even faster and more natural real-time interactions.
+
+This generation cuts latency sharply, making real-time conversations and live speech translation feel more immediate. We’ve also added more than 2,000 preset voices for developers in Google AI Studio and the Gemini Live API. Each model is tailored to a different real-time need:
+
+*   **Gemini 4 Live:** Cuts time to first audio by over 3x compared to Gemini 3.8 Live, with an optional high thinking level that improves multi-step reasoning for more reliable task completion. It also adds custom voice replication and proactive video for developers, and real-time visual responses.
+*   **Gemini 4 Live Translate:** Cuts initial live translation start time nearly in half across more than 70 languages, with higher overall translation accuracy, and automatic echo reduction for clearer playback on speakers and wearables.
+
+Both models are rolling out in[Google AI Studio](https://aistudio.google.com/live) and the[Gemini Live API](https://ai.google.dev/gemini-api/docs/live-api). They are coming soon to[Gemini for business](https://cloud.google.com/ai) and our newly announced[intelligent eyewear with Gemini built-in](https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-collections-pre-order/). Gemini 4 Live is already available in[Antigravity](https://antigravity.google/) and the Gemini app, and is rolling out in Search. Gemini 4 Live Translate is rolling out in Google Translate and Google Meet.
+
+## Faster, higher-quality conversations
+
+Voice agents usually force a tradeoff. Fast models struggle with complex requests, while smarter models leave callers waiting in awkward silence — or listening to repetitive fillers — while they look up an order, check a policy, or coordinate a booking.
+
+Gemini 4 Live bridges this gap by pairing speed with strong reasoning and task competition. It is more than 3x faster than Gemini 3.8 Live, cutting initial latency down to 0.39 seconds (from over a second in our previous generation). Plus, developers can also now adjust their thinking levels to match the situation, keeping responses faster for simple turns and turning up thinking levels for harder tasks. When a request requires multi-step tool calls behind the scenes, the model acknowledges the user right away and keeps the conversation moving more naturally while completing the work in parallel. At high thinking, Gemini 4 Live sits on the Pareto frontier of speed and reasoning quality. It reaches a 79.6% Tau Voice v2 score (up from 65.1% on Gemini 3.8 Live), so agents can finish complex tasks reliably without slowing down the conversation.
+
+AA Time to First Audio AA Speech Reasoning vs Speed Tau Voice V2 Accuracy
+
+![Image 3: an evaluation chart showing AA Time to First Audio](https://storage.googleapis.com/gweb-uniblog-publish-prod/images/A2A_Gemini_4_Live__benchmark__AA.height-605.format-webp.webp)
+
+![Image 4: an evaluation chart showing AA Speech Reasoning vs Speed](https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini-audio-a2a-benchmark-light.height-605.format-webp.webp)
+
+![Image 5: Tau Voice V2 accuracy evaluation](https://storage.googleapis.com/gweb-uniblog-publish-prod/images/A2A_Gemini_4_Live__benchmark__Ta.height-605.format-webp.webp)
+
+## Smoother translation, at the pace of live conversation
+
+Gemini 4 Live Translate brings accurate, live speech translation even closer to the rhythm of everyday conversation. Building on our[previous model](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-3-5-translate/), Gemini 4 Live Translate cuts initial translation latency nearly in half. By reducing wait times from over three seconds to under two seconds, it allows listeners to easily stay in step with the speaker.
+
+Great live translation is more than just about speed, it's about balancing three things at once: getting the words right, sounding natural, and keeping pace as someone speaks. Achieving this in real time is a difficult technical challenge that usually forces a tradeoff between speed and quality. To see how leading streaming models handle these tradeoffs, we ran automated benchmarks across 1,500 speech segments spanning 12 language pairs from[FLORAS](https://doi.org/10.1109/SLT61566.2024.10832167),[ACL 60/60](https://aclanthology.org/2023.iwslt-1.2/), and[MCIF](https://arxiv.org/abs/2507.19634).
+
+Across these benchmarks, Gemini 4 Live Translate sits on the pareto frontier of translation quality and latency among evaluated models - with the fastest start time, natural voice quality, the highest speaker similarity, and consistent voice output.
+
+Translation Quality, Voice Quality, and Latency Translation Quality vs Initial Wait Time Translation Quality vs Ongoing Streaming Lag
+
+![Image 6: a benchmark chart on Translation Quality, Voice Quality, and Latency](https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-4-live-translate__benchma.height-605.format-webp.webp)
+
+How to read the metrics: S2S AutoMQM scores translation accuracy and fluency. For voice quality, UTMOSv2 measures naturalness, WavLM Similarity measures how closely the output matches the original speaker's voice, and WavLM Consistency checks for mid-session voice drift. For latency, Start Offset is the initial wait before translation begins, and S2S YAAL is the ongoing word-level lag behind the speaker.
+
+![Image 7: Translation quality vs initial wait time benchmark chart](https://storage.googleapis.com/gweb-uniblog-publish-prod/images/S2ST_Gemini_4_Live_Translate__be.height-605.format-webp_UJlOLxM.webp)
+
+Gemini 4 Live Translate starts fastest among evaluated models while delivering near-top translation quality.
+
+![Image 8: Translation quality vs ongoing streaming lag benchmark chart](https://storage.googleapis.com/gweb-uniblog-publish-prod/images/S2ST_Gemini_4_Live_Translate__be.height-605.format-webp_JzeprUL.webp)
+
+Gemini 4 Live Translate balances high translation quality with low mid-session lag.
+
+Gemini 4 Live Translate improves overall translation accuracy, including on pairs with significantly different sentence structures like English and Hindi, where differences in word order can make translation tricky.
+
+[Video 1](https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/GDM_Rev_26_16x9_w-Sound_1_Hero_-_Chicago_River_Boat_Tour_-_Final_EN-HI.mp4)
+
+Hear how Gemini 4 Live Translate translates everyday English into Hindi in the Google Translate app.
+
+Live translation is also more reliable when you're listening out loud or having a face-to-face conversation. Improved echo handling helps keep the model from picking up and re-translating its own speaker audio, making hands-free use smoother on phones and our recently announced [intelligent eyewear](https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-collections-pre-order/).
+
+## Richer voice libraries with more than 2,000 expressive voices
+
+For developers in Google AI Studio and the Gemini Live API, we're bringing more than 2,000 production-ready voices to both Gemini 4 Live and Gemini 4 Live Translate. Developers can browse and select a preset voice in AI Studio — or specify one directly in the API — to fit the style and tone of their product
+
+For teams building with Gemini 4 Live who have a signature brand voice, custom voice replication is also available to [Tier 3 projects](https://aistudio.google.com/docs/rate-limits) in the Gemini API, backed by verbal consent verification and safety guardrails.
+
+[Video 2](https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/gemini_4_live_voice_nyla_uk_v3_with_end_card.mp4)
+
+Browse and audition over 2,000 expressive voices in Google AI Studio.
+
+In the Gemini app, Gemini 4 Live also brings new voices with local accents from the U.S., U.K., India, Indonesia, South Korea, and Brazil. Users can switch voices directly in the Gemini voice picker to converse in a voice that sounds closer to home.
+
+[Video 3](https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/1124_LiveVoices_16x9_v06_ey.mp4)
+
+Try out new voices in the Gemini app and pick the voice that speaks to you.
+
+## Smarter voice agents that see the world and speak up when it changes
+
+Natural conversation extends to vision. With proactive video, Gemini 4 Live can analyze a live camera or screen feed and speak up when the scene changes. Available via a toggle in[Google AI Studio](https://aistudio.google.com/live) and in preview in the Gemini Live API, it lets developers build real-time assistants that can step in at the right moment without waiting to be asked.
+
+This is critical for [Aira](https://aira.io/), whose Aira Explorer app connects people who are blind or have low vision with trained human visual interpreters over live video. Aira is testing a proactive video prototype with trusted testers alongside its human team. It follows a live camera feed and calls out new details as they enter the frame without requiring re-prompts.
+
+[Video 4](https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/aira_blog_top3_16x9_v13_gemini_4_live_with_end_card.mp4)
+
+Aira's proactive video prototype describes surroundings, spots a dropped cloth, and identifies clothing as each enters the frame.
+
+[Video 5](https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/gemini_4_live_proactive_video_redone_with_end_card_under_32mb.mp4)
+
+With proactive video in Google AI Studio, the agent stays quiet while you work and speaks up when visual guidance helps.
+
+When proactive video is enabled, Gemini 4 Live achieves industry-leading performance on public benchmarks designed to evaluate when to speak without unnecessary interruptions. [OmniInteract](https://arxiv.org/abs/2605.26485) tests the model's ability to use Q&A-style interactions about incoming streaming video. While [ProactiveVideoQA](https://arxiv.org/abs/2507.09313) tests instruction-following-based moment retrieval. On both benchmarks, Gemini 4 Live leads among reported scores of streaming-capable systems.
+
+![Image 9: benchmark chart measuring video proactivity during user-agent dialog.](https://storage.googleapis.com/gweb-uniblog-publish-prod/images/A2A_Gemini_4_Live__benchmark__Om.width-1200.format-webp.webp)
+
+This benchmark measures video proactivity during user-agent dialog. We evaluate this on the production API following the paper’s protocol and official scoring pipeline. Competitor scores are taken as reported in the original OmniInteract paper.
+
+![Image 10: This benchmark measures proactive video understanding across a variety of domains.](https://storage.googleapis.com/gweb-uniblog-publish-prod/images/A2A_Gemini_4_Live__benchmark__Pr.width-1200.format-webp.webp)
+
+This benchmark measures proactive video understanding across a variety of domains. We evaluate on the WEB and EGO subsets, which represent 82.7% of turns in the full dataset; other subsets are omitted due to their compliance restrictions. Similar to other reported methodologies, we synthesize audio for the text prompts to simulate audio-visual streaming input and run against the production API. Competitor scores are as reported in their respective blog posts.
+
+## Bring live audio across Google
+
+In[Search Live](https://blog.google/products-and-platforms/products/search/search-live-global-expansion/), Gemini 4 Live brings multimodal output to voice conversations. Rolling out globally over the coming weeks, this update will provide glanceable visual responses generated in real time alongside the audio response. The on-screen text and visuals are tailored based on the user’s question so they can quickly reference helpful information, like product comparisons, local results, or step-by-step instructions, while continuing their back-and-forth conversation and exploring helpful links to the web.
+
+[Video 6](https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/ShowandTellGingerbread_SearchLive_Blog_1920x1080-mp4_30mb.mp4)
+
+Ask questions out loud with Search Live and get a real-time audio response paired with visual responses on screen.
+
+In [Antigravity](https://antigravity.google/), Gemini 4 Live powers native voice mode across the desktop app and CLI. This allows developers to brainstorm ideas, kick off multi-file tasks, and debug issues entirely hands free. Because conversation stays responsive while agents work in the background, you can hear live progress updates, interrupt mid-task to steer, and verbally approve routine steps. High-impact actions, meanwhile, still require a click. Developers can also add the same real-time voice layer to their own agents with the Gemini Live API.
+
+![Image 11: Walkthrough video of Google Antigravity's voice mode showing choosing an agent voice ("Arlo"), speaking to localize a website pricing component into Japanese and German, verbally approving a localization check, and reviewing the updated pricing cards side by side.](https://i.ytimg.com/vi_webp/9Y-bOQkXh-I/default.webp)
+
+00:00
+
+Plan code changes, steer updates, and verbally approve agent permissions in real time with voice mode in Google Antigravity.
+
+Gemini 4 Live and Gemini 4 Live Translate also come together on our new[intelligent eyewear with Gemini built-in](https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-collections-pre-order/), launching December 10. Gemini 4 Live enables on-demand camera-and-voice assistance when you ask about the world around you, like checking your calendar against an event poster or adding an item to your grocery list. Gemini 4 Live Translate brings fast, high-quality translations to the eyewear. Whether you're listening to a vendor at a market in Seoul or following a local tour guide in another language, you can hear what's being said translated in real time, hands-free.
+
+[Video 7](https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/IntelligentEyewear_Oatmilk_16x9_GeminiBlog_FullSound_SFX_vI5SPRR.mp4)
+
+Hands-free camera and voice assistance using Gemini 4 Live on intelligent eyewear.
+
+[Video 8](https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/3_Translation_16x9.mp4)
+
+Real-time face-to-face speech translation on intelligent eyewear powered by Gemini 4 Live Translate.
+
+Gemini 4 Live Translate is also upgrading live speech translation across Google Translate and Google Meet. In the Google Translate app on Android and iOS worldwide, listeners can pair any headphones to hear live speech translated across more than 70 languages in nearly half the time — with more natural, everyday phrasing. In Google Meet, eligible Google AI subscribers and eligible Workspace customers get lower-latency, more accurate speech translation directly inside multilingual calls, helping global teams collaborate without losing the flow of conversation.
+
+## Building with Gemini 4 Live and Live Translate: early results from partners and developers
+
+Through the Gemini Live API and Gemini for business, real-time voice and telephony platforms — including LiveKit, Agora, and Stream — make it straightforward to connect low-latency voice agents and live speech translation to existing phone lines, web apps, and live video streams.
+
+> Gemini 4 Live brings together impressive speed, natural speech, and flexible reasoning. That combination makes voice agents feel more capable and more conversational. To me, it's a meaningful advance in what developers can build.
+
+By Mason Adams Field Product and Developer Evangelist, Agora
+
+> I like that Gemini 4 Live is one model for everything. Simple agents stay fast, and harder calls just get a higher thinking level.
+
+By Jesse Hall Director of Developer Relations, LiveKit
+
+> DeepMind's live audio models have always been fast, but with Gemini 4 Live, they've outdone themselves! Talking with it also feels much more natural; it feels like it truly understands and communicates much more human-like. The existing voices are great, but voice replication enables endless applications, and in-session context updates are the cherry on top!
+
+By Stefan Blos Senior Developer Advocate, Stream
+
+> Language should never be the reason someone is left out of a conversation. Gemini 4 Live Translate points toward voice experiences where more people can participate naturally, in the language they know best.
+
+By Patrick Ferriter SVP Product & Marketing, Agora
+
+> Gemini 4 Live Translate kept my cadence intact, which is a big part of why the translation sounds so natural.
+
+By Tina Nguyen Software Engineer, LiveKit
+
+> Gemini 4 Live Translate is a peek into a future where speaking different languages is not a barrier anymore. The existing voices sound incredibly natural, and you can just feel the speakers' identities carrying over. This next generation of speech-to-speech translation is another leap that will enable fantastic new applications!
+
+By Stefan Blos Senior Developer Advocate, Stream
+
+See what developers are saying about building with Gemini 4 Live and Gemini 4 Live Translate.
+
+> Our engineering team worked side by side with Google DeepMind, testing Proactive Video on real-world, first-person video from blind and low vision testers. One of the hardest problems in live AI is knowing when to speak, and this model gets that timing right: it picks out what matters and speaks up without waiting for a prompt.
+
+By Vinu Somayaji CTO, Aira
+
+> Gemini 4 Live Translate is a grand slam for real-time speech translation. With lower latency and 2,000+ voices, CUCU AI makes multilingual events and meetings dramatically smoother. Combining human interpreters with AI is what we do best, and Gemini 4 Live Translate makes switching between the two remarkably seamless.
+
+By Daniel Reyes Co-Founder, CUCU AI
+
+> Testing the Gemini Live API has been a blast. The voices sound genuinely natural, and switching between languages like English, Hindi, and Spanish feels seamless. I have a feeling we'll see a Cambrian explosion of real-time voice apps once developers see how easy it is to build with it.
+
+By Shridhar Athinarayanan Engineer, Replicate
+
+> We added Gemini 4 Live Translate to our SalesIQ operator app and Mobilisten SDK. Across 70+ languages, including Indic regional accents and code-switching, it cuts latency roughly in half so two-way calls flow naturally. The phrasing feels conversational rather than stiff, and the speaker's tone and pitch carry through live.
+
+By Sivasankar Engineering Head, SalesIQ Mobile Apps, Zoho
+
+> At Soulnests, we're building a voice companion for everyday reflection. In our testing, Gemini 4 Live made it possible to move naturally between languages in a single conversation and be understood even at a whisper. These moments bring us closer to a space where users can express themselves in their own language and voice, in different environments.
+
+By Cheick Diakite Founder, Soulnests
+
+> Gemini's live speech-to-speech translation tool across languages is indeed impressive and effective. It is commendable to note the efforts taken to preserve a speaker's natural tone and conversational patterns. The offering surely brings real-time multilingual storytelling much closer to how people actually speak.
+
+By Vinod Johri Business Head, Zee Entertainment Enterprises Limit
+
+> Gemini's new Live API models bring an incredible conversational rhythm to Fodda. Across our entire platform — from expert consultations to mobile workflows — the sub-second voice responsiveness lets users tap our rich domain context naturally. It transforms how business leaders interrogate specialized knowledge, making high-level strategic reasoning feel immediate, fluid, and human.
+
+By Piers Fawkes Founder, Fodda
+
+## Safer building at scale
+
+Every audio stream from Gemini 4 Live and Gemini 4 Live Translate carries an imperceptible [SynthID](https://deepmind.google/science/synthid/) watermark so AI-generated speech stays detectable. For more details on evaluations, custom voice safeguards, and safety testing, review the [model card](https://deepmind.google/models/model-cards/gemini-4-audio).
+
+## Start using our latest Gemini Audio models
+
+**Gemini 4 Live** is rolling out starting today:
+
+*   **For everyone:** In Gemini Live in the Gemini app, Search Live, and [intelligent eyewear](https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-collections-pre-order/) (available for pre-order now, on shelves on December 10).
+*   **For developers:** In preview in[Antigravity](https://antigravity.google/),[Google AI Studio](https://aistudio.google.com/live), and the[Gemini Live API](https://ai.google.dev/gemini-api/docs/live-api). Custom voice replication is available to Tier 3 projects in the Gemini API.
+*   **For enterprises**: Coming soon in [Gemini for business](https://cloud.google.com/ai) via API.
+
+**Gemini 4 Live Translate** is rolling out starting today:
+
+*   **For everyone:** Globally in the Google Translate app on [Android](https://play.google.com/store/apps/details?id=com.google.android.apps.translate&hl=en_GB) and [iOS](https://apps.apple.com/us/app/google-translate/id414706506) (works with any headphones), on intelligent eyewear (launching initially in the U.S. and Korea), and in [Google Meet](https://support.google.com/meet/answer/16221730?hl=en&co=GENIE.Platform%3DAndroid#zippy=) speech translation for eligible Google AI subscribers.
+*   **For developers:** Via the Gemini Live API and in [Google AI Studio](https://aistudio.google.com/).
+*   **For enterprises:** Coming soon in [Gemini for business](https://cloud.google.com/ai) via API, and in [Google Meet](https://support.google.com/meet/answer/16221730?hl=en&co=GENIE.Platform%3DAndroid#zippy=) speech translation for eligible Workspace subscribers.
+
+Posted in:
+
+*   [Gemini models](https://blog.google/products-and-platforms/products/gemini/)
+*   [Developer tools](https://blog.google/innovation-and-ai/technology/developers-tools/)
+*   [Translate](https://blog.google/products-and-platforms/products/translate/)
+*   [Search](https://blog.google/products-and-platforms/products/search/)
+
+## Related stories
+
+[![Image 12](https://storage.googleapis.com/gweb-uniblog-publish-prod/images/14_builders_hero.2e16d0ba.fill-300x300.format-webp.webp) Gemini models ### See what 14 builders are making with Gemini 4 models By Lindsay Schneider](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-builders-projects/)
+
+[![Image 13](https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Header-A17-Dec-26-V8.2e16d0ba.fill-300x300.format-webp.webp) Android ### 4 new updates in the Android 17 December release By Bjørn Kilburn](https://blog.google/products-and-platforms/platforms/android/android-17-december-2026-release/)
+
+[![Image 14](https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_Ecosystem_1125.2e16d0ba.fill-300x300.format-webp.webp) Search ### Build your audience and measure performance with new Search updates By Mrinalini Loew](https://blog.google/products-and-platforms/products/search/discovery-updates-insights/)
+
+[![Image 15](https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Black_Friday_Shopping.2e16d0ba.fill-300x300.format-webp.webp) Shopping ### What this year’s Black Friday trends say about how people shop By Courtney Rose](https://blog.google/products-and-platforms/products/shopping/black-friday-trends-2026/)
+
+[![Image 16](https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Varun_Antigravity_Her.2e16d0ba.fill-300x300.format-webp.webp) Developer tools ### How agents are reshaping software engineering By News from Google Team](https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/)
+
+[![Image 17](https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Search_Control_social.2e16d0ba.fill-300x300.format-webp.webp) Search ### We're rolling out a new model training control for Search Services History.](https://blog.google/products-and-platforms/products/search/search-services-history-controls/)
+
+## Get the latest news from Google in your inbox
+
+Sign up for our newsletters with product updates, event information, special offers, and more.
+
+Subscribe
+
+Done. Just one step more.
+
+Check your inbox to confirm your subscription.
+
+You can also subscribe with a different email address.
+
+Your information will be used in accordance with [Google's privacy policy.](https://policies.google.com/privacy) You may opt out at any time.
+
+[](https://www.google.com/)
+*   [Privacy](https://policies.google.com/privacy)
+*   [Terms](https://policies.google.com/terms)
+*   [Help](https://support.google.com/)
+*    
+*    
+
+*   [](https://www.instagram.com/google/)
+*   [](https://twitter.com/google)
+*   [](https://www.youtube.com/google)
+*   [](https://www.facebook.com/Google)
+*   [](https://www.linkedin.com/company/google)

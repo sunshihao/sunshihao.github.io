@@ -1,0 +1,3005 @@
+Subscription & support revenue growth accelerates Y/Y, excluding Informatica; Raises midpoint of FY27 revenue guidance by $75M, $175M in CC
+
+SAN FRANCISCO--(BUSINESS WIRE)-- Salesforce (NYSE: CRM), the world's #1 AI CRM, today announced results for its third quarter fiscal 2027 ended October 31, 2026.
+
+Third Quarter Financial Highlights
+
+“We delivered another exceptional quarter. Revenue was the highest in our history. We achieved record margin and cRPO, and record cash flow over the last 12 months. Adoption and consumption of our AI products are accelerating, and smart, targeted acquisitions are bringing frontier AI products to our customers and generational talent to Salesforce,” said Marc Benioff, Chair and CEO, Salesforce. “Our momentum is built around three powerful pillars. First, our agentic applications are unlocking trapped value and empowering humans and agents to achieve business outcomes never before possible. Second, our trusted agentic infrastructure lets any agent, built anywhere, do real work in the enterprise. Third, Salesforce Intelligence delivers sovereign intelligence that learns from every agent interaction to improve accuracy, performance, and results. Each pillar is a catalyst for customer success. We’ve never been better positioned to help our customers become agentic enterprises, and our opportunity has never been greater.”
+
+“We delivered a record third quarter and the reacceleration in organic growth we committed to last year,” said Robin Washington, President and Chief Operating and Financial Officer, Salesforce. “Reflecting our strong execution, we’re raising the midpoint of our full-year revenue guidance by $75 million in nominal currency and $175 million in constant currency. Salesforce is delivering business outcomes with AI, and you can see it in our results: Slack new logos grew 41% year-over-year and customers with new bookings over $10 million were up 167% year-over-year, while premium license mix rose nearly 30% quarter-over-quarter.”
+
+Salesforce Company Highlights
+
+Guidance
+
+With the U.S. dollar strengthening in Q3, Salesforce now expects a reduced currency tailwind for the business relative to prior guidance. This currency movement has been incorporated into the Company's updated guidance.
+
+Salesforce's guidance includes GAAP and non-GAAP financial measures. The following tables summarize Salesforce's guidance for the fourth quarter fiscal 2027 and full-year fiscal 2027:
+
+Q4 FY27 Guidance
+
+GAAP
+
+Non-GAAP(1)
+
+Revenue
+
+$12.14 - $12.29 billion
+
+N/A
+
+Revenue growth(2)
+
+8% - 10%
+
+9% - 10% CC, ($50M) Y/Y FX
+
+Diluted net income per share
+
+$1.42 - $1.44
+
+$3.39 - $3.41
+
+Current remaining performance obligation growth(3)
+
+Approximately 9%
+
+Approximately 10% CC,($300M) Y/Y FX
+
+Full Year FY27 Guidance
+
+GAAP
+
+Non-GAAP(1)
+
+Revenue
+
+$46.25 - $46.40 billion
+
+N/A
+
+Revenue growth(2)
+
+11% - 12%
+
+Approximately 11% CC, $100M Y/Y FX
+
+Includes slightly above 3pts Informatica contribution
+
+Subscription and support revenue growth(4)
+
+Slightly above 12%
+
+Slightly above 12% CC
+
+Operating margin
+
+20.0%
+
+34.3%
+
+Diluted net income per share
+
+$10.63 - $10.65
+
+$17.31 - $17.33
+
+Operating cash flow growth
+
+Approximately 4% - 5%
+
+N/A
+
+Free cash flow growth
+
+N/A
+
+Approximately 4% - 5%
+
+Capital expenditures
+
+N/A
+
+Approximately 1.5% of revenue
+
+(1) Non-GAAP CC revenue growth, non-GAAP CC remaining performance obligation growth, non-GAAP CC subscription & support revenue growth, non-GAAP operating margin, non-GAAP diluted net income per share, and free cash flow growth are non-GAAP financial measures. See below for an explanation of non-GAAP financial measures. The Company’s shares used in computing GAAP diluted net income per share guidance and non-GAAP diluted net income per share guidance excludes any impact to share count from potential Q4 FY27 repurchase activity under our share repurchase program.
+
+(2) Revenue FX impact is calculated by taking the current period rates compared to the prior period average rates.
+
+(3) Current remaining performance obligation FX impact is calculated by taking the current period rates compared to the prior period ending rates.
+
+(4) Subscription and support revenue excludes professional services revenue.
+
+The following is a reconciliation of GAAP operating margin guidance to non-GAAP operating margin guidance for the full year:
+
+Full Year FY27 Guidance
+
+GAAP operating margin(1)
+
+20.0%
+
+Plus
+
+Amortization of purchased intangibles(2)
+
+4.4%
+
+Stock-based compensation expense(2)(3)
+
+9.0%
+
+Restructuring and acquisition-related costs(2)(3)
+
+0.9%
+
+Non-GAAP operating margin(1)
+
+34.3%
+
+(1) GAAP operating margin is the proportion of GAAP income from operations as a percentage of GAAP revenue. Non-GAAP operating margin is the proportion of non-GAAP income from operations as a percentage of GAAP revenue.
+
+(2) The percentages shown above have been calculated based on the midpoint of the low and high ends of the revenue guidance for full year FY27.
+
+(3) The percentages shown in the restructuring and acquisition-related costs line have been calculated based on charges associated with the Company's restructuring initiatives and acquisition-related costs. Stock-based compensation expense excludes stock-based compensation expense related to the Company's restructuring initiatives, which is included in the restructuring and acquisition-related costs line.
+
+The following is a per share reconciliation of GAAP diluted net income per share to non-GAAP diluted net income per share guidance for the next quarter and the full year:
+
+Fiscal 2027
+
+Q4
+
+FY27
+
+GAAP diluted net income per share range(1)(2)
+
+$1.42 - $1.44
+
+$10.63 - $10.65
+
+Plus
+
+Amortization of purchased intangibles
+
+$
+
+0.63
+
+$
+
+2.47
+
+Stock-based compensation expense
+
+$
+
+1.74
+
+$
+
+5.02
+
+Restructuring and acquisition-related costs(3)
+
+$
+
+0.09
+
+$
+
+0.48
+
+Less
+
+Income tax effects and adjustments(4)
+
+$
+
+(0.49
+
+)
+
+$
+
+(1.29
+
+)
+
+Non-GAAP diluted net income per share(2)
+
+$3.39 - $3.41
+
+$17.31 - $17.33
+
+Shares used in computing basic net income per share (millions)(5)
+
+797
+
+825
+
+Shares used in computing diluted net income per share (millions)(5)
+
+807
+
+830
+
+(1) The Company's GAAP tax provision is expected to be approximately 21.3% for the three months ended January 31, 2027 and 23.0% for the year ended January 31, 2027. The GAAP tax rates may fluctuate due to discrete tax items, changes in valuation allowance assessment, future acquisitions, or other transactions.
+
+(2) The Company's projected GAAP and non-GAAP diluted net income per share assumes no change to the value of our strategic investment portfolio as it is not possible to forecast future gains and losses. The impact of future gains or losses from the Company’s strategic investment portfolio could be material.
+
+(3) The estimated impact to GAAP diluted net income per share is in connection with the Company's restructuring initiatives and acquisition-related costs.
+
+(4) The Company’s non-GAAP tax provision uses a long-term projected tax rate of 20.5%, which reflects currently available information and could be subject to change.
+
+(5) The Company’s shares used in computing GAAP net income per share guidance and non-GAAP net income per share guidance excludes any impact to share count from potential Q4 FY27 repurchase activity under our share repurchase program.
+
+For additional information regarding non-GAAP financial measures see the reconciliation of results and related explanations below.
+
+Management will provide further commentary around these guidance assumptions on its earnings call.
+
+Product Releases and Enhancements
+
+Salesforce releases major updates for our core platform and apps three times a year, with additional updates happening regularly across our portfolio. These releases are a result of significant research and development investments made over multiple years, and are designed to help customers drive cost savings, boost efficiency, and build trust.
+
+Salesforce leaders will participate in a Q3 FY27 Monetization & Customer Success webinar on Monday, December 7, 2026, at 11:30 AM PT / 2:30 PM ET. A live webcast and replay details of the event will be available on the Salesforce Investor Relations website at www.salesforce.com/investor.
+
+Salesforce published headless platform access pricing today, detailing how customers can connect AI agents including Claude, Copilot, and ChatGPT to Salesforce. Details are available at https://www.salesforce.com/news/stories/agents-pricing-packaging-update/.
+
+To learn more about our newest innovations and product release highlights, including our latest Winter 2027 Product Release, see FY27 Q3 Product Releases and Announcements at https://www.salesforce.com/news/stories/fy27-q3-highlights/ and see our latest major release at www.salesforce.com/releases.
+
+Environmental, Social, and Governance (ESG) Strategy
+
+To learn more about our latest initiatives and priorities, review our Stakeholder Impact Report at https://salesforce.com/stakeholder-impact-report.
+
+Quarterly Earnings Webcast
+
+Salesforce plans to host a live earnings webcast broadcast at 2:00 PM (PT) / 5:00 PM (ET) to discuss its financial results with the investment community. A live webcast and replay details of the event will be available on the Salesforce Investor Relations website at www.salesforce.com/investor. The event will also be livestreamed on X, LinkedIn, and YouTube.
+
+About Salesforce
+
+Salesforce helps organizations of any size become agentic enterprises - integrating humans, agents, apps, and data on a trusted, unified platform to unlock unprecedented growth and innovation. Visit www.salesforce.com for more information.
+
+"Safe harbor" statement under the Private Securities Litigation Reform Act of 1995: This press release contains forward-looking statements about the Company's financial and operating results and guidance, which include, but are not limited to, expected GAAP and non-GAAP financial and other operating and non-operating results, including revenue, net income, net income per share, operating cash flow growth, operating margin, expected revenue growth, expected foreign currency exchange rate impact, expected current remaining performance obligation growth, expected tax rates or provisions, stock-based compensation expenses, amortization of purchased intangibles, shares outstanding, market growth, strategic investments, expected restructuring expense or charges, expected timing of product releases and enhancements, and expectations regarding closing and contemplated acquisitions and contributions from acquired companies. The achievement or success of the matters covered by such forward-looking statements involves risks, uncertainties and assumptions. If any such risks or uncertainties materialize or if any of the assumptions prove incorrect, the Company’s results or outcomes could differ materially and adversely from those expressed or implied by our forward-looking statements. Readers are cautioned not to place undue reliance on such forward-looking statements.
+
+The risks and uncertainties referred to above include -- but are not limited to -- risks associated with:
+
+Further information on these and other factors that could affect the Company’s actual results or outcomes is included in the reports on Forms 10-K, 10-Q and 8-K and in other filings it makes with the Securities and Exchange Commission from time to time. These documents are available on the SEC Filings section of the Financials section of the Company’s website at investor.salesforce.com/financials/.
+
+Salesforce, Inc. assumes no obligation and does not intend to revise or update publicly any forward-looking statements for any reason, except as required by law.
+
+© 2026 Salesforce, Inc. All rights reserved. Salesforce and other marks are trademarks of Salesforce, Inc. Other brands featured herein may be trademarks of their respective owners.
+
+Salesforce, Inc.
+
+Condensed Consolidated Statements of Operations
+
+(in millions, except per share data)
+
+(Unaudited)
+
+Three Months Ended October 31,
+
+Nine Months Ended October 31,
+
+2026
+
+2025
+
+2026
+
+2025
+
+Revenues:
+
+Subscription and support
+
+$
+
+11,100
+
+$
+
+9,726
+
+$
+
+32,513
+
+$
+
+28,713
+
+Professional services and other
+
+530
+
+533
+
+1,595
+
+1,611
+
+Total revenues
+
+11,630
+
+10,259
+
+34,108
+
+30,324
+
+Cost of revenues (1)(2):
+
+Subscription and support
+
+1,984
+
+1,665
+
+5,958
+
+4,921
+
+Professional services and other
+
+597
+
+590
+
+1,842
+
+1,841
+
+Total cost of revenues
+
+2,581
+
+2,255
+
+7,800
+
+6,762
+
+Gross profit
+
+9,049
+
+8,004
+
+26,308
+
+23,562
+
+Operating expenses (1)(2):
+
+Research and development
+
+1,704
+
+1,433
+
+5,018
+
+4,374
+
+Sales and marketing
+
+3,865
+
+3,456
+
+11,493
+
+10,328
+
+General and administrative
+
+752
+
+667
+
+2,217
+
+2,098
+
+Restructuring
+
+71
+
+260
+
+245
+
+300
+
+Total operating expenses
+
+6,392
+
+5,816
+
+18,973
+
+17,100
+
+Income from operations
+
+2,657
+
+2,188
+
+7,335
+
+6,462
+
+Interest expense
+
+(467
+
+)
+
+(67
+
+)
+
+(1,257
+
+)
+
+(202
+
+)
+
+Gains on strategic investments, net
+
+482
+
+263
+
+3,653
+
+206
+
+Other income, net
+
+45
+
+128
+
+259
+
+426
+
+Income before provision for income taxes
+
+2,717
+
+2,512
+
+9,990
+
+6,892
+
+Provision for income taxes
+
+(683
+
+)
+
+(426
+
+)
+
+(2,323
+
+)
+
+(1,378
+
+)
+
+Net income
+
+$
+
+2,034
+
+$
+
+2,086
+
+$
+
+7,667
+
+$
+
+5,514
+
+Basic net income per share
+
+$
+
+2.50
+
+$
+
+2.20
+
+$
+
+9.19
+
+$
+
+5.77
+
+Diluted net income per share (3)
+
+$
+
+2.47
+
+$
+
+2.19
+
+$
+
+9.15
+
+$
+
+5.73
+
+813
+
+948
+
+834
+
+955
+
+823
+
+952
+
+838
+
+962
+
+Amounts include amortization of intangible assets acquired through business combinations, as follows:
+
+Three Months Ended October 31,
+
+Nine Months Ended October 31,
+
+2026
+
+2025
+
+2026
+
+2025
+
+Cost of revenues
+
+$
+
+159
+
+$
+
+156
+
+$
+
+637
+
+$
+
+468
+
+Sales and marketing
+
+303
+
+230
+
+908
+
+693
+
+Amounts include stock-based compensation expense, as follows:
+
+Three Months Ended October 31,
+
+Nine Months Ended October 31,
+
+2026
+
+2025
+
+2026
+
+2025
+
+Cost of revenues
+
+$
+
+149
+
+$
+
+129
+
+$
+
+434
+
+$
+
+406
+
+Research and development
+
+325
+
+271
+
+936
+
+826
+
+Sales and marketing
+
+385
+
+296
+
+1,050
+
+874
+
+General and administrative
+
+134
+
+109
+
+347
+
+291
+
+Restructuring
+
+2
+
+14
+
+14
+
+29
+
+During the three months ended October 31, 2026 and 2025, gains on strategic investments impacted GAAP diluted net income per share by $0.45 and $0.21 based on a U.S. tax rate of 23.5%, and non-GAAP diluted net income per share by $0.47 and $0.22 based on a non-GAAP tax rate of 20.5% and 22.0%, respectively. During the nine months ended October 31, 2026 and 2025, gains on strategic investments impacted GAAP diluted net income per share by $3.33 and $0.16 based on a U.S. tax rate of 23.5%, and non-GAAP diluted net income per share by $3.47 and $0.17 based on a non-GAAP tax rate of 20.5% and 22.0%, respectively.
+
+Salesforce, Inc.
+
+Condensed Consolidated Statements of Operations
+
+(As a percentage of total revenues)
+
+(Unaudited)
+
+Three Months Ended October 31,
+
+Nine Months Ended October 31,
+
+2026
+
+2025
+
+2026
+
+2025
+
+Revenues:
+
+Subscription and support
+
+95
+
+%
+
+95
+
+%
+
+95
+
+%
+
+95
+
+%
+
+Professional services and other
+
+5
+
+5
+
+5
+
+5
+
+Total revenues
+
+100
+
+100
+
+100
+
+100
+
+Cost of revenues (1)(2):
+
+Subscription and support
+
+17
+
+16
+
+18
+
+16
+
+Professional services and other
+
+5
+
+6
+
+5
+
+6
+
+Total cost of revenues
+
+22
+
+22
+
+23
+
+22
+
+Gross profit
+
+78
+
+78
+
+77
+
+78
+
+Operating expenses (1)(2):
+
+Research and development
+
+15
+
+14
+
+15
+
+14
+
+Sales and marketing
+
+33
+
+34
+
+33
+
+34
+
+General and administrative
+
+6
+
+6
+
+6
+
+7
+
+Restructuring
+
+1
+
+3
+
+1
+
+1
+
+Total operating expenses
+
+55
+
+57
+
+55
+
+56
+
+Income from operations
+
+23
+
+21
+
+22
+
+22
+
+Interest expense
+
+(4
+
+)
+
+(1
+
+)
+
+(4
+
+)
+
+(1
+
+)
+
+Gains on strategic investments, net
+
+4
+
+3
+
+10
+
+1
+
+Other income, net
+
+0
+
+1
+
+1
+
+1
+
+Income before provision for income taxes
+
+23
+
+24
+
+29
+
+23
+
+Provision for income taxes
+
+(6
+
+)
+
+(4
+
+)
+
+(7
+
+)
+
+(5
+
+)
+
+Net income
+
+17
+
+%
+
+20
+
+%
+
+22
+
+%
+
+18
+
+%
+
+Amounts include amortization of intangible assets acquired through business combinations as a percentage of total revenues, as follows:
+
+Three Months Ended October 31,
+
+Nine Months Ended October 31,
+
+2026
+
+2025
+
+2026
+
+2025
+
+Cost of revenues
+
+1
+
+%
+
+2
+
+%
+
+2
+
+%
+
+2
+
+%
+
+Sales and marketing
+
+3
+
+2
+
+3
+
+2
+
+Amounts include stock-based compensation expense as a percentage of total revenues, as follows:
+
+Three Months Ended October 31,
+
+Nine Months Ended October 31,
+
+2026
+
+2025
+
+2026
+
+2025
+
+Cost of revenues
+
+1
+
+%
+
+1
+
+%
+
+1
+
+%
+
+1
+
+%
+
+Research and development
+
+3
+
+3
+
+3
+
+3
+
+Sales and marketing
+
+4
+
+3
+
+3
+
+3
+
+General and administrative
+
+1
+
+1
+
+1
+
+1
+
+Restructuring
+
+0
+
+0
+
+0
+
+0
+
+Salesforce, Inc.
+
+Condensed Consolidated Balance Sheets
+
+(in millions)
+
+October 31, 2026
+
+January 31, 2026
+
+Assets
+
+(unaudited)
+
+Current assets:
+
+Cash and cash equivalents
+
+$
+
+6,624
+
+$
+
+7,327
+
+Marketable securities
+
+702
+
+2,238
+
+Accounts receivable, net
+
+6,365
+
+14,339
+
+Costs capitalized to obtain revenue contracts, net
+
+2,086
+
+2,075
+
+Prepaid expenses and other current assets
+
+2,327
+
+2,243
+
+Total current assets
+
+18,104
+
+28,222
+
+Property and equipment, net
+
+2,829
+
+3,120
+
+Operating lease right-of-use assets, net
+
+1,754
+
+2,003
+
+Noncurrent costs capitalized to obtain revenue contracts, net
+
+2,787
+
+2,985
+
+Strategic investments
+
+12,226
+
+7,591
+
+Goodwill
+
+62,695
+
+57,941
+
+Intangible assets acquired through business combinations, net
+
+7,205
+
+6,815
+
+Deferred tax assets and other assets, net
+
+3,106
+
+3,628
+
+Total assets
+
+$
+
+110,706
+
+$
+
+112,305
+
+Liabilities and stockholders’ equity
+
+Current liabilities:
+
+Accounts payable, accrued expenses, and other liabilities
+
+$
+
+7,221
+
+$
+
+8,253
+
+Operating lease liabilities, current
+
+537
+
+548
+
+Unearned revenue
+
+17,040
+
+24,317
+
+Debt, current
+
+0
+
+4,000
+
+Total current liabilities
+
+24,798
+
+37,118
+
+Noncurrent debt
+
+39,295
+
+10,439
+
+Noncurrent operating lease liabilities
+
+1,871
+
+2,189
+
+Other noncurrent liabilities
+
+3,779
+
+3,417
+
+Total liabilities
+
+69,743
+
+53,163
+
+Stockholders’ equity:
+
+Common stock
+
+1
+
+1
+
+Treasury stock, at cost
+
+(59,652
+
+)
+
+(32,228
+
+)
+
+Additional paid-in capital
+
+71,690
+
+68,835
+
+Accumulated other comprehensive income
+
+158
+
+313
+
+Retained earnings
+
+28,766
+
+22,221
+
+Total stockholders’ equity
+
+40,963
+
+59,142
+
+Total liabilities and stockholders’ equity
+
+$
+
+110,706
+
+$
+
+112,305
+
+Salesforce, Inc.
+
+Condensed Consolidated Statements of Cash Flows
+
+(in millions)
+
+(Unaudited)
+
+Three Months Ended October 31,
+
+Nine Months Ended October 31,
+
+2026
+
+2025
+
+2026
+
+2025
+
+Operating activities:
+
+Net income
+
+$
+
+2,034
+
+$
+
+2,086
+
+$
+
+7,667
+
+$
+
+5,514
+
+Adjustments to reconcile net income to net cash provided by operating activities:
+
+Depreciation and amortization (1)
+
+925
+
+851
+
+2,876
+
+2,511
+
+Amortization of costs capitalized to obtain revenue contracts, net
+
+593
+
+548
+
+1,766
+
+1,637
+
+Stock-based compensation expense
+
+990
+
+819
+
+2,753
+
+2,426
+
+Gains on strategic investments, net
+
+(431
+
+)
+
+(263
+
+)
+
+(3,602
+
+)
+
+(206
+
+)
+
+Changes in assets and liabilities, net of business combinations:
+
+Accounts receivable, net
+
+32
+
+123
+
+8,067
+
+6,472
+
+Costs capitalized to obtain revenue contracts, net
+
+(522
+
+)
+
+(548
+
+)
+
+(1,579
+
+)
+
+(1,319
+
+)
+
+Prepaid expenses and other current assets and other assets
+
+154
+
+396
+
+664
+
+(117
+
+)
+
+Accounts payable and accrued expenses and other liabilities
+
+(35
+
+)
+
+0
+
+(1,041
+
+)
+
+(1,224
+
+)
+
+Operating lease liabilities
+
+(140
+
+)
+
+(137
+
+)
+
+(425
+
+)
+
+(415
+
+)
+
+Unearned revenue
+
+(1,966
+
+)
+
+(1,559
+
+)
+
+(7,542
+
+)
+
+(5,747
+
+)
+
+Net cash provided by operating activities
+
+1,634
+
+2,316
+
+9,604
+
+9,532
+
+Investing activities:
+
+Business combinations, net of cash acquired
+
+(4,719
+
+)
+
+(978
+
+)
+
+(6,223
+
+)
+
+(1,032
+
+)
+
+Purchases of strategic investments
+
+(665
+
+)
+
+(1,123
+
+)
+
+(1,948
+
+)
+
+(1,446
+
+)
+
+Sales of strategic investments
+
+177
+
+68
+
+771
+
+112
+
+Purchases of marketable securities
+
+(110
+
+)
+
+(366
+
+)
+
+(1,911
+
+)
+
+(3,570
+
+)
+
+Sales of marketable securities
+
+2,150
+
+2,605
+
+2,859
+
+4,189
+
+Maturities of marketable securities
+
+340
+
+452
+
+561
+
+2,317
+
+Capital expenditures
+
+(168
+
+)
+
+(139
+
+)
+
+(484
+
+)
+
+(453
+
+)
+
+Net cash provided by (used in) investing activities
+
+(2,995
+
+)
+
+519
+
+(6,375
+
+)
+
+117
+
+Financing activities:
+
+Proceeds from issuance of debt, net of issuance costs
+
+0
+
+0
+
+24,842
+
+0
+
+Repurchases of common stock
+
+(2
+
+)
+
+(3,801
+
+)
+
+(27,334
+
+)
+
+(8,659
+
+)
+
+Payments for taxes related to net share settlement of equity awards
+
+(112
+
+)
+
+(127
+
+)
+
+(439
+
+)
+
+(139
+
+)
+
+Proceeds from employee stock plans
+
+338
+
+239
+
+647
+
+765
+
+Principal payments on financing obligations
+
+(128
+
+)
+
+(160
+
+)
+
+(434
+
+)
+
+(438
+
+)
+
+Payments of dividends and dividend equivalents
+
+(366
+
+)
+
+(395
+
+)
+
+(1,095
+
+)
+
+(1,196
+
+)
+
+Net cash used in financing activities
+
+(270
+
+)
+
+(4,244
+
+)
+
+(3,813
+
+)
+
+(9,667
+
+)
+
+Effect of exchange rate changes
+
+(55
+
+)
+
+22
+
+(119
+
+)
+
+148
+
+Net increase (decrease) in cash and cash equivalents
+
+(1,686
+
+)
+
+(1,387
+
+)
+
+(703
+
+)
+
+130
+
+Cash and cash equivalents, beginning of period
+
+8,310
+
+10,365
+
+7,327
+
+8,848
+
+Cash and cash equivalents, end of period
+
+$
+
+6,624
+
+$
+
+8,978
+
+$
+
+6,624
+
+$
+
+8,978
+
+(1)
+
+Includes amortization of intangible assets, depreciation, and impairment of fixed assets and amortization and impairment of right-of-use assets.
+
+Salesforce, Inc. Additional Metrics (Unaudited)
+
+Supplemental Revenue Analysis
+
+Remaining Performance Obligation
+
+Remaining performance obligation ("RPO") represents contracted revenue that has not yet been recognized, which includes unearned revenue and unbilled amounts that will be recognized as revenue in future periods. RPO is influenced by several factors, including seasonality, the timing of renewals, the timing of term license deliveries, average contract terms, and foreign currency exchange rates. Remaining performance obligation is also impacted by acquisitions. Unbilled portions of RPO denominated in foreign currencies are revalued each period based on the period end exchange rates. The portion of RPO that is unbilled is not recorded on the condensed consolidated balance sheets.
+
+RPO consisted of the following (in billions):
+
+Current
+
+Noncurrent
+
+Total
+
+As of October 31, 2026
+
+$
+
+33.6
+
+$
+
+31.7
+
+$
+
+65.3
+
+As of July 31, 2026
+
+33.5
+
+32.8
+
+66.3
+
+As of April 30, 2026
+
+33.6
+
+34.3
+
+67.9
+
+As of January 31, 2026
+
+35.1
+
+37.3
+
+72.4
+
+As of October 31, 2025
+
+29.4
+
+30.1
+
+59.5
+
+Unearned Revenue
+
+Unearned revenue represents amounts that have been invoiced in advance of revenue recognition and is recognized as revenue when transfer of control to customers has occurred or services have been provided. The change in unearned revenue was as follows (in millions):
+
+Three Months Ended October 31,
+
+Nine Months Ended October 31,
+
+2026
+
+2025
+
+2026
+
+2025
+
+Unearned revenue, beginning of period
+
+$
+
+18,787
+
+$
+
+16,555
+
+$
+
+24,317
+
+$
+
+20,743
+
+Billings and other (1)
+
+9,883
+
+8,700
+
+26,831
+
+24,577
+
+Revenue recognized over time
+
+(11,140
+
+)
+
+(9,833
+
+)
+
+(32,503
+
+)
+
+(28,727
+
+)
+
+Revenue recognized at a point in time
+
+(490
+
+)
+
+(426
+
+)
+
+(1,605
+
+)
+
+(1,597
+
+)
+
+Unearned revenue, end of period
+
+$
+
+17,040
+
+$
+
+14,996
+
+$
+
+17,040
+
+$
+
+14,996
+
+(1)
+
+Other includes, for example, the impact of foreign currency translation as well as contributions from contract assets and business combinations.
+
+Disaggregation of Revenue
+
+Subscription and Support Revenue by the Company's service offerings (1)
+
+Subscription and support revenues consisted of the following (in millions):
+
+Three Months Ended October 31,
+
+Nine Months Ended October 31,
+
+2026
+
+2025
+
+2026
+
+2025
+
+Apps
+
+$
+
+7,397
+
+$
+
+6,778
+
+$
+
+21,499
+
+$
+
+19,805
+
+Data 360, Platform, and Other
+
+3,695
+
+2,948
+
+10,994
+
+8,908
+
+Hedging gains
+
+8
+
+0
+
+20
+
+0
+
+Total Subscription and Support Revenue
+
+$
+
+11,100
+
+$
+
+9,726
+
+$
+
+32,513
+
+$
+
+28,713
+
+(1)
+
+To reflect the evolution of its product architecture to deliver the Agentic Enterprise, and consistent with how management evaluates the performance of the business, the Company revised the presentation of its disaggregated revenue disclosures in the first quarter of fiscal 2027 into two primary categories: Apps and Data 360, Platform, and Other. Apps is comprised of Sales Cloud, Service Cloud, Marketing Cloud, Commerce Cloud, Apps Flex Credits, and Slack. Data 360, Platform, and Other is comprised of Data 360, Data 360 and Platform Flex Credits, Platform, Informatica, Mulesoft, Tableau, and Other. Reclassifications to the prior period were made to conform to the current period presentation and did not affect total subscription and support revenue. In the third quarter of fiscal 2027, the Company renamed its disaggregated revenue categories. No revenues were reclassified between categories as a result of this change.
+
+Total Revenue by Geographic Locations
+
+Revenues by geographical region consisted of the following (in millions):
+
+Three Months Ended October 31,
+
+Nine Months Ended October 31,
+
+2026
+
+2025
+
+2026
+
+2025
+
+Americas
+
+$
+
+7,580
+
+$
+
+6,703
+
+$
+
+22,217
+
+$
+
+19,908
+
+Europe
+
+2,839
+
+2,470
+
+8,357
+
+7,236
+
+Asia Pacific
+
+1,203
+
+1,086
+
+3,514
+
+3,180
+
+Hedging gains
+
+8
+
+0
+
+20
+
+0
+
+Total Revenue
+
+$
+
+11,630
+
+$
+
+10,259
+
+$
+
+34,108
+
+$
+
+30,324
+
+Constant Currency Growth Rates
+
+Subscription and support revenues constant currency growth rates by the Company's service offerings, excluding the impacts of hedging gains, were as follows:
+
+Three Months Ended October 31, 2026 Compared to Three Months Ended October 31, 2025
+
+Three Months Ended July 31, 2026 Compared to Three Months Ended July 31, 2025
+
+Three Months Ended October 31, 2025 Compared to Three Months Ended October 31, 2024
+
+Apps
+
+9%
+
+8%
+
+7%
+
+Data 360, Platform, and Other
+
+26%
+
+20%
+
+13%
+
+Total growth
+
+14%
+
+11%
+
+9%
+
+Revenue constant currency growth rates by geographical region, excluding the impacts of hedging gains, were as follows:
+
+Americas
+
+13%
+
+10%
+
+8%
+
+Europe
+
+15%
+
+13%
+
+7%
+
+Asia Pacific
+
+12%
+
+12%
+
+11%
+
+Total growth
+
+13%
+
+11%
+
+8%
+
+Current remaining performance obligation constant currency growth rates were as follows:
+
+October 31, 2026 Compared to October 31, 2025
+
+July 31, 2026 Compared to July 31, 2025
+
+October 31, 2025 Compared to October 31, 2024
+
+Total growth
+
+15%
+
+14%
+
+11%
+
+Salesforce, Inc.
+
+GAAP Results Reconciled to Non-GAAP Results
+
+The following tables reflect selected GAAP results reconciled to Non-GAAP results.
+
+(in millions, except per share data)
+
+(Unaudited)
+
+Three Months Ended October 31,
+
+Nine Months Ended October 31,
+
+2026
+
+2025
+
+2026
+
+2025
+
+Non-GAAP income from operations
+
+GAAP income from operations
+
+$
+
+2,657
+
+$
+
+2,188
+
+$
+
+7,335
+
+$
+
+6,462
+
+Plus:
+
+Amortization of purchased intangibles (1)
+
+462
+
+386
+
+1,545
+
+1,161
+
+Stock-based compensation expense (2)(3)
+
+993
+
+805
+
+2,767
+
+2,397
+
+Restructuring and acquisition-related costs
+
+117
+
+260
+
+328
+
+300
+
+Non-GAAP income from operations
+
+$
+
+4,229
+
+$
+
+3,639
+
+$
+
+11,975
+
+$
+
+10,320
+
+Non-GAAP operating margin as a percentage of revenues
+
+Total revenues
+
+$
+
+11,630
+
+$
+
+10,259
+
+$
+
+34,108
+
+$
+
+30,324
+
+GAAP operating margin (4)
+
+22.8
+
+%
+
+21.3
+
+%
+
+21.5
+
+%
+
+21.3
+
+%
+
+Non-GAAP operating margin (4)
+
+36.4
+
+%
+
+35.5
+
+%
+
+35.1
+
+%
+
+34.0
+
+%
+
+Non-GAAP net income
+
+GAAP net income
+
+$
+
+2,034
+
+$
+
+2,086
+
+$
+
+7,667
+
+$
+
+5,514
+
+Plus:
+
+Amortization of purchased intangibles (1)
+
+462
+
+386
+
+1,545
+
+1,161
+
+Stock-based compensation expense (2)(3)
+
+993
+
+805
+
+2,767
+
+2,397
+
+Restructuring and acquisition-related costs
+
+117
+
+260
+
+328
+
+300
+
+Income tax effects and adjustments
+
+(196
+
+)
+
+(446
+
+)
+
+(676
+
+)
+
+(987
+
+)
+
+Non-GAAP net income
+
+$
+
+3,410
+
+$
+
+3,091
+
+$
+
+11,631
+
+$
+
+8,385
+
+Three Months Ended October 31,
+
+Nine Months Ended October 31,
+
+2026
+
+2025
+
+2026
+
+2025
+
+Non-GAAP diluted net income per share
+
+GAAP diluted net income per share
+
+$
+
+2.47
+
+$
+
+2.19
+
+$
+
+9.15
+
+$
+
+5.73
+
+Plus:
+
+Amortization of purchased intangibles (1)
+
+0.56
+
+0.41
+
+1.85
+
+1.22
+
+Stock-based compensation expense (2)(3)
+
+1.21
+
+0.85
+
+3.30
+
+2.49
+
+Restructuring and acquisition-related costs
+
+0.14
+
+0.27
+
+0.39
+
+0.31
+
+Income tax effects and adjustments
+
+(0.24
+
+)
+
+(0.47
+
+)
+
+(0.81
+
+)
+
+(1.03
+
+)
+
+Non-GAAP diluted net income per share
+
+$
+
+4.14
+
+$
+
+3.25
+
+$
+
+13.88
+
+$
+
+8.72
+
+Shares used in computing non-GAAP diluted net income per share
+
+823
+
+952
+
+838
+
+962
+
+Amortization of purchased intangibles was as follows:
+
+Three Months Ended October 31,
+
+Nine Months Ended October 31,
+
+2026
+
+2025
+
+2026
+
+2025
+
+Cost of revenues
+
+$
+
+159
+
+$
+
+156
+
+$
+
+637
+
+$
+
+468
+
+Sales and marketing
+
+303
+
+230
+
+908
+
+693
+
+$
+
+462
+
+$
+
+386
+
+$
+
+1,545
+
+$
+
+1,161
+
+Stock-based compensation expense, excluding stock-based compensation expense related to restructuring, was as follows:
+
+Three Months Ended October 31,
+
+Nine Months Ended October 31,
+
+2026
+
+2025
+
+2026
+
+2025
+
+Cost of revenues
+
+$
+
+149
+
+$
+
+129
+
+$
+
+434
+
+$
+
+406
+
+Research and development
+
+325
+
+271
+
+936
+
+826
+
+Sales and marketing
+
+385
+
+296
+
+1,050
+
+874
+
+General and administrative
+
+134
+
+109
+
+347
+
+291
+
+$
+
+993
+
+$
+
+805
+
+$
+
+2,767
+
+$
+
+2,397
+
+(3)
+
+Stock-based compensation expense included in the GAAP to non-GAAP reconciliation tables above excludes stock-based compensation expense related to restructuring initiatives for each of the three months ended October 31, 2026 and 2025 of $2 million and $14 million, respectively, and for the nine months ended October 31, 2026 and 2025 of $14 million and $29 million, respectively, which are included in the restructuring and acquisition-related costs line.
+
+(4)
+
+GAAP operating margin is the proportion of GAAP income from operations as a percentage of GAAP revenue. Non-GAAP operating margin is the proportion of non-GAAP income from operations as a percentage of GAAP revenue. Non-GAAP income from operations excludes the impact of the amortization of purchased intangibles, stock-based compensation expense, charges associated with the Company's restructuring initiatives, and acquisition-related costs.
+
+Salesforce, Inc.
+
+Computation of Basic and Diluted GAAP and Non-GAAP Net Income Per Share
+
+(in millions, except per share data)
+
+(Unaudited)
+
+Three Months Ended October 31,
+
+Nine Months Ended October 31,
+
+2026
+
+2025
+
+2026
+
+2025
+
+GAAP Basic Net Income Per Share
+
+Net income
+
+$
+
+2,034
+
+$
+
+2,086
+
+$
+
+7,667
+
+$
+
+5,514
+
+Basic net income per share
+
+$
+
+2.50
+
+$
+
+2.20
+
+$
+
+9.19
+
+$
+
+5.77
+
+813
+
+948
+
+834
+
+955
+
+Three Months Ended October 31,
+
+Nine Months Ended October 31,
+
+2026
+
+2025
+
+2026
+
+2025
+
+Non-GAAP Basic Net Income Per Share
+
+Non-GAAP net income
+
+$
+
+3,410
+
+$
+
+3,091
+
+$
+
+11,631
+
+$
+
+8,385
+
+Non-GAAP basic net income per share
+
+$
+
+4.19
+
+$
+
+3.26
+
+$
+
+13.95
+
+$
+
+8.78
+
+Shares used in computing non-GAAP basic net income per share
+
+813
+
+948
+
+834
+
+955
+
+Three Months Ended October 31,
+
+Nine Months Ended October 31,
+
+2026
+
+2025
+
+2026
+
+2025
+
+GAAP Diluted Net Income Per Share
+
+Net income
+
+$
+
+2,034
+
+$
+
+2,086
+
+$
+
+7,667
+
+$
+
+5,514
+
+Diluted net income per share
+
+$
+
+2.47
+
+$
+
+2.19
+
+$
+
+9.15
+
+$
+
+5.73
+
+823
+
+952
+
+838
+
+962
+
+Three Months Ended October 31,
+
+Nine Months Ended October 31,
+
+2026
+
+2025
+
+2026
+
+2025
+
+Non-GAAP Diluted Net Income Per Share
+
+Non-GAAP net income
+
+$
+
+3,410
+
+$
+
+3,091
+
+$
+
+11,631
+
+$
+
+8,385
+
+Non-GAAP diluted net income per share
+
+$
+
+4.14
+
+$
+
+3.25
+
+$
+
+13.88
+
+$
+
+8.72
+
+823
+
+952
+
+838
+
+962
+
+Supplemental Cash Flow Information
+
+Computation of Free Cash Flow, a Non-GAAP Measure
+
+(in millions)
+
+(Unaudited)
+
+Three Months Ended October 31,
+
+Nine Months Ended October 31,
+
+2026
+
+2025
+
+2026
+
+2025
+
+GAAP net cash provided by operating activities
+
+$
+
+1,634
+
+$
+
+2,316
+
+$
+
+9,604
+
+$
+
+9,532
+
+Capital expenditures
+
+(168
+
+)
+
+(139
+
+)
+
+(484
+
+)
+
+(453
+
+)
+
+Free cash flow
+
+$
+
+1,466
+
+$
+
+2,177
+
+$
+
+9,120
+
+$
+
+9,079
+
+Non-GAAP Financial Measures: This press release includes information about non-GAAP operating margin, non-GAAP net income per share, non-GAAP tax rates, free cash flow, constant currency revenue and revenue growth rate, constant currency subscription and support revenue growth rate and constant currency current remaining performance obligation growth rates (collectively the “non-GAAP financial measures”). These non-GAAP financial measures are measurements of financial performance that are not prepared in accordance with U.S. generally accepted accounting principles and computational methods may differ from those used by other companies. Non-GAAP financial measures are not meant to be considered in isolation or as a substitute for comparable GAAP measures and should be read only in conjunction with the Company’s condensed consolidated financial statements prepared in accordance with GAAP. Management uses both GAAP and non-GAAP financial measures when planning, monitoring and evaluating the Company’s performance.
+
+The primary purpose of using non-GAAP financial measures is to provide supplemental information that may prove useful to investors and to enable investors to evaluate the Company’s results in the same way management does. Management believes that supplementing GAAP disclosure with non-GAAP disclosure provides investors with a more complete view of the Company’s operational performance and allows for meaningful period-to-period comparisons and analysis of trends in the Company’s business. Further to the extent that other companies use similar methods in calculating non-GAAP financial measures, the provision of supplemental non-GAAP information can allow for a comparison of the Company’s relative performance against other companies that also report non-GAAP operating results.
+
+Non-GAAP operating margin is the proportion of non-GAAP income from operations as a percentage of GAAP revenue. Non-GAAP income from operations excludes the impact of the following items: stock-based compensation expense, amortization of acquisition-related intangibles, and charges associated with the Company's restructuring initiatives and acquisition-related costs. Non-GAAP net income per share excludes, to the extent applicable, the impact of the following items: stock-based compensation expense, amortization of purchased intangibles, charges associated with the Company's restructuring initiatives and acquisition-related costs, and income tax adjustments. These items are excluded because the decisions that give rise to them are not made to increase revenue in a particular period, but instead for the Company’s long-term benefit over multiple periods.
+
+As described above, the Company excludes or adjusts for the following in its non-GAAP results and guidance:
+
+The Company presents constant currency information to provide a framework for assessing how the Company's underlying business performed excluding the effect of foreign currency rate fluctuations and the impact of hedging gains (losses). To present constant currency revenue growth rates, current and comparative prior period results for entities reporting in currencies other than United States dollars are converted into United States dollars at the weighted average exchange rate for the quarter being compared to rather than the actual exchange rates in effect during that period. To present current remaining performance obligation growth rates on a constant currency basis, current remaining performance obligation balances in local currencies in previous comparable periods are converted using the United States dollar currency exchange rate as of the most recent balance sheet date.
+
+The Company defines the non-GAAP measure free cash flow as GAAP net cash provided by operating activities, less capital expenditures. Trailing twelve months free cash flow is calculated as GAAP net cash provided by operating activities for the aggregate four preceding fiscal quarters, less capital expenditures over that same period.
+
+Other Metrics: The Company defines an Agentic Work Unit (“AWU”) as a measure of discrete tasks executed by AI agents and AI-powered features in production across the Salesforce platform. AWUs represent the conversion of generative AI capabilities into measurable business outputs, such as resolving customer cases, updating records or triggering automated workflows. Effective in the third quarter of fiscal 2027, to reflect its evolving product strategy, the Company has included the AWU activity associated with certain fiscal 2027 acquisitions in its reported AWU metrics. Prior period amounts for the first quarter and second quarter of fiscal 2027 have been recast to conform to the current calculation, as shown below:
+
+Three Months Ended October 31, 2026
+
+Three Months Ended July 31, 2026
+
+Three Months Ended April 30, 2026
+
+Agentic Work Units (in billions)
+
+7.2
+
+4.0
+
+1.8
+
+The Company defines premium licenses as licenses for Max editions, the current highest tier of Sales Cloud and Service Cloud, as well as their predecessor editions, Agentforce 1 Edition (“A1E”) and Einstein 1 Edition (“E1E”).
+
+Salesforce, Inc.
+
+Mark Murphy Salesforce Investor Relations investor@salesforce.com
+
+Edward Felsenthal Salesforce Public Relations pr@salesforce.com

@@ -1,0 +1,60 @@
+{
+  "brief_date": "2026-12-04",
+  "issue": "20261127-20261203",
+  "issue_no": 6,
+  "as_of": "2026-12-04T09:15:00+08:00",
+  "timezone": "Asia/Shanghai",
+  "trigger": "用户口头请求：生成 2026-11-27 至 2026-12-03 的见闻周刊（第 6 期）",
+  "coverage": {
+    "start_local": "2026-11-27T00:00:00+08:00",
+    "end_local": "2026-12-03T23:59:59+08:00",
+    "start_utc": "2026-11-26T16:00:00Z",
+    "end_utc": "2026-12-03T15:59:59Z"
+  },
+  "spotlights": [],
+  "note": "window_days 取 7.8（now=12-04 09:15 CST 时实际 7.38 天，留半天余量给下午重跑 lint；event_at 仍须自检不超过 coverage.end_utc）",
+  "categories": {
+    "foreign_politics": {
+      "label": "国外政治",
+      "quota": 10,
+      "window_days": 7.8,
+      "min_tier12_share": 0.6,
+      "region_policy": "foreign_only"
+    },
+    "foreign_markets": {
+      "label": "国外财经/股市",
+      "quota": 10,
+      "window_days": 7.8,
+      "min_tier12_share": 0.6,
+      "region_policy": "foreign_only"
+    },
+    "foreign_tech": {
+      "label": "国外科技",
+      "quota": 10,
+      "window_days": 7.8,
+      "min_tier12_share": 0.6,
+      "region_policy": "foreign_only"
+    },
+    "foreign_ai": {
+      "label": "国外 AI",
+      "quota": 10,
+      "window_days": 7.8,
+      "min_tier12_share": 0.6,
+      "region_policy": "foreign_only"
+    },
+    "cn_markets": {
+      "label": "国内股市",
+      "quota": 10,
+      "window_days": 7.8,
+      "min_tier12_share": 0.6,
+      "region_policy": "any"
+    },
+    "futures": {
+      "label": "期货/大宗商品",
+      "quota": 10,
+      "window_days": 7.8,
+      "min_tier12_share": 0.6,
+      "region_policy": "any"
+    }
+  }
+}

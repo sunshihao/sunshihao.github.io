@@ -1,0 +1,34 @@
+# Statement from the Office of the Chief Information Officer of the Government of Canada on cyber threat activity
+
+## Statement
+
+November 30, 2026 – Ottawa, Ontario – Treasury Board of Canada Secretariat
+
+Over the course of the past several weeks, the Government of Canada has detected unauthorized activity within its networks that appears to be the result of malicious cyber threat actors using AI-enabled tools. Similar incidents have been detected by other organizations within Canada and around the world.
+
+To protect against these attacks, the Government of Canada may temporarily take some public facing web pages and services offline as a precaution while security patches are applied.
+
+The Government of Canada continues to actively investigate the situation. Where the government determines that individuals’ or organizations' information has been affected, the responsible department will notify them as quickly as possible.
+
+The Government of Canada actively detects and defends against suspicious cyber activity every day. The Canadian Centre for Cyber Security (Cyber Centre) [reports](https://www.cyber.gc.ca/en/news-events/cyber-threat-actors-increasingly-use-automated-ai-enabled-tools-cyber-attacks) that more cyber threat actors are using automated and AI-enabled tools to carry out malicious activity. These tools can link, automate and repeat multiple stages of an attack across many targets. While many of the underlying techniques and vulnerabilities are well known, AI helps threat actors find and use them more quickly, giving organizations less time to respond.
+
+The Cyber Centre employs robust, layered cyber security measures to help protect Government of Canada networks, systems and information from evolving cyber threats. Our world-class cyber defence tools are designed to detect and block malicious activity, regardless of its source.
+
+**Quick Facts**
+
+- The Government of Canada Chief Information Officer represents whole-of-government interests during cyber security events that affect or may affect the delivery of programs and services. The GC CIO addresses topics that include overall GC response to cyber security events and enterprise-level actions taken to protect GC information systems.
+
+**Associated Links**
+
+## Contacts
+
+Media Relations  
+Treasury Board of Canada Secretariat  
+Telephone: 613-369-9400  
+Toll-free: 1-855-TBS-9-SCT (1-855-827-9728)[media@tbs-sct.gc.ca](https://www.canada.ca/en/treasury-board-secretariat/news/2026/11/statement-from-the-office-of-the-chief-information-officer-of-the-government-of-canada-on-cyber-threat-activity.html/mailto:media@tbs-sct.gc.ca)
+
+**Follow us**
+
+X: [@TBS\_Canada](https://x.com/TBS_Canada)  
+Facebook: [https://www.facebook.com/TBSCanada](https://www.facebook.com/TBSCanada)  
+LinkedIn: [https://www.linkedin.com/company/tbs-sct/](https://www.linkedin.com/company/tbs-sct/)

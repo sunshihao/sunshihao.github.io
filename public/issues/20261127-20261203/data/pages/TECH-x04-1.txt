@@ -1,0 +1,35 @@
+China will introduce export controls on certain legged robots and related technologies from December 29, 2026, citing national security and national interests. The restrictions will cover robotic systems, integrated joints, software, and technologies, according to a joint announcement by the Ministry of Commerce and General Administration of Customs (MOFCOM).
+
+The controls will apply to robots meeting specified criteria, including weight thresholds, extreme-temperature operating capabilities, or radio and satellite communication functions.
+
+The move establishes new export restrictions on advanced robotic systems and associated technologies.
+
+## Targets advanced robots
+
+The restrictions, announced by China’s MOFCOM and the General Administration of Customs (GAC), cover both footed and wheeled-legged robots that meet specified technical thresholds. The rules also extend to components and technologies used in robotic movement, perception, navigation, decision-making, and multi-robot coordination.
+
+The criteria for footed robots include a total equipment weight under a rated load of at least 176 pounds (80 kilograms) with batteries or 143 pounds (65 kilograms) without them. Machines that can operate reliably at temperatures of 131°F or higher, or -22°F or lower (55 degrees Celsius or higher, or -30 degrees Celsius or lower), will also fall under the controls, as reported by *Global Times*.
+
+Other qualifying characteristics include a maximum speed of at least 12.4 mph (20 km/h), a travel range of at least 9.3 miles (15 kilometers), a jumping distance of 24 inches (60 centimeters), or the ability to climb obstacles at least 12 inches (30 centimeters) high. Robots equipped with radio or satellite communication capabilities will also be covered.
+
+### More from AI and Robotics
+
+[See All](https://interestingengineering.com/ai-robotics)
+
+Wheeled-legged robots face similar weight, temperature, and communication requirements but have different mobility thresholds, including a maximum speed of 15.5 mph (25 km/h), a travel range of 15.5 miles (25 kilometers), a jumping distance of 39 inches (100 centimeters), or an obstacle-climbing height of 31.5 inches (80 centimeters).
+
+The regulations define [legged](https://interestingengineering.com/ai-robotics/china-ai-framework-humanoid-robot-tennis) robots as mobile machines that use one or more legs for movement. Robotic systems that can be assembled or separated into controlled configurations are included. In contrast, standalone single-legged or bipedal robots that cannot be assembled into such systems are excluded from this category.
+
+China’s export controls will also cover high-performance integrated joints used in robotic [limbs](https://interestingengineering.com/ai-robotics/tokyo-robotic-legs-3d-printed-plastic). These drive modules combine electric motors, speed reducers, encoders, and drives. To qualify, they must have a maximum torque exceeding 200 newton-meters and a torque density above 100 newton-meters per kilogram.
+
+## Controls humanoid exports
+
+The [restrictions](https://www.globaltimes.cn/page/202611/1375352.shtml) extend to four software categories specifically designed for legged robots: operating systems, virtual simulation platforms, cloud-edge-device collaboration systems, and data collection and model training software.
+
+China has also identified 10 technology categories subject to controls, covering robotic arm design, dexterous hands, intelligent compliant joints, multimodal sensors, perception fusion, motion control, task decision-making, human-machine interaction, positioning and navigation, and multi-robot coordination. Motion and operation control technologies intended for basic research are exempt.
+
+According to China’s Ministry of Commerce, the controlled technologies have potential military applications, including reconnaissance and explosive ordnance disposal. The measures aim to prevent military misuse, protect national security, and fulfill international non-proliferation obligations.
+
+Exporters must obtain licenses from the competent Chinese authorities. Applications meeting regulatory requirements will be eligible for approval. China will update its dual-use export control list when the restrictions take effect on December 29, 2026.
+
+The announcement comes amid growing restrictions on advanced [robotics](https://interestingengineering.com/ai-robotics/beijing-2056-robot-world-humanoid-robot-games) technology. In July 2026, the U.S. Federal Communications Commission added foreign-produced advanced robotic equipment, including humanoid and quadruped robots, to its Covered List, restricting new models from obtaining the equipment authorization needed to enter the U.S. market, except those receiving conditional approval.

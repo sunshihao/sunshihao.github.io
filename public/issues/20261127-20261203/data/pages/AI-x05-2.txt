@@ -1,0 +1,176 @@
+[The Independent Voice on AI](https://venturebeat.com/)
+
+*   [Orchestration](https://venturebeat.com/category/orchestration)
+*   [Infrastructure](https://venturebeat.com/category/infrastructure)
+*   [Data](https://venturebeat.com/category/data)
+*   [Security](https://venturebeat.com/category/security)
+*   [Technology](https://venturebeat.com/category/technology)
+
+More
+
+[Newsletters](https://venturebeat.com/newsletters)
+
+Featured
+
+# Google unveils Gemini 4 Live and Live Translate, undercutting ElevenLabs and flagship OpenAI voice models by 3x
+
+[Carl Franzen](https://venturebeat.com/author/carlfranzen)
+
+ 10:31 am, PT, December 2, 2026 
+
+![Image 1: Curly haired blond person speaks to mouth on PC monitor below framed Google G logo hanging on wall of home office](https://venturebeat.com/_next/image?url=https%3A%2F%2Fimages.ctfassets.net%2Fjdtwqhzvc2n1%2F50wUMkKXPkOvdGnnT2jxct%2F41ce343f7a24e88cebd1784478eaf346%2FPlayful_Paper_Dialogue_in_Blue.png%3Fw%3D1000%26q%3D100&w=3840&q=85)
+
+Credit: VentureBeat made with OpenAI ChatGPT-Images-2.6
+
+Voice AI agents have long trapped developers in an uncomfortable binary: pick a fast model that stumbles over multi-step tasks, or deploy a reasoning model that leaves callers hanging in awkward silence.
+
+Google is trying to bridge that gap today with the launch of [Gemini 4 Live and Gemini 4 Live Translate](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/), two real-time multimodal audio models rolling out across consumer apps, developer APIs, and Google's upcoming smart glasses.
+
+The release signals an aggressive price-and-speed offensive. Gemini 4 Live cuts initial audio latency to 0.39 seconds—more than three times faster than its predecessor—while pricing active audio at roughly $0.023 per minute combined.
+
+That rate undercuts [ElevenLabs](https://elevenlabs.io/pricing/api) by at least 3.5x and flagship speech-to-speech offerings from [OpenAI](https://www.forasoft.com/blog/article/openai-realtime-api-pricing), [Phonic AI](https://techpilot.ai/tools/phonic-ai/), and [xAI](https://x.ai/news/grok-voice-3) by roughly threefold or more, though the margin narrows against OpenAI's newer full-duplex tier and disappears against its budget mini model.
+
+Yet independent benchmarks and rival specifications reveal that Google does not sweep every category. While Gemini 4 Live establishes a clear lead in raw responsiveness and proactive video comprehension, it still trails voice-agent specialist [Phonic AI](https://phonic.ai/startups) by up to 7.5 percentage points on complex agentic task completion, and narrowly trails OpenAI's GPT-Live-1 on the same evaluation.
+
+Similarly, Gemini 4 Live Translate delivers the fastest initial translation startup among tested models at 1.83 seconds and undercuts Alibaba's [Qwen 3.8 LiveTranslate](https://ai-tldr.dev/models/qwen3-8-livetranslate/) by more than half on audio input costs, yet Qwen still edges out Google on raw translation accuracy and vocal naturalness.
+
+For enterprise engineering teams evaluating real-time voice stacks heading into 2027, Google's announcement reshapes the economics of speech-to-speech AI without fully settling the race for reliability.
+
+## **Continuous native audio and multimedia processing**
+
+Traditional voice assistants operate like a relay race: one model transcribes speech to text, a second model reasons over the text, and a third model synthesizes a spoken reply. Every handoff adds delay and strips away vocal nuance such as hesitation, urgency, or a whispered aside.
+
+Gemini 4 Live eliminates that cascade by processing continuous streams of raw audio, video frames, and text natively over a stateful WebSocket connection (v1beta), ingesting 16kHz 16-bit PCM audio and JPEG images at up to one frame per second while streaming back 24kHz audio.
+
+The headline engineering leap lies in decoupling conversational flow from deep reasoning.
+
+Rather than forcing developers to choose between a quick-witted model and a methodical one, Gemini 4 Live introduces configurable thinking levels.
+
+For simple exchanges, the model responds almost instantaneously; when a user triggers a complex lookup—such as checking an order, verifying a policy, or coordinating a booking—developers dial up the thinking budget.
+
+Crucially, the model executes multi-step tool calls in parallel behind the scenes while acknowledging the caller immediately, functioning less like a frozen IVR menu and more like a human concierge who keeps chatting while tapping keys on a terminal.
+
+On Artificial Analysis's Big Bench Audio evaluation, Gemini 4 Live (High) drops time to first audio from over a second on Gemini 3.8 Live (1.18 seconds standard; 1.35 seconds with extended thinking) down to 0.39 seconds, while lifting Tau Voice V2 accuracy from 65.1% to 79.6%.
+
+Vision receives an equally consequential upgrade through **Proactive Video**.
+
+Available via a toggle in Google AI Studio and in preview through the Gemini Live API, Proactive Video lets an _agent monitor a continuous camera or screen feed_ and _speak up only when the visual context warrants_ intervention—spotting a dropped object or flagging a change on a user's screen without waiting for a verbal prompt.
+
+Google DeepMind reports leading scores among streaming-capable systems on two academic benchmarks: 0.620 Global IA-QTF1 on [OmniInteract](https://arxiv.org/abs/2605.26485) (outpacing OpenBMB's MiniCPM-o 4.5 at 0.368 and Alibaba's Qwen3.5-Omni Flash RT at 0.323) and 49.8 PAUC@0.5 on [ProactiveVideoQA](https://arxiv.org/abs/2507.09313) across the WEB and EGO subsets (ahead of Thinking Machines' TML-Interaction-Small at 33.5 and Boson AI's Higgs Realtime Duplex at 31.9).
+
+Gemini 4 Live Translate applies similar latency compression to simultaneous interpretation across more than 70 languages.
+
+Tested across 1,500 speech segments spanning 12 language pairs from [FLORAS](https://doi.org/10.1109/SLT61566.2024.10832167), [ACL 60/60](https://aclanthology.org/2023.iwslt-1.2/), and [MCIF](https://arxiv.org/abs/2507.19634), the model cuts initial wait times nearly in half—from 3.20 seconds on Gemini 3.5 Live Translate to 1.83 seconds—while boosting S2S AutoMQM translation quality from 0.54 to 0.64.
+
+Google also adds automatic echo reduction so the model ignores its own playback audio during open-speaker and smart-glasses conversations, alongside instant voice replication that preserves the original speaker's cadence and vocal identity.
+
+## **Availability and access**
+
+Google DeepMind distributes both models across its major consumer, developer, and hardware platforms starting December 2, 2026.
+
+**Consumer apps and search:** Gemini 4 Live enters the Gemini app immediately with new localized accents covering the U.S., U.K., India, Indonesia, South Korea, and Brazil.
+
+Over the coming weeks, it powers a global upgrade to [Search Live](https://blog.google/products-and-platforms/products/search/search-live-global-expansion/), pairing spoken answers with real-time, glanceable visual cards for product comparisons, local results, and step-by-step instructions.
+
+Meanwhile, Gemini 4 Live Translate rolls out globally in the Google Translate app on Android and iOS—compatible with any pair of headphones—and enters Google Meet for eligible Google AI and Workspace subscribers.
+
+**Developer tools and agentic coding:** Developers gain preview access to both models in [Google AI Studio](https://aistudio.google.com/live) and the Gemini Live API, backed by a library of more than 2,000 preset expressive voices and official SDKs for Python, TypeScript/JavaScript, Go, Java, and .NET.
+
+Google also integrates Gemini 4 Live into its [Antigravity](https://antigravity.google/) coding environment (desktop and CLI), enabling hands-free voice brainstorming, multi-file debugging, and verbal approvals for routine agent steps while reserving high-impact actions for manual clicks.
+
+For production web apps, Google recommends client-to-server WebSockets paired with short-lived ephemeral tokens, and supports third-party real-time frameworks including LiveKit, Agora, Pipecat by Daily, Fishjam, Vision Agents by Stream, Voximplant, and Firebase AI SDK.
+
+**Intelligent eyewear and enterprise:** Both models anchor Google's newly announced [intelligent eyewear with Gemini built-in](https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-collections-pre-order/), available for pre-order now and hitting shelves on December 10 (with Live Translate launching initially in the U.S. and South Korea). Enterprise API access through [Gemini for business](https://cloud.google.com/ai) arrives soon. To mitigate audio spoofing risks, every stream carries an imperceptible [SynthID](https://deepmind.google/science/synthid/) watermark, and custom voice replication remains restricted to Tier 3 Gemini API projects with mandatory verbal consent verification.
+
+## **How Gemini 4 Audio stacks up against rivals**
+
+Google's sharpest weapon in the late-2026 voice AI market is price-to-speed efficiency. Independent pricing analyses and vendor disclosures show that most competing flagship speech-to-speech platforms charge between $0.05 and $0.11 per minute—often before factoring in separate language model tokens.
+
+**Model / Provider****Effective Audio Cost (USD)****Latency (TTFA / Start Offset)****Key Benchmark Performance****Notable Edge / Tradeoff**
+**Gemini 4 Live** (Google DeepMind)$3.00/1M in ($0.005/min); $12.00/1M out ($0.018/min) (~$0.023/min active)0.39s (Big Bench Audio)79.6% Tau Voice V2; 0.620 OmniInteract Fastest frontier reasoning-speed balance and lowest raw audio cost; trails Phonic on Tau Voice V2.
+**GPT-Realtime-2.1 / Mini** (OpenAI)Flagship: $32 in / $64 out (~$0.066–$0.11/min cached); Mini: $10 in / $20 out (~$0.020–$0.023/min cached, up to $0.05/min)1.21s (2.1 High); 0.81s (Mini)High reliability on complex calls; Mini drops sharply on hard tasks Flagship grows expensive without strict prompt caching per [Forasoft](https://www.forasoft.com/blog/article/openai-realtime-api-pricing) and [Cekura](https://www.cekura.ai/blogs/openai-realtime-api-pricing); slower first audio than Gemini 4 Live.
+**GPT-Live-1** (OpenAI)$0.05/min session fee + backend LLM (~$0.055–$0.07/min total)1.24s (Sol Low) to 1.34s (Astra Med)80.4% Tau Voice V2 (Astra Med); 74.7% (Sol Low)Edges out Gemini 4 Live on Tau Voice V2 at medium reasoning, but bills silence and responds >3x slower.
+**Phonic 1 / 1.1** (Phonic AI)$0.07/min (Starter) or $0.065/min (Pro, $200/mo min); all-inclusive 0.61s (Phonic 1 High)**87.1%** (1.1 High) and **85.6%** (1 High) Tau Voice V2 Leads the field in agentic voice accuracy with mid-speech tool calls and HIPAA/SOC 2 per [TechPilot](https://techpilot.ai/tools/phonic-ai/); no free tier and ~3x Gemini's raw audio cost.
+**Realtime v1 Max / Mini** (ElevenLabs)$0.08/min + LLM tokens ($1.80/$9 Max; $0.20/$6 Mini per 1M)0.57s (Max); 0.62s (Mini)Strong Big Bench Audio reasoning (~Pareto tier, slower than Gemini 4)Market-leading voice ecosystem per [ElevenLabs](https://elevenlabs.io/pricing/api), but steep $0.08/min base rate plus $0.16/min burst fees.
+**Grok Voice 3.0** (xAI)$0.08/min flat ($4.80/hr); ~$0.025/task 0.81s (Big Bench Audio)66.9% Tau Voice V2; strong overall AA speech index Predictable flat rate per [xAI](https://x.ai/news/grok-voice-3), but more than double Gemini 4 Live's latency and 12.7 points behind on Tau Voice V2.
+**Gemini 4 Live Translate** (Google DeepMind)$3.50/1M in ($0.0053/min); $21.00/1M out ($0.0315/min) (~$0.0368/min)1.83s Start Offset; 4.81s YAAL lag 0.64 S2S AutoMQM; 0.24 WavLM Similarity Fastest startup and highest speaker similarity across 70+ languages; slightly slower ongoing lag than Gemini 3.5 (4.00s).
+**Qwen 3.8 LiveTranslate** (Alibaba)$7.50/1M audio in; $30.00/1M audio out (Singapore)3.41s Start Offset; 6.96s YAAL lag**0.66** S2S AutoMQM; **3.23** UTMOSv2 naturalness Beats Google slightly on translation accuracy and naturalness per [AI/TLDR](https://ai-tldr.dev/models/qwen3-8-livetranslate/), but costs >2x on input, takes nearly 2x longer to start, and scores 0.03 on speaker similarity.
+**GPT-Realtime-Translate** (OpenAI)$0.034/min of audio 2.72s Start Offset; 4.43s YAAL lag 0.53 S2S AutoMQM; 2.72 UTMOSv2 Slightly cheaper than Gemini 4 Live Translate per [Forasoft](https://www.forasoft.com/blog/article/openai-realtime-api-pricing) with lower mid-stream lag, but lags sharply in translation quality and voice naturalness.
+
+Two strategic takeaways jump out from the comparative data.
+
+First, **flagship voice APIs from OpenAI and ElevenLabs face severe margin pressure, even as the exact savings vary by tier**. ElevenLabs' Realtime v1 starts at $0.08 per minute before LLM tokens—at least 3.5x Gemini 4 Live's $0.023 active audio baseline.
+
+Meanwhile, OpenAI's flagship gpt-realtime-2.1 bills $32 per million audio input tokens and $64 per million audio output tokens—5x to 10x Google's raw audio token rates—and because it re-sends conversation history on every turn, developers who misconfigure prompt caching can watch five-minute calls spiral past $0.18 per minute, per [Cekura's November 2026 audit](https://www.cekura.ai/blogs/openai-realtime-api-pricing). Even with optimal caching ($0.066 to $0.11 per minute), OpenAI's flagship costs roughly 2.9x to 4.8x more than Gemini 4 Live.
+
+That gap narrows to roughly 2.4x to 3x against OpenAI's newer gpt-live-1 ($0.055 to $0.07 per minute all-in, which bills for dead air and trails Gemini 4 Live by nearly a full second in responsiveness), while OpenAI's budget gpt-realtime-2.1-mini sits near price parity at $0.020 to $0.023 per minute cached—at the cost of much lower reliability on complex tasks.
+
+Second, **specialized startups still guard the top of the enterprise reliability leaderboard**. Fresh off a $27.5 million Series A led by First Round in late October, [Phonic AI](https://techpilot.ai/tools/phonic-ai/) leads Tau Voice V2 with 87.1% on Phonic 1.1 and 85.6% on Phonic 1—clear margins over Gemini 4 Live's 79.6%.
+
+For high-stakes healthcare or financial call centers where a single botched policy lookup outweighs a four-cent-per-minute savings, Phonic's all-inclusive $0.065 to $0.07 per minute pricing remains compelling.
+
+In live translation, meanwhile, Google's 1.83-second start offset and 0.24 WavLM speaker similarity score give it a decisive UX advantage over Alibaba's Qwen 3.8 LiveTranslate (which nearly strips out the original speaker's voice at 0.03 similarity and supports 29 spoken output languages to Google's 70+), even though Qwen retains a two-point edge in raw translation fluency.
+
+## **Licensing and pricing**
+
+Both Gemini 4 Live and Gemini 4 Live Translate ship strictly as proprietary, closed-weights commercial APIs hosted by Google.
+
+Unlike open-source or open-weights releases distributed under permissive licenses such as MIT or Apache 2.0—or copyleft licenses like GPL—developers cannot download, inspect, fine-tune locally, or self-host the model weights.
+
+Enterprises operating under strict on-premises data-residency mandates must wait for cloud-hosted enterprise controls via Gemini for business or look to self-hostable alternatives. (Notably, Alibaba's competing Qwen 3.8 LiveTranslate is also proprietary and API-only, even though Alibaba released open weights for its text-focused Qwen 3.8 Max.)
+
+Google structures [Gemini API pricing](https://aistudio.google.com/docs/pricing#gemini-4-live) into two distinct tiers with critical data-governance implications:
+
+**Free Tier:** Both models are free of charge for prototyping in Google AI Studio and the API, including Google Search grounding on Gemini 4 Live. However, Google explicitly states that free-tier inputs and outputs are used to improve its products—making the free tier unsuitable for confidential, regulated, or proprietary customer data.
+
+**Paid Tier (gemini-4-live):** Audio input costs $3.00 per million tokens ($0.005/min) and audio output—which includes thinking tokens—costs $12.00 per million tokens ($0.018/min). Text runs $0.75 per million input tokens and $4.50 per million output tokens, while image and video input costs $1.00 per million tokens ($0.002/min). Grounding with Google Search includes 5,000 free requests per month shared across Gemini 3 and newer models, then bills $14 per 1,000 requests (capped at 1,500 daily, with single prompts capable of triggering multiple billable search queries). Paid-tier data is not used to improve Google's products.
+
+**Paid Tier (gemini-4-live-translate):** Standard audio input costs $3.50 per million tokens ($0.0053/min) and audio output costs $21.00 per million tokens ($0.0315/min). Google bills total input and output audio at 25 tokens per second, producing an effective rate of approximately $0.0368 per minute. Paid-tier data is excluded from product training.
+
+Custom voice replication carries an additional commercial gate: only Tier 3 Gemini API projects qualify for access, pairing higher spend thresholds with mandatory verbal consent checks to curb unauthorized voice cloning.
+
+## **Initial reactions from partners**
+
+Early partner and developer testimonials published on Google's announcement blog post highlight three themes: the practical impact of Proactive Video, the relief of managing a single model for both fast and complex calls, and the naturalness of sub-two-second translation.
+
+On the visual-assistance front, Vinu Somayaji, CTO of accessibility platform [Aira](https://aira.io/), praised the model's restraint as much as its perception: "Our engineering team worked side by side with Google DeepMind, testing Proactive Video on real-world, first-person video from blind and low vision testers. One of the hardest problems in live AI is knowing when to speak, and this model gets that timing right: it picks out what matters and speaks up without waiting for a prompt."
+
+Infrastructure partners focused on architectural simplification.
+
+"I like that Gemini 4 Live is one model for everything," said Jesse Hall, Director of Developer Relations at LiveKit. "Simple agents stay fast, and harder calls just get a higher thinking level."
+
+Stefan Blos, Senior Developer Advocate at Stream, echoed that enthusiasm while flagging voice cloning and dynamic memory as standouts: "The existing voices are great, but voice replication enables endless applications, and in-session context updates are the cherry on top!"
+
+Shridhar Athinarayanan, an engineer at Replicate, predicted rapid ecosystem adoption, noting, "I have a feeling we'll see a Cambrian explosion of real-time voice apps once developers see how easy it is to build with it."
+
+On the translation and multilingual side, enterprise builders emphasized cadence and code-switching.
+
+Sivasankar, Engineering Head for SalesIQ Mobile Apps at Zoho, reported integrating Gemini 4 Live Translate into its operator app and Mobilisten SDK: "Across 70+ languages, including Indic regional accents and code-switching, it cuts latency roughly in half so two-way calls flow naturally. The phrasing feels conversational rather than stiff, and the speaker's tone and pitch carry through live."
+
+Tina Nguyen, a software engineer at LiveKit, observed that "Gemini 4 Live Translate kept my cadence intact, which is a big part of why the translation sounds so natural," while Soulnests founder Cheick Diakite noted that in testing, Gemini 4 Live "made it possible to move naturally between languages in a single conversation and be understood even at a whisper."
+
+Because these reactions come from launch partners coordinated through Google's release blog, independent developer scrutiny on social platforms and production telephony stress tests over the coming weeks will provide the real verdict on whether Gemini 4 Live's aggressive pricing holds up under noisy, high-concurrency call-center workloads.
+
+[![Image 2: WEKA Dec10 Event image1](https://venturebeat.com/_next/image?url=https%3A%2F%2Fimages.ctfassets.net%2Fjdtwqhzvc2n1%2F3j3euD9aJ8NihjAOCmX8Ov%2F4c0bb47d0c8af7300727fd81ea49920e%2F86b383e6-12e2-4683-b537-3b86ee8532cb.png&w=1200&q=75)](https://venturebeat.com/interactive/ai-impact-context-layer-inference-event?utm_source=VBimage1)[![Image 3: Enterprise Agentic Orchestration Survey](https://venturebeat.com/_next/image?url=https%3A%2F%2Fimages.ctfassets.net%2Fjdtwqhzvc2n1%2F2hEjUQLMshtvpS078ukEeY%2F3526ef3b73334998b0330dd14a4100b3%2Fsurvey_ads-3.jpg&w=1200&q=75)](https://r39crwmcu9m.typeform.com/to/U8KdS0u4#audience_survey_id=xxxxx?utm_source=venturebeat&utm_medium=housead)
+
+## More
+
+[](https://venturebeat.com/)
+
+[](https://www.facebook.com/venturebeat)[](https://www.instagram.com/venturebeat)[](https://x.com/VentureBeat)[](https://www.linkedin.com/company/venturebeat)[](https://www.youtube.com/venturebeat)
+
+*   [Press Releases](https://venturebeat.com/press-releases)
+*   [About Us](https://venturebeat.com/about)
+*   [Contact Us](https://venturebeat.com/contact-2)
+*   [Advertise](https://media.venturebeat.com/)
+*   [Share a News Tip](https://venturebeat.com/contact-2)
+*   [Contribute](https://venturebeat.com/guest-posts)
+
+*   [Cookie Policy](https://venturebeat.com/cookies)
+*   [Privacy Policy](https://venturebeat.com/privacy-policy)
+*   [Terms of Service](https://venturebeat.com/terms-of-service)
+*   [Consent Preferences](https://venturebeat.com/technology/google-unveils-gemini-4-live-and-live-translate-undercutting-elevenlabs-and-flagship-openai-voice-models-by-3x#)
+*   [Do Not Sell or Share My Personal Information](https://app.termly.io/notify/f592675e-4484-4dc9-bb50-462a84720662)
+*   [Limit the Use Of My Sensitive Personal Information](https://app.termly.io/notify/f592675e-4484-4dc9-bb50-462a84720662)
+
+© 2026 VentureBeat. All rights reserved.

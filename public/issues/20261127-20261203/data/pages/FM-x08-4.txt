@@ -1,0 +1,156 @@
+## Selected Interest Rates (Daily) - H.15
+
+As announced on July 16, the Build Your Package function in the Data Download Program has been retired.
+
+On **March 31, 2027**, the preformatted data package feature in the Data Download Program (DDP) will be retired in preparation for the **July 1, 2027, DDP page removal**. Users can access data and expanded download options through the Federal Reserve Bank of St. Louis's [Federal Reserve Economic Data (FRED)](https://fred.stlouisfed.org/collection/federal-reserve-board-data). Learn more about the [DDP and FRED partnership](https://www.federalreserve.gov/data/data-download-fred-information.htm).
+
+The XML format is still available on Board statistical release pages for users who wish to manually download Board data from the Board's website.
+
+### H.15 Selected Interest Rates [RSS](https://www.federalreserve.gov/feeds) [Data Download](https://www.federalreserve.gov/datadownload/Choose.aspx?rel=H15) [FRED](https://fred.stlouisfed.org/release?rid=18) [XML](https://www.federalreserve.gov/releases/h15/data/FRB_h15_xml.zip)
+
+##### Selected Interest Rates
+
+Yields in percent per annum
+
+Instruments2026
+
+Nov
+
+24
+
+2026
+
+Nov
+
+25
+
+2026
+
+Nov
+
+26*
+
+2026
+
+Nov
+
+27
+
+2026
+
+Nov
+
+30
+
+Federal funds (effective) [1](#fn1) [2](#fn2) [3](#fn3) 3.883.883.883.883.89
+
+Commercial Paper [3](#fn3) [4](#fn4) [5](#fn5) [6](#fn6) 
+
+Nonfinancial
+
+1-monthn.a.4.12n.a.4.18
+
+2-month4.124.24n.a.4.15
+
+3-month4.29n.a.n.a.n.a.
+
+Financial
+
+1-monthn.a.n.a.n.a.n.a.
+
+2-monthn.a.n.a.n.a.4.14
+
+3-monthn.a.n.a.n.a.4.26
+
+Bank prime loan [2](#fn2) [3](#fn3) [7](#fn7) 7.007.007.007.007.00
+
+Discount window primary credit [2](#fn2) [8](#fn8) 4.004.004.004.004.00
+
+U.S. government securities
+
+Treasury bills (secondary market) [3](#fn3) [4](#fn4) 
+
+4-week4.044.124.124.12
+
+3-month4.184.164.174.21
+
+6-month4.344.324.344.36
+
+1-year4.384.354.394.42
+
+Treasury constant maturities
+
+Nominal [9](#fn9) 
+
+1-month4.214.274.274.28
+
+3-month4.364.344.354.32
+
+6-month4.464.444.464.50
+
+1-year4.594.564.614.64
+
+2-year4.634.614.694.74
+
+3-year4.674.644.724.74
+
+5-year4.694.654.744.76
+
+7-year4.794.744.824.83
+
+10-year4.914.854.944.93
+
+20-year5.335.285.365.35
+
+30-year5.305.245.335.31
+
+Inflation indexed [10](#fn10) 
+
+5-year2.582.522.582.59
+
+7-year2.672.612.682.68
+
+10-year2.792.732.792.78
+
+20-year3.052.983.053.03
+
+30-year3.193.133.193.18
+
+Inflation-indexed long-term average [11](#fn11) 3.193.133.203.18
+
+|  |  |
+|---|---|
+| \* | Markets closed. |
+| n.a. | Not available. |
+
+### Footnotes
+
+[1.]() As of March 1, 2016, the daily effective federal funds rate (EFFR) is a volume-weighted median of transaction-level data collected from depository institutions in the Report of Selected Money Market Rates (FR 2420). Prior to March 1, 2016, the EFFR was a volume-weighted mean of rates on brokered trades.
+
+[2.]() Weekly figures are averages of 7 calendar days ending on Wednesday of the current week; monthly figures include each calendar day in the month.
+
+[3.]() Annualized using a 360-day year or bank interest.
+
+[4.]() On a discount basis.
+
+[5.]() Interest rates interpolated from data on certain commercial paper trades settled by The Depository Trust Company. The trades represent sales of commercial paper by dealers or direct issuers to investors (that is, the offer side). The 1-, 2-, and 3-month rates are equivalent to the 30-, 60-, and 90-day dates reported on the Board's Commercial Paper Web page ([www.federalreserve.gov/releases/cp/](https://www.federalreserve.gov/releases/cp/)).
+
+[6.]() Financial paper that is insured by the FDIC's Temporary Liquidity Guarantee Program is not excluded from relevant indexes, nor is any financial or nonfinancial commercial paper that may be directly or indirectly affected by one or more of the Federal Reserve's liquidity facilities. Thus the rates published after September 19, 2008, likely reflect the direct or indirect effects of the new temporary programs and, accordingly, likely are not comparable for some purposes to rates published prior to that period.
+
+[7.]() Rate posted by a majority of top 25 (by assets in domestic offices) insured U.S.-chartered commercial banks. Prime is one of several base rates used by banks to price short-term business loans.
+
+[8.]() The rate charged for discounts made and advances extended under the Federal Reserve's primary credit discount window program, which became effective January 9, 2003. This rate replaces that for adjustment credit, which was discontinued after January 8, 2003. For further information, see [www.federalreserve.gov/boarddocs/press/bcreg/2002/200210312/default.htm](https://www.federalreserve.gov/boarddocs/press/bcreg/2002/200210312/default.htm). The rate reported is that for the Federal Reserve Bank of New York. Historical series for the rate on adjustment credit as well as the rate on primary credit are available at [www.federalreserve.gov/releases/h15/data.htm](https://www.federalreserve.gov/releases/h15/data.htm).
+
+[9.]() Yields on actively traded non-inflation-indexed issues adjusted to constant maturities. The 30-year Treasury constant maturity series was discontinued on February 18, 2002, and reintroduced on February 9, 2006. From February 18, 2002, to February 9, 2006, the U.S. Treasury published a factor for adjusting the daily nominal 20-year constant maturity in order to estimate a 30-year nominal rate. The historical adjustment factor can be found at [home.treasury.gov/policy-issues/financing-the-government/interest-rate-statistics](https://home.treasury.gov/policy-issues/financing-the-government/interest-rate-statistics). Source: U.S. Treasury.
+
+[10.]() Yields on Treasury inflation protected securities (TIPS) adjusted to constant maturities. Source: U.S. Treasury. Additional information on both nominal and inflation-indexed yields may be found at [home.treasury.gov/policy-issues/financing-the-government/interest-rate-statistics](https://home.treasury.gov/policy-issues/financing-the-government/interest-rate-statistics).
+
+[11.]() Based on the unweighted average bid yields for all TIPS with remaining terms to maturity of more than 10 years.
+
+[www.federalreserve.gov/datadownload/Choose.aspx?rel=H15](https://www.federalreserve.gov/datadownload/Choose.aspx?rel=H15)). Weekly, monthly and annual rates are averages of business days unless otherwise noted.
+
+### Description of the Treasury Nominal and Inflation-Indexed Constant Maturity Series
+
+[Back to Top](#)
+
+[Back to Top](#)

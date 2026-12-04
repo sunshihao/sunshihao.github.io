@@ -1,0 +1,19 @@
+![A person next to a smartphone with a robot emerging from it, pointing toward chat bubbles. Scales and books gears on a purple background.](https://digital-strategy.ec.europa.eu/sites/default/files/styles/newsroom_large/public/newsroom/items/AI_cards_4Sandboxes_y7XIHwNaFc3gDdj658cJAT28_2336281_ENB6VDWjHBTHRBXrJI3HBZ6FMJo_254293.jpg?itok=a_j5pgON)
+
+Such AI systems cannot be placed on the market of the European Union, put into service, or used in the EU.
+
+From day one, the European Commission is also acting under the [Digital Services Act](https://digital-strategy.ec.europa.eu/en/policies/digital-services-act). It has sent requests for information to Google Play, the Apple App Store, Google Search and Meta about the potential availability and dissemination of ‘nudification' apps on their services and how they have ensured that effective mitigating measures have been taken to prevent such dissemination.
+
+App stores are often the main way users access these apps, while search engines are another route. The Commission has asked whether these services have properly assessed the risks of potentially fuelling gender-based violence, what they are doing to stop users, including minors, from downloading illegal apps, and how they are addressing related risks on their services.
+
+Under the AI Act, these bans will be [enforced](https://digital-strategy.ec.europa.eu/en/policies/enforcement-ai-act) by Member States' national authorities and the AI Office. Individuals and organisations can submit a complaint to the competent authorities or enforce them directly in court. A dedicated [complaint tool](https://ai-act-complaints.integrityline.app/) is available for AI systems that fall within the AI Office's remit. Violations can be sanctioned with fines of up to €35 million or, for an undertaking, up to 7% of its total worldwide annual turnover.
+
+> Henna **Virkkunen**, Executive Vice-President for Tech Sovereignty, Security and Democracy, said:
+> 
+> “Non-consensual deepfake nudes are a form of gender-based violence, mainly targeting women and girls. Removing content after the harm is done, or being transparent about it, is not nearly enough. The AI Act bans tools behind this abuse and strengthens the protection of women and children. If providers are not doing enough, the Commission will not hesitate to hold them to account.”
+
+To support implementation, the Commission has also published [draft guidelines for stakeholder feedback](https://digital-strategy.ec.europa.eu/en/consultations/consultation-draft-guidelines-prohibited-practices-ai-systems-generating-non-consensual-intimate) until 8 January 2027. The guidelines explain how the bans apply and complement the existing [Commission guidelines on prohibited AI practices](https://digital-strategy.ec.europa.eu/en/library/commission-publishes-guidelines-prohibited-artificial-intelligence-ai-practices-defined-ai-act).
+
+##### Last update
+
+2 December 2026

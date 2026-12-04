@@ -1,0 +1,65 @@
+# Carney says data compromised in Canadian cyberattack, warns of growing AI national security threat
+
+![](https://scx1.b-cdn.net/gfx/profiles/2fa26e993b2d1988.png)
+
+##### Andrew Zinin
+
+Chief Editor
+
+This article has been reviewed according to Science X's [editorial process](https://sciencex.com/help/editorial-process/) and [policies](https://sciencex.com/help/editorial-standards/). [Editors](https://sciencex.com/help/editorial-team/) have highlighted the following attributes while ensuring the content's credibility:
+
+fact-checked
+
+reputable news agency
+
+proofread
+
+###### Get Instant Summarized Text (GIST)
+
+A breach of Canadian government networks compromised data, but the scope and perpetrators remain unknown. Officials suspect the attackers used AI-enabled tools. Canada is patching systems, notifying affected parties, and calling for international cooperation to address AI-assisted cyber threats.
+
+This summary was automatically generated using AI. [Full disclaimer](https://sciencex.com/help/ai-disclaimer/)
+
+![Canada Politics](https://scx1.b-cdn.net/csz/news/800a/2026/canada-politics.jpg "Canada's Prime Minister Mark Carney attends Question Period on Parliament Hill in Ottawa, Monday, Nov. 30, 2026. Credit: Adrian Wyld/The Canadian Press via AP")
+
+Canadian Prime Minister Mark Carney said Tuesday that data had been compromised in a [cyberattack on government networks](https://techxplore.com/news/2026-12-canadian-ai-cyberattack-offline.html), warning that attacks using artificial intelligence posed a growing threat to Canada's national security and calling for international cooperation.
+
+The Canadian government said Monday evening it had detected unauthorized activity in its networks over the past several weeks. Foreign Affairs Minister Anita Anand said the activity appeared to involve attackers using AI-enabled tools.
+
+"This type of a threat to our national security, to our security, is only going to increase because of the developments in AI," Carney said Tuesday.
+
+He said officials were taking corrective action following the breach and would strengthen defenses.
+
+"There's some data compromised. We will contact those entities that are affected by it," he said. "And we'll take additional steps in order to tighten the defenses."
+
+He did not specify what information had been compromised or how many people or organizations were affected. The government has not identified the attackers.
+
+Officials warned Monday that some public websites and services could temporarily go offline while security patches were installed.
+
+"The vulnerabilities worldwide to cyberattacks necessitate a series of patches and fixes. Countries, Canada very much at the forefront, are doing those patches and fixes. While that happens it often leads to some denial of service or suspension of service as those are being put in place because the speed in which you have to act is much faster than it was in the past," Carney said.
+
+Carney said he would have more to say later this week about efforts across Canadian agencies to address the risks. He said Canada was also working with international partners and pointed to Britain's plans to prioritize AI safeguards during its G20 presidency next year.
+
+"This is something that Canada has been pushing," Carney said. "I'm very pleased to see that, and we look forward to working with them."
+
+Anand said Monday that the foreign ministry discovered a breach Nov. 25 involving an online system used to issue export permits. The system was temporarily shut down and restored Saturday. Officials were contacting affected users and investigating, she said.
+
+Carney said Canada had identified the threat in its national security strategy released four weeks ago.
+
+British Prime Minister Andy Burnham said Monday that AI tools had enabled an attack that disrupted his government's welfare and pensions department, forcing some services offline last week. He [warned that AI](https://techxplore.com/news/2026-12-uk-burnham-world-ai-technology.html) capabilities could outpace the ability to oversee and control them.
+
+Burnham said Britain would put AI at the top of the agenda during its G20 presidency and work toward international safeguards for its development.
+
+The Canadian Centre for Cyber Security said attackers are increasingly using automated and AI-enabled tools to connect and repeat multiple stages of an attack across many targets.
+
+The European Commission said last month that it had been dealing with an AI-assisted attack first detected Oct. 22. Several applications were temporarily shut down, although most had been restored by Nov. 19.
+
+Canada's statement Monday did not link the activity to the European or British attacks.
+
+###### Key concepts
+
+**Cybersecurity breaches**
+
+© 2026 The Associated Press. All rights reserved. This material may not be published, broadcast, rewritten or redistributed without permission.
+
+**Citation**: Carney says data compromised in Canadian cyberattack, warns of growing AI national security threat (2026, December 1) retrieved 1 December 2026 from https://techxplore.com/news/2026-12-carney-compromised-canadian-cyberattack-ai.html

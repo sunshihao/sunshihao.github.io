@@ -1,0 +1,19 @@
+The [S&P 500](https://www.cnbc.com/quotes/.SPX/) was higher on Tuesday as traders moved back into stocks linked to the artificial intelligence trade following a largely choppy November.
+
+The broad market index added 0.81% to end at 7,404.20, while the [Nasdaq Composite](https://www.cnbc.com/quotes/.IXIC/) rose 1.31% to 24,800.05. The [Dow Jones Industrial Average](https://www.cnbc.com/quotes/.DJI/) gained 111.60 points, or 0.22%, to close at 50,935.33.
+
+[Nvidia](https://www.cnbc.com/quotes/NVDA/) shares increased almost 3% after Semafor reported that President [Donald Trump](https://www.cnbc.com/donald-trump/) has [raised the idea](https://www.semafor.com/article/12/01/2026/trump-serious-about-nvidia-stake-as-white-house-monitors-huang) of the U.S. government taking a stake in the chipmaker.
+
+The stock maintained its gains even after Huang said in prepared remarks before his congressional testimony Tuesday that he [did not believe](https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html) Megaspeed executive Alice Huang was a Chinese spy during their "interactions."
+
+Traders around the world are expecting volatility in the market stemming from news coming out of Huang's congressional appearances this week, which will culminate with a public hearing on Thursday with the Senate Banking Committee.
+
+Baird's Ross Mayfield points out that regardless of whether his appearances go well, Nvidia and the broader AI ecosystem are still going to face "major" headwinds: local regulations that start to come in next year with incoming Democratic governorships and a Democratic-controlled Congress as well as [expanded chip export controls](https://www.cnbc.com/2026/11/30/nvidia-ai-chip-export-controls-jensen-huang.html).
+
+"I don't think, even with Jensen back, he has much of a leg to stand on in pushing back against some of that sort of stuff," the investment strategist said. With those headwinds and a hawkish Federal Reserve, he thinks that "volatility is probably likely to remain, even if we found maybe a near-term floor for stocks."
+
+Other AI stocks saw gains alongside Nvidia. [Advanced Micro Devices](https://www.cnbc.com/quotes/AMD/) and [Broadcom](https://www.cnbc.com/quotes/AVGO/) gained 8% and 5%, respectively. [Micron Technology](https://www.cnbc.com/quotes/MU/) advanced about 6%. Shares of [Palantir Technologies](https://www.cnbc.com/quotes/PLTR/) jumped 7%, while shares of [Meta Platforms](https://www.cnbc.com/quotes/META/) rose 2%. [Anthropic](https://www.cnbc.com/quotes/ANT/)'s stock moved up 4%.
+
+Treasury yields also [rose](https://www.cnbc.com/2026/12/01/treasury-yields-bonds-fed.html), with the [10-year Treasury](https://www.cnbc.com/quotes/US10Y/) note yield moving back above 5%. The yield was last trading at 5.06%, up more than 13 basis points.
+
+Stocks closed out November [with sizable gains](https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html) on Monday. However, the major U.S. stock benchmarks still recorded monthly losses. Nvidia's controversies [dented the AI trade](https://www.cnbc.com/2026/11/24/nvidia-stock-jensen-huang-return.html) during the month, as Huang's suspected [Chinese espionage scandal](https://www.cnbc.com/2026/11/12/alice-huang-jensen-huang-nvidia-huawei.html) threw Big Tech for a loop and dragged the chip giant's shares down 25% in November.

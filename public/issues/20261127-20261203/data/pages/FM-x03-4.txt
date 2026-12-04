@@ -1,0 +1,33 @@
+[Explore Premium Services](https://www.fool.com/services/compare/)
+
+# Stock Market Today, Dec. 3: Cybersecurity Stocks Soar as Nvidia Faces Congress and the Dow Slips
+
+Federal encryption warnings are fueling a cybersecurity stock rally as Nvidia's CEO testified in Congress and the Dow's winning streak comes to an end.
+
+By [RJ Fulton](https://www.fool.com/author/20529/) –
+
+Wall Street finished mixed on Thursday, Dec. 3, as a surge in cybersecurity stocks helped lift the [**Nasdaq Composite**](https://www.fool.com/investing/stock-market/indexes/nasdaq/) (NASDAQINDEX: ^IXIC), while **Nvidia** (NASDAQ: NVDA) faced congressional scrutiny over artificial intelligence (AI) chip exports to China. The Nasdaq gained 0.34% to close at 24,773, outperforming the **S&P 500** (SNPINDEX: ^GSPC), which edged up 0.07% to 7,406. The [**Dow Jones Industrial Average**](https://www.fool.com/investing/stock-market/indexes/dow-jones/) (DJINDICES: ^DJI) slipped 0.20% to 51,157, ending its longest winning streak since May 2025.
+
+Gold prices climbed 2.36% to $3,766.20, while the benchmark 10-year Treasury yield held near 5.07%, keeping borrowing costs elevated. Utilities and basic materials led sector gains, while healthcare stocks lagged as investors navigated renewed regulatory concerns, shifting technology-sector momentum, and uncertainty over the Federal Reserve's interest rate outlook.
+
+## Today's biggest moves
+
+Cybersecurity stocks were among Thursday's biggest winners, with **Palo Alto Networks** ([PANW](https://www.fool.com/quote/nasdaq/panw/) +14.17%) surging 14.21% following federal warnings about emerging encryption vulnerabilities. **Cisco Systems** ([CSCO](https://www.fool.com/quote/nasdaq/csco/) +7.51%) also rallied 7.51% following a strategic partnership announcement, benefiting from renewed investor enthusiasm for network security and infrastructure.
+
+The picture was far less encouraging for enterprise software company **C3.ai** ([AI](https://www.fool.com/quote/nyse/ai/) -34.46%), which plunged 34.46% after withdrawing its fiscal 2027 financial guidance, raising questions about its growth trajectory and business outlook. Healthcare technology company **DexCom**([DXCM](https://www.fool.com/quote/nasdaq/dxcm/) -15.92%) suffered a similarly sharp sell-off, falling 15.92% after a proposed Medicare policy raised concerns about future coverage and reimbursement for continuous glucose monitoring devices.
+
+## What this means for investors
+
+Thursday's market performance highlights a growing divide within the technology sector as investors reassess the opportunities and risks associated with artificial intelligence. Federal warnings urging businesses to accelerate their transition to stronger encryption standards have fueled demand for cybersecurity stocks, highlighting an expanding market for digital security.
+
+The broader AI trade faces a more complicated outlook. Nvidia CEO Jensen Huang faced a congressional hearing on Thursday over exports of advanced chips to China, adding to regulatory uncertainty surrounding one of the market's most influential companies. Nvidia's central role in supplying AI infrastructure makes its financial health and growth outlook particularly important for the semiconductor industry. At the same time, disappointing guidance from companies like **C3.ai** ([AI](https://www.fool.com/quote/nyse/ai/) -34.46%) suggests investors are becoming less willing to overlook weak financial performance in pursuit of AI-related growth.
+
+Macroeconomic conditions could determine whether this growing selectivity develops into a broader market correction. With the 10-year Treasury yield above 5% and another Federal Reserve rate hike anticipated on Dec. 9, elevated borrowing costs continue to challenge stock valuations. The Fed's projections for 2027 may prove more consequential than the upcoming decision itself, particularly if policymakers signal that interest rates will remain higher for longer. A moderation in yields could provide relief to technology stocks, while continued monetary tightening may reinforce the shift toward companies with stronger cash flows and more predictable earnings.
+
+## Where to invest $1,000 right now
+
+When our analyst team has a stock tip, it can pay to listen. After all, Stock Advisor's total average return is 798%* — a market-crushing outperformance compared to 204% for the S&P 500.
+
+They just revealed what they believe are the 10 best stocks for investors to buy right now, available when you join Stock Advisor.
+
+*\*Stock Advisor returns as of December 3, 2026.*

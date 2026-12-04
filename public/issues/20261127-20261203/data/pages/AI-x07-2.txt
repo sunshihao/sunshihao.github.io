@@ -1,0 +1,71 @@
+## AI platforms intended to create intimate images without consent are now banned in the EU. But will it prevent all illegal material from slipping through the cracks?
+
+The European Union's ban on "nudification" tools — AI-powered technology that can digitally remove clothing from images of people, to create non-consensual sexual content — has come into force on Wednesday 2 December, under the AI Act.
+
+In this episode of Euronews Verify, **James Thomas** looks into what the ban entails, and how effective it is expected to be.
+
+## What are the concerns?
+
+After becoming popularised in 2017, the use of such "nudification" apps has dramatically risen, with deepfake porn apps being downloaded hundreds of millions of times across the world.
+
+The rise in incidents of AI nude content being created is in part down to Grok, Elon Musk's chatbot on X, which was found to have played a major role in generating millions of non-consensual sexually explicit images of women and children. It contributed to a wider surge in AI-generated explicit content, which itself constitutes a form of sexual violence and abuse.
+
+Politicians are often victims of this technology. A study earlier this year by German think tank Agora Digital Transformation found that 50 MEPs had been depicted in or associated with deepfake pornography.
+
+Italy's Prime Minister Giorgia Meloni was also targeted, having sued for damages in 2024 after a wave of deepfake pornographic images of her surfaced online. Earlier this year, more artificially generated photos of her in lingerie also appeared on social media.
+
+"This issue was not addressed sufficiently by the Commission; they didn't have enough tools on how to do so, and maybe also not enough determination," Sergey Lagodinsky, an MEP for The Greens and one of the lawmakers who spearheaded the ban, told Euronews Verify.
+
+"So I thought instead of scolding about platforms, let's address the technology behind it and let's ban it," he saod/
+
+## What does the ban signify, and will it be effective?
+
+The ban does not apply to anything related to AI, nor does it ban nude images altogether, provided they follow the law.
+
+Instead, it prohibits AI platforms intended to generate realistic, non-consensual intimate images, video or audio of identifiable people, including child sexual abuse material.
+
+It also bans platforms that fail to reasonably safeguard against people misusing them to make nude deepfakes, and the deliberate use of AI to make them.
+
+But will the EU actually see a drop in sexual deepfakes? It is a good first step, according to experts.
+
+"It is going to make it harder for people to use and generate such content and that is a worthwhile goal in and of itself," said Philipp Hacker, professor for law and ethics of digital society at the European New School of Digital Studies at European University Viadrina.
+
+"Generally I think this is going to be a regulation that at least forces mainstream companies \[...] to think harder about safeguards for preventing this type of abuse," he added.
+
+But questions remain about enforcement and whether people will find workarounds through technology.
+
+## Is the EU's youth facing a crisis?
+
+Also in today's episode, we look at the number of young Europeans not in education, employment or training (NEET) after a landmark report showed this rate in the UK was the highest in a decade.
+
+Just over one in 10 (11%) 15- to 29-year-olds were NEET in the EU, down from just over 15% a decade ago.
+
+In the Netherlands (5.3%), Sweden (5.9%) and Slovenia (7.6%), the rate is very low compared to Romania (19.2%), Bulgaria (13.8%) and Greece (13.6%).
+
+## What is causing this divide?
+
+One factor at play here is the type of education young people receive. "Some of the countries with the best rates, they have higher rates of vocational education," Gayle Allard, economics professor at IE Business School, told Euronews Verify.
+
+"And so the young people leave school with more confidence, they have some contacts, they have some experience to bring to the job," she added.
+
+The number of entry-level white-collar jobs is decreasing, depriving young people with academic backgrounds of experience.
+
+There's also the issue of the normalisation of precarious work.
+
+"You will still end up going around on paid internships or getting only temporary contracts or just in general getting insecure jobs, and so when you do find employment you still might not earn enough to afford a life or even plan for the future," said Vita Davydova, board member at the European Youth Forum.
+
+But the biggest share of NEETs is not searching for a job unsuccessfully, but actually economically inactive, meaning they are neither working nor actively looking for a job. This is down to health problems and family caring responsibilities, which disproportionately affect women.
+
+"If this is not addressed, it can be a festering wound that will undermine not just the European economy, but the consensus over the European welfare state," Allard said.
+
+"The only way to maintain Europe's welfare state is to have a large population that is working and paying taxes," she continued. "So if this lacks, the welfare state is not sustainable. We need to bring the young people into this."
+
+## Watch Euronews Verify
+
+Join Euronews Verify live on TV, Euronews' website, and on digital platforms (YouTube, Facebook, X, and Instagram) **every weekday at 6:40 pm Brussels time.** In just under **11 minutes**, our new format goes beyond the headlines to make sense of what's happening, fact-checking and untangling the day's most pressing issues to explain why they matter to you.
+
+[Go to accessibility shortcuts](#accessibility-bar__menu)
+
+## Read more
+
+![](https://images.euronews.com/articles/stories/10/01/12/64/320x180_cmsv2_88593dcd-55de-5388-a78b-d54fa278d15b-10011264.jpg) ![](https://images.euronews.com/articles/stories/10/01/06/62/320x180_cmsv2_94fbc84e-f1f4-5257-bd0b-74f16e47ed3b-10010662.jpg) ![](https://images.euronews.com/articles/stories/09/99/89/69/320x180_cmsv2_303db96f-cc2c-59b2-bb01-1c86e151f7fb-9998969.jpg)
