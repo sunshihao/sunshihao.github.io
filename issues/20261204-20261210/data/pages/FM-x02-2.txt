@@ -1,0 +1,31 @@
+![U.S. consumer prices dip in November, but annual rate still 3.7%](https://image.cnbcfm.com/api/v1/image/108568182-17969098261796909822-50155077330-1080pnbcnews.jpg?v=1796909825&w=750&h=422&vtcrop=y)
+
+Consumer prices nudged lower in November as receding energy costs helped offset what otherwise has been persistent inflation, the Bureau of Labor Statistics reported Thursday.
+
+The [consumer price index](https://www.bls.gov/news.release/cpi.nr0.htm), a broad-based measure of goods and services costs across the U.S. economy, declined 0.1% for the month, putting the annual rate at 3.7%. Both readings were in line with the Dow Jones consensus.
+
+Excluding volatile food and energy, core CPI increased 0.2% in November, which set the annual rate at 2.9%, also meeting forecasts and signalling that price pressures were embedded in key areas.
+
+The headline CPI had risen 0.4% in October while core prices had increased 0.3%. The BLS did not release annual figures in October due to the government shutdown a year prior, which limited the bureau's ability to collect relevant data.
+
+[Stock market futures](https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html) held sharply negative following the release and Treasury yields were higher.
+
+The report comes a day after the Federal Reserve approved a [quarter percentage point increase](https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html) in benchmark interest rates, citing a need to get inflation back down to the central bank's 2% target. Officials approved the quarter-point hike unanimously and indicated they see at least two rate rises in 2027 even while they expect inflation to continue to drift lower.
+
+Markets also were pricing in about an 80% chance of another hike in January, according to the CME's FedWatch gauge of futures pricing.
+
+"Inflation may have come in as expected, but there is little reason for the Fed to feel comfortable," said George Brown, senior economist at Schroders. "While the White House may be calling for rate cuts, the economy is crying out for hikes."
+
+Energy prices were the main contributor to the decrease in prices, posting a 4.6% drop across the sector that included an 8.6% slide for gasoline.
+
+At the same time, the food index rose 0.5%, a number that included a 0.6% increase for food at home and an 11.5% surge in the cost of tomatoes, which were up 24% from a year ago. Shelter costs climbed 0.4%, putting the 12-month rate at 3.7%. New vehicle prices increased 0.2%, but used cars and trucks saw a 1.6% decrease.
+
+Household furnishings and operations, a sector with some sensitivity to tariffs, rose 0.7%. Prices for toys had been on the rise lately but fell 0.4% for the month, though the annual increase was 8.7%.
+
+The impact of AI-sensitive sectors was mixed. Information technology commodity prices fell 0.1% for the month, while computer software and accessories rose just 0.1%, though the annual rate was 25.4%.
+
+Fed policymakers use the personal consumption expenditures price index as their main inflation forecasting tool, though the CPI is part of the central bank dashboard when evaluating conditions. The Fed considers core inflation a better measure of long-term trends.
+
+While the November inflation report showed some relief at the gas pump, underlying details indicate that price pressures held.
+
+Falling energy prices, strong productivity growth and declining labor costs have provided some easing, while strong consumer buying and costs related to the artificial intelligence buildout have raised concerns about underlying pressure.

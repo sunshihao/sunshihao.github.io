@@ -1,0 +1,32 @@
+# As Google launches its AI agent 'minis,' Meta's Muse comes to Messenger | TechCrunch
+URL: https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/
+Published: 2026-12-09
+Author: Sarah Perez
+
+As Google launches its AI agent 'minis,' Meta's Muse comes to Messenger | TechCrunch
+
+Posted:
+
+9:50 AM PST · December 9, 2026
+
+Image Credits: Jakub Porzycki/NurPhoto / Getty Images
+
+- Sarah Perez
+
+# As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger
+
+After arriving in Instagram DMs last month, Meta’s AI agent Muse is now coming to Messenger chats, both directly in the stand-alone Messenger app and on Facebook, the company announced on Monday.
+
+The expansion will put Muse in front of more people in a format that already feels familiar to them — a messaging app — rather than requiring them to download a separate application just to run the AI assistant. (Messenger had 1.3 billion monthly users in 2017, but the company no longer breaks out the app’s individual users in its quarterly earnings reports.)
+
+With the addition of Messenger, Muse is now available across both of Meta’s messaging services, as it was already supported within WhatsApp.
+
+> 🚨 MUSE LAUNCH ALERT 🚨 muse is now available inside your chats on facebook and messenger! muse is already live in your ig dms and your whatsapp. all the apps you love, jollified. pic.twitter.com/ceNVzSq4co
+> 
+> — Alexandr Wang (@alexandr_wang) December 9, 2026
+
+Meta says that more than 10 million users currently use Muse, with the most popular activity so far being shopping — something Meta hopes to eventually monetize. CEO Mark Zuckerberg told investors that the company believes the AI agent will become profitable after it scales, adding that Meta is building out the capacity to serve “more than a billion people” over the next few years. He also admitted the application is still very compute-intensive to run today, but noted that the company aims to improve its cost efficiency by more than 10 times in the next year.
+
+Muse is facing competition from a growing number of startups that also offer personal AI agents, with Instinct, valued at $ 1 0 billion as of its last funding round, being one of the more popular entries into this space. Google, Anthropic, and OpenAI also now offer consumer-facing agents, with Dots, Duet, and, as of today’s launch, Google minis, respectively.
+
+© 2026 TechCrunch Media LLC.

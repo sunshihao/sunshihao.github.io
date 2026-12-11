@@ -1,0 +1,44 @@
+# Alibaba releases open Qwen4-35B-A3B model that can run on a 24 GB Mac | MLQ.ai
+URL: https://mlq.ai/news/alibaba-releases-open-qwen4-35b-a3b-model-that-can-run-on-a-24-gb-mac/
+Published: 2026-12-04
+Author: MLQ.ai Newsroom
+
+Alibaba releases open Qwen4-35B-A3B model that can run on a 24 GB Mac | MLQ.ai
+
+# Alibaba releases open Qwen4-35B-A3B model that can run on a 24 GB Mac
+
+ Dec 4, 2026 · 8:25 AM · By MLQ.ai Newsroom · Edited by Peter Foy · 3 min read 
+
+Key points
+
+- Qwen4-35B-A3B takes text, images and video and has a one-million-token context window [1] [2].
+- It is released under the Apache 2.0 license, which allows commercial use [1].
+- A 4-bit version needs about 21 to 25 GB of memory, according to Unsloth, which makes tools for running models locally [3].
+- Alibaba's published scores show it beating the older Qwen3.8-27B on most of 12 tests, but not all of them [1].
+
+Alibaba's Qwen team has released Qwen4-35B-A3B, an open AI model small enough to run on a well-equipped personal computer [1] [2]. The weights are on Hugging Face under the Apache 2.0 license [1].
+
+It follows Qwen4-Max, the much larger flagship Alibaba launched in November. Alibaba says the Qwen4 open model series is "now on its way" [1].
+
+## How it fits on a computer
+
+The model has about 35 billion main parameters but uses only about 3.8 billion of them for each token, the small chunk of text a model processes at a time [2]. That cuts the computing work for each answer.
+
+A further 20.5 billion parameters sit in a lookup table of short word sequences [2]. Unsloth says that table can be kept on a solid-state drive instead of in memory. It suggests a 4-bit version for a Mac or graphics card with 24 GB, and a smaller 3-bit version with a short context for 18 GB [3]. Compressing a model this way can reduce its quality.
+
+The full context window is 1,048,576 tokens [1]. Filling it would take more memory than those minimum setups provide.
+
+## What the benchmarks show
+
+Alibaba compared the model with two of its own earlier models and with Thinking Machines' Inkling 2 Mini [1]. Some of the scores come from Artificial Analysis and Mercor, and one test, Work360, was built by Alibaba [1].
+
+| Test | Qwen4-35B | Qwen3.8-27B | Inkling 2 Mini |
+| --- | --- | --- | --- |
+| DeepSWE v1.1 | 61.8 | 42.2 | 48.2 |
+| Terminal Bench 4.1 | 21.2 | 5.6 | 5.6 |
+| APEX Agents v1.1 | 59.0 | 47.5 | 50.9 |
+| GPQA | 86.9 | 89.2 | 86.9 |
+
+On GPQA, a test of graduate-level science questions, the new model scored below Qwen3.8-27B. Qwen3.8-Flash-Next, the model that previewed the Qwen4 design, still leads it on several tests, including FrontierCode, at 27.1 to 16.1 [1].
+
+Qwen4-35B-A3B scores on 12 tests, next to two earlier Qwen models and Inkling 2 Mini Source: Alibaba Qwen model card.

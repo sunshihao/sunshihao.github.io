@@ -1,0 +1,29 @@
+# UNHCR's statement on cybersecurity incident involving the Integrated Refugee Health Information System | UNHCR
+URL: https://www.unhcr.org/news/speeches-and-statements/unhcrs-statement-cybersecurity-incident-involving-integrated-refugee
+Published: 2026-12-04
+
+UNHCR's statement on cybersecurity incident involving the Integrated Refugee Health Information System | UNHCR
+
+# UNHCR's statement on cybersecurity incident involving the Integrated Refugee Health Information System 
+
+ 4 December 2026 
+
+© UNHCR
+
+UNHCR, the UN Refugee Agency, has identified a cybersecurity incident involving the Integrated Refugee Health Information System (iRHIS), a web-based platform used to collect, monitor and analyse refugee health and nutrition data to identify health needs and inform public health programming and response. An external threat actor exploited a vulnerability in the platform to gain unauthorized access to personal and health-related data held on it.
+
+The incident resulted in a personal data breach potentially affecting approximately 660,000 people, including some 140,000 whose data included sensitive health information across 11 countries*. We have not yet been able to determine who was responsible for the incident or their motives. At this stage, we are not aware of any evidence that the data has been publicly disclosed or misused. 
+
+We have taken a series of urgent steps to contain the incident, including taking the platform offline, and have fixed the vulnerability that was exploited. We are also completing a detailed investigation of its scope and impact. We are also further strengthening our security and data protection safeguards.
+
+Our main priority is the protection of people who may be affected, many of whom are refugees already facing difficult and vulnerable circumstances. We are assessing any risks arising from the incident and are taking measures to mitigate them, including informing and supporting affected individuals as appropriate, and in accordance with our data protection and privacy framework. 
+
+We urge anyone who may have gained unauthorized access to this information not to share, disclose or use it in any way that could cause further harm to the people concerned.
+
+We are working with relevant stakeholders as appropriate and will provide further information as the investigation progresses.
+
+* Note for potentially affected individuals: If you believe your data may have been affected, please check UNHCR’s local HELP website for further updates and information on how to contact UNHCR.
+
+* The countries affected are Bangladesh, Burkina Faso, Burundi, Cameroon, the Democratic Republic of the Congo, Ethiopia, Kenya, the Republic of the Congo, Rwanda, South Sudan and Tanzania.
+
+© UNHCR 2001-2026

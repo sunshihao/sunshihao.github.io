@@ -1,0 +1,4020 @@
+![U.S. flag](https://www.dol.gov/themes/opa_theme/img/flag-favicon-57.png)
+
+An official website of the United States government
+
+```
+Transmission of material in this release is embargoed until                                        
+8:30 a.m. (ET) Thursday, December 10, 2026          USDL-26-1764
+	
+Technical information: (202) 691-7000  *  cpi_info@bls.gov  *  www.bls.gov/cpi
+Media contact:         (202) 691-5902  *  PressOffice@bls.gov 
+
+CONSUMER PRICE INDEX - NOVEMBER 2026
+
+The Consumer Price Index for All Urban Consumers (CPI-U) decreased 0.1 percent on a seasonally adjusted basis in November 
+after rising 0.4 percent in October and 0.6 percent in September, the U.S. Bureau of Labor Statistics reported today. 
+Over the last 12 months, the all items index increased 3.7 percent before seasonal adjustment.
+
+The energy index declined 4.6 percent over the month following a 0.7-percent increase in October. The index for gasoline 
+fell 8.6 percent in November and was the largest contributor to the monthly all items decrease, more than offsetting 
+increases in other major indexes. The food index increased 0.5 percent in November, as the food at home index rose 0.6 
+percent and the food away from home index increased 0.3 percent. 
+
+The index for all items less food and energy rose 0.2 percent in November after rising 0.3 percent in each of the 
+preceding 3 months. The shelter index rose 0.4 percent over the month. Other indexes that increased in November include 
+household furnishings and operations, motor vehicle insurance, communication, personal care, and new vehicles. Conversely, 
+the index for used cars and trucks and the index for apparel were among the few major indexes that decreased in November.
+
+The all items index rose 3.7 percent for the 12 months ending November. The all items less food and energy index rose 2.9 
+percent over the year. The energy index increased 13.9 percent over the 12 months ending in November. The food index 
+increased 3.4 percent over the last year. 
+
+```
+
+Table A. Percent changes in CPI for All Urban Consumers (CPI-U): U.S. city average
+
+Seasonally adjusted changes from preceding monthUn-
+
+adjusted
+
+12-mos.
+
+ended
+
+Nov. 2026
+
+May
+
+2026
+
+Jun.
+
+2026
+
+Jul.
+
+2026
+
+Aug.
+
+2026
+
+Sep.
+
+2026
+
+Oct.
+
+2026
+
+Nov.
+
+2026
+
+All items
+
+0.5-0.40.10.40.60.4-0.13.7
+
+Food
+
+0.20.20.10.10.00.50.53.4
+
+Food at home
+
+0.10.2-0.10.0-0.10.40.63.1
+
+Food away from home([1](#cpi_pressa.f.1))
+
+0.30.20.30.30.20.50.33.9
+
+Energy
+
+3.9-5.7-1.52.15.20.7-4.613.9
+
+Energy commodities
+
+6.7-9.5-2.94.29.30.8-8.123.8
+
+Gasoline (all types)
+
+7.0-9.7-2.93.99.11.0-8.622.2
+
+Fuel oil
+
+3.8-9.2-1.710.115.32.0-12.051.9
+
+Energy services
+
+0.4-0.70.3-0.40.10.60.23.7
+
+Electricity
+
+0.6-1.00.1-0.20.20.90.73.7
+
+Utility (piped) gas service
+
+-0.50.50.7-1.1-0.3-0.8-1.73.5
+
+All items less food and energy
+
+0.20.00.20.30.30.30.22.9
+
+Commodities less food and energy commodities
+
+-0.1-0.10.20.10.30.2-0.10.7
+
+New vehicles
+
+-0.30.00.10.30.20.20.20.8
+
+Used cars and trucks
+
+0.1-0.20.40.40.7-1.2-1.6-4.9
+
+Apparel
+
+0.3-0.60.10.00.30.1-0.13.8
+
+Medical care commodities([1](#cpi_pressa.f.1))
+
+-0.7-0.2-0.6-0.2-0.70.50.4-2.6
+
+Services less energy services
+
+0.30.00.20.30.40.30.33.6
+
+Shelter
+
+0.30.10.10.30.40.30.43.7
+
+Transportation services
+
+-0.6-0.30.30.50.60.80.34.3
+
+Medical care services
+
+0.5-0.10.6-0.20.30.3-0.12.5
+
+Footnotes  
+[(1)]() Not seasonally adjusted.
+
+`Food The index for food rose 0.5 percent in November as it did in October. The food at home index increased 0.6 percent over the month. Five of the six major grocery store food group indexes increased in November, while the remaining index decreased. The index for other food at home increased 1.0 percent in November, as the index for soups rose 2.6 percent. The fruits and vegetables index increased 1.5 percent over the month, as the tomatoes index rose 11.5 percent. The index for meats, poultry, fish, and eggs rose 0.4 percent, and the index for nonalcoholic beverages increased 0.6 percent in November. The cereals and bakery products index increased 0.5 percent over the month. In contrast, the index for dairy and related products decreased 0.7 percent in November, as the index for cheese fell 2.6 percent. The food away from home index rose 0.3 percent in November. The index for full service meals and the index for limited service meals each increased 0.3 percent over the month. The food at home index rose 3.1 percent over the 12 months ending in November. The index for fruits and vegetables increased 6.7 percent, and the index for other food at home rose 3.5 percent over the year. The nonalcoholic beverages index increased 3.5 percent over the 12 months ending in November, and the cereals and bakery products index rose 2.4 percent over the same period. The index for meats, poultry, fish, and eggs increased 1.0 percent over the last 12 months. The dairy and related products index rose 1.1 percent over the year. The food away from home index rose 3.9 percent over the last year. The index for full service meals rose 4.2 percent, and the index for limited service meals rose 3.6 percent over the 12 months ending in November. Energy The index for energy decreased 4.6 percent in November after rising 0.7 percent in October. The gasoline index decreased 8.6 percent over the month after advancing 1.0 percent the previous month. (Before seasonal adjustment, gasoline prices decreased 11.3 percent in November.) The index for natural gas fell 1.7 percent over the month. In contrast, the electricity index increased 0.7 percent in November. The index for energy increased 13.9 percent over the past 12 months due in large part to the index for gasoline rising 22.2 percent over the same period. The natural gas index increased 3.5 percent over the 12 months ending in November, and the electricity index rose 3.7 percent. All items less food and energy The index for all items less food and energy rose 0.2 percent in November after rising 0.3 percent in each of the 3 preceding months. The shelter index increased 0.4 percent over the month after rising 0.3 percent in October. The index for owners' equivalent rent rose 0.3 percent in November, and the index for rent increased 0.2 percent. The lodging away from home index rose 4.3 percent in November after rising 0.6 percent the previous month. The index for household furnishings and operations increased 0.7 percent over the month after rising 0.2 percent in October. The motor vehicle insurance index rose 0.8 percent in November, and the communication index increased 0.5 percent. The index for personal care increased 0.4 percent in November, and the index for new vehicles rose 0.2 percent. The recreation index and the education index also increased over the month. The index for airline fares was unchanged in November. The medical care index was unchanged in November after rising 0.3 percent in October. The index for physicians' services rose 0.2 percent over the month, and the index for prescription drugs increased 0.3 percent. In contrast, the dental services index fell 0.4 percent in November. The index for hospital services was unchanged over the month. The index for used cars and trucks declined 1.6 percent in November after falling 1.2 percent in October. The apparel index decreased 0.1 percent over the month after increasing 0.1 percent in October. The index for all items less food and energy rose 2.9 percent over the past 12 months. The shelter index increased 3.7 percent over the last year. Other indexes with notable increases over the last year include airline fares (+29.7 percent), recreation (+4.3 percent), medical care (+1.6 percent), and education (+3.8 percent). Not seasonally adjusted CPI measures The Consumer Price Index for All Urban Consumers (CPI-U) increased 3.7 percent over the last 12 months to an index level of 336.040 (1982-84=100). For the month, the index fell 0.4 percent prior to seasonal adjustment. The Consumer Price Index for Urban Wage Earners and Clerical Workers (CPI-W) increased 3.6 percent over the last 12 months to an index level of 328.896 (1982-84=100). For the month, the index decreased 0.7 percent prior to seasonal adjustment. The Chained Consumer Price Index for All Urban Consumers (C-CPI-U) increased 3.5 percent over the last 12 months. For the month, the index decreased 0.4 percent on a not seasonally adjusted basis. Please note that the indexes for the past 10 to 12 months are subject to revision. _______________ The Consumer Price Index news release for December 2026 is scheduled to be published on Wednesday, January 13, 2027, at 8:30 a.m. (ET). ----------------------------------------------------------------------------------------------------------------- Upcoming Consumer Price Index Publication Changes With the publication of January 2027 CPI data on February 11, 2027, several index titles will change: "wireless telephone services" will change to "wireless telephone service"; "physicians' services" will change to "physician services"; "music instruments and accessories" will change to "music instruments and accessories including instrument rentals"; and "uncooked ground beef" will change to "ground beef." More information is available online at www.bls.gov/cpi/additional-resources/series-title-changes.htm ----------------------------------------------------------------------------------------------------------------- Technical Note Brief Explanation of the CPI The Consumer Price Index (CPI) measures the change in prices paid by consumers for goods and services. The CPI reflects spending patterns for each of two population groups: all urban consumers and urban wage earners and clerical workers. The all urban consumer group represents over 90 percent of the total U.S. population. It is based on the expenditures of almost all residents of urban or metropolitan areas, including professionals, the self-employed, the poor, the unemployed, and retired people, as well as urban wage earners and clerical workers. Not included in the CPI are the spending patterns of people living in rural nonmetropolitan areas, farming families, people in the Armed Forces, and those in institutions, such as prisons and mental hospitals. Consumer inflation for all urban consumers is measured by two indexes, namely, the Consumer Price Index for All Urban Consumers (CPI-U) and the Chained Consumer Price Index for All Urban Consumers (C-CPI-U). The Consumer Price Index for Urban Wage Earners and Clerical Workers (CPI-W) is based on the expenditures of households included in the CPI-U definition that meet two requirements: more than one-half of the household's income must come from clerical or wage occupations, and at least one of the household's earners must have been employed for at least 37 weeks during the previous 12 months. The CPI-W population represents approximately 30 percent of the total U.S. population and is a subset of the CPI-U population. The CPIs are based on prices of food, clothing, shelter, fuels, transportation, doctors' and dentists' services, drugs, and other goods and services that people buy for day-to-day living. Prices are collected each month in 75 urban areas across the country from about 6,000 housing units and approximately 22,000 retail establishments (department stores, supermarkets, hospitals, and other types of stores and service establishments). All taxes directly associated with the purchase and use of items are included in the index. Prices of fuels and a few other items are obtained every month in all 75 locations. Prices of most other commodities and services are collected every month in the three largest geographic areas and every other month in other areas. Prices of most goods and services are obtained by personal visit, telephone call, web, or app collection by the Bureau's trained representatives. In calculating the index, price changes for the various items in each location are aggregated using weights, which represent their importance in the spending of the appropriate population group. Local data are then combined to obtain a U.S. city average. For the CPI-U and CPI-W, separate indexes are also published by size of city, by region of the country, for cross-classifications of regions and population-size classes, and for 23 selected local areas. Area indexes do not measure differences in the level of prices among cities; they only measure the average change in prices for each area since the base period. For the C-CPI-U, data are issued only at the national level. The CPI-U and CPI-W are considered final when released, but the C-CPI-U is issued in preliminary form and subject to three subsequent quarterly revisions. The index measures price change from a designed reference date. For most of the CPI-U and the CPI-W, the reference base is 1982-84 equals 100. The reference base for the C-CPI-U is December 1999 equals 100. An increase of 7 percent from the reference base, for example, is shown as 107.000. Alternatively, that relationship can also be expressed as the price of a base period market basket of goods and services rising from $100 to $107. Sampling Error in the CPI The CPI is a statistical estimate that is subject to sampling error because it is based upon a sample of retail prices and not the complete universe of all prices. BLS calculates and publishes estimates of the 1-month, 2-month, 6-month, and 12-month percent change standard errors annually for the CPI-U. These standard error estimates can be used to construct confidence intervals for hypothesis testing. For example, the estimated standard error of the 1-month percent change is 0.04 percent for the U.S. all items CPI. This means that if we repeatedly sample from the universe of all retail prices using the same methodology, and estimate a percentage change for each sample, then 95 percent of these estimates will be within 0.08 percent of the 1-month percentage change based on all retail prices. For example, for a 1-month change of 0.2 percent in the all items CPI-U, we are 95 percent confident that the actual percent change based on all retail prices would fall between 0.12 and 0.28 percent. For the latest data, including information on how to use the estimates of standard error, see www.bls.gov/cpi/tables/variance-estimates/home.htm. Calculating Index Changes Movements of the indexes from 1 month to another are usually expressed as percent changes rather than changes in index points, because index point changes are affected by the level of the index in relation to its base period, while percent changes are not. The following table shows an example of using index values to calculate percent changes: Item A Item B Item C Year I 112.500 225.000 110.000 Year II 121.500 243.000 128.000 Change in index points 9.000 18.000 18.000 Percent change 9.0/112.500 x 100 = 8.0 18.0/225.000 x 100 = 8.0 18.0/110.000 x 100 = 16.4 Use of Seasonally Adjusted and Unadjusted Data The Consumer Price Index (CPI) program produces both unadjusted and seasonally adjusted data. Seasonally adjusted data are computed using seasonal factors derived by the X-13ARIMA-SEATS seasonal adjustment method. These factors are updated each February, and the new factors are used to revise the previous 5 years of seasonally adjusted data. The factors are available at www.bls.gov/web/cpi/cpi-seasonal-factors.xlsx. For more information on data revision scheduling, please see the Seasonal Adjustment questions and answers page at www.bls.gov/cpi/seasonal-adjustment/questions-and-answers.htm and the Timeline of Seasonal Adjustment Methodological Changes at www.bls.gov/cpi/seasonal-adjustment/timeline-seasonal-adjustment-methodology-changes.htm. How to Use Seasonally Adjusted and Unadjusted Data For analyzing short-term price trends in the economy, seasonally adjusted changes are usually preferred since they eliminate the effect of changes that normally occur at the same time and in about the same magnitude every year-such as price movements resulting from weather events, production cycles, model changeovers, holidays, and sales. This allows data users to focus on changes that are not typical for the time of year. The unadjusted data are of primary interest to consumers concerned about the prices they actually pay. Unadjusted data are also used extensively for escalation purposes. Many collective bargaining contract agreements and pension plans, for example, tie compensation changes to the Consumer Price Index before adjustment for seasonal variation. BLS advises against the use of seasonally adjusted data in escalation agreements because seasonally adjusted series are revised annually for five years. Intervention Analysis The Bureau of Labor Statistics uses intervention analysis seasonal adjustment (IASA) for some CPI series. Sometimes extreme values or sharp movements can distort the underlying seasonal pattern of price change. Intervention analysis seasonal adjustment is a process by which the distortions caused by such unusual events are estimated and removed from the data prior to calculation of seasonal factors. The resulting seasonal factors, which more accurately represent the seasonal pattern, are then applied to the unadjusted data. For example, this procedure was used for the motor fuel series to offset the effects of the 2009 return to normal pricing after the worldwide economic downturn in 2008. Retaining this outlier data during seasonal factor calculation would distort the computation of the seasonal portion of the time series data for motor fuel, so it was estimated and removed from the data prior to seasonal adjustment. Following that, seasonal factors were calculated based on this "prior adjusted" data. These seasonal factors represent a clearer picture of the seasonal pattern in the data. The last step is for motor fuel seasonal factors to be applied to the unadjusted data. For the seasonal factors introduced for January 2026, BLS adjusted 57 series using intervention analysis seasonal adjustment, including selected food and beverage items, motor fuels and vehicles. Revision of Seasonally Adjusted Indexes Seasonally adjusted data, including the U.S. city average all items index levels, are subject to revision for up to 5 years after their original release. Every year, economists in the CPI calculate new seasonal factors for seasonally adjusted series and apply them to the last 5 years of data. Seasonally adjusted indexes beyond the last 5 years of data are considered to be final and not subject to revision. For January 2026, revised seasonal factors and seasonally adjusted indexes for 2021 to 2025 were calculated and published. For series which are directly adjusted using the Census X-13ARIMA-SEATS seasonal adjustment software, the seasonal factors for 2025 will be applied to data for 2026 to produce the seasonally adjusted 2026 indexes. Series which are indirectly seasonally adjusted by summing seasonally adjusted component series have seasonal factors which are derived and are therefore not available in advance. Determining Seasonal Status Each year the seasonal status of every series is reevaluated based upon certain statistical criteria. Using these criteria, BLS economists determine whether a series should change its status from "not seasonally adjusted" to "seasonally adjusted", or vice versa. If any of the 81 components of the U.S. city average all items index change their seasonal adjustment status from seasonally adjusted to not seasonally adjusted, not seasonally adjusted data will be used in the aggregation of the dependent series for the last 5 years, but the seasonally adjusted indexes before that period will not be changed. For 2026, 36 of the 81 components of the U.S. city average all items index are not seasonally adjusted. Contact Information For additional information about the CPI visit www.bls.gov/cpi or contact the CPI Information and Analysis Section at 202-691-7000 or cpi_info@bls.gov. For additional information on seasonal adjustment in the CPI visit www.bls.gov/cpi/seasonal-adjustment/home.htm If you are deaf, hard of hearing, or have a speech disability, please dial 7-1-1 to access telecommunications relay services.`
+
+Table 1. Consumer Price Index for All Urban Consumers (CPI-U): U.S. city average, by expenditure category, November 2026 \[1982-84=100, unless otherwise noted]
+
+Expenditure categoryRelative
+
+importance
+
+Oct.
+
+2026
+
+Unadjusted indexesUnadjusted percent changeSeasonally adjusted percent change
+
+Nov.
+
+2025
+
+Oct.
+
+2026
+
+Nov.
+
+2026
+
+Nov.
+
+2025-
+
+Nov.
+
+2026
+
+Oct.
+
+2026-
+
+Nov.
+
+2026
+
+Aug.
+
+2026-
+
+Sep.
+
+2026
+
+Sep.
+
+2026-
+
+Oct.
+
+2026
+
+Oct.
+
+2026-
+
+Nov.
+
+2026
+
+All items
+
+100.000324.122337.511336.0403.7-0.40.60.4-0.1
+
+Food
+
+13.480341.721352.359353.2733.40.30.00.50.5
+
+Food at home
+
+8.176313.954322.876323.5703.10.2-0.10.40.6
+
+Cereals and bakery products
+
+1.013361.255369.068370.0672.40.30.10.00.5
+
+Meats, poultry, fish, and eggs
+
+1.944347.565351.844351.0801.0-0.2-0.50.50.4
+
+Dairy and related products([1](#cpipress1.f.1))
+
+0.734266.491271.311269.4931.1-0.7-0.90.6-0.7
+
+Fruits and vegetables
+
+1.283355.125373.930378.8886.71.30.50.61.5
+
+Nonalcoholic beverages and beverage materials
+
+0.985231.235239.221239.2453.50.00.9-0.30.6
+
+Other food at home
+
+2.218275.668284.335285.2143.50.3-0.20.71.0
+
+Food away from home([1](#cpipress1.f.1))
+
+5.304387.202400.850402.1633.90.30.20.50.3
+
+Energy
+
+7.602279.588340.061318.51213.9-6.35.20.7-4.6
+
+Energy commodities
+
+4.381283.746393.905351.15923.8-10.99.30.8-8.1
+
+Fuel oil
+
+0.139373.093641.785566.86851.9-11.715.32.0-12.0
+
+Motor fuel
+
+4.185277.520384.431341.99023.2-11.09.30.7-8.1
+
+Gasoline (all types)
+
+4.045276.152380.510337.53122.2-11.39.11.0-8.6
+
+Energy services
+
+3.221287.021298.282297.7073.7-0.20.10.60.2
+
+Electricity
+
+2.491294.939307.673305.9573.7-0.60.20.90.7
+
+Utility (piped) gas service
+
+0.730257.731263.875266.6463.51.1-0.3-0.8-1.7
+
+All items less food and energy
+
+78.919330.425339.921339.9682.90.00.30.30.2
+
+Commodities less food and energy commodities
+
+18.741166.693169.011167.8510.7-0.70.30.2-0.1
+
+Apparel
+
+2.456129.763138.437134.6683.8-2.70.30.1-0.1
+
+New vehicles
+
+3.726178.575180.039179.9580.80.00.20.20.2
+
+Used cars and trucks
+
+2.613186.367180.768177.193-4.9-2.00.7-1.2-1.6
+
+Medical care commodities([1](#cpipress1.f.1))
+
+1.383417.161404.929406.511-2.60.4-0.70.50.4
+
+Alcoholic beverages([1](#cpipress1.f.1))
+
+0.817298.310301.812301.3051.0-0.20.00.0-0.2
+
+Tobacco and smoking products([1](#cpipress1.f.1))([2](#cpipress1.f.2))
+
+0.450106.948112.425113.1685.80.70.70.30.7
+
+Services less energy services
+
+60.178435.344449.901450.9453.60.20.40.30.3
+
+Shelter
+
+35.232418.593432.745433.9603.70.30.40.30.4
+
+Rent of primary residence
+
+7.713439.275451.486452.5963.00.20.20.20.2
+
+Owners' equivalent rent of residences([3](#cpipress1.f.3))
+
+25.892432.724446.813448.0533.50.30.30.30.3
+
+Medical care services
+
+6.819639.455657.090655.5172.5-0.20.30.3-0.1
+
+Physicians' services([1](#cpipress1.f.1))
+
+1.652430.623441.260442.1982.70.20.00.40.2
+
+Hospital services([1](#cpipress1.f.1))([4](#cpipress1.f.4))
+
+2.177441.457466.615466.4275.70.00.70.80.0
+
+Transportation services
+
+6.338448.507466.366467.5914.30.30.60.80.3
+
+Motor vehicle maintenance and repair([1](#cpipress1.f.1))
+
+1.069445.325471.387474.4296.50.60.70.60.6
+
+Motor vehicle insurance
+
+2.531-854.597858.676-0.50.10.70.8
+
+Airline fares
+
+1.093254.924327.822330.73029.70.91.20.40.0
+
+Footnotes  
+[(1)]() Not seasonally adjusted.  
+[(2)]() Indexes on a December 2024=100 base.  
+[(3)]() Indexes on a December 1982=100 base.  
+[(4)]() Indexes on a December 1996=100 base.
+
+Table 2. Consumer Price Index for All Urban Consumers (CPI-U): U.S. city average, by detailed expenditure category, November 2026 \[1982-84=100, unless otherwise noted]
+
+Expenditure categoryRelative
+
+importance
+
+Oct.
+
+2026
+
+Unadjusted percent changeSeasonally adjusted percent change
+
+Nov.
+
+2025-
+
+Nov.
+
+2026
+
+Oct.
+
+2026-
+
+Nov.
+
+2026
+
+Aug.
+
+2026-
+
+Sep.
+
+2026
+
+Sep.
+
+2026-
+
+Oct.
+
+2026
+
+Oct.
+
+2026-
+
+Nov.
+
+2026
+
+All items
+
+100.0003.7-0.40.60.4-0.1
+
+Food
+
+13.4803.40.30.00.50.5
+
+Food at home
+
+8.1763.10.2-0.10.40.6
+
+Cereals and bakery products
+
+1.0132.40.30.10.00.5
+
+Cereals and cereal products
+
+0.3061.50.60.8-0.80.9
+
+Flour and prepared flour mixes
+
+0.037-2.0-3.4-1.30.8-0.9
+
+Breakfast cereal([1](#cpipress2.f.1))
+
+0.1300.61.70.9-1.51.7
+
+Rice, pasta, cornmeal
+
+0.1393.40.61.20.10.4
+
+Rice([1](#cpipress2.f.1))([2](#cpipress2.f.2))([3](#cpipress2.f.3))
+
+-4.72.21.1-1.42.2
+
+Bakery products([1](#cpipress2.f.1))
+
+0.7082.90.10.00.20.1
+
+Bread([1](#cpipress2.f.1))([2](#cpipress2.f.2))
+
+0.1694.11.9-0.1-0.61.9
+
+White bread([1](#cpipress2.f.1))([3](#cpipress2.f.3))
+
+-4.61.60.1-0.51.6
+
+Bread other than white([1](#cpipress2.f.1))([3](#cpipress2.f.3))
+
+-4.12.5-0.2-0.72.5
+
+Fresh biscuits, rolls, muffins([1](#cpipress2.f.1))([2](#cpipress2.f.2))
+
+0.1172.5-0.90.21.3-0.9
+
+Cakes, cupcakes, and cookies([1](#cpipress2.f.1))
+
+0.2071.7-0.6-0.61.4-0.6
+
+Cookies([1](#cpipress2.f.1))([3](#cpipress2.f.3))
+
+-1.8-0.6-1.21.5-0.6
+
+Fresh cakes and cupcakes([1](#cpipress2.f.1))([3](#cpipress2.f.3))
+
+-1.0-0.3-0.61.7-0.3
+
+Other bakery products
+
+0.2143.2-0.10.5-1.01.4
+
+Fresh sweetrolls, coffeecakes, doughnuts([1](#cpipress2.f.1))([3](#cpipress2.f.3))
+
+-4.0-0.21.93.5-0.2
+
+Crackers, bread, and cracker products([3](#cpipress2.f.3))
+
+-3.1-0.3-1.9-0.51.9
+
+Frozen and refrigerated bakery products, pies, tarts, turnovers([3](#cpipress2.f.3))
+
+-1.80.04.0-4.82.2
+
+Meats, poultry, fish, and eggs
+
+1.9441.0-0.2-0.50.50.4
+
+Meats, poultry, and fish
+
+1.8281.9-0.1-0.40.50.5
+
+Meats
+
+1.1571.2-0.3-0.90.60.4
+
+Beef and veal
+
+0.6273.30.6-1.00.91.4
+
+Uncooked ground beef
+
+0.2353.2-1.0-0.81.2-0.6
+
+Uncooked beef roasts([2](#cpipress2.f.2))
+
+0.082-0.13.7-3.6-0.13.5
+
+Uncooked beef steaks([2](#cpipress2.f.2))
+
+0.2355.51.1-1.01.72.8
+
+Uncooked other beef and veal([1](#cpipress2.f.1))([2](#cpipress2.f.2))
+
+0.0742.21.10.00.91.1
+
+Pork
+
+0.333-1.5-2.2-1.00.1-1.1
+
+Bacon, breakfast sausage, and related products([2](#cpipress2.f.2))
+
+0.132-2.2-4.5-0.40.8-2.7
+
+Bacon and related products([3](#cpipress2.f.3))
+
+--3.9-3.5-0.5-0.5-2.3
+
+Breakfast sausage and related products([2](#cpipress2.f.2))([3](#cpipress2.f.3))
+
+-0.6-5.71.01.3-3.1
+
+Ham
+
+0.066-1.6-2.60.9-1.7-0.8
+
+Ham, excluding canned([3](#cpipress2.f.3))
+
+--2.1-2.51.7-2.2-1.2
+
+Pork chops([1](#cpipress2.f.1))
+
+0.0433.90.1-0.6-1.00.1
+
+Other pork including roasts, steaks, and ribs([1](#cpipress2.f.1))([2](#cpipress2.f.2))
+
+0.093-3.70.2-2.30.40.2
+
+Other meats
+
+0.197-0.70.1-0.50.30.1
+
+Frankfurters([3](#cpipress2.f.3))
+
+-0.61.6-2.4-0.91.1
+
+Lunchmeats([1](#cpipress2.f.1))([2](#cpipress2.f.2))([3](#cpipress2.f.3))
+
+--2.8-0.4-0.31.6-0.4
+
+Poultry
+
+0.3551.4-0.90.70.8-0.2
+
+Chicken([2](#cpipress2.f.2))
+
+0.2790.40.31.30.50.7
+
+Fresh whole chicken([3](#cpipress2.f.3))
+
+-2.62.33.9-0.82.2
+
+Fresh and frozen chicken parts([3](#cpipress2.f.3))
+
+--0.4-0.20.30.80.5
+
+Other uncooked poultry including turkey([2](#cpipress2.f.2))
+
+0.0765.3-5.4-1.21.9-3.9
+
+Fish and seafood([1](#cpipress2.f.1))
+
+0.3165.51.30.10.11.3
+
+Fresh fish and seafood([1](#cpipress2.f.1))([2](#cpipress2.f.2))
+
+0.1655.11.80.1-0.71.8
+
+Processed fish and seafood([2](#cpipress2.f.2))
+
+0.1516.00.70.41.8-0.5
+
+Shelf stable fish and seafood([1](#cpipress2.f.1))([3](#cpipress2.f.3))
+
+-6.62.70.61.12.7
+
+Frozen fish and seafood([3](#cpipress2.f.3))
+
+-4.9-0.40.00.6-1.4
+
+Eggs
+
+0.116-11.8-1.5-1.30.6-1.3
+
+Dairy and related products([1](#cpipress2.f.1))
+
+0.7341.1-0.7-0.90.6-0.7
+
+Milk([1](#cpipress2.f.1))([2](#cpipress2.f.2))
+
+0.1874.01.1-2.0-0.31.1
+
+Fresh whole milk([1](#cpipress2.f.1))([3](#cpipress2.f.3))
+
+-4.92.1-2.1-1.22.1
+
+Fresh milk other than whole([1](#cpipress2.f.1))([2](#cpipress2.f.2))([3](#cpipress2.f.3))
+
+-4.00.9-1.90.00.9
+
+Cheese and related products([1](#cpipress2.f.1))
+
+0.250-1.2-2.60.21.3-2.6
+
+Ice cream and related products
+
+0.1070.01.2-1.31.00.7
+
+Other dairy and related products([2](#cpipress2.f.2))
+
+0.1892.0-1.0-0.81.1-0.1
+
+Fruits and vegetables
+
+1.2836.71.30.50.61.5
+
+Fresh fruits and vegetables
+
+1.0207.42.10.50.81.7
+
+Fresh fruits
+
+0.5345.51.80.8-0.40.9
+
+Apples
+
+0.0757.4-0.31.0-1.61.5
+
+Bananas([1](#cpipress2.f.1))
+
+0.058-1.3-0.31.0-0.2-0.3
+
+Citrus fruits([2](#cpipress2.f.2))
+
+0.0793.3-3.2-0.9-0.4-3.3
+
+Oranges, including tangerines([3](#cpipress2.f.3))
+
+--1.3-6.2-1.0-0.2-4.8
+
+Other fresh fruits([2](#cpipress2.f.2))
+
+0.3227.03.91.0-1.41.9
+
+Fresh vegetables
+
+0.4869.52.50.12.22.5
+
+Potatoes
+
+0.0699.9-4.30.60.91.8
+
+Lettuce
+
+0.04411.75.33.97.91.4
+
+Tomatoes
+
+0.06624.014.51.41.711.5
+
+Other fresh vegetables
+
+0.3076.01.1-0.72.01.0
+
+Processed fruits and vegetables([2](#cpipress2.f.2))
+
+0.2634.2-1.80.5-0.30.6
+
+Canned fruits and vegetables([2](#cpipress2.f.2))
+
+0.0996.4-2.00.2-0.51.0
+
+Canned fruits([1](#cpipress2.f.1))([2](#cpipress2.f.2))([3](#cpipress2.f.3))
+
+-4.8-0.7-0.30.1-0.7
+
+Canned vegetables([2](#cpipress2.f.2))([3](#cpipress2.f.3))
+
+-6.6-3.00.5-1.20.9
+
+Frozen fruits and vegetables([2](#cpipress2.f.2))
+
+0.0854.9-3.01.00.4-1.0
+
+Frozen vegetables([3](#cpipress2.f.3))
+
+-5.0-4.21.40.6-1.4
+
+Other processed fruits and vegetables including dried([2](#cpipress2.f.2))
+
+0.0791.1-0.21.0-0.91.3
+
+Dried beans, peas, and lentils([1](#cpipress2.f.1))([2](#cpipress2.f.2))([3](#cpipress2.f.3))
+
+-2.00.60.3-1.50.6
+
+Nonalcoholic beverages and beverage materials
+
+0.9853.50.00.9-0.30.6
+
+Juices and nonalcoholic drinks([2](#cpipress2.f.2))
+
+0.6774.5-0.41.10.80.3
+
+Carbonated drinks
+
+0.3315.4-1.21.5-0.30.2
+
+Frozen noncarbonated juices and drinks([1](#cpipress2.f.1))([2](#cpipress2.f.2))
+
+0.0041.2-0.9-1.42.2-0.9
+
+Nonfrozen noncarbonated juices and drinks([2](#cpipress2.f.2))
+
+0.3423.80.31.01.50.5
+
+Beverage materials including coffee and tea([2](#cpipress2.f.2))
+
+0.3071.21.00.5-2.41.2
+
+Coffee
+
+0.2132.50.90.9-3.61.6
+
+Roasted coffee([3](#cpipress2.f.3))
+
+-1.10.31.8-4.61.0
+
+Instant coffee([1](#cpipress2.f.1))([3](#cpipress2.f.3))
+
+-6.73.3-3.3-0.93.3
+
+Other beverage materials including tea([1](#cpipress2.f.1))([2](#cpipress2.f.2))
+
+0.094-0.51.4-1.30.31.4
+
+Other food at home
+
+2.2183.50.3-0.20.71.0
+
+Sugar and sweets
+
+0.3274.2-0.50.00.6-0.3
+
+Sugar and sugar substitutes
+
+0.031-1.1-4.2-0.10.4-1.8
+
+Candy and chewing gum([2](#cpipress2.f.2))
+
+0.2425.0-0.20.30.9-0.5
+
+Other sweets([1](#cpipress2.f.1))([2](#cpipress2.f.2))
+
+0.0543.40.3-0.7-0.90.3
+
+Fats and oils
+
+0.2210.5-1.1-0.20.60.7
+
+Butter and margarine([2](#cpipress2.f.2))
+
+0.062-5.2-3.1-2.32.0-0.8
+
+Butter([3](#cpipress2.f.3))
+
+--8.4-4.1-2.71.4-1.7
+
+Margarine([3](#cpipress2.f.3))
+
+--0.2-1.6-1.73.20.3
+
+Salad dressing([1](#cpipress2.f.1))([2](#cpipress2.f.2))
+
+0.051-0.20.51.3-1.10.5
+
+Other fats and oils including peanut butter([2](#cpipress2.f.2))
+
+0.1084.0-0.80.80.20.9
+
+Peanut butter([1](#cpipress2.f.1))([2](#cpipress2.f.2))([3](#cpipress2.f.3))
+
+-8.80.11.11.70.1
+
+Other foods
+
+1.6703.70.7-0.30.81.2
+
+Soups
+
+0.0844.80.61.0-1.02.6
+
+Frozen and freeze dried prepared foods
+
+0.2911.00.50.11.00.7
+
+Snacks
+
+0.3622.60.8-1.61.01.6
+
+Spices, seasonings, condiments, sauces
+
+0.3172.9-2.6-0.30.2-1.1
+
+Salt and other seasonings and spices([2](#cpipress2.f.2))([3](#cpipress2.f.3))
+
+-1.0-2.3-0.9-1.0-1.1
+
+Olives, pickles, relishes([2](#cpipress2.f.2))([3](#cpipress2.f.3))
+
+-7.0-1.3-1.62.5-1.6
+
+Sauces and gravies([2](#cpipress2.f.2))([3](#cpipress2.f.3))
+
+-2.4-3.4-0.22.6-2.7
+
+Other condiments([3](#cpipress2.f.3))
+
+-4.3-0.71.0-3.02.5
+
+Baby food and formula([1](#cpipress2.f.1))([2](#cpipress2.f.2))
+
+0.0534.40.0-1.05.10.0
+
+Other miscellaneous foods([1](#cpipress2.f.1))([2](#cpipress2.f.2))
+
+0.5636.12.60.50.72.6
+
+Prepared salads([3](#cpipress2.f.3))([4](#cpipress2.f.4))
+
+-2.00.7-0.50.60.4
+
+Food away from home([1](#cpipress2.f.1))
+
+5.3043.90.30.20.50.3
+
+Full service meals and snacks([1](#cpipress2.f.1))([2](#cpipress2.f.2))
+
+2.3584.20.30.30.70.3
+
+Limited service meals and snacks([1](#cpipress2.f.1))([2](#cpipress2.f.2))
+
+2.6443.60.30.20.40.3
+
+Food at employee sites and schools([1](#cpipress2.f.1))([2](#cpipress2.f.2))
+
+0.0644.00.30.50.00.3
+
+Food at elementary and secondary schools([1](#cpipress2.f.1))([3](#cpipress2.f.3))([5](#cpipress2.f.5))
+
+\------
+
+Food from vending machines and mobile vendors([1](#cpipress2.f.1))([2](#cpipress2.f.2))
+
+0.0533.50.2-0.20.50.2
+
+Other food away from home([2](#cpipress2.f.2))
+
+0.1843.90.10.00.20.4
+
+Energy
+
+7.60213.9-6.35.20.7-4.6
+
+Energy commodities
+
+4.38123.8-10.99.30.8-8.1
+
+Fuel oil and other fuels
+
+0.19635.3-6.810.22.4-7.5
+
+Fuel oil
+
+0.13951.9-11.715.32.0-12.0
+
+Propane, kerosene, and firewood([6](#cpipress2.f.6))
+
+0.05710.54.90.21.84.0
+
+Motor fuel
+
+4.18523.2-11.09.30.7-8.1
+
+Gasoline (all types)
+
+4.04522.2-11.39.11.0-8.6
+
+Gasoline, unleaded regular([3](#cpipress2.f.3))
+
+-22.7-11.79.51.0-9.0
+
+Gasoline, unleaded midgrade([3](#cpipress2.f.3))([7](#cpipress2.f.7))
+
+-21.1-10.07.81.3-7.5
+
+Gasoline, unleaded premium([3](#cpipress2.f.3))
+
+-20.1-9.07.11.1-6.4
+
+Other motor fuels([1](#cpipress2.f.1))([2](#cpipress2.f.2))
+
+0.14057.8-3.711.92.7-3.7
+
+Energy services
+
+3.2213.7-0.20.10.60.2
+
+Electricity
+
+2.4913.7-0.60.20.90.7
+
+Utility (piped) gas service
+
+0.7303.51.1-0.3-0.8-1.7
+
+All items less food and energy
+
+78.9192.90.00.30.30.2
+
+Commodities less food and energy commodities
+
+18.7410.7-0.70.30.2-0.1
+
+Household furnishings and supplies([8](#cpipress2.f.8))
+
+3.3061.40.3-0.20.70.9
+
+Window and floor coverings and other linens([2](#cpipress2.f.2))
+
+0.223-1.50.1-2.4-0.11.3
+
+Floor coverings([1](#cpipress2.f.1))([2](#cpipress2.f.2))
+
+0.066-2.5-2.4-0.60.4-2.4
+
+Window coverings([1](#cpipress2.f.1))([2](#cpipress2.f.2))
+
+0.0431.81.2-1.5-0.81.2
+
+Other linens([2](#cpipress2.f.2))
+
+0.114-2.41.2-4.6-0.33.1
+
+Furniture and bedding([1](#cpipress2.f.1))
+
+0.841-1.9-0.6-0.81.2-0.6
+
+Bedroom furniture([1](#cpipress2.f.1))
+
+0.287-1.7-1.0-2.21.5-1.0
+
+Living room, kitchen, and dining room furniture([1](#cpipress2.f.1))([2](#cpipress2.f.2))
+
+0.424-1.2-0.7-0.11.1-0.7
+
+Other furniture([2](#cpipress2.f.2))
+
+0.125-4.30.2-1.90.20.5
+
+Appliances([2](#cpipress2.f.2))
+
+0.1971.1-0.9-0.71.3-0.1
+
+Major appliances([2](#cpipress2.f.2))
+
+0.064-0.6-0.20.01.40.9
+
+Laundry equipment([1](#cpipress2.f.1))([3](#cpipress2.f.3))
+
+-5.5-0.70.1-0.9-0.7
+
+Other appliances([2](#cpipress2.f.2))
+
+0.1312.2-1.2-0.71.2-0.6
+
+Other household equipment and furnishings([2](#cpipress2.f.2))
+
+0.5433.50.81.80.81.8
+
+Clocks, lamps, and decorator items([1](#cpipress2.f.1))
+
+0.3102.01.72.1-0.51.7
+
+Indoor plants and flowers([9](#cpipress2.f.9))
+
+0.1184.30.01.22.9-0.3
+
+Dishes and flatware([1](#cpipress2.f.1))([2](#cpipress2.f.2))
+
+0.04512.1-2.50.91.3-2.5
+
+Nonelectric cookware and tableware([2](#cpipress2.f.2))
+
+0.0694.10.11.80.61.0
+
+Tools, hardware, outdoor equipment and supplies([1](#cpipress2.f.1))([2](#cpipress2.f.2))
+
+0.6712.3-0.20.50.1-0.2
+
+Tools, hardware and supplies([2](#cpipress2.f.2))
+
+0.2103.7-0.3-0.31.40.2
+
+Outdoor equipment and supplies([1](#cpipress2.f.1))([2](#cpipress2.f.2))
+
+0.2851.30.00.6-0.40.0
+
+Housekeeping supplies([1](#cpipress2.f.1))
+
+0.8303.81.4-0.10.91.4
+
+Household cleaning products([1](#cpipress2.f.1))([2](#cpipress2.f.2))
+
+0.2992.40.4-0.20.50.4
+
+Household paper products([1](#cpipress2.f.1))([2](#cpipress2.f.2))
+
+0.1732.40.8-1.42.90.8
+
+Miscellaneous household products([1](#cpipress2.f.1))([2](#cpipress2.f.2))
+
+0.3575.72.60.60.32.6
+
+Apparel
+
+2.4563.8-2.70.30.1-0.1
+
+Men's and boys' apparel
+
+0.6134.4-2.31.1-0.1-0.2
+
+Men's apparel
+
+0.4863.7-1.90.00.00.1
+
+Men's suits, sport coats, and outerwear
+
+0.0981.4-1.31.9-1.8-0.9
+
+Men's underwear, nightwear, swimwear, and accessories
+
+0.1337.0-0.6-0.81.51.0
+
+Men's shirts and sweaters([2](#cpipress2.f.2))
+
+0.1333.0-3.7-0.7-0.5-1.2
+
+Men's pants and shorts
+
+0.1182.9-2.00.21.80.7
+
+Boys' apparel
+
+0.1267.2-3.85.0-1.1-0.4
+
+Women's and girls' apparel
+
+0.9653.0-3.3-0.8-0.60.6
+
+Women's apparel
+
+0.8162.7-3.1-0.7-0.80.7
+
+Women's outerwear
+
+0.0691.0-1.6-1.80.83.1
+
+Women's dresses
+
+0.1131.0-3.3-5.63.70.2
+
+Women's suits and separates([2](#cpipress2.f.2))
+
+0.3791.2-5.1-0.4-2.6-0.5
+
+Women's underwear, nightwear, swimwear, and accessories([2](#cpipress2.f.2))
+
+0.2386.4-0.2-0.10.41.1
+
+Girls' apparel
+
+0.1495.4-4.2-1.40.40.4
+
+Footwear
+
+0.6023.6-2.70.51.0-1.6
+
+Men's footwear
+
+0.1995.5-2.2-0.21.0-2.0
+
+Boys' and girls' footwear([1](#cpipress2.f.1))
+
+0.1250.7-3.22.71.2-3.2
+
+Women's footwear
+
+0.2783.7-2.80.70.9-1.3
+
+Infants' and toddlers' apparel
+
+0.097-4.8-3.72.3-0.2-1.8
+
+Jewelry and watches([6](#cpipress2.f.6))
+
+0.17911.6-0.91.91.52.5
+
+Watches([1](#cpipress2.f.1))([6](#cpipress2.f.6))
+
+0.0368.01.50.4-0.61.5
+
+Jewelry([6](#cpipress2.f.6))
+
+0.14312.5-1.51.91.92.8
+
+Transportation commodities less motor fuel([8](#cpipress2.f.8))
+
+6.751-1.4-0.90.4-0.4-0.6
+
+New vehicles
+
+3.7260.80.00.20.20.2
+
+New cars([3](#cpipress2.f.3))
+
+-1.5-0.20.40.30.1
+
+New trucks([3](#cpipress2.f.3))([10](#cpipress2.f.10))
+
+-0.70.00.20.20.2
+
+Used cars and trucks
+
+2.613-4.9-2.00.7-1.2-1.6
+
+Motor vehicle parts and equipment([1](#cpipress2.f.1))
+
+0.3380.8-1.20.40.2-1.2
+
+Tires([1](#cpipress2.f.1))
+
+0.2830.3-1.50.40.3-1.5
+
+Vehicle accessories other than tires([1](#cpipress2.f.1))([2](#cpipress2.f.2))
+
+0.0553.90.20.1-0.30.2
+
+Vehicle parts and equipment other than tires([1](#cpipress2.f.1))([3](#cpipress2.f.3))
+
+--1.3-1.2-0.7-0.4-1.2
+
+Motor oil, coolant, and fluids([1](#cpipress2.f.1))([3](#cpipress2.f.3))
+
+-9.31.81.00.31.8
+
+Medical care commodities([1](#cpipress2.f.1))
+
+1.383-2.60.4-0.70.50.4
+
+Medicinal drugs([1](#cpipress2.f.1))([8](#cpipress2.f.8))
+
+1.253-2.80.3-0.80.40.3
+
+Prescription drugs([1](#cpipress2.f.1))
+
+0.894-3.80.3-1.20.30.3
+
+Nonprescription drugs([8](#cpipress2.f.8))
+
+0.359-0.40.21.30.90.2
+
+Medical equipment and supplies([1](#cpipress2.f.1))([8](#cpipress2.f.8))
+
+0.1300.81.20.41.41.2
+
+Recreation commodities([8](#cpipress2.f.8))
+
+1.9384.4-0.70.90.7-0.4
+
+Video and audio products([8](#cpipress2.f.8))
+
+0.2654.5-1.0-0.11.80.0
+
+Televisions([11](#cpipress2.f.11))
+
+0.1103.8-1.2-1.93.30.9
+
+Other video equipment([11](#cpipress2.f.11))
+
+0.02016.9-0.94.56.31.1
+
+Audio equipment([1](#cpipress2.f.1))
+
+0.045-2.7-2.51.4-0.5-2.5
+
+Recorded music and music subscriptions([1](#cpipress2.f.1))([2](#cpipress2.f.2))
+
+0.0847.6-0.20.30.3-0.2
+
+Pets and pet products([1](#cpipress2.f.1))
+
+0.5992.40.0-0.30.70.0
+
+Pet food and treats([1](#cpipress2.f.1))([2](#cpipress2.f.2))([3](#cpipress2.f.3))
+
+-2.50.10.00.40.1
+
+Purchase of pets, pet supplies, accessories([1](#cpipress2.f.1))([2](#cpipress2.f.2))([3](#cpipress2.f.3))
+
+-0.8-0.7-0.81.0-0.7
+
+Sporting goods([1](#cpipress2.f.1))
+
+0.5313.4-1.70.4-0.4-1.7
+
+Sports vehicles including bicycles([1](#cpipress2.f.1))
+
+0.2894.0-2.40.9-0.7-2.4
+
+Sports equipment([1](#cpipress2.f.1))
+
+0.2312.7-0.8-0.20.0-0.8
+
+Photographic equipment and supplies([1](#cpipress2.f.1))
+
+0.024-3.5-0.8-0.1-1.1-0.8
+
+Photographic equipment([1](#cpipress2.f.1))([2](#cpipress2.f.2))([3](#cpipress2.f.3))
+
+--3.9-0.70.0-1.2-0.7
+
+Recreational reading materials([1](#cpipress2.f.1))
+
+0.1199.21.22.21.61.2
+
+Newspapers and magazines([1](#cpipress2.f.1))([2](#cpipress2.f.2))
+
+0.06119.2-0.93.94.5-0.9
+
+Recreational books([1](#cpipress2.f.1))([2](#cpipress2.f.2))
+
+0.058-0.13.50.6-1.23.5
+
+Other recreational goods([2](#cpipress2.f.2))
+
+0.3997.9-0.83.51.5-0.1
+
+Toys
+
+0.3138.7-1.44.21.8-0.4
+
+Toys, games, hobbies and playground equipment([2](#cpipress2.f.2))([3](#cpipress2.f.3))
+
+-8.1-1.65.12.1-0.8
+
+Sewing machines, fabric and supplies([1](#cpipress2.f.1))([2](#cpipress2.f.2))
+
+0.0275.04.0-0.3-0.14.0
+
+Music instruments and accessories([1](#cpipress2.f.1))([2](#cpipress2.f.2))
+
+0.0423.10.01.00.30.0
+
+Education and communication commodities([8](#cpipress2.f.8))
+
+0.790-1.8-0.70.90.5-0.1
+
+Educational books and supplies([1](#cpipress2.f.1))
+
+0.0383.0-0.40.21.5-0.4
+
+College textbooks([1](#cpipress2.f.1))([3](#cpipress2.f.3))([12](#cpipress2.f.12))
+
+-2.2-0.3-0.12.6-0.3
+
+Information technology commodities([8](#cpipress2.f.8))
+
+0.752-2.0-0.70.90.4-0.1
+
+Computers, peripherals, and smart home assistants([1](#cpipress2.f.1))([4](#cpipress2.f.4))
+
+0.32310.5-2.51.40.5-2.5
+
+Computer software and accessories([1](#cpipress2.f.1))([2](#cpipress2.f.2))
+
+0.03025.40.10.4-1.50.1
+
+Telephone hardware, calculators, and other consumer information items([11](#cpipress2.f.11))
+
+0.399-11.50.70.60.51.9
+
+Smartphones([1](#cpipress2.f.1))([3](#cpipress2.f.3))([13](#cpipress2.f.13))
+
+--8.50.00.41.40.0
+
+Alcoholic beverages([1](#cpipress2.f.1))
+
+0.8171.0-0.20.00.0-0.2
+
+Alcoholic beverages at home
+
+0.382-0.7-0.30.0-0.2-0.1
+
+Beer, ale, and other malt beverages at home([1](#cpipress2.f.1))
+
+0.1321.5-0.10.00.1-0.1
+
+Distilled spirits at home([1](#cpipress2.f.1))
+
+0.086-2.5-0.5-0.2-0.9-0.5
+
+Whiskey at home([1](#cpipress2.f.1))([3](#cpipress2.f.3))
+
+---1.0-0.3-0.4-1.0
+
+Distilled spirits, excluding whiskey, at home([1](#cpipress2.f.1))([3](#cpipress2.f.3))
+
+--3.00.1-0.4-1.50.1
+
+Wine at home
+
+0.164-1.5-0.40.20.0-0.2
+
+Alcoholic beverages away from home([1](#cpipress2.f.1))
+
+0.4352.60.0-0.10.20.0
+
+Beer, ale, and other malt beverages away from home([1](#cpipress2.f.1))([2](#cpipress2.f.2))([3](#cpipress2.f.3))
+
+-2.30.1-0.20.20.1
+
+Wine away from home([1](#cpipress2.f.1))([2](#cpipress2.f.2))([3](#cpipress2.f.3))
+
+-1.3-0.20.00.0-0.2
+
+Distilled spirits away from home([1](#cpipress2.f.1))([2](#cpipress2.f.2))([3](#cpipress2.f.3))
+
+-3.60.2-0.10.50.2
+
+Other goods([8](#cpipress2.f.8))
+
+1.3004.20.30.10.30.4
+
+Tobacco and smoking products([1](#cpipress2.f.1))([11](#cpipress2.f.11))
+
+0.4505.80.70.70.30.7
+
+Cigarettes([1](#cpipress2.f.1))([2](#cpipress2.f.2))
+
+0.3306.71.00.80.11.0
+
+Tobacco products other than cigarettes([1](#cpipress2.f.1))([2](#cpipress2.f.2))
+
+0.1153.1-0.40.50.8-0.4
+
+Personal care products
+
+0.6682.9-0.1-0.40.40.2
+
+Hair, dental, shaving, and miscellaneous personal care products([1](#cpipress2.f.1))([2](#cpipress2.f.2))
+
+0.3182.80.40.8-0.60.4
+
+Cosmetics, perfume, bath, nail preparations and implements([1](#cpipress2.f.1))
+
+0.3403.0-0.7-0.91.2-0.7
+
+Miscellaneous personal goods([2](#cpipress2.f.2))
+
+0.1815.80.80.10.20.6
+
+Stationery, stationery supplies, gift wrap([3](#cpipress2.f.3))
+
+-5.71.52.9-1.3-0.3
+
+Services less energy services
+
+60.1783.60.20.40.30.3
+
+Shelter
+
+35.2323.70.30.40.30.4
+
+Rent of shelter([14](#cpipress2.f.14))
+
+34.9463.70.30.40.30.4
+
+Rent of primary residence
+
+7.7133.00.20.20.20.2
+
+Lodging away from home([2](#cpipress2.f.2))
+
+1.34110.30.52.00.64.3
+
+Lodging while at school([14](#cpipress2.f.14))
+
+0.2193.70.10.40.30.3
+
+Other lodging away from home including hotels and motels
+
+1.12211.70.62.30.75.0
+
+Owners' equivalent rent of residences([14](#cpipress2.f.14))
+
+25.8923.50.30.30.30.3
+
+Owners' equivalent rent of primary residence([14](#cpipress2.f.14))
+
+24.9273.50.30.30.30.3
+
+Tenants' and household insurance([1](#cpipress2.f.1))([2](#cpipress2.f.2))
+
+0.2863.10.20.20.10.2
+
+Water and sewer and trash collection services([2](#cpipress2.f.2))
+
+1.1485.60.60.20.60.6
+
+Water and sewerage maintenance([1](#cpipress2.f.1))
+
+0.7825.00.60.20.30.6
+
+Garbage and trash collection([1](#cpipress2.f.1))([10](#cpipress2.f.10))
+
+0.3666.90.70.31.30.7
+
+Household operations([1](#cpipress2.f.1))([2](#cpipress2.f.2))
+
+\------
+
+Domestic services([1](#cpipress2.f.1))([2](#cpipress2.f.2))
+
+\------
+
+Gardening and lawncare services([1](#cpipress2.f.1))([2](#cpipress2.f.2))
+
+---1.1-1.8-
+
+Moving, storage, freight expense([2](#cpipress2.f.2))
+
+0.074-1.30.4-2.33.01.4
+
+Repair of household items([1](#cpipress2.f.1))([2](#cpipress2.f.2))
+
+\------
+
+Medical care services
+
+6.8192.5-0.20.30.3-0.1
+
+Professional services([1](#cpipress2.f.1))
+
+3.3983.60.00.10.40.0
+
+Physicians' services([1](#cpipress2.f.1))
+
+1.6522.70.20.00.40.2
+
+Dental services([1](#cpipress2.f.1))
+
+0.9185.9-0.40.50.8-0.4
+
+Eyeglasses and eye care([1](#cpipress2.f.1))([6](#cpipress2.f.6))
+
+0.315-0.1-0.10.00.0-0.1
+
+Services by other medical professionals([1](#cpipress2.f.1))([6](#cpipress2.f.6))
+
+\------
+
+Hospital and related services([1](#cpipress2.f.1))([11](#cpipress2.f.11))
+
+2.6265.50.10.60.70.1
+
+Hospital services([1](#cpipress2.f.1))([15](#cpipress2.f.15))
+
+2.1775.70.00.70.80.0
+
+Inpatient hospital services([1](#cpipress2.f.1))([3](#cpipress2.f.3))([15](#cpipress2.f.15))
+
+\------
+
+Outpatient hospital services([1](#cpipress2.f.1))([3](#cpipress2.f.3))([6](#cpipress2.f.6))
+
+-6.70.01.40.70.0
+
+Nursing homes and adult day services([1](#cpipress2.f.1))([15](#cpipress2.f.15))
+
+0.2224.90.00.50.30.0
+
+Home health care([1](#cpipress2.f.1))([5](#cpipress2.f.5))
+
+0.2284.71.70.00.21.7
+
+Health insurance([1](#cpipress2.f.1))([5](#cpipress2.f.5))
+
+0.795-10.2-2.4-0.2-1.8-2.4
+
+Transportation services
+
+6.3384.30.30.60.80.3
+
+Leased cars and trucks([1](#cpipress2.f.1))([12](#cpipress2.f.12))
+
+0.3810.30.00.30.00.0
+
+Car and truck rental([2](#cpipress2.f.2))
+
+0.1440.2-3.85.4-5.7-3.1
+
+Motor vehicle maintenance and repair([1](#cpipress2.f.1))
+
+1.0696.50.60.70.60.6
+
+Motor vehicle body work([1](#cpipress2.f.1))
+
+0.058-----
+
+Motor vehicle maintenance and servicing([1](#cpipress2.f.1))
+
+0.5278.51.00.60.51.0
+
+Motor vehicle repair([1](#cpipress2.f.1))([2](#cpipress2.f.2))
+
+0.4154.40.10.60.90.1
+
+Motor vehicle insurance
+
+2.531-0.50.10.70.8
+
+Motor vehicle fees([1](#cpipress2.f.1))([2](#cpipress2.f.2))
+
+0.4981.1-0.9-0.30.7-0.9
+
+State motor vehicle registration and license fees([1](#cpipress2.f.1))([2](#cpipress2.f.2))
+
+0.2881.00.10.0-0.60.1
+
+Parking and other fees([1](#cpipress2.f.1))([2](#cpipress2.f.2))
+
+0.1901.3-2.4-0.92.7-2.4
+
+Parking fees and tolls([2](#cpipress2.f.2))([3](#cpipress2.f.3))
+
+-2.90.30.10.30.7
+
+Public transportation
+
+1.71421.50.41.22.00.1
+
+Airline fares
+
+1.09329.70.91.20.40.0
+
+Other intercity transportation
+
+0.226-1.30.21.51.40.3
+
+Ship fare([1](#cpipress2.f.1))([2](#cpipress2.f.2))([3](#cpipress2.f.3))
+
+--6.43.0-4.0-0.63.0
+
+Intracity transportation([1](#cpipress2.f.1))
+
+0.39016.5-0.62.26.6-0.6
+
+Intracity mass transit([1](#cpipress2.f.1))([3](#cpipress2.f.3))([8](#cpipress2.f.8))
+
+\------
+
+Recreation services([8](#cpipress2.f.8))
+
+3.1454.10.40.30.90.4
+
+Video and audio services([8](#cpipress2.f.8))
+
+0.7733.2-0.7-0.10.5-0.5
+
+Cable, satellite, and live streaming television service([10](#cpipress2.f.10))
+
+0.5942.4-0.80.60.7-0.5
+
+Purchase, subscription, and rental of video([1](#cpipress2.f.1))([2](#cpipress2.f.2))
+
+0.1806.9-0.2-2.5-0.2-0.2
+
+Video discs and other media([1](#cpipress2.f.1))([2](#cpipress2.f.2))([3](#cpipress2.f.3))
+
+-6.27.8-12.7-0.17.8
+
+Subscription and rental of video and video games([1](#cpipress2.f.1))([2](#cpipress2.f.2))([3](#cpipress2.f.3))
+
+-11.90.20.2-0.80.2
+
+Pet services including veterinary([2](#cpipress2.f.2))
+
+0.5373.90.4-0.60.50.7
+
+Pet services([2](#cpipress2.f.2))([3](#cpipress2.f.3))
+
+-4.00.8-0.70.70.9
+
+Veterinarian services([1](#cpipress2.f.1))([2](#cpipress2.f.2))([3](#cpipress2.f.3))
+
+-5.90.40.30.30.4
+
+Photographers and photo processing([1](#cpipress2.f.1))([2](#cpipress2.f.2))
+
+0.037-1.2-0.72.01.2
+
+Other recreation services([2](#cpipress2.f.2))
+
+1.7974.40.80.81.10.7
+
+Club membership for shopping clubs, fraternal, or other organizations, or participant sports fees([2](#cpipress2.f.2))
+
+0.7441.90.20.81.2-0.1
+
+Admissions([1](#cpipress2.f.1))
+
+0.6897.31.50.71.21.5
+
+Admission to movies, theaters, and concerts([1](#cpipress2.f.1))([2](#cpipress2.f.2))([3](#cpipress2.f.3))
+
+-3.32.4-0.80.42.4
+
+Admission to sporting events([1](#cpipress2.f.1))([2](#cpipress2.f.2))([3](#cpipress2.f.3))
+
+--0.37.60.30.3
+
+Fees for lessons or instructions([1](#cpipress2.f.1))([6](#cpipress2.f.6))
+
+0.156-0.30.80.60.3
+
+Education and communication services([8](#cpipress2.f.8))
+
+4.9982.90.30.00.00.4
+
+Tuition, other school fees, and childcare
+
+2.5583.80.00.60.30.2
+
+College tuition and fees
+
+1.3483.7-0.11.20.10.1
+
+Elementary and high school tuition and fees([11](#cpipress2.f.11))
+
+0.4104.90.00.50.70.4
+
+Day care and preschool([9](#cpipress2.f.9))
+
+0.6933.30.0-0.40.40.2
+
+Technical and vocational school tuition and fixed fees([2](#cpipress2.f.2))
+
+0.0451.60.10.30.00.1
+
+Postage and delivery services([2](#cpipress2.f.2))
+
+0.06913.2-0.20.61.70.2
+
+Postage
+
+0.06413.30.00.51.70.5
+
+Delivery services([2](#cpipress2.f.2))
+
+0.00513.0-2.41.71.8-2.4
+
+Telephone services([1](#cpipress2.f.1))([2](#cpipress2.f.2))
+
+1.4793.51.3-0.1-0.21.3
+
+Wireless telephone services([1](#cpipress2.f.1))([2](#cpipress2.f.2))
+
+1.3563.41.40.0-0.21.4
+
+Residential telephone services([1](#cpipress2.f.1))([8](#cpipress2.f.8))
+
+0.1222.30.0-0.5-0.20.0
+
+Internet services and electronic information providers([1](#cpipress2.f.1))([2](#cpipress2.f.2))
+
+0.883-1.5-0.3-1.3-0.5-0.3
+
+Other personal services([1](#cpipress2.f.1))([8](#cpipress2.f.8))
+
+1.5954.20.50.40.10.5
+
+Personal care services([1](#cpipress2.f.1))
+
+0.6684.30.70.40.20.7
+
+Haircuts and other personal care services([1](#cpipress2.f.1))([2](#cpipress2.f.2))
+
+0.6684.30.70.40.20.7
+
+Miscellaneous personal services([1](#cpipress2.f.1))
+
+0.9274.20.30.3-0.10.3
+
+Legal services([1](#cpipress2.f.1))([6](#cpipress2.f.6))
+
+\------
+
+Funeral expenses([1](#cpipress2.f.1))([6](#cpipress2.f.6))
+
+0.1633.10.10.10.20.1
+
+Laundry and dry cleaning services([1](#cpipress2.f.1))([2](#cpipress2.f.2))
+
+0.1305.20.00.50.10.0
+
+Apparel services other than laundry and dry cleaning([1](#cpipress2.f.1))([2](#cpipress2.f.2))
+
+0.0306.3-0.70.91.9-0.7
+
+Financial services([1](#cpipress2.f.1))([6](#cpipress2.f.6))
+
+0.233-0.20.90.7-0.70.9
+
+Checking account and other bank services([1](#cpipress2.f.1))([2](#cpipress2.f.2))([3](#cpipress2.f.3))
+
+-1.50.02.70.00.0
+
+Tax return preparation and other accounting fees([1](#cpipress2.f.1))([2](#cpipress2.f.2))([3](#cpipress2.f.3))
+
+--0.31.7-0.3-0.91.7
+
+Footnotes  
+[(1)]() Not seasonally adjusted.  
+[(2)]() Indexes on a December 1997=100 base.  
+[(3)]() Special index based on a substantially smaller sample.  
+[(4)]() Indexes on a December 2007=100 base.  
+[(5)]() Indexes on a December 2005=100 base.  
+[(6)]() Indexes on a December 1986=100 base.  
+[(7)]() Indexes on a December 1993=100 base.  
+[(8)]() Indexes on a December 2009=100 base.  
+[(9)]() Indexes on a December 1990=100 base.  
+[(10)]() Indexes on a December 1983=100 base.  
+[(11)]() Indexes on a December 2024=100 base.  
+[(12)]() Indexes on a December 2001=100 base.  
+[(13)]() Indexes on a December 2019=100 base.  
+[(14)]() Indexes on a December 1982=100 base.  
+[(15)]() Indexes on a December 1996=100 base.
+
+Table 3. Consumer Price Index for All Urban Consumers (CPI-U): U.S. city average, special aggregate indexes, November 2026 \[1982-84=100, unless otherwise noted]
+
+Special aggregate indexesRelative
+
+importance
+
+Oct.
+
+2026
+
+Unadjusted indexesUnadjusted percent changeSeasonally adjusted percent change
+
+Nov.
+
+2025
+
+Oct.
+
+2026
+
+Nov.
+
+2026
+
+Nov.
+
+2025-
+
+Nov.
+
+2026
+
+Oct.
+
+2026-
+
+Nov.
+
+2026
+
+Aug.
+
+2026-
+
+Sep.
+
+2026
+
+Sep.
+
+2026-
+
+Oct.
+
+2026
+
+Oct.
+
+2026-
+
+Nov.
+
+2026
+
+All items less food
+
+86.520321.391335.181333.3583.7-0.50.70.3-0.2
+
+All items less shelter
+
+64.768290.721303.929301.4223.7-0.80.80.4-0.4
+
+All items less food and shelter
+
+51.289278.288291.993288.7513.8-1.11.00.3-0.6
+
+All items less food, shelter, and energy
+
+43.687281.568288.519287.9392.3-0.20.30.30.1
+
+All items less food, shelter, energy, and used cars and trucks
+
+41.074286.905295.003294.7442.7-0.10.30.40.2
+
+All items less medical care
+
+91.798311.511325.060323.5563.9-0.50.70.4-0.1
+
+All items less energy
+
+92.398331.188340.821340.9903.00.00.30.30.3
+
+Commodities
+
+36.601225.557237.890234.1913.8-1.61.20.4-0.8
+
+Commodities less food, energy, and used cars and trucks
+
+16.128164.527167.989167.1881.6-0.50.20.40.1
+
+Commodities less food
+
+23.121177.669189.898184.9374.1-2.61.80.3-1.6
+
+Commodities less food and beverages
+
+22.304173.681186.020180.9944.2-2.71.90.3-1.7
+
+Services
+
+63.399421.567435.786436.7033.60.20.40.40.3
+
+Services less rent of shelter([1](#cpipress3.f.1))
+
+28.453435.623450.276450.8343.50.10.30.50.2
+
+Services less medical care services
+
+56.580404.836418.793419.9023.70.30.30.40.4
+
+Durables
+
+10.462123.844123.957123.022-0.7-0.80.90.0-0.4
+
+Nondurables
+
+26.139280.413302.244296.5765.8-1.91.40.5-1.0
+
+Nondurables less food
+
+12.660229.777260.163249.3718.5-4.12.80.5-2.7
+
+Nondurables less food and beverages
+
+11.843225.602257.551246.1609.1-4.43.00.5-2.9
+
+Nondurables less food, beverages, and apparel
+
+9.387290.105337.354320.93210.6-4.94.00.5-3.7
+
+Nondurables less food and apparel
+
+10.204289.299332.449317.5169.8-4.53.70.5-3.4
+
+Housing
+
+44.006349.973361.843362.6073.60.20.40.30.4
+
+Education and communication([2](#cpipress3.f.2))
+
+5.788147.928150.958151.2192.20.20.20.10.4
+
+Education([2](#cpipress3.f.2))
+
+2.595314.643326.615326.4903.80.00.60.30.2
+
+Communication([2](#cpipress3.f.2))
+
+3.19373.13373.58073.8331.00.3-0.2-0.10.5
+
+Information and information processing([2](#cpipress3.f.2))
+
+3.12468.65768.90769.1520.70.4-0.2-0.10.5
+
+Information technology, hardware and services([3](#cpipress3.f.3))
+
+1.645100.92999.75699.241-1.7-0.5-0.3-0.1-0.2
+
+Recreation([2](#cpipress3.f.2))
+
+5.083140.821146.857146.8074.30.00.50.80.1
+
+Video and audio([2](#cpipress3.f.2))
+
+1.039119.563124.846123.8763.6-0.8-0.10.8-0.4
+
+Pets, pet products and services([2](#cpipress3.f.2))
+
+1.136230.172236.963237.3583.10.2-0.40.60.3
+
+Photography([2](#cpipress3.f.2))
+
+0.06186.35187.65088.0111.90.4-0.40.70.4
+
+Food and beverages
+
+14.297338.857349.025349.8453.20.20.00.40.5
+
+Domestically produced farm food
+
+6.818323.321332.161332.8252.90.2-0.10.50.2
+
+Other services
+
+9.738429.789443.368444.9723.50.40.20.30.4
+
+Apparel less footwear
+
+1.854121.285129.496125.9433.8-2.70.2-0.20.4
+
+Fuels and utilities
+
+4.566335.637354.052353.0805.2-0.30.50.60.0
+
+Household energy
+
+3.417281.272297.158295.4545.0-0.60.60.7-0.3
+
+Medical care
+
+8.202585.213595.467594.6741.6-0.10.10.30.0
+
+Transportation
+
+17.273272.615296.187287.5525.5-2.92.50.3-2.1
+
+Private transportation
+
+15.559273.036293.386283.7483.9-3.32.60.2-2.3
+
+New and used motor vehicles([2](#cpipress3.f.2))
+
+6.938125.978125.287124.216-1.4-0.90.5-0.5-0.5
+
+Utilities and public transportation
+
+8.156268.264286.755287.5637.20.30.40.90.5
+
+Household furnishings and operations
+
+4.209154.477156.550156.7951.50.20.00.20.7
+
+Other goods and services
+
+2.895588.935611.456613.7804.20.40.40.20.5
+
+Personal care
+
+2.444294.713305.296306.2993.90.30.30.20.4
+
+Footnotes  
+[(1)]() Indexes on a December 1982=100 base.  
+[(2)]() Indexes on a December 1997=100 base.  
+[(3)]() Indexes on a December 2024=100 base.
+
+Table 4. Consumer Price Index for All Urban Consumers (CPI-U): Selected areas, all items index, November 2026 \[1982-84=100, unless otherwise noted]
+
+AreaPricing
+
+Schedule(
+
+[1](#cpipress4.f.1)) Percent change to Nov. 2026 from:Percent change to Oct. 2026 from:
+
+Nov.
+
+2025
+
+Sep.
+
+2026
+
+Oct.
+
+2026
+
+Oct.
+
+2025
+
+Aug.
+
+2026
+
+Sep.
+
+2026
+
+U.S. city average
+
+M
+
+3.7-0.3-0.4-0.80.2
+
+Region and area size([2](#cpipress4.f.2))
+
+Northeast
+
+M
+
+4.60.3-0.1-0.90.5
+
+Northeast - Size Class A
+
+M
+
+4.80.50.0-1.00.5
+
+Northeast - Size Class B/C([3](#cpipress4.f.3))
+
+M
+
+4.40.2-0.2-0.80.4
+
+New England([4](#cpipress4.f.4))
+
+M
+
+4.80.1-0.1-1.00.2
+
+Middle Atlantic([4](#cpipress4.f.4))
+
+M
+
+4.50.4-0.1-0.90.5
+
+Midwest
+
+M
+
+4.2-0.3-0.6-1.10.3
+
+Midwest - Size Class A
+
+M
+
+3.7-0.3-0.6-1.10.2
+
+Midwest - Size Class B/C([3](#cpipress4.f.3))
+
+M
+
+4.4-0.3-0.6-1.10.3
+
+East North Central([4](#cpipress4.f.4))
+
+M
+
+3.9-0.6-0.6-0.90.0
+
+West North Central([4](#cpipress4.f.4))
+
+M
+
+4.70.2-0.5-1.60.7
+
+South
+
+M
+
+3.2-0.4-0.5-0.60.0
+
+South - Size Class A
+
+M
+
+3.2-0.1-0.2-0.60.1
+
+South - Size Class B/C([3](#cpipress4.f.3))
+
+M
+
+3.2-0.7-0.6-0.50.0
+
+South Atlantic([4](#cpipress4.f.4))
+
+M
+
+3.3-0.3-0.3-0.60.0
+
+East South Central([4](#cpipress4.f.4))
+
+M
+
+3.8-0.7-0.5-0.2-0.1
+
+West South Central([4](#cpipress4.f.4))
+
+M
+
+2.7-0.7-0.8-0.70.1
+
+West
+
+M
+
+3.3-0.4-0.5-0.60.1
+
+West - Size Class A
+
+M
+
+3.6-0.4-0.5-0.70.1
+
+West - Size Class B/C([3](#cpipress4.f.3))
+
+M
+
+2.9-0.4-0.5-0.50.1
+
+Mountain([4](#cpipress4.f.4))
+
+M
+
+3.1-0.7-0.7-0.60.0
+
+Pacific([4](#cpipress4.f.4))
+
+M
+
+3.4-0.3-0.4-0.60.1
+
+Size classes
+
+Size Class A([5](#cpipress4.f.5))
+
+M
+
+3.8-0.1-0.3-0.80.2
+
+Size Class B/C([3](#cpipress4.f.3))
+
+M
+
+3.6-0.4-0.5-0.70.1
+
+Selected local areas
+
+Chicago-Naperville-Elgin, IL-IN-WI
+
+M
+
+3.6-0.2-0.5-1.10.3
+
+Los Angeles-Long Beach-Anaheim, CA
+
+M
+
+3.80.0-0.6-1.10.6
+
+New York-Newark-Jersey City, NY-NJ-PA
+
+M
+
+4.90.5-0.1-1.00.6
+
+Atlanta-Sandy Springs-Roswell, GA
+
+2
+
+----0.1-
+
+Baltimore-Columbia-Towson, MD([6](#cpipress4.f.6))
+
+2
+
+----0.8-
+
+Detroit-Warren-Dearborn, MI
+
+2
+
+----0.8-
+
+Houston-The Woodlands-Sugar Land, TX
+
+2
+
+----1.3-
+
+Miami-Fort Lauderdale-West Palm Beach, FL
+
+2
+
+----0.6-
+
+Philadelphia-Camden-Wilmington, PA-NJ-DE-MD
+
+2
+
+----1.1-
+
+Phoenix-Mesa-Scottsdale, AZ([7](#cpipress4.f.7))
+
+2
+
+-----0.1-
+
+San Francisco-Oakland-Hayward, CA
+
+2
+
+----0.5-
+
+Seattle-Tacoma-Bellevue, WA
+
+2
+
+-----0.2-
+
+St. Louis, MO-IL
+
+2
+
+----1.4-
+
+Urban Alaska
+
+2
+
+----0.3-
+
+Boston-Cambridge-Newton, MA-NH
+
+1
+
+4.20.0----
+
+Dallas-Fort Worth-Arlington, TX
+
+1
+
+2.8-0.7----
+
+Denver-Aurora-Lakewood, CO
+
+1
+
+4.1-0.6----
+
+Minneapolis-St.Paul-Bloomington, MN-WI
+
+1
+
+3.7-0.7----
+
+Riverside-San Bernardino-Ontario, CA([4](#cpipress4.f.4))
+
+1
+
+3.20.2----
+
+San Diego-Carlsbad, CA
+
+1
+
+4.2-0.4----
+
+Tampa-St. Petersburg-Clearwater, FL([8](#cpipress4.f.8))
+
+1
+
+1.9-0.4----
+
+Urban Hawaii
+
+1
+
+5.00.1----
+
+Washington-Arlington-Alexandria, DC-VA-MD-WV([6](#cpipress4.f.6))
+
+1
+
+4.90.4----
+
+Footnotes  
+[(1)]() Foods, fuels, and several other items are priced every month in all areas. Most other goods and services are priced as indicated: M - Every month. 1 - January, March, May, July, September, and November. 2 - February, April, June, August, October, and December.  
+[(2)]() Regions defined as the four Census regions.  
+[(3)]() Indexes on a December 1996=100 base.  
+[(4)]() Indexes on a December 2017=100 base.  
+[(5)]() Indexes on a December 1986=100 base.  
+[(6)]() 1998 - 2017 indexes based on substantially smaller sample.  
+[(7)]() Indexes on a December 2001=100 base.  
+[(8)]() Indexes on a 1987=100 base.
+
+NOTE: Local area indexes are byproducts of the national CPI program. Each local index has a smaller sample size than the national index and is, therefore, subject to substantially more sampling and other measurement error. As a result, local area indexes show greater volatility than the national index, although their long-term trends are similar. Therefore, the Bureau of Labor Statistics strongly urges users to consider adopting the national average CPI for use in their escalator clauses.  
+NOTE: The Oct 2025 data values are not available due to the 2025 lapse in appropriations.
+
+Table 5. Chained Consumer Price Index for All Urban Consumers (C-CPI-U) and the Consumer Price Index for All Urban Consumers (CPI-U): U.S. city average, all items index, November 2026 \[Percent changes]
+
+Month YearUnadjusted 1-month percent changeUnadjusted 12-month percent change
+
+C-CPI-U([1](#cpipress5.f.1)) CPI-UC-CPI-U([1](#cpipress5.f.1)) CPI-U
+
+December 2013
+
+1.31.5
+
+December 2014
+
+0.50.8
+
+December 2015
+
+0.40.7
+
+December 2016
+
+1.82.1
+
+December 2017
+
+1.72.1
+
+December 2018
+
+1.51.9
+
+December 2019
+
+1.82.3
+
+December 2020
+
+1.51.4
+
+December 2021
+
+6.57.0
+
+December 2022
+
+6.46.5
+
+December 2023
+
+2.93.4
+
+January 2024
+
+0.50.52.63.1
+
+February 2024
+
+0.60.62.83.2
+
+March 2024
+
+0.60.63.13.5
+
+April 2024
+
+0.40.43.03.4
+
+May 2024
+
+0.10.22.93.3
+
+June 2024
+
+0.00.02.63.0
+
+July 2024
+
+0.00.12.52.9
+
+August 2024
+
+0.00.12.22.5
+
+September 2024
+
+0.10.22.12.4
+
+October 2024
+
+0.10.12.32.6
+
+November 2024
+
+-0.1-0.12.52.7
+
+December 2024
+
+0.00.02.62.9
+
+January 2025
+
+0.70.72.73.0
+
+February 2025
+
+0.40.42.62.8
+
+March 2025
+
+0.20.22.12.4
+
+April 2025
+
+0.30.32.12.3
+
+May 2025
+
+0.20.22.12.4
+
+June 2025
+
+0.30.32.42.7
+
+July 2025
+
+0.20.22.62.7
+
+August 2025
+
+0.30.32.92.9
+
+September 2025
+
+0.30.33.03.0
+
+November 2025
+
+--2.72.7
+
+December 2025
+
+-0.10.02.62.7
+
+January 2026
+
+0.40.42.32.4
+
+February 2026
+
+0.50.52.42.4
+
+March 2026
+
+1.11.03.23.3
+
+April 2026
+
+0.80.93.73.8
+
+May 2026
+
+0.60.64.14.2
+
+June 2026
+
+-0.3-0.33.53.5
+
+July 2026
+
+0.00.03.33.4
+
+August 2026
+
+0.30.33.33.4
+
+September 2026
+
+0.50.63.63.7
+
+October 2026
+
+0.20.2--
+
+November 2026
+
+-0.4-0.43.53.7
+
+Footnotes  
+[(1)]() The C-CPI-U is designed to be a closer approximation to a cost-of-living index in that it, in its final form, accounts for any substitution that consumers make across item categories in response to changes in relative prices. Since the expenditure data required for the calculation of the C-CPI-U are available only with a time lag, the C-CPI-U is issued first in preliminary form using the latest available expenditure data at that time and is subject to four revisions.
+
+Indexes are issued as initial estimates. Indexes are revised each quarter with the publication of January, April, July, and October data as updated expenditure estimates become available. The C-CPI-U indexes are updated quarterly until they become final. January-March indexes are final in January of the following year; April-June indexes are final in April of the following year; July-September indexes are final in July of the following year; October-December indexes are final in October of the following year.  
+NOTE: The Oct 2025 data values are not available due to the 2025 lapse in appropriations.
+
+Table 6. Consumer Price Index for All Urban Consumers (CPI-U): U.S. city average, by expenditure category, November 2026, 1-month analysis table \[1982-84=100, unless otherwise noted]
+
+Expenditure categoryRelative
+
+importance
+
+Oct.
+
+2026
+
+One Month
+
+Seasonally adjusted percent change
+
+Oct. 2026-
+
+Nov. 2026
+
+Seasonally adjusted effect on All Items
+
+Oct. 2026-
+
+Nov. 2026(
+
+[1](#cpipress6.f.1)) Standard error, median price change([2](#cpipress6.f.2)) Largest (L) or Smallest (S) seasonally adjusted change since:([3](#cpipress6.f.3)) 
+
+DatePercent change
+
+All items
+
+100.000-0.1-0.04S-Jun. 2026-0.4
+
+Food
+
+13.4800.50.0700.08--
+
+Food at home
+
+8.1760.60.0530.13L-Apr. 20260.7
+
+Cereals and bakery products
+
+1.0130.50.0050.33L-Jan. 20261.2
+
+Cereals and cereal products
+
+0.3060.90.0030.68L-Jan. 20261.2
+
+Flour and prepared flour mixes
+
+0.037-0.90.0000.71S-Sep. 2026-1.3
+
+Breakfast cereal([4](#cpipress6.f.4))
+
+0.1301.70.0021.07L-Jan. 20262.1
+
+Rice, pasta, cornmeal
+
+0.1390.40.0010.87L-Sep. 20261.2
+
+Rice([4](#cpipress6.f.4))([5](#cpipress6.f.5))([6](#cpipress6.f.6))
+
+-2.2-1.36L-May 20222.6
+
+Bakery products([4](#cpipress6.f.4))
+
+0.7080.10.0010.40S-Sep. 20260.0
+
+Bread([4](#cpipress6.f.4))([5](#cpipress6.f.5))
+
+0.1691.90.0030.62L-Oct. 20241.9
+
+White bread([4](#cpipress6.f.4))([6](#cpipress6.f.6))
+
+-1.6-0.70L-Dec. 20252.0
+
+Bread other than white([4](#cpipress6.f.4))([6](#cpipress6.f.6))
+
+-2.5-1.06L-Oct. 20242.8
+
+Fresh biscuits, rolls, muffins([4](#cpipress6.f.4))([5](#cpipress6.f.5))
+
+0.117-0.9-0.0011.06S-Jun. 2026-1.2
+
+Cakes, cupcakes, and cookies([4](#cpipress6.f.4))
+
+0.207-0.6-0.0010.65S-Sep. 2026-0.6
+
+Cookies([4](#cpipress6.f.4))([6](#cpipress6.f.6))
+
+--0.6-1.03S-Sep. 2026-1.2
+
+Fresh cakes and cupcakes([4](#cpipress6.f.4))([6](#cpipress6.f.6))
+
+--0.3-1.00S-Sep. 2026-0.6
+
+Other bakery products
+
+0.2141.40.0030.70L-Jan. 20261.4
+
+Fresh sweetrolls, coffeecakes, doughnuts([4](#cpipress6.f.4))([6](#cpipress6.f.6))
+
+--0.2-1.26S-Aug. 2026-1.1
+
+Crackers, bread, and cracker products([6](#cpipress6.f.6))
+
+-1.9-1.14L-Jun. 20263.2
+
+Frozen and refrigerated bakery products, pies, tarts, turnovers([6](#cpipress6.f.6))
+
+-2.2-1.10L-Sep. 20264.0
+
+Meats, poultry, fish, and eggs
+
+1.9440.40.0070.26S-Sep. 2026-0.5
+
+Meats, poultry, and fish
+
+1.8280.50.0080.24--
+
+Meats
+
+1.1570.40.0050.31S-Sep. 2026-0.9
+
+Beef and veal
+
+0.6271.40.0090.41L-Apr. 20262.7
+
+Uncooked ground beef
+
+0.235-0.6-0.0010.62S-Sep. 2026-0.8
+
+Uncooked beef roasts([5](#cpipress6.f.5))
+
+0.0823.50.0030.92L-Apr. 20265.8
+
+Uncooked beef steaks([5](#cpipress6.f.5))
+
+0.2352.80.0060.86L-Feb. 20263.7
+
+Uncooked other beef and veal([4](#cpipress6.f.4))([5](#cpipress6.f.5))
+
+0.0741.10.0010.81L-Aug. 20261.1
+
+Pork
+
+0.333-1.1-0.0040.65S-Jul. 2026-1.5
+
+Bacon, breakfast sausage, and related products([5](#cpipress6.f.5))
+
+0.132-2.7-0.0030.98S-Dec. 2010-3.0
+
+Bacon and related products([6](#cpipress6.f.6))
+
+--2.3-1.51S-Mar. 2026-2.7
+
+Breakfast sausage and related products([5](#cpipress6.f.5))([6](#cpipress6.f.6))
+
+--3.1-1.22S-May 2005-3.6
+
+Ham
+
+0.066-0.8-0.0011.06L-Sep. 20260.9
+
+Ham, excluding canned([6](#cpipress6.f.6))
+
+--1.2-1.35L-Sep. 20261.7
+
+Pork chops([4](#cpipress6.f.4))
+
+0.0430.10.0001.49L-Jun. 20261.8
+
+Other pork including roasts, steaks, and ribs([4](#cpipress6.f.4))([5](#cpipress6.f.5))
+
+0.0930.20.0001.23S-Sep. 2026-2.3
+
+Other meats
+
+0.1970.10.0000.77S-Sep. 2026-0.5
+
+Frankfurters([6](#cpipress6.f.6))
+
+-1.1-1.13L-Jun. 20266.7
+
+Lunchmeats([4](#cpipress6.f.4))([5](#cpipress6.f.5))([6](#cpipress6.f.6))
+
+--0.4-0.80S-May 2026-1.5
+
+Poultry
+
+0.355-0.2-0.0010.47S-Jul. 2026-0.4
+
+Chicken([5](#cpipress6.f.5))
+
+0.2790.70.0020.53L-Sep. 20261.3
+
+Fresh whole chicken([6](#cpipress6.f.6))
+
+-2.2-0.90L-Sep. 20263.9
+
+Fresh and frozen chicken parts([6](#cpipress6.f.6))
+
+-0.5-0.58S-Sep. 20260.3
+
+Other uncooked poultry including turkey([5](#cpipress6.f.5))
+
+0.076-3.9-0.0031.21S-EVER-
+
+Fish and seafood([4](#cpipress6.f.4))
+
+0.3161.30.0040.49L-Apr. 20261.5
+
+Fresh fish and seafood([4](#cpipress6.f.4))([5](#cpipress6.f.5))
+
+0.1651.80.0030.73L-May 20261.8
+
+Processed fish and seafood([5](#cpipress6.f.5))
+
+0.151-0.5-0.0010.86S-May 2026-0.8
+
+Shelf stable fish and seafood([4](#cpipress6.f.4))([6](#cpipress6.f.6))
+
+-2.7-1.22L-Nov. 20242.9
+
+Frozen fish and seafood([6](#cpipress6.f.6))
+
+--1.4-1.07S-May 2026-1.6
+
+Eggs
+
+0.116-1.3-0.0020.85S-Sep. 2026-1.3
+
+Dairy and related products([4](#cpipress6.f.4))
+
+0.734-0.7-0.0050.37S-Sep. 2026-0.9
+
+Milk([4](#cpipress6.f.4))([5](#cpipress6.f.5))
+
+0.1871.10.0020.46L-Jun. 20262.0
+
+Fresh whole milk([4](#cpipress6.f.4))([6](#cpipress6.f.6))
+
+-2.1-0.55L-Jun. 20263.3
+
+Fresh milk other than whole([4](#cpipress6.f.4))([5](#cpipress6.f.5))([6](#cpipress6.f.6))
+
+-0.9-0.71L-Jun. 20261.4
+
+Cheese and related products([4](#cpipress6.f.4))
+
+0.250-2.6-0.0060.67S-May 2026-2.9
+
+Ice cream and related products
+
+0.1070.70.0011.02S-Sep. 2026-1.3
+
+Other dairy and related products([5](#cpipress6.f.5))
+
+0.189-0.10.0000.76S-Sep. 2026-0.8
+
+Fruits and vegetables
+
+1.2831.50.0190.35L-Apr. 20261.8
+
+Fresh fruits and vegetables
+
+1.0201.70.0170.41L-Apr. 20262.3
+
+Fresh fruits
+
+0.5340.90.0050.63L-Jul. 20262.2
+
+Apples
+
+0.0751.50.0011.07L-Jul. 20262.2
+
+Bananas([4](#cpipress6.f.4))
+
+0.058-0.30.0000.69S-May 2026-1.8
+
+Citrus fruits([5](#cpipress6.f.5))
+
+0.079-3.3-0.0030.92S-Jul. 2021-3.8
+
+Oranges, including tangerines([6](#cpipress6.f.6))
+
+--4.8-1.23S-Apr. 2019-5.4
+
+Other fresh fruits([5](#cpipress6.f.5))
+
+0.3221.90.0061.09L-Jul. 20262.9
+
+Fresh vegetables
+
+0.4862.50.0120.59L-Apr. 20263.9
+
+Potatoes
+
+0.0691.80.0011.08L-Jun. 20262.2
+
+Lettuce
+
+0.0441.40.0011.42S-Aug. 2026-6.2
+
+Tomatoes
+
+0.06611.50.0081.19L-Apr. 202615.1
+
+Other fresh vegetables
+
+0.3071.00.0030.88S-Sep. 2026-0.7
+
+Processed fruits and vegetables([5](#cpipress6.f.5))
+
+0.2630.60.0010.41L-Jun. 20260.6
+
+Canned fruits and vegetables([5](#cpipress6.f.5))
+
+0.0991.00.0010.55L-Jan. 20265.1
+
+Canned fruits([4](#cpipress6.f.4))([5](#cpipress6.f.5))([6](#cpipress6.f.6))
+
+--0.7-0.79S-Jul. 2026-2.9
+
+Canned vegetables([5](#cpipress6.f.5))([6](#cpipress6.f.6))
+
+-0.9-0.86L-Aug. 20260.9
+
+Frozen fruits and vegetables([5](#cpipress6.f.5))
+
+0.085-1.0-0.0010.98S-Feb. 2026-1.3
+
+Frozen vegetables([6](#cpipress6.f.6))
+
+--1.4-1.33S-May 2026-2.1
+
+Other processed fruits and vegetables including dried([5](#cpipress6.f.5))
+
+0.0791.30.0010.57L-Sep. 20251.4
+
+Dried beans, peas, and lentils([4](#cpipress6.f.4))([5](#cpipress6.f.5))([6](#cpipress6.f.6))
+
+-0.6-0.79L-Jul. 20261.5
+
+Nonalcoholic beverages and beverage materials
+
+0.9850.60.0060.40L-Sep. 20260.9
+
+Juices and nonalcoholic drinks([5](#cpipress6.f.5))
+
+0.6770.30.0020.47S-Aug. 20260.2
+
+Carbonated drinks
+
+0.3310.20.0010.70L-Sep. 20261.5
+
+Frozen noncarbonated juices and drinks([4](#cpipress6.f.4))([5](#cpipress6.f.5))
+
+0.004-0.90.0000.79S-Sep. 2026-1.4
+
+Nonfrozen noncarbonated juices and drinks([5](#cpipress6.f.5))
+
+0.3420.50.0020.56S-Aug. 2026-0.8
+
+Beverage materials including coffee and tea([5](#cpipress6.f.5))
+
+
+[... middle omitted — see footer ...]
+
+0.0533.50.0021.37L-Aug. 20263.8
+
+Other food away from home([4](#cpipress7.f.4))
+
+0.1843.90.0070.44S-Sep. 20243.0
+
+Energy
+
+7.60213.90.9100.38S-Mar. 202612.5
+
+Energy commodities
+
+4.38123.80.7900.26S-Mar. 202619.4
+
+Fuel oil and other fuels
+
+0.19635.30.0500.98S-Aug. 202630.2
+
+Fuel oil
+
+0.13951.90.0441.14S-Jul. 202639.1
+
+Propane, kerosene, and firewood([8](#cpipress7.f.8))
+
+0.05710.50.0061.26L-Sep. 202212.8
+
+Motor fuel
+
+4.18523.20.7400.26S-Mar. 202619.2
+
+Gasoline (all types)
+
+4.04522.20.6890.31S-Mar. 202618.9
+
+Gasoline, unleaded regular([5](#cpipress7.f.5))
+
+-22.7-0.78S-Mar. 202619.4
+
+Gasoline, unleaded midgrade([5](#cpipress7.f.5))([9](#cpipress7.f.9))
+
+-21.1-0.73S-Mar. 202617.4
+
+Gasoline, unleaded premium([5](#cpipress7.f.5))
+
+-20.1-0.72S-Mar. 202616.5
+
+Other motor fuels([4](#cpipress7.f.4))
+
+0.14057.80.0510.57S-Aug. 202644.0
+
+Energy services
+
+3.2213.70.1200.73S-Feb. 20253.3
+
+Electricity
+
+2.4913.70.0930.89S-Apr. 20253.6
+
+Utility (piped) gas service
+
+0.7303.50.0271.04S-Jun. 20263.0
+
+All items less food and energy
+
+78.9192.92.3070.11L-May 20262.9
+
+Commodities less food and energy commodities
+
+18.7410.70.1340.16--
+
+Household furnishings and supplies([10](#cpipress7.f.10))
+
+3.3061.40.0490.45L-May 20262.4
+
+Window and floor coverings and other linens([4](#cpipress7.f.4))
+
+0.223-1.5-0.0041.78S-Jul. 2026-2.5
+
+Floor coverings([4](#cpipress7.f.4))
+
+0.066-2.5-0.0024.22S-Apr. 2025-4.6
+
+Window coverings([4](#cpipress7.f.4))
+
+0.0431.80.0013.46S-Sep. 20250.1
+
+Other linens([4](#cpipress7.f.4))
+
+0.114-2.4-0.0032.58L-Aug. 20261.0
+
+Furniture and bedding
+
+0.841-1.9-0.0161.12L-Aug. 2026-0.8
+
+Bedroom furniture
+
+0.287-1.7-0.0061.88L-Aug. 2026-0.5
+
+Living room, kitchen, and dining room furniture([4](#cpipress7.f.4))
+
+0.424-1.2-0.0051.59S-Oct. 2024-1.2
+
+Other furniture([4](#cpipress7.f.4))
+
+0.125-4.3-0.0062.31L-Aug. 2026-1.9
+
+Appliances([4](#cpipress7.f.4))
+
+0.1971.10.0021.52L-Mar. 20261.1
+
+Major appliances([4](#cpipress7.f.4))
+
+0.064-0.60.0001.99L-Mar. 20260.6
+
+Laundry equipment([5](#cpipress7.f.5))
+
+-5.5-2.46S-Jul. 2026-0.1
+
+Other appliances([4](#cpipress7.f.4))
+
+0.1312.20.0022.08L-Feb. 20263.9
+
+Other household equipment and furnishings([4](#cpipress7.f.4))
+
+0.5433.50.0171.53L-Apr. 20263.8
+
+Clocks, lamps, and decorator items
+
+0.3102.00.0061.90L-Jan. 20263.3
+
+Indoor plants and flowers([11](#cpipress7.f.11))
+
+0.1184.30.0052.34L-Jul. 20264.7
+
+Dishes and flatware([4](#cpipress7.f.4))
+
+0.04512.10.0054.86L-Jun. 202613.8
+
+Nonelectric cookware and tableware([4](#cpipress7.f.4))
+
+0.0694.10.0022.37S-Sep. 20251.4
+
+Tools, hardware, outdoor equipment and supplies([4](#cpipress7.f.4))
+
+0.6712.30.0170.99L-Jun. 20262.9
+
+Tools, hardware and supplies([4](#cpipress7.f.4))
+
+0.2103.70.0081.55L-Jun. 20264.9
+
+Outdoor equipment and supplies([4](#cpipress7.f.4))
+
+0.2851.30.0061.49S-Aug. 20260.4
+
+Housekeeping supplies
+
+0.8303.80.0320.55L-Oct. 20234.3
+
+Household cleaning products([4](#cpipress7.f.4))
+
+0.2992.40.0070.79L-Jul. 20263.2
+
+Household paper products([4](#cpipress7.f.4))
+
+0.1732.40.0041.02L-Apr. 20263.3
+
+Miscellaneous household products([4](#cpipress7.f.4))
+
+0.3575.70.0200.93L-Jun. 20236.8
+
+Apparel
+
+2.4563.80.0900.82L-Jul. 20263.9
+
+Men's and boys' apparel
+
+0.6134.40.0261.60L-Oct. 20235.3
+
+Men's apparel
+
+0.4863.70.0171.76L-Aug. 20263.7
+
+Men's suits, sport coats, and outerwear
+
+0.0981.40.0027.95S-Aug. 20260.7
+
+Men's underwear, nightwear, swimwear, and accessories
+
+0.1337.00.0091.49L-Aug. 20267.7
+
+Men's shirts and sweaters([4](#cpipress7.f.4))
+
+0.1333.00.0032.83S-Jun. 20262.1
+
+Men's pants and shorts
+
+0.1182.90.0032.19L-Jul. 20264.2
+
+Boys' apparel
+
+0.1267.20.0082.15S-Aug. 20263.9
+
+Women's and girls' apparel
+
+0.9653.00.0281.36L-Aug. 20263.5
+
+Women's apparel
+
+0.8162.70.0211.35L-Aug. 20263.1
+
+Women's outerwear
+
+0.0691.00.0014.53L-Aug. 20261.2
+
+Women's dresses
+
+0.1131.00.0003.68L-May 20262.6
+
+Women's suits and separates([4](#cpipress7.f.4))
+
+0.3791.20.0052.01S-Jan. 20260.7
+
+Women's underwear, nightwear, swimwear, and accessories([4](#cpipress7.f.4))
+
+0.2386.40.0151.70L-Sep. 20246.5
+
+Girls' apparel
+
+0.1495.40.0083.09L-Aug. 20266.1
+
+Footwear
+
+0.6023.60.0221.08L-Aug. 20263.6
+
+Men's footwear
+
+0.1995.50.0101.43L-Aug. 20265.7
+
+Boys' and girls' footwear
+
+0.1250.70.0011.97L-Jul. 20262.1
+
+Women's footwear
+
+0.2783.70.0101.68S-Mar. 20263.2
+
+Infants' and toddlers' apparel
+
+0.097-4.8-0.0052.25S-Feb. 2021-6.8
+
+Jewelry and watches([8](#cpipress7.f.8))
+
+0.17911.60.0193.17L-Jul. 202614.4
+
+Watches([8](#cpipress7.f.8))
+
+0.0368.00.0032.99L-Aug. 20269.2
+
+Jewelry([8](#cpipress7.f.8))
+
+0.14312.50.0163.90L-Jul. 202615.2
+
+Transportation commodities less motor fuel([10](#cpipress7.f.10))
+
+6.751-1.4-0.1020.07S-Nov. 2024-1.4
+
+New vehicles
+
+3.7260.80.0280.05L-Oct. 20250.9
+
+New cars([5](#cpipress7.f.5))
+
+-1.5-0.14S-Sep. 20261.5
+
+New trucks([5](#cpipress7.f.5))([12](#cpipress7.f.12))
+
+-0.7-0.06L-Oct. 20250.8
+
+Used cars and trucks
+
+2.613-4.9-0.1310.10S-Sep. 2024-5.1
+
+Motor vehicle parts and equipment
+
+0.3380.80.0030.75--
+
+Tires
+
+0.2830.30.0010.80L-Aug. 20260.4
+
+Vehicle accessories other than tires([4](#cpipress7.f.4))
+
+0.0553.90.0021.45S-Aug. 20263.9
+
+Vehicle parts and equipment other than tires([5](#cpipress7.f.5))
+
+--1.3-1.47S-Apr. 2024-1.3
+
+Motor oil, coolant, and fluids([5](#cpipress7.f.5))
+
+-9.3-1.93L-May 202310.5
+
+Medical care commodities
+
+1.383-2.6-0.0380.93L-Jun. 2026-2.1
+
+Medicinal drugs([10](#cpipress7.f.10))
+
+1.253-2.8-0.0381.00L-Aug. 2026-2.7
+
+Prescription drugs
+
+0.894-3.8-0.0371.26L-Aug. 2026-2.9
+
+Nonprescription drugs([10](#cpipress7.f.10))
+
+0.359-0.4-0.0011.04L-Mar. 20260.0
+
+Medical equipment and supplies([10](#cpipress7.f.10))
+
+0.1300.80.0011.17L-May 20261.9
+
+Recreation commodities([10](#cpipress7.f.10))
+
+1.9384.40.0840.59L-Jun. 20224.5
+
+Video and audio products([10](#cpipress7.f.10))
+
+0.2654.50.0121.22L-Feb. 20264.5
+
+Televisions([13](#cpipress7.f.13))
+
+0.1103.80.0051.73L-Dec. 20214.4
+
+Other video equipment([13](#cpipress7.f.13))
+
+0.02016.90.0033.17L-EVER-
+
+Audio equipment
+
+0.045-2.7-0.0013.47S-Feb. 2025-3.1
+
+Recorded music and music subscriptions([4](#cpipress7.f.4))
+
+0.0847.60.0062.22--
+
+Pets and pet products
+
+0.5992.40.0150.78L-Apr. 20262.6
+
+Pet food and treats([4](#cpipress7.f.4))([5](#cpipress7.f.5))
+
+-2.5-0.66L-Feb. 20242.6
+
+Purchase of pets, pet supplies, accessories([4](#cpipress7.f.4))([5](#cpipress7.f.5))
+
+-0.8-2.08L-Aug. 20261.9
+
+Sporting goods
+
+0.5313.40.0181.31S-Jan. 20260.7
+
+Sports vehicles including bicycles
+
+0.2894.00.0112.06S-Jan. 2026-0.2
+
+Sports equipment
+
+0.2312.70.0061.20S-Jan. 20261.9
+
+Photographic equipment and supplies
+
+0.024-3.5-0.0012.75S-Apr. 2019-5.7
+
+Photographic equipment([4](#cpipress7.f.4))([5](#cpipress7.f.5))
+
+--3.9-2.53S-Aug. 2023-4.4
+
+Recreational reading materials
+
+0.1199.20.0112.40L-Jan. 19839.2
+
+Newspapers and magazines([4](#cpipress7.f.4))
+
+0.06119.20.0103.27L-EVER-
+
+Recreational books([4](#cpipress7.f.4))
+
+0.058-0.10.0003.10L-Dec. 20250.8
+
+Other recreational goods([4](#cpipress7.f.4))
+
+0.3997.90.0301.39L-EVER-
+
+Toys
+
+0.3138.70.0261.59L-Feb. 19819.4
+
+Toys, games, hobbies and playground equipment([4](#cpipress7.f.4))([5](#cpipress7.f.5))
+
+-8.1-2.01L-EVER-
+
+Sewing machines, fabric and supplies([4](#cpipress7.f.4))
+
+0.0275.00.0014.49L-Jul. 202612.9
+
+Music instruments and accessories([4](#cpipress7.f.4))
+
+0.0423.10.0011.63L-Jul. 20263.8
+
+Education and communication commodities([10](#cpipress7.f.10))
+
+0.790-1.8-0.0131.44L-Mar. 20221.3
+
+Educational books and supplies
+
+0.0383.00.0013.13L-May 20259.4
+
+College textbooks([5](#cpipress7.f.5))([14](#cpipress7.f.14))
+
+-2.2-3.53L-Sep. 20256.8
+
+Information technology commodities([10](#cpipress7.f.10))
+
+0.752-2.0-0.0141.54L-Mar. 20221.3
+
+Computers, peripherals, and smart home assistants([6](#cpipress7.f.6))
+
+0.32310.50.0321.88L-EVER-
+
+Computer software and accessories([4](#cpipress7.f.4))
+
+0.03025.40.0063.10S-Aug. 202625.4
+
+Telephone hardware, calculators, and other consumer information items([13](#cpipress7.f.13))
+
+0.399-11.5-0.0522.17L-Jan. 2026-7.6
+
+Smartphones([5](#cpipress7.f.5))([15](#cpipress7.f.15))
+
+--8.5-1.74L-Jul. 2024-8.2
+
+Alcoholic beverages
+
+0.8171.00.0080.32S-Feb. 20200.9
+
+Alcoholic beverages at home
+
+0.382-0.7-0.0030.49S-EVER-
+
+Beer, ale, and other malt beverages at home
+
+0.1321.50.0020.61S-Feb. 20261.5
+
+Distilled spirits at home
+
+0.086-2.5-0.0020.85S-EVER-
+
+Whiskey at home([5](#cpipress7.f.5))
+
+---1.75--
+
+Distilled spirits, excluding whiskey, at home([5](#cpipress7.f.5))
+
+--3.0-1.23S-EVER-
+
+Wine at home
+
+0.164-1.5-0.0030.68S-Feb. 2026-1.5
+
+Alcoholic beverages away from home
+
+0.4352.60.0110.52--
+
+Beer, ale, and other malt beverages away from home([4](#cpipress7.f.4))([5](#cpipress7.f.5))
+
+-2.3-0.70L-Aug. 20262.8
+
+Wine away from home([4](#cpipress7.f.4))([5](#cpipress7.f.5))
+
+-1.3-0.73S-Jan. 20251.3
+
+Distilled spirits away from home([4](#cpipress7.f.4))([5](#cpipress7.f.5))
+
+-3.6-1.15L-Jul. 20263.6
+
+Other goods([10](#cpipress7.f.10))
+
+1.3004.20.0550.46L-Aug. 20264.2
+
+Tobacco and smoking products([13](#cpipress7.f.13))
+
+0.4505.80.0260.72S-Sep. 20235.6
+
+Cigarettes([4](#cpipress7.f.4))
+
+0.3306.70.0220.73S-Sep. 20236.1
+
+Tobacco products other than cigarettes([4](#cpipress7.f.4))
+
+0.1153.10.0041.08S-Jun. 20262.3
+
+Personal care products
+
+0.6682.90.0200.67L-Aug. 20262.9
+
+Hair, dental, shaving, and miscellaneous personal care products([4](#cpipress7.f.4))
+
+0.3182.80.0090.76S-May 20262.3
+
+Cosmetics, perfume, bath, nail preparations and implements
+
+0.3403.00.0101.18L-Jul. 20263.0
+
+Miscellaneous personal goods([4](#cpipress7.f.4))
+
+0.1815.80.0101.67L-Apr. 20237.5
+
+Stationery, stationery supplies, gift wrap([5](#cpipress7.f.5))
+
+-5.7-1.39L-Oct. 20235.8
+
+Services less energy services
+
+60.1783.62.1730.14L-Aug. 20253.6
+
+Shelter
+
+35.2323.71.3030.19L-Jul. 20253.7
+
+Rent of shelter([16](#cpipress7.f.16))
+
+34.9463.71.2920.19L-Jun. 20253.8
+
+Rent of primary residence
+
+7.7133.00.2360.15L-Nov. 20253.0
+
+Lodging away from home([4](#cpipress7.f.4))
+
+1.34110.30.1312.40L-May 202219.3
+
+Lodging while at school([16](#cpipress7.f.16))
+
+0.2193.70.0080.32L-May 20253.8
+
+Other lodging away from home including hotels and motels
+
+1.12211.70.1232.88L-May 202222.2
+
+Owners' equivalent rent of residences([16](#cpipress7.f.16))
+
+25.8923.50.9260.17L-Sep. 20253.8
+
+Owners' equivalent rent of primary residence([16](#cpipress7.f.16))
+
+24.9273.50.8860.17L-Sep. 20253.8
+
+Tenants' and household insurance([4](#cpipress7.f.4))
+
+0.2863.10.0101.16L-Aug. 20264.1
+
+Water and sewer and trash collection services([4](#cpipress7.f.4))
+
+1.1485.60.0640.31L-Aug. 20235.8
+
+Water and sewerage maintenance
+
+0.7825.00.0390.31L-Jul. 20265.0
+
+Garbage and trash collection([12](#cpipress7.f.12))
+
+0.3666.90.0250.71L-Sep. 20236.9
+
+Household operations([4](#cpipress7.f.4))
+
+\------
+
+Domestic services([4](#cpipress7.f.4))
+
+\------
+
+Gardening and lawncare services([4](#cpipress7.f.4))
+
+\------
+
+Moving, storage, freight expense([4](#cpipress7.f.4))
+
+0.074-1.3-0.0082.57L-Sep. 20251.6
+
+Repair of household items([4](#cpipress7.f.4))
+
+\------
+
+Medical care services
+
+6.8192.50.1730.53--
+
+Professional services
+
+3.3983.60.1220.77L-Jun. 20263.8
+
+Physicians' services
+
+1.6522.70.0451.50L-May 20262.9
+
+Dental services
+
+0.9185.90.0531.21S-Aug. 20265.0
+
+Eyeglasses and eye care([8](#cpipress7.f.8))
+
+0.315-0.10.0000.85S-Jul. 2021-0.1
+
+Services by other medical professionals([8](#cpipress7.f.8))
+
+\------
+
+Hospital and related services([13](#cpipress7.f.13))
+
+2.6265.50.1410.72L-Aug. 20265.5
+
+Hospital services([17](#cpipress7.f.17))
+
+2.1775.70.1200.74L-May 20265.7
+
+Inpatient hospital services([5](#cpipress7.f.5))([17](#cpipress7.f.17))
+
+---1.82--
+
+Outpatient hospital services([5](#cpipress7.f.5))([8](#cpipress7.f.8))
+
+-6.7-1.24S-Aug. 20265.4
+
+Nursing homes and adult day services([17](#cpipress7.f.17))
+
+0.2224.90.0110.54L-Apr. 20264.9
+
+Home health care([7](#cpipress7.f.7))
+
+0.2284.70.0112.31L-Aug. 202610.6
+
+Health insurance([7](#cpipress7.f.7))
+
+0.795-10.2-0.0900.57S-Apr. 2024-11.6
+
+Transportation services
+
+6.3384.30.2700.53L-Apr. 20264.3
+
+Leased cars and trucks([14](#cpipress7.f.14))
+
+0.3810.30.0011.37L-Sep. 20241.4
+
+Car and truck rental([4](#cpipress7.f.4))
+
+0.1440.20.0012.93S-Jul. 2026-3.9
+
+Motor vehicle maintenance and repair
+
+1.0696.50.0691.67L-Jul. 20266.6
+
+Motor vehicle body work
+
+0.058-0.0031.18--
+
+Motor vehicle maintenance and servicing
+
+0.5278.50.0440.70L-Aug. 20238.9
+
+Motor vehicle repair([4](#cpipress7.f.4))
+
+0.4154.40.0183.58L-Jul. 20266.2
+
+Motor vehicle insurance
+
+2.531--0.1230.94--
+
+Motor vehicle fees([4](#cpipress7.f.4))
+
+0.4981.10.0060.67L-Aug. 20261.9
+
+State motor vehicle registration and license fees([4](#cpipress7.f.4))
+
+0.2881.00.0030.67S-Sep. 20250.7
+
+Parking and other fees([4](#cpipress7.f.4))
+
+0.1901.30.0021.22L-Jun. 20262.8
+
+Parking fees and tolls([4](#cpipress7.f.4))([5](#cpipress7.f.5))
+
+-2.9-1.05S-Aug. 20262.9
+
+Public transportation
+
+1.71421.50.3170.98L-Nov. 202223.8
+
+Airline fares
+
+1.09329.70.2631.31L-Nov. 202236.0
+
+Other intercity transportation
+
+0.226-1.3-0.0042.33S-Aug. 2026-3.7
+
+Ship fare([4](#cpipress7.f.4))([5](#cpipress7.f.5))
+
+--6.4-3.78L-Jun. 2026-3.9
+
+Intracity transportation
+
+0.39016.50.0561.26L-Jun. 198219.0
+
+Intracity mass transit([5](#cpipress7.f.5))([10](#cpipress7.f.10))
+
+\------
+
+Recreation services([10](#cpipress7.f.10))
+
+3.1454.10.1330.48L-Sep. 20254.4
+
+Video and audio services([10](#cpipress7.f.10))
+
+0.7733.20.0260.72S-Jun. 20262.8
+
+Cable, satellite, and live streaming television service([12](#cpipress7.f.12))
+
+0.5942.40.0150.54S-Jun. 20262.2
+
+Purchase, subscription, and rental of video([4](#cpipress7.f.4))
+
+0.1806.90.0112.80S-Jun. 20266.1
+
+Video discs and other media([4](#cpipress7.f.4))([5](#cpipress7.f.5))
+
+-6.2-5.43L-Aug. 202613.4
+
+Subscription and rental of video and video games([4](#cpipress7.f.4))([5](#cpipress7.f.5))
+
+-11.9-2.95S-Nov. 20258.5
+
+Pet services including veterinary([4](#cpipress7.f.4))
+
+0.5373.90.0210.77L-Aug. 20264.8
+
+Pet services([4](#cpipress7.f.4))([5](#cpipress7.f.5))
+
+-4.0-1.42L-Aug. 20264.6
+
+Veterinarian services([4](#cpipress7.f.4))([5](#cpipress7.f.5))
+
+-5.9-1.13L-Jan. 20267.4
+
+Photographers and photo processing([4](#cpipress7.f.4))
+
+0.037-0.0021.32--
+
+Other recreation services([4](#cpipress7.f.4))
+
+1.7974.40.0840.68L-Sep. 20255.1
+
+Club membership for shopping clubs, fraternal, or other organizations, or participant sports fees([4](#cpipress7.f.4))
+
+0.7441.90.0150.59L-Sep. 20256.2
+
+Admissions
+
+0.6897.30.0511.32L-May 20249.1
+
+Admission to movies, theaters, and concerts([4](#cpipress7.f.4))([5](#cpipress7.f.5))
+
+-3.3-1.47L-Jun. 20263.6
+
+Admission to sporting events([4](#cpipress7.f.4))([5](#cpipress7.f.5))
+
+---10.68--
+
+Fees for lessons or instructions([8](#cpipress7.f.8))
+
+0.156-0.0071.19--
+
+Education and communication services([10](#cpipress7.f.10))
+
+4.9982.90.1470.27S-Jul. 20261.3
+
+Tuition, other school fees, and childcare
+
+2.5583.80.0970.36--
+
+College tuition and fees
+
+1.3483.70.0510.61S-Aug. 20262.8
+
+Elementary and high school tuition and fees([13](#cpipress7.f.13))
+
+0.4104.90.0200.54L-Apr. 20255.2
+
+Day care and preschool([11](#cpipress7.f.11))
+
+0.6933.30.0230.65L-Aug. 20264.0
+
+Technical and vocational school tuition and fixed fees([4](#cpipress7.f.4))
+
+0.0451.60.0010.42--
+
+Postage and delivery services([4](#cpipress7.f.4))
+
+0.06913.20.0080.32L-Jul. 202613.3
+
+Postage
+
+0.06413.30.0080.34--
+
+Delivery services([4](#cpipress7.f.4))
+
+0.00513.00.0010.62S-Jul. 202612.6
+
+Telephone services([4](#cpipress7.f.4))
+
+1.4793.50.0550.18L-Jun. 20214.4
+
+Wireless telephone services([4](#cpipress7.f.4))
+
+1.3563.40.0520.17L-Jun. 20213.9
+
+Residential telephone services([10](#cpipress7.f.10))
+
+0.1222.30.0030.74--
+
+Internet services and electronic information providers([4](#cpipress7.f.4))
+
+0.883-1.5-0.0140.82S-Jul. 2025-2.4
+
+Other personal services([10](#cpipress7.f.10))
+
+1.5954.20.0670.49S-Apr. 20264.2
+
+Personal care services
+
+0.6684.30.0290.55L-Jul. 20264.4
+
+Haircuts and other personal care services([4](#cpipress7.f.4))
+
+0.6684.30.0290.55L-Jul. 20264.4
+
+Miscellaneous personal services
+
+0.9274.20.0390.79S-Mar. 20262.4
+
+Legal services([8](#cpipress7.f.8))
+
+\------
+
+Funeral expenses([8](#cpipress7.f.8))
+
+0.1633.10.0050.89L-Jun. 20263.2
+
+Laundry and dry cleaning services([4](#cpipress7.f.4))
+
+0.1305.20.0071.72S-Aug. 20265.1
+
+Apparel services other than laundry and dry cleaning([4](#cpipress7.f.4))
+
+0.0306.30.0022.43S-Aug. 20266.3
+
+Financial services([8](#cpipress7.f.8))
+
+0.233-0.2-0.0011.41S-Apr. 2026-2.7
+
+Checking account and other bank services([4](#cpipress7.f.4))([5](#cpipress7.f.5))
+
+-1.5-1.88L-Jul. 20253.2
+
+Tax return preparation and other accounting fees([4](#cpipress7.f.4))([5](#cpipress7.f.5))
+
+--0.3-3.16S-Apr. 2026-4.1
+
+Special aggregate indexes
+
+All items less food
+
+86.5203.73.2170.10S-Aug. 20263.5
+
+All items less shelter
+
+64.7683.72.3740.11S-Aug. 20263.6
+
+All items less food and shelter
+
+51.2893.81.9140.14S-Aug. 20263.8
+
+All items less food, shelter, and energy
+
+43.6872.31.0040.16L-May 20262.4
+
+All items less food, shelter, energy, and used cars and trucks
+
+41.0742.71.1360.17L-May 20262.7
+
+All items less medical care
+
+91.7983.93.5420.09--
+
+All items less energy
+
+92.3983.02.7680.09L-Sep. 20253.0
+
+Commodities
+
+36.6013.81.3840.11S-Mar. 20263.4
+
+Commodities less food, energy, and used cars and trucks
+
+16.1281.60.2650.18L-May 20261.6
+
+Commodities less food
+
+23.1214.10.9240.14S-Mar. 20263.9
+
+Commodities less food and beverages
+
+22.3044.20.9150.14S-Mar. 20264.0
+
+Services
+
+63.3993.62.2930.14L-Sep. 20253.6
+
+Services less rent of shelter([16](#cpipress7.f.16))
+
+28.4533.51.0010.22L-May 20263.7
+
+Services less medical care services
+
+56.5803.72.1200.14L-Aug. 20253.7
+
+Durables
+
+10.462-0.7-0.0720.18S-Mar. 2025-1.0
+
+Nondurables
+
+26.1395.81.4560.13S-Aug. 20265.8
+
+Nondurables less food
+
+12.6608.50.9960.22S-Mar. 20267.4
+
+Nondurables less food and beverages
+
+11.8439.10.9870.24S-Jul. 20269.1
+
+Nondurables less food, beverages, and apparel
+
+9.38710.60.8970.19S-Jul. 202610.6
+
+Nondurables less food and apparel
+
+10.2049.80.9060.17S-Mar. 20268.6
+
+Housing
+
+44.0063.61.6000.17L-May 20263.6
+
+Education and communication([4](#cpipress7.f.4))
+
+5.7882.20.1340.30S-Aug. 20262.1
+
+Education([4](#cpipress7.f.4))
+
+2.5953.80.0980.34--
+
+Communication([4](#cpipress7.f.4))
+
+3.1931.00.0360.42S-Jul. 2026-1.2
+
+Information and information processing([4](#cpipress7.f.4))
+
+3.1240.70.0270.43S-Jul. 2026-1.5
+
+Information technology, hardware and services([13](#cpipress7.f.13))
+
+1.645-1.7-0.0280.78S-Mar. 2026-1.7
+
+Recreation([4](#cpipress7.f.4))
+
+5.0834.30.2180.36L-Jun. 20234.3
+
+Video and audio([4](#cpipress7.f.4))
+
+1.0393.60.0380.59--
+
+Pets, pet products and services([4](#cpipress7.f.4))
+
+1.1363.10.0360.64L-Aug. 20263.2
+
+Photography([4](#cpipress7.f.4))
+
+0.0611.90.0011.23L-Aug. 20262.4
+
+Food and beverages
+
+14.2973.20.4690.16L-Oct. 20233.3
+
+Domestically produced farm food
+
+6.8182.90.2020.22L-Jul. 20233.5
+
+Other services
+
+9.7383.50.3480.22L-Dec. 20233.5
+
+Apparel less footwear
+
+1.8543.80.0680.94L-Jul. 20264.0
+
+Fuels and utilities
+
+4.5665.20.2340.53S-Aug. 20265.0
+
+Household energy
+
+3.4175.00.1700.69S-Aug. 20265.0
+
+Medical care
+
+8.2021.60.1350.48L-Aug. 20261.6
+
+Transportation
+
+17.2735.50.9090.22S-Mar. 20265.0
+
+Private transportation
+
+15.5593.90.5920.21S-Feb. 2026-1.1
+
+New and used motor vehicles([4](#cpipress7.f.4))
+
+6.938-1.4-0.1020.14S-Nov. 2024-1.9
+
+Utilities and public transportation
+
+8.1567.20.5710.37L-Feb. 20238.9
+
+Household furnishings and operations
+
+4.2091.50.0640.41S-Mar. 20250.9
+
+Other goods and services
+
+2.8954.20.1220.35L-Aug. 20264.2
+
+Personal care
+
+2.4443.90.0970.41L-Jun. 20264.2
+
+Footnotes  
+[(1)]() The 'effect' of an item category is a measure of that item's contribution to the All items price change. For example, if the Food index had an effect of 0.40, and the All items index rose 1.2 percent, then the increase in food prices contributed 0.40 / 1.2, or 33.3 percent, to that All items increase. Said another way, had food prices been unchanged for that year the change in the All items index would have been 1.2 percent minus 0.40, or 0.8 percent. Effects can be negative as well. For example, if the effect of food was a negative 0.1, and the All items index rose 0.5 percent, the All items index actually would have been 0.1 percent higher (or 0.6 percent) had food prices been unchanged. Since food prices fell while prices overall were rising, the contribution of food to the All items price change was negative (in this case, -0.1 / 0.5, or minus 20 percent).  
+[(2)]() A statistic's margin of error is often expressed as its point estimate plus or minus two standard errors. For example, if a CPI category rose 2.6 percent, and its standard error was 0.25 percent, the margin of error on this item's 12-month percent change would be 2.6 percent, plus or minus 0.5 percent.  
+[(3)]() If the current 12-month percent change is greater than the previous published 12-month percent change, then this column identifies the closest prior month with a 12-month percent change as (L)arge as or (L)arger than the current 12-month change. If the current 12-month percent change is smaller than the previous published 12-month percent change, the most recent month with a change as (S)mall or (S)maller than the current month change is identified. If the current and previous published 12-month percent changes are equal, a dash will appear. Standard numerical comparison is used. For example, 2.0% is greater than 0.6%, -4.4% is less than -2.0%, and -2.0% is less than 0.0%. Note that a (L)arger change can be a smaller decline, for example, a -0.2% change is larger than a -0.4% change, but still represents a decline in the price index. Likewise, (S)maller changes can be increases, for example, a 0.6% change is smaller than 0.8%, but still represents an increase in the price index. In this context, a -0.2% change is considered to be smaller than a 0.0% change.  
+[(4)]() Indexes on a December 1997=100 base.  
+[(5)]() Special indexes based on a substantially smaller sample. These series do not contribute to the all items index aggregation and therefore do not have a relative importance or effect.  
+[(6)]() Indexes on a December 2007=100 base.  
+[(7)]() Indexes on a December 2005=100 base.  
+[(8)]() Indexes on a December 1986=100 base.  
+[(9)]() Indexes on a December 1993=100 base.  
+[(10)]() Indexes on a December 2009=100 base.  
+[(11)]() Indexes on a December 1990=100 base.  
+[(12)]() Indexes on a December 1983=100 base.  
+[(13)]() Indexes on a December 2024=100 base.  
+[(14)]() Indexes on a December 2001=100 base.  
+[(15)]() Indexes on a December 2019=100 base.  
+[(16)]() Indexes on a December 1982=100 base.  
+[(17)]() Indexes on a December 1996=100 base.
+
+──────── [TRUNCATED] ────────
+Showing 67,470 chars (head) + 22,499 chars (tail) of 126,585 total clean characters.
+Full text saved to: /Users/ssh/.hermes/cache/web/www.bls.gov-735e14062f.md
+To read the omitted middle: read_file path="/Users/ssh/.hermes/cache/web/www.bls.gov-735e14062f.md" offset=2938 limit=200  (the file is the complete page; raise/lower offset to page through it).
+─────────────────────────────

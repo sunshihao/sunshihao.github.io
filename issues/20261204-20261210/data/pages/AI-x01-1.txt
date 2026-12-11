@@ -1,0 +1,9 @@
+EXCLUSIVE
+
+# Nscale Pauses Work on Anthropic Data Center After Cash Crunch
+
+## **Takeaways** by Bloomberg AI
+
+Nscale Plc is pausing construction on a crucial data center project in West Virginia that will support Anthropic PBC,drawing attention to a deepening cash crunch at the once high-flying AI infrastructure provider.
+
+Nscale is struggling with capital after hitting delays in lining up a crucial credit backstop with Nvidia Corp. and putting off a planned initial public offering. The company, a so-called neocloud that rents computing power, has stopped hiring for many roles, delayed paying invoices and won’t go through with a proposed $1.65 billion acquisition of software startup Anyscale.

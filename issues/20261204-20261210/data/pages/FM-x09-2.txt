@@ -1,0 +1,274 @@
+# Stock market news for Dec. 8, 2026
+URL: https://www.cnbc.com/2026/12/07/stock-market-today-live-updates.html
+Published: 2026-12-07
+Author: Sean Conlon, Paulina Likos
+
+Stock market news for Dec. 8, 2026
+
+Updated Tue, Dec 8 2026 4:59 PM EST
+
+Sean Conlon
+
+Paulina Likos
+
+Traders work on the floor of the New York Stock Exchange (NYSE) in New York, US, on Tuesday, Dec. 8, 2026.
+
+Bloomberg | Bloomberg | Getty Images
+
+U.S. stocks rose on Tuesday as the three major averages recovered a bit from their recent losses.
+
+The Dow Jones Industrial Average Add To Watchlist was up 318.19 points, or 0.63%, to end at 50,738.80. The 30-stock index ended a three-day losing streak. The S&P 500 Add To Watchlist climbed 0.48% to 7,257.08, while the Nasdaq Composite Add To Watchlist advanced 0.84% to close at 24,026.10.
+
+Technology stocks aided the climb, especially those linked to the software sector. Microsoft Add To Watchlist rose 4%, while CrowdStrike Add To Watchlist and Palantir Technologies Add To Watchlist added nearly 5% and almost 4%, respectively. Palo Alto Networks Add To Watchlist gained 3%.
+
+Tesla Add To Watchlist was a key laggard, however, as shares continued their decline in the wake of the company and SpaceX Add To Watchlist calling off merger talks. The stock was down almost 1%, adding to its more than 10% drop seen during Monday's session.
+
+On Monday, the S&P 500 fell 1%, and the Nasdaq Composite Add To Watchlist dropped 1.5%, marking their second consecutive losing session. The Dow Add To Watchlist dropped 340 points, or 0.7%, for its third straight losing day. 
+
+Chip juggernaut Nvidia led the prior day's sell-off, falling more than 5%. Last week, CEO Jensen Huang went before House committee leaders and was grilled in a public hearing with the Senate Banking Committee. Vice President JD Vance on Monday said that the executive's testimony reinforced the need for Congress to strengthen export controls.
+
+That has added to the AI trade taking its lumps as of late, and investors will likely need to be patient to see how it evolves.
+
+"I think the AI trade is alive," Phil Blancato, chief market strategist at Osaic, said to CNBC, calling the recent pressure a "buying opportunity." While he considers debt financing concerns to be justified, he still believes the technology is not on the cusp of a bubble, saying: "The adoption rate is faster than we thought, and more importantly, it's showing up in productivity right now."
+
+The Federal Reserve started its two-day policy meeting on Tuesday, which will conclude with an interest rate decision on Wednesday afternoon. Fed funds futures suggests about a 95% likelihood that central bank policymakers will raise rates by a quarter percentage point.
+
+## Stocks finish higher
+
+The three major averages finished Tuesday's session in the green.
+
+The S&P 500 moved up 0.48% to end at 7,257.08, while the Nasdaq Composite gained 0.84% to 24,026.10. The Dow Jones Industrial Average climbed 318.19 points, or 0.63%, to 50,738.80.
+
+— Sean Conlon
+
+## Quantum fears are boosting volumes for crypto trading firms, Jefferies says
+
+The recent drop in bitcoin Add To Watchlist, altcoins, and blockchain-linked stocks may be a buying opportunity, says Jefferies. 
+
+"Although it may seem counterintuitive, AI/quantum fears are boosting already inflecting spot crypto trading volumes," said Jefferies analyst Andrew Moss. "We see the potential for crypto trading businesses, including COIN Add To Watchlist and BLSH Add To Watchlist, to benefit from incremental trading volumes in F4Q."
+
+The risk that AI or quantum computing will seriously threaten Bitcoin and other blockchain networks in the near future is low, Moss said. Quantum computers aren't powerful enough yet to break today's encryption, and recent AI discoveries haven't changed the security standards already being developed to address these risks. 
+
+Plus, he added, companies are speeding up the transition to stronger, quantum-resistant security, with some targeting the first half of 2027. For Bitcoin specifically, solutions are already being developed, including a new quantum-resistant transaction format released by Fireblocks. 
+
+— Tanaya Macheel
+
+## Retail investors have been buying the dip in Nvidia, says Robinhood's Guild
+
+The Nvidia headquarters in Santa Clara, California, US, on Monday, Nov. 9, 2026. 
+
+David Paul Morris | Bloomberg | Getty Images
+
+Nvidia Add To Watchlist shares are down more than 16% over the past week as of midday trading Tuesday, but that hasn't stopped retail investors from buying the stock, according to Robinhood Markets chief investment officer Stephanie Guild. 
+
+"They have been buying this dip for at least the last week," she said in an appearance on CNBC's " Power Lunch" Tuesday. "They've been doing it both on the long stock side as well as on the call options side. They really have been committed to a comeback for Nvidia."
+
+Guild added that retail traders have also been buying another names in the AI trade, like AMD Add To Watchlist, Micron Technology Add To Watchlist and Sandisk Add To Watchlist. 
+
+— Davis Giangiulio
+
+## Stocks making big moves: Toll Brothers, Thor Industries, Flagstar Bank
+
+- Toll Brothers Add To Watchlist: The stock fell 5% Tuesday after fourth-quarter earnings per share of $4.11 missed analysts' consensus estimate of $4.86 as well as the lowest single estimate of $4.32, according to FactSet data.
+- Thor Industries Add To Watchlist: The maker of Airstream RVs tumbled 10% after its first quarter results missed the mark.
+- Regional banks: The State Street SPDR S&P Regional Banking ETF Add To Watchlist (KRE) is falling for a seventh day, led by Flagstar Bank Add To Watchlist, which dropped 2% to a 52-week low. Huntington Bancshares Add To Watchlist, First Financial Add To Watchlist, WaFd Add To Watchlist, First Horizon Add To Watchlist, Bank of Hawaii Add To Watchlist, and Banc of California Add To Watchlist also all hit 52-week lows.
+
+Check out CNBC's live blog here to read more about the stocks making big moves Tuesday.
+
+— Scott Schnipper, Gina Francolla, Darla Mercado and Nick Wells
+
+## SEC proposes new rules to clear path for tokenized assets
+
+A person on a scooter leaves the entrance to the U.S. Securities and Exchange Commission headquarters building on May 26, 2026, in Washington, DC.
+
+J. David Ake | Getty Images
+
+The Securities and Exchange Commission is moving quickly to bring more clarity to how crypto fits into the traditional financial system. 
+
+The securities regulator on Tuesday proposed updates to existing rules and introduced a new rule to create a clearer framework for how broker-dealers handle tokenized securities and other digital assets, including stablecoins. The changes could affect major financial firms with brokerage operations, such as JPMorgan and Goldman Sachs, as well as digital-first platforms like Coinbase and Kraken that are exploring blockchain-based financial services.
+
+Broker-dealers play a central role in connecting digital assets to the broader financial markets. By addressing regulatory questions that have kept traditional financial institutions on the sidelines, the proposal could open the door to greater institutional participation in tokenized markets and help move tokenization beyond pilots and experiments and into real financial products and services.
+
+— Tanaya Macheel
+
+People walk by the Comcast building which houses NBC Studios in Manhattan on June 29, 2026 in New York City. 
+
+Investment bank Wolfe is loving the Comcast Add To Watchlist spinoff of NBCUniversal, calling it a "mini- Disney Add To Watchlist " that is worthy of being gobbled up by streaming giant Netflix Add To Watchlist.
+
+That hypothetical purchase would get Netflix into theme parks, internet and wireless in addition to broadcast television, significantly expanding the company's business portfolio.
+
+Peter Supino at Wolfe has a boosted "outperform" rating on Comcast with a price target of $34, implying 35.1% from Monday's close $25.16 per share.
+
+Supino is digging NBCUniversal's sports and entertainment library but says they need more scale to take full advantage of it in the long run.
+
+"In the short run, rampant streaming inflation, promising partnerships, and solid Universal outlooks position NBCU for EBITDA growth," he said in a Tuesday note to clients.
+
+— Tobias Burns
+
+Tue, Dec 8 2026 10:57 AM EST
+
+## Goldman Sachs sees AI as big S&P 500 profit driver. Sleepier stocks could beat the AI names.
+
+Goldman Sachs sees the S&P 500 returning more than 20% over the next 12 months. But it may not happen without AI doing the heavy lifting.
+
+Goldman's equity analysts estimate that AI investment "accounts for roughly half of current S&P 500 earnings growth," according to a note on Monday. That figure is in line with other analysts who estimate 40%-50% of S&P 500 profit growth next year will come from AI companies, largely chip makers Nvidia Add To Watchlist, Broadcom Add To Watchlist and Micron Technology Add To Watchlist.
+
+Goldman strategists "remain modestly pro-risk" for 2027, including an Overweight rating on the S&P 500. They note that AI remains a key driver of sentiment and that the correlation between relative performance of AI and non-AI stocks "reached multi-year highs over the last three months and has remained elevated."
+
+AI, in other words, is infusing more of the market, though some pockets may hold up if chip stocks keep sliding. Low-volatility stocks remain negatively correlated with semiconductors, Goldman notes.
+
+Sticking with low-vol has paid off lately. Since early October the iShares MSCI USA Min Vol Factor ETF Add To Watchlist has gained 5% while the iShares Semiconductor ETF Add To Watchlist has lost 31%. The semi ETF is still up 30% year-to-date, however, against a 10% total return for the low-volatility ETF.
+
+Other assets positively correlated with semis include gold, copper and the dollar, Goldman adds.
+
+The takeaway: if you're looking for AI protection, avoid the metals and dollar, and stick with the market's sleepier stocks. 
+
+— Daren Fonda 
+
+Tue, Dec 8 2026 9:57 AM EST
+
+## SpaceX avoids 'big dilution' with canceled Tesla deal, pleasing some on Wall Street
+
+Christmas has come early for rocket launch and connectivity company SpaceX Add To Watchlist, Wolfe Research said in a Monday note to clients.
+
+That's because the long-anticipated merger with automaker Tesla Add To Watchlist is no longer being considered by the companies' boards and SpaceX's shares will avoid being thinned out by absorption. 
+
+Myles Walton at Wolfe touted the maintained independence of the companies, though he was somewhat struck by the fact that SpaceX stock didn't perform better on the news. Shares dipped about 3% Monday while Tesla shares sank 10%.
+
+"We were surprised to not see SPCX shares behave a bit better today with the potential for big dilution off the table, but it was also not a great day in the market," Walton said in a Monday note to clients. Walton has an outperform rating on the stock and a price target $210, implying 63.8% upside from Monday's closing price.
+
+Despite the news of the iced merger, Walton thinks that "the deal is likely still in play ... just with hopefully better economics than previously feared (for SPCX shareholders)."
+
+Brett Linzey at Mizuho also liked the diminished complexity to the "stand-alone investment thesis" for SpaceX as a result of Monday's news.
+
+"For SPCX, we view the outcome as generally favorable, particularly given questions around the exchange ratio, potential shareholder dilution and whether a combination would complicate an already capital-intensive growth strategy."
+
+— Tobias Burns
+
+Tue, Dec 8 2026 9:36 AM EST
+
+## Stocks open higher
+
+The three major averages began Tuesday's session in the green.
+
+The S&P 500 rose 0.2% just after 9:30 a.m. ET, while the Nasdaq Composite added 0.3%. The Dow Jones Industrial Average was higher by 86 points, or 0.2%.
+
+— Sean Conlon
+
+Tue, Dec 8 2026 8:51 AM EST
+
+## Productivity hits highest since 2020 while labor costs slide
+
+Productivity hit a six-year high in the third quarter while labor costs plummeted and workers' share of profits hit a fresh historic low, the Bureau of Labor Statistics reported Tuesday.
+
+Nonfarm business sector productivity rose 4.9% for the period, well above the 4.5% Dow Jones consensus estimate and the most since the third quarter of 2020. 
+
+At the same time, unit labor costs, a measure of hourly compensation less productivity, declined 2%, exceeding the forecast for a drop of 1.5%. Hourly compensation accelerated 2.8% for the period. Real compensation increased 1% for Q3 and was 0.7% higher over the past year.
+
+However, the compensation that goes to workers from their output, known as labor share, was just 52.7%, the lowest ever in a data series that goes back to the beginning of 1947.
+
+— Jeff Cox
+
+## Microsoft president calls for safety regulation on AI
+
+Microsoft Vice Chair and President Brad Smith speaks during a discussion about AI safety and Microsoft's new policy framework for bolstering oversight and legal accountability, in Washington, DC, on December 8, 2026.
+
+Microsoft Add To Watchlist president Brad Smith is calling for new safety regulations on artificial intelligence, warning that it is "slipping beyond" human control. The warning comes after technological outages and cyber threats have have proliferated in recent weeks, playing havoc with U.S. infrastructure and big companies alike, including Microsoft.
+
+"AI is evading human control. This has included multiple failures in AI containment at frontier research labs, agents acting against real-world targets and AI systems concealing, deceiving, or misreporting their actions to evade monitoring," Smith said in a Tuesday blog post. "Misuse by bad actors is spreading."
+
+In a Tuesday morning appearance on CNBC's " Squawk Box," Smith said that the capabilities of the technology have progressed faster than the capacity to use it safely.
+
+— Tobias Burns
+
+## Tesla, Comcast and Johnson & Johnson among the stocks making premarket moves
+
+- Tesla Add To Watchlist: The stock is falling on Tuesday morning following the conclusion of merger talks with rocket launch company SpaceX Add To Watchlist. Shares in premarket trading are down 1.4% after dropping 10% on Monday.
+- Comcast Add To Watchlist shares ticked more than 1% higher after Wolfe Research upgraded the media giant to outperform from peer perform, citing the company's upcoming NBCUniversal spinoff.
+- Johnson & Johnson Add To Watchlist: The stock fell 0.8% after the pharma giant released its 2027 earnings guidance. The company sees adjusted earnings per share between $10.90 and $11.10. That's below a FactSet consensus of $11.52 per share.
+
+Check out CNBC's live blog here to read more about the stocks making moves before the bell.
+
+— Fred Imbert and Tobias Burns
+
+## Small business optimism hits 2-year low
+
+Aerial view of Montpelier, VT cityscape along Main Street on a sunny day with fall foliage colors. Montpelier is the capital of the U.S. state of Vermont and the county seat of Washington County.
+
+Small business owners reported their lowest level of optimism in about two years, accoridng to data from the National Federation of Independent Business released Tuesday morning.
+
+The NFIB said its Small Business Optimism Index fell to 95.2 in November, marking its lowest level since October 2024. November's reading came in around 3% below the index's 53-year average of 98.
+
+Souring expectations dragged on the index. The net share of owners saying they expected business conditions to improve over the next six months fell by 17 points from October to November.
+
+"Small businesses felt the strain of an uncertain outlook this November," Bill Dunkelberg, NFIB's chief economist, said in a press release. "As they head into the holiday season, small business owners will continue to navigate the challenging conditions of high uncertainty, elevated borrowing costs, and labor shortages."
+
+— Alex Harring
+
+Tue, Dec 8 2026 4:46 AM EST
+
+## Europe stocks boosted by tech recovery, oil declines and French optimism
+
+European stock markets were broadly in the green in mid-morning trade, with France's CAC 40 Add To Watchlist up 0.5% on hopes that the government will surmount political hurdles to pass a 2027 budget this week, and as markets eye a potential center-right challenger in next year's presidential election.
+
+European technology stocks were 1% higher, with Nasdaq 100 Add To Watchlist futures up 0.81%. 
+
+Stocks also found a boost from oil prices, which were lower for a fourth straight session on Tuesday.
+
+— Jenni Reid 
+
+Tue, Dec 8 2026 4:44 AM EST
+
+## Tesla-SpaceX merger “at one point will still happen,” Dan Ives tells CNBC 
+
+Dan Ives told CNBC's "Squawk Box Europe" on Tuesday that he still expects Tesla and SpaceX to merge "at one point," a day after the companies said they had ended talks on a potential tie-up. SpaceX said in a filing that the two sides couldn't agree on price and other terms. 
+
+"I view that as a game of high-stakes poker, because a lot of this really comes down to price," said Ives, a partner and senior managing director at Yorkville Ives & Co. "Because for Musk, this is the vision. So I'd just be very surprised if this eventually doesn't happen."
+
+Ives said access to Tesla's data, alongside its work on autonomous driving and robotics, could help SpaceX build a large-scale cloud computing business. "They're trying to build themselves into the next huge hyperscaler. You get Tesla that would like vault them like almost rocket fuel," he added. 
+
+Turning to Nvidia, Ives floated a U.S. government stake as a possible "stabilizing force," given the chipmaker's importance to the AI industry and the U.S. economy. 
+
+Lawmakers have been asking Huang how advanced Nvidia chips reached China, despite export restrictions. "I continue to believe as of now, a damaged Jensen is still better than the alternative," said Ives.
+
+Ives also said wider AI adoption and concerns about encryption could significantly ramp up cybersecurity spending. "Cybersecurity budgets are going to be massive. We're talking double over the next three to four years."
+
+— Natalie Feary 
+
+## European stocks open higher
+
+European stocks opened higher on Tuesday, with the regional Stoxx 600 Add To Watchlist index up 0.38% in early trade. Sectors diverged, with technology supporting the rebound, up 0.83%. 
+
+London's FTSE 100 Add To Watchlist was last 0.25% higher after notching a record intraday high on Monday, as the index continues to find support from investors' diversification away from technology. 
+
+— Jenni Reid 
+
+Tue, Dec 8 2026 2:46 AM EST
+
+## German industrial production tumbles as auto woes drag
+
+Germany's industrial production fell 2.8% month-on-month in October, statistics agency Destatis said Tuesday, more than the 0.1% decline forecast in a Reuters poll of economists. 
+
+The decline was mainly due to a slowdown in the country's major automotive industry, Destatis said, which plunged 12.3%. 
+
+The sector is facing ongoing struggles dubbed an "industry crisis" as intense global competition and high manufacturing and energy costs spur factory closures. Staff at Mercedes-Benz Group recently agreed to work an additional 2.5 hours per week without pay as part of a deal designed to keep the luxury manufacturer's German factories from closure.
+
+— Jenni Reid
+
+Tue, Dec 8 2026 1:42 AM EST
+
+## Europe stocks set for rebound
+
+European equity markets are set to open higher on Tuesday, with IG futures data pointing to positive opens for the main U.K., French, Germany and Italian indexes. 
+
+It follows a 0.24% decline for the pan-European Stoxx 600 Add To Watchlist index on Monday. 
+
+Tue, Dec 8 2026 12:49 AM EST
+
+## Australia keeps rates at 18-year high in December, pausing hikes as growth slows
+
+Australia's central bank has kept its benchmark cash rate at an 18-year high, pausing a run of five hikes this year as policymakers weigh stubborn inflation against a slowing economy.
+
+The Reserve Bank of Australia left the cash rate unchanged at 4.85% Tuesday after the final policy meeting for the year. Economists polled by Reuters had 
+
+[Showing characters 0 to 19997. Call web_fetch_exa with this URL and offset=19997 to read more.]

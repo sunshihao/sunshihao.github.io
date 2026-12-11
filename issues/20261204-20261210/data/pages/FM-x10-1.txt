@@ -1,0 +1,335 @@
+# Employment Situation News Release - 2026 M11 Results
+URL: https://www.bls.gov/news.release/archives/empsit_12042026.htm
+
+Employment Situation News Release - 2026 M11 Results
+
+- Bureau of Labor Statistics
+- Economic News Release
+
+CES
+
+CPS
+
+PRINT:
+
+SHARE ON:
+
+# Employment Situation News Release
+
+```
+Transmission of material in this news release is embargoed until                       USDL-26-1747
+8:30 a.m. (ET) Friday, December 4, 2026
+
+Technical information: 
+ Household data:      (202) 691-6378  *  cpsinfo@bls.gov  *  www.bls.gov/cps
+ Establishment data:  (202) 691-6555  *  cesinfo@bls.gov  *  www.bls.gov/ces
+
+Media contact:        (202) 691-5902  *  PressOffice@bls.gov                           
+
+                           THE EMPLOYMENT SITUATION - NOVEMBER 2026
+
+Total nonfarm payroll employment was essentially unchanged in November (-6,000), and the
+unemployment rate changed little at 4.0 percent, the U.S. Bureau of Labor Statistics reported
+today. Employment in all major industries showed little or no change over the month.
+
+This news release presents statistics from two monthly surveys. The household survey measures
+labor force status, including unemployment, by demographic characteristics. The establishment
+survey measures nonfarm employment, hours, and earnings by industry. For more information
+about the concepts and statistical methodology used in these two surveys, see the Technical
+Note.
+
+Household Survey Data
+
+Both the unemployment rate, at 4.0 percent, and the number of unemployed people, at 6.9
+million, changed little in November. These measures are lower than a year earlier, when the
+jobless rate was 4.5 percent and the number of unemployed people was 7.8 million. (See table
+A-1.)
+
+Among the major worker groups, the unemployment rate for people who are White (3.5 percent)
+edged down in November. The jobless rates for adult men (3.7 percent), adult women (3.6
+percent), teenagers (13.5 percent), and people who are Black (6.4 percent), Asian (3.5
+percent), or Hispanic (4.5 percent) showed little or no change over the month. (See tables
+A-1, A-2, and A-3.)
+
+The number of people jobless less than 5 weeks declined by 253,000 to 1.9 million in November
+and is down by 623,000 over the year. The number of long-term unemployed (those jobless for 27
+weeks or more) changed little over the month at 1.9 million and accounted for 28.0 percent of
+all unemployed people. (See table A-12.)
+
+In November, the labor force participation rate changed little at 61.8 percent, and the
+employment-population ratio was unchanged at 59.3 percent. Both measures have shown little net
+change since January. (See table A-1.)
+
+The number of people employed part time for economic reasons decreased by 384,000 to 4.5
+million in November, more than offsetting an increase in the prior month. These individuals
+would have preferred full-time employment but were working part time because their hours had
+been reduced or they were unable to find full-time jobs. (See table A-8.)
+
+In November, the number of people not in the labor force who currently want a job decreased by
+547,000 to 5.5 million. These individuals were not counted as unemployed because they were not
+actively looking for work during the 4 weeks preceding the survey or were unavailable to take
+a job. (See table A-1.)
+
+Among those not in the labor force who wanted a job, the number of people marginally attached
+to the labor force changed little at 1.5 million in November. These individuals wanted and
+were available for work and had looked for a job sometime in the prior 12 months but had not
+looked for work in the 4 weeks preceding the survey. The number of discouraged workers, a
+subset of the marginally attached who believed that no jobs were available for them, decreased
+by 120,000 in November to 328,000. (See Summary table A.)
+
+Establishment Survey Data
+
+Total nonfarm payroll employment was essentially unchanged in November (-6,000), following an
+average monthly gain of 67,000 over the prior 12 months. Employment in all major industries
+showed little or no change over the month. (See table B-1.)
+
+Health care employment continued to trend up in November (+17,000) but at a slower pace than
+the average monthly gain over the prior 12 months (+30,000). Over the month, hospitals added
+8,000 jobs. 
+
+Employment in manufacturing continued to trend up in November (+13,000) and has increased by
+117,000 since a recent low in December 2025. Over the month, employment continued to trend up
+in semiconductor and other electronic component manufacturing (+3,000), primary metal
+manufacturing (+2,000), and machinery manufacturing (+2,000). Furniture and related product
+manufacturing lost 3,000 jobs.
+
+Transportation and warehousing employment was little changed in November (-13,000). Couriers
+and messengers lost 22,000 jobs, following an increase of 18,000 in October.
+
+In November, employment in retail trade changed little (-6,000). A job loss in sporting goods,
+hobby, musical instrument, book, and miscellaneous retailers (-17,000) was mostly offset by
+job gains in general merchandise retailers (+10,000) and in electronics and appliance
+retailers (+5,000).
+
+Employment in financial activities changed little in November (-5,000). Credit intermediation
+and related activities lost 6,000 jobs over the month. Employment in financial activities is
+down by 129,000 since reaching a peak in May 2025.
+
+Employment also showed little or no change over the month in other major industries, including
+mining, quarrying, and oil and gas extraction; construction; wholesale trade; information;
+professional and business services; social assistance; leisure and hospitality; other
+services; and government.
+
+In November, average hourly earnings for all employees on private nonfarm payrolls increased
+by 8 cents, or 0.2 percent, to $38.10. Over the past 12 months, average hourly earnings have
+increased by 3.0 percent. In November, average hourly earnings of private-sector production
+and nonsupervisory employees rose by 8 cents, or 0.2 percent, to $32.86. (See tables B-3 and
+B-8.)
+
+The average workweek for all employees on private nonfarm payrolls remained at 34.4 hours in
+November. In manufacturing, the average workweek was unchanged at 40.5 hours, and overtime
+edged up by 0.1 hour to 3.2 hours. The average workweek for production and nonsupervisory
+employees on private nonfarm payrolls was unchanged at 33.8 hours. (See tables B-2 and B-7.)
+
+The change in total nonfarm payroll employment for September was revised down by 57,000, from
++60,000 to +3,000, and the change for October was revised down by 21,000, from +165,000 to
++144,000. With these revisions, employment in September and October combined is 78,000 lower
+than previously reported. (Monthly revisions result from additional reports received from
+businesses and government agencies since the last published estimates and from the
+recalculation of seasonal factors.)
+
+_____________
+The Employment Situation for December 2026 is scheduled to be published on Friday, January 8,
+2027, at 8:30 a.m. (ET).
+
+ _____________________________________________________________________________________________
+|                                                                                             |
+|                    Revision of Seasonally Adjusted Household Survey Data                    |
+|                                                                                             |
+| In accordance with usual practice, The Employment Situation news release for December	      |
+| 2026, scheduled for January 8, 2027, will incorporate annual revisions in seasonally	      |
+| adjusted household survey data. Seasonally adjusted data for the most recent 5 years are    |
+| subject to revision.                                                                        |
+|_____________________________________________________________________________________________|
+
+```
+
+HOUSEHOLD DATA Summary table A. Household data, seasonally adjusted [Numbers in thousands]
+
+| Category | Nov.2025 | Sept.2026 | Oct.2026 | Nov.2026 | Change from:Oct.2026-Nov.2026 |
+| --- | --- | --- | --- | --- | --- |
+| Employment status | | | | | |
+| Civilian noninstitutional population(1) | 274,633 | 275,554 | 275,682 | 275,799 | 117 |
+| Civilian labor force | 171,541 | 170,262 | 170,683 | 170,505 | -178 |
+| Participation rate | 62.5 | 61.8 | 61.9 | 61.8 | -0.1 |
+| Employed | 163,760 | 163,152 | 163,615 | 163,637 | 22 |
+| Employment-population ratio | 59.6 | 59.2 | 59.3 | 59.3 | 0.0 |
+| Unemployed | 7,781 | 7,109 | 7,068 | 6,868 | -200 |
+| Unemployment rate | 4.5 | 4.2 | 4.1 | 4.0 | -0.1 |
+| Not in labor force | 103,092 | 105,292 | 104,999 | 105,294 | 295 |
+| Unemployment rates | | | | | |
+| Total, 16 years and over | 4.5 | 4.2 | 4.1 | 4.0 | -0.1 |
+| Adult men (20 years and over) | 4.1 | 3.9 | 3.9 | 3.7 | -0.2 |
+| Adult women (20 years and over) | 4.1 | 3.6 | 3.6 | 3.6 | 0.0 |
+| Teenagers (16 to 19 years) | 16.3 | 14.5 | 13.9 | 13.5 | -0.4 |
+| White | 3.9 | 3.6 | 3.7 | 3.5 | -0.2 |
+| Black or African American | 8.2 | 7.0 | 6.6 | 6.4 | -0.2 |
+| Asian | 3.6 | 2.9 | 2.8 | 3.5 | 0.7 |
+| Hispanic or Latino ethnicity | 5.0 | 4.7 | 4.7 | 4.5 | -0.2 |
+| Total, 25 years and over | 3.7 | 3.3 | 3.4 | 3.2 | -0.2 |
+| Less than a high school diploma | 6.8 | 4.3 | 5.8 | 5.0 | -0.8 |
+| High school graduates, no college | 4.4 | 4.4 | 3.8 | 3.8 | 0.0 |
+| Some college or associate degree | 3.5 | 3.6 | 3.9 | 3.7 | -0.2 |
+| Bachelor's degree and higher | 2.9 | 2.5 | 2.6 | 2.4 | -0.2 |
+| Reason for unemployment | | | | | |
+| Job losers and people who completed temporary jobs | 3,560 | 3,200 | 3,166 | 3,087 | -79 |
+| Job leavers | 861 | 741 | 766 | 842 | 76 |
+| Reentrants | 2,600 | 2,289 | 2,297 | 2,238 | -59 |
+| New entrants | 774 | 818 | 778 | 678 | -100 |
+| Duration of unemployment | | | | | |
+| Less than 5 weeks | 2,540 | 2,098 | 2,170 | 1,917 | -253 |
+| 5 to 14 weeks | 2,190 | 1,956 | 1,737 | 1,866 | 129 |
+| 15 to 26 weeks | 1,190 | 1,189 | 1,242 | 1,161 | -81 |
+| 27 weeks and over | 1,910 | 1,944 | 1,963 | 1,921 | -42 |
+| Employed people at work part time | | | | | |
+| Part time for economic reasons | 5,487 | 4,501 | 4,840 | 4,456 | -384 |
+| Slack work or business conditions | 3,445 | 2,896 | 3,252 | 2,906 | -346 |
+| Could only find part-time work | 1,650 | 1,267 | 1,265 | 1,267 | 2 |
+| Part time for noneconomic reasons | 23,068 | 22,813 | 22,664 | 22,008 | -656 |
+| People not in the labor force | | | | | |
+| Marginally attached to the labor force | 1,821 | 1,468 | 1,639 | 1,509 | -130 |
+| Discouraged workers | 644 | 414 | 448 | 328 | -120 |
+| Footnotes (1) The population figures are not adjusted for seasonal variation. | | | | | |
+| NOTE: People whose ethnicity is identified as Hispanic or Latino may be of any race. Detail for the seasonally adjusted data shown in this table will not necessarily add to totals because of the independent seasonal adjustment of the various series. Updated population controls are introduced annually with the release of January data. | | | | | |
+
+ESTABLISHMENT DATA Summary table B. Establishment data, seasonally adjusted
+
+| Category | Nov.2025 | Sept.2026 | Oct.2026(p) | Nov.2026(p) |
+| --- | --- | --- | --- | --- |
+| EMPLOYMENT BY SELECTED INDUSTRY(Over-the-month change, in thousands) | | | | |
+| Total nonfarm | 41 | 3 | 144 | -6 |
+| Total private | 72 | 21 | 141 | 6 |
+| Goods-producing | 25 | 27 | 17 | 21 |
+| Mining and logging | -1 | -2 | 1 | 0 |
+| Construction | 36 | 14 | -4 | 8 |
+| Manufacturing | -10 | 15 | 20 | 13 |
+| Durable goods(1) | -3 | 10 | 25 | 14 |
+| Motor vehicles and parts | -0.3 | 0.2 | 4.3 | 1.5 |
+| Nondurable goods | -7 | 5 | -5 | -1 |
+| Private service-providing | 47 | -6 | 124 | -15 |
+| Wholesale trade | -6.4 | 6.1 | -9.5 | -2.4 |
+| Retail trade | -0.9 | 1.6 | -3.4 | -5.7 |
+| Transportation and warehousing | -58.9 | 3.4 | 24.9 | -12.6 |
+| Utilities | 1.9 | -0.4 | -0.2 | -0.4 |
+| Information | -5 | -10 | 2 | 1 |
+| Financial activities | 1 | -13 | 8 | -5 |
+| Professional and business services(1) | 56 | -12 | 57 | 17 |
+| Temporary help services | 13.7 | -18.3 | 4.1 | 11.3 |
+| Private education and health services(1) | 56 | 11 | 52 | 24 |
+| Health care and social assistance | 59.9 | 9.9 | 52.1 | 24.5 |
+| Leisure and hospitality | -12 | 0 | -11 | -31 |
+| Other services | 16 | 7 | 4 | 0 |
+| Government | -31 | -18 | 3 | -12 |
+| (3-month average change, in thousands) | | | | |
+| Total nonfarm | -8 | 60 | 111 | 47 |
+| Total private | 51 | 64 | 101 | 56 |
+| WOMEN AND PRODUCTION AND NONSUPERVISORY EMPLOYEESAS A PERCENT OF ALL EMPLOYEES(2) | | | | |
+| Total nonfarm women employees | 50.0 | 50.1 | 50.1 | 50.1 |
+| Total private women employees | 48.5 | 48.6 | 48.7 | 48.7 |
+| Total private production and nonsupervisory employees | 81.5 | 81.6 | 81.6 | 81.6 |
+| HOURS AND EARNINGSALL EMPLOYEES | | | | |
+| Total private | | | | |
+| Average weekly hours | 34.3 | 34.4 | 34.4 | 34.4 |
+| Average hourly earnings | $37.00 | $37.88 | $38.02 | $38.10 |
+| Average weekly earnings | $1,269.10 | $1,303.07 | $1,307.89 | $1,310.64 |
+| Index of aggregate weekly hours (2007=100)(3) | 116.3 | 117.2 | 117.3 | 117.4 |
+| Over-the-month percent change | 0.3 | 0.0 | 0.1 | 0.1 |
+| Index of aggregate weekly payrolls (2007=100)(4) | 205.8 | 212.3 | 213.3 | 213.8 |
+| Over-the-month percent change | 0.8 | 0.3 | 0.5 | 0.2 |
+| DIFFUSION INDEX(Over 1-month span)(5) | | | | |
+| Total private (250 industries) | 54.8 | 51.6 | 57.0 | 56.8 |
+| Manufacturing (72 industries) | 45.8 | 50.7 | 62.5 | 66.0 |
+| Footnotes (1) Includes other industries, not shown separately. (2) Data relate to production employees in mining and logging and manufacturing, construction employees in construction, and nonsupervisory employees in the service-providing industries. (3) The indexes of aggregate weekly hours are calculated by dividing the current month's estimates of aggregate hours by the corresponding annual average aggregate hours. (4) The indexes of aggregate weekly payrolls are calculated by dividing the current month's estimates of aggregate weekly payrolls by the corresponding annual average aggregate weekly payrolls. (5) Figures are the percent of industries with employment increasing plus one-half of the industries with unchanged employment, where 50 percent indicates an equal balance between industries with increasing and decreasing employment. (p) Preliminary | | | | |
+| NOTE: Data have been revised to reflect March 2025 benchmark levels and updated seasonal adjustment factors. | | | | |
+
+```
+Frequently Asked Questions about Employment and Unemployment Estimates
+
+1. Why are there two monthly measures of employment?
+
+   The household survey and establishment survey both produce sample-based estimates
+   of employment, and both have strengths and limitations. The establishment survey
+   employment series has a smaller margin of error on the measurement of month-to-
+   month change than the household survey because of its much larger sample size. An
+   over-the-month employment change of about 122,000 is statistically significant in
+   the establishment survey, while the threshold for a statistically significant change
+   in the household survey is about 650,000. However, the household survey has a more
+   expansive scope than the establishment survey because it includes self-employed
+   workers whose businesses are unincorporated, unpaid family workers, agricultural
+   workers, and private household workers, who are excluded by the establishment survey.
+   The household survey also provides estimates of employment for demographic groups.
+   For more information on the differences between the two surveys, please visit
+   www.bls.gov/web/empsit/ces_cps_trends.htm.
+
+2. Are undocumented immigrants counted in the surveys?
+
+   It is likely that both surveys include at least some undocumented immigrants. However,
+   neither the establishment nor the household survey is designed to identify the legal
+   status of workers. Therefore, it is not possible to determine how many are counted in
+   either survey. The establishment survey does not collect data on the legal status of
+   workers. The household survey does include questions which identify the foreign and
+   native born, but it does not include questions about the legal status of the foreign
+   born. Data on the foreign and native born are published each month in table A-7 of
+   The Employment Situation news release.
+
+3. Why does the establishment survey have revisions?
+
+   The establishment survey revises published estimates to improve its data series by
+   incorporating additional information that was not available at the time of the
+   initial publication of the estimates. The establishment survey revises its initial
+   monthly estimates twice, in the immediately succeeding 2 months, to incorporate
+   additional sample receipts from respondents in the survey and recalculated seasonal
+   adjustment factors. For more information on the monthly revisions, please visit
+   www.bls.gov/web/empsit/cestn.htm#Revisions-Between-Preliminary-and-Final-Data.
+
+   On an annual basis, the establishment survey incorporates a benchmark revision that
+   re-anchors estimates to nearly complete employment counts available from unemployment
+   insurance tax records. The benchmark helps to control for sampling and modeling errors
+   in the estimates. For more information on the annual benchmark revision, please visit
+   www.bls.gov/web/empsit/cesbmart.htm.
+
+4. Does the establishment survey sample include small firms?
+
+   Yes. About 46 percent of the establishment survey sample is comprised of business
+   establishments with fewer than 20 employees. The establishment survey sample is
+   designed to maximize the reliability of the statewide total nonfarm employment
+   estimate; firms from all states, size classes, and industries are appropriately
+   sampled to achieve that goal.
+
+5. Does the establishment survey account for employment from new businesses?
+
+   Yes. Monthly establishment survey estimates include an adjustment to account for
+   the net employment change generated by business births and deaths. The adjustment
+   comes from an econometric model that forecasts the monthly net jobs impact of
+   business births and deaths based on the actual past values of the net impact that
+   can be observed with a lag from the Quarterly Census of Employment and Wages. The
+   establishment survey uses modeling rather than sampling for this purpose because
+   the survey is not immediately able to bring new businesses into the sample. There
+   is an unavoidable lag between the birth of a new firm and its appearance on the
+   sampling frame and availability for selection. BLS adds new businesses to the survey
+   twice a year. More information on business births and deaths in the establishment
+   survey is available at www.bls.gov/web/empsit/cesbd.htm.
+
+6. Is the count of unemployed people limited to just those receiving unemployment
+   insurance benefits?
+
+   No. The estimate of unemployment is based on a monthly sample survey of households.
+   All people who are without jobs and are actively seeking and available to work are
+   included among the unemployed. (People on temporary layoff are included even if
+   they do not actively seek work.) There is no requirement or question relating to
+   unemployment insurance benefits in the monthly survey.
+
+7. Does the official unemployment rate exclude people who want a job but are not currently
+   looking for work?
+
+   Yes. However, there are separate estimates of people outside the labor force who
+   want a job, including those who are not currently looking because they believe no
+   jobs are available (discouraged workers). In addition, alternative measures of labor
+   underutilization (some of which include discouraged workers and other groups not
+   officially counted as unemployed) are published each month in table A-15 of The
+   Employment Situation news release. For more information about these alternative
+   measures, please visit www.bls.gov/cps/lfcharacteristics.htm#altmeasures.
+
+8. How can 
+
+[Showing characters 0 to 19993. Call web_fetch_exa with this URL and offset=19993 to read more.]

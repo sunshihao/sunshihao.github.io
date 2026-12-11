@@ -1,0 +1,300 @@
+# Document
+URL: https://www.sec.gov/Archives/edgar/data/796343/000079634326000177/adbeex991q426.htm
+Published: 2026-12-09
+
+ir@adobe.com
+
+Ashley Levine
+
+Adobe
+
+adobepr@adobe.com
+
+FOR IMMEDIATE RELEASE
+
+Adobe Closes FY26 With Record Revenue and Operating Cash Flow
+
+• Company exceeds FY26 revenue and EPS targets
+
+• FY26 AI-first revenue more than triples year over year to over $450 million
+
+ SAN JOSE, Calif. – Dec. 9, 2026 – Adobe (Nasdaq:ADBE), the global technology leader that unleashes creativity, productivity and customer experiences through innovative tools and platforms, today reported financial results for its fourth quarter and FY2026 ended Nov. 27, 2026.
+
+“Adobe delivered record FY26 revenue, exceeding our targets for revenue and EPS,” said Anil Chakravarthy, president and CEO, Adobe. “We are entering the next chapter with a clear opportunity to lead in Creativity, Productivity and Customer Experience Orchestration (“CXO”). By transforming our products, go-to-market operations and business model for the agentic AI era, we will deliver greater value for customers and drive durable, profitable growth.”
+
+“We closed FY26 with record revenue, operating profit and operating cash flow,” said Steve Day, senior vice president and interim CFO, Adobe. “In FY27, we will invest behind our highest-priority AI and growth initiatives while maintaining financial discipline and targeting approximately $11 billion in operating cash flow.”
+
+Update on Metrics
+
+Beginning in FY2027, we will report subscription revenue across: Creativity, Productivity and CXO. This provides a comprehensive view of our performance and reflects the growing range of business models in the agentic era. Business Professionals & Consumers will be renamed Productivity and Creative & Marketing Professionals will be disaggregated into Creativity and CXO. Historical subscription revenue data is available in the Investor Data Sheet on the investor relations website: http://www.adobe.com/ADBE.
+
+Fourth Quarter FY2026 Financial Highlights
+
+• Adobe achieved record revenue of $6.87 billion in its fourth quarter of FY2026, which represents 11% year-over-year growth, or 10% in constant currency. Diluted earnings per share was $4.80 on a GAAP basis and $6.38 on a non-GAAP basis.
+
+• Total Adobe Annualized Recurring Revenue (“ARR”) exiting the quarter was $28.10 billion.
+
+• GAAP operating income in the fourth quarter was $2.42 billion and non-GAAP operating income was $3.05 billion. GAAP net income was $1.87 billion and non-GAAP net income was $2.48 billion.
+
+• Cash flow from operations was $2.80 billion.
+
+• Exiting the quarter, Remaining Performance Obligations (“RPO”) were $23.36 billion, and Current Remaining Performance Obligations (“cRPO”) were 66%.
+
+• Adobe repurchased approximately 8.2 million shares during the quarter.
+
+Fourth Quarter FY2026 Customer Group Highlights
+
+• Total Customer Group subscription revenue was $6.65 billion, which represents 12% year-over-year growth, or 11% in constant currency.
+
+• Business Professionals & Consumers subscription revenue was $1.95 billion, which represents 14% year-over-year growth, or 13% in constant currency.
+
+• Creative & Marketing Professionals subscription revenue was $4.70 billion, which represents 11% year-over-year growth, or 10% in constant currency.
+
+Additional Fourth Quarter FY2026 Highlights
+
+• Creativity subscription revenue was $3.01 billion, which represents 6% year-over-year growth, or 5% in constant currency.
+
+• Productivity subscription revenue was $1.95 billion, which represents 14% year-over-year growth, or 13% in constant currency.
+
+• CXO subscription revenue was $1.69 billion, which represents 20% year-over-year growth, or 19% in constant currency.
+
+FY2026 Financial Highlights
+
+• Adobe achieved revenue of $26.64 billion in FY2026, which represents 12% year-over-year growth as reported or 11% in constant currency. Diluted earnings per share was $18.27 on a GAAP basis and $24.52 on a non-GAAP basis.
+
+• ARR exiting the year was $28.10 billion, representing 9.5% year-over-year growth.
+
+• GAAP operating income was $9.43 billion and non-GAAP operating income was $12.00 billion. GAAP net income was $7.29 billion and non-GAAP net income was $9.79 billion.
+
+• Adobe generated $10.45 billion in operating cash flow during the year.
+
+• Adobe repurchased approximately 34.2 million shares during the year.
+
+FY2026 Customer Group Highlights
+
+• Total Customer Group subscription revenue was $25.77 billion, which represents 13% year-over-year growth, or 12% in constant currency.
+
+• Business Professionals & Consumers subscription revenue was $7.49 billion, which represents 15% year-over-year growth, or 14% in constant currency.
+
+• Creative & Marketing Professionals subscription revenue was $18.28 billion, which represents 12% year-over-year growth, or 11% in constant currency.
+
+Additional FY2026 Highlights
+
+• Creativity subscription revenue was $11.89 billion, which represents 9% year-over-year growth, or 8% in constant currency.
+
+• Productivity subscription revenue was $7.49 billion, which represents 15% year-over-year growth, or 14% in constant currency.
+
+• CXO subscription revenue was $6.39 billion, which represents 18% year-over-year growth, or 17% in constant currency.
+
+Financial Targets
+
+These targets factor in expectations for current macroeconomic conditions. FY2027 is a 53-week fiscal year, with the additional week occurring in Q1. We expect the additional week to contribute approximately $520 million to Q1 and full-year revenue compared to a typical 52-week fiscal year.
+
+The following table summarizes Adobe’s first quarter FY2027 targets:
+
+| Total revenue | $7.30 billion to $7.35 billion | |
+| --- | --- | --- |
+| Earnings per share1 | GAAP: $5.70 to $5.75 | Non-GAAP: $7.30 to $7.35 |
+
+1 Targets assume non-GAAP operating margin of ~46.5%, GAAP tax rate of ~20.5%, non-GAAP tax rate of ~18.0% and diluted share count of ~380 million for first quarter FY2027.
+
+The following table summarizes Adobe’s FY2027 targets:
+
+| Total revenue | $27.90 billion to $28.10 billion | |
+| --- | --- | --- |
+| Earnings per share2 | GAAP: $21.25 to $21.45 | Non-GAAP: $28.00 to $28.20 |
+
+2 Targets assume non-GAAP operating margin of ~45.0%, GAAP tax rate of ~20.5%, non-GAAP tax rate of ~18.0% and diluted share count of ~365 million for FY2027. 
+
+In addition, for FY2027, we expect ending ARR to grow approximately 3%, Creativity subscription revenue to be relatively flat year over year, Productivity subscription revenue to grow high single digits year over year and CXO subscription revenue to grow low double digits year over year. 
+
+Additional Information: 
+
+AI-first revenue represents subscription, credit plan and enterprise license revenue from AI-native Adobe offerings, across Creativity, Productivity and CXO.
+
+Adobe to Host Conference Call
+
+Adobe will webcast its fourth quarter and fiscal year 2026 earnings conference call today at 2:00 p.m. Pacific Time from its investor relations website: http://www.adobe.com/ADBE. Earnings documents, including Adobe management’s prepared conference call remarks with slides and an investor datasheet are posted to Adobe’s Investor Relations Website in advance of the conference call for reference.
+
+Forward-Looking Statements, Non-GAAP and Other Disclosures
+
+In addition to historical information, this press release contains “forward-looking statements” within the meaning of applicable securities laws. Statements contained herein that are not historical facts are considered forward-looking statements and can be identified by terms such as “anticipate,” “believe,” “continue,” “could,” “estimate,” “expect,” “forecast,” “future,” “guidance,” “intend,” “may,” “opportunity,” "plan,” “project,” “seek,” “should,” “will,” “would” or similar expressions and the negatives of those terms. Such forward-looking statements are based on our current beliefs, assumptions and information available to us. These statements include those related to our opportunity to lead in Creativity, Productivity and CXO, and our ability to drive durable, profitable growth; our product development plans and new or enhanced offerings; our business, strategy, artificial intelligence (“AI”) and innovation momentum, including our investment priorities; our market and AI opportunity and future growth; market and AI trends; macroeconomic conditions; fluctuations in foreign currency exchange rates; strategic investments; customer success and groups; industry positioning; expectations regarding acquisitions and other business transactions; and our financial targets and assumptions related thereto, including revenue, operating margin, operating efficiencies, annualized recurring revenue, tax rate, earnings per share and share count. Each of the forward-looking statements we make in this press release involves risks, uncertainties and assumptions based on information available to us as of the date of this press release. Such risks and uncertainties, many of which relate to matters beyond our control, could cause actual results to differ materially from these forward-looking statements. Factors that might cause or contribute to such differences include, but are not limited to: failure to innovate effectively and meet customer needs; failure to compete effectively; issues relating to development and use of AI; damage to our reputation or brands; failure to realize the anticipated benefits of acquisitions, investments or other strategic transactions; failure to recruit and retain key personnel; service interruptions or failures in information technology systems by us or third parties; security incidents; failure to effectively develop, manage and maintain our sales channels or critical third-party business relationships; risks associated with being a multinational corporation and adverse macroeconomic and geopolitical conditions; complex sales cycles; litigation, regulatory inquiries, investigations and other actions; changes in, and compliance with, global laws and regulations, including those related to information security and privacy; failure to protect our intellectual property; changes in tax regulations; complex government procurement processes; real or perceived inaccuracies in our performance metrics; risks related to fluctuations in or the timing of revenue recognition from our subscription offerings; fluctuations in foreign currency exchange rates; impairment charges; our existing and future debt obligations; catastrophic events; and fluctuations in our stock price. Further information on these and other factors are discussed in the section titled “Risk Factors” in Adobe’s most recently filed Annual Report on Form 10-K and Adobe's most recently filed Quarterly Reports on Form 10-Q. The risks described in this press release and in Adobe’s filings with the U.S. Securities and Exchange Commission should be carefully reviewed.
+
+Undue reliance should not be placed on the financial information set forth in this press release, which reflects estimates based on information available at this time. These amounts could differ from actual reported amounts stated in Adobe’s Annual Report on Form 10-K for our fiscal year ended Nov. 27, 2026, which Adobe expects to file in Jan. 2027.
+
+Adobe assumes no obligation to, and does not currently intend to, update these forward-looking statements.
+
+This press release includes non-GAAP financial measures. For an explanation of why we use these non-GAAP financial measures, their definitions and their limitations, please see the Current Report on Form 8-K relating to this press release. A reconciliation between GAAP and non-GAAP earnings results and financial targets and a statement regarding use of non-GAAP financial information are provided at the end of this press release and on Adobe’s investor relations website.
+
+Disclosure Channels
+
+Adobe uses the following channels as a means of announcing upcoming investor conferences, disclosing material non-public information, and for complying with its disclosure obligations under Regulation FD: 
+
+• Investor Relations website: http://www.adobe.com/ADBE
+
+• Adobe Newsroom: http://news.adobe.com
+
+• Adobe’s LinkedIn page: http://linkedin.com/company/adobe
+
+Accordingly, you should monitor these channels in addition to following our press releases, SEC filings and public conference calls and webcasts.
+
+About Adobe
+
+Adobe (Nasdaq: ADBE) empowers everyone to create through industry-leading platforms and tools that unleash creativity, productivity and personalized customer experiences. For more information, visit www.adobe.com.
+
+©2026 Adobe. All rights reserved. Adobe and the Adobe logo are either registered trademarks or trademarks of Adobe (or one of its subsidiaries) in the United States and/or other countries. All other trademarks are the property of their respective owners.
+
+Condensed Consolidated Statements of Income 
+
+(In millions, except per share data; unaudited)
+
+| | Three Months Ended | | Twelve Months Ended | |
+| --- | --- | --- | --- | --- |
+| | November 27, 2026 | November 28, 2025 | November 27, 2026 | November 28, 2025 |
+| Revenue: | | | | |
+| Subscription | $6,675 | $5,989 | $25,871 | $22,904 |
+| Product | 87 | 74 | 333 | 325 |
+| Services and other | 104 | 131 | 438 | 540 |
+| Total revenue | 6,866 | 6,194 | 26,642 | 23,769 |
+| Cost of revenue: | | | | |
+| Subscription | 681 | 522 | 2,440 | 2,027 |
+| Product | 5 | 6 | 21 | 23 |
+| Services and other | 127 | 121 | 494 | 501 |
+| Total cost of revenue | 813 | 649 | 2,955 | 2,551 |
+| Gross profit | 6,053 | 5,545 | 23,687 | 21,218 |
+| Operating expenses: | | | | |
+| Research and development | 1,233 | 1,098 | 4,829 | 4,294 |
+| Sales and marketing | 1,890 | 1,728 | 7,309 | 6,488 |
+| General and administrative | 474 | 421 | 1,971 | 1,573 |
+| Amortization of intangibles | 38 | 37 | 150 | 157 |
+| Total operating expenses | 3,635 | 3,284 | 14,259 | 12,512 |
+| Operating income | 2,418 | 2,261 | 9,428 | 8,706 |
+| Non-operating income (expense): | | | | |
+| Interest expense | (66) | (66) | (260) | (263) |
+| Investment gains (losses), net | (16) | 12 | 28 | 43 |
+| Other income (expense), net | 40 | 57 | 197 | 248 |
+| Total non-operating income (expense), net | (42) | 3 | (35) | 28 |
+| Income before income taxes | 2,376 | 2,264 | 9,393 | 8,734 |
+| Provision for income taxes | 511 | 408 | 2,100 | 1,604 |
+| Net income | $1,865 | $1,856 | $7,293 | $7,130 |
+| Basic net income per share | $4.81 | $4.45 | $18.29 | $16.73 |
+| Shares used to compute basic net income per share | 387 | 417 | 399 | 426 |
+| Diluted net income per share | $4.80 | $4.45 | $18.27 | $16.70 |
+| Shares used to compute diluted net income per share | 388 | 417 | 399 | 427 |
+
+Condensed Consolidated Balance Sheets
+
+(In millions; unaudited)
+
+| | November 27, 2026 | November 28, 2025 |
+| --- | --- | --- |
+| ASSETS | | |
+| Current assets: | | |
+| Cash and cash equivalents | $4,726 | $5,431 |
+| Short-term investments | 1,221 | 1,164 |
+| Trade receivables, net of allowances for doubtful accounts of $12 and $13, respectively | 2,381 | 2,344 |
+| Prepaid expenses and other current assets | 1,657 | 1,224 |
+| Total current assets | 9,985 | 10,163 |
+| Property and equipment, net | 1,862 | 1,873 |
+| Operating lease right-of-use assets, net | 337 | 312 |
+| Goodwill | 14,273 | 12,857 |
+| Other intangibles, net | 954 | 495 |
+| Deferred income taxes | 1,839 | 2,186 |
+| Other assets | 1,751 | 1,610 |
+| Total assets | $31,001 | $29,496 |
+| LIABILITIES AND STOCKHOLDERS’ EQUITY | | |
+| Current liabilities: | | |
+| Trade payables | $518 | $417 |
+| Accrued expenses and other current liabilities | 3,098 | 2,648 |
+| Debt | 1,349 | — |
+| Deferred revenue | 7,350 | 6,905 |
+| Income taxes payable | 53 | 153 |
+| Operating lease liabilities | 92 | 77 |
+| Total current liabilities | 12,460 | 10,200 |
+| Long-term liabilities: | | |
+| Debt | 4,743 | 6,210 |
+| Deferred revenue | 102 | 125 |
+| Income taxes payable | 597 | 469 |
+| Operating lease liabilities | 359 | 361 |
+| Other liabilities | 579 | 508 |
+| Total liabilities | 18,840 | 17,873 |
+| Stockholders’ equity: | | |
+| Preferred stock | — | — |
+| Common stock | — | — |
+| Additional paid-in capital | 17,462 | 15,361 |
+| Retained earnings | 52,363 | 45,354 |
+| Accumulated other comprehensive income (loss) | (29) | (245) |
+| Treasury stock, at cost | (57,635) | (48,847) |
+| Total stockholders’ equity | 12,161 | 11,623 |
+| Total liabilities and stockholders’ equity | $31,001 | $29,496 |
+
+Condensed Consolidated Statements of Cash Flows
+
+(In millions; unaudited)
+
+| | Three Months Ended | |
+| --- | --- | --- |
+| | November 27, 2026 | November 28, 2025 |
+| Cash flows from operating activities: | | |
+| Net income | $1,865 | $1,856 |
+| Adjustments to reconcile net income to net cash provided by operating activities: | | |
+| Depreciation, amortization and accretion | 228 | 184 |
+| Stock-based compensation | 520 | 489 |
+| Other non-cash adjustments | 83 | (109) |
+| Changes in deferred revenue | 235 | 496 |
+| Changes in other operating assets and liabilities | (129) | 244 |
+| Net cash provided by operating activities | 2,802 | 3,160 |
+| Cash flows from investing activities: | | |
+| Purchases, sales and maturities of short-term investments, net | 71 | (194) |
+| Purchases of property and equipment | (50) | (34) |
+| Purchases and sales of long-term investments, intangibles and other assets, net | 10 | 82 |
+| Acquisitions, net of cash acquired | (296) | — |
+| Net cash used for investing activities | (265) | (146) |
+| Cash flows from financing activities: | | |
+| Repurchases of common stock | (2,024) | (2,474) |
+| Taxes paid related to net share settlement of equity awards, net of proceeds from treasury stock re-issuances | (106) | (94) |
+| Repayment of debt | (250) | — |
+| Other financing activities, net | 230 | 13 |
+| Net cash used for financing activities | (2,150) | (2,555) |
+| Effect of exchange rate changes on cash and cash equivalents | (20) | (10) |
+| Net change in cash and cash equivalents | 367 | 449 |
+| Cash and cash equivalents at beginning of period | 4,359 | 4,982 |
+| Cash and cash equivalents at end of period | $4,726 | $5,431 |
+
+Non-GAAP Results
+
+The following table shows Adobe’s GAAP results reconciled to non-GAAP results included in this release.
+
+| (In millions, except per share data) | Three Months Ended | | | Twelve Months Ended | |
+| --- | --- | --- | --- | --- | --- |
+| | November 27, 2026 | November 28, 2025 | August 28, 2026 | November 27, 2026 | November 28, 2025 |
+| Operating income: | | | | | |
+| GAAP operating income | $2,418 | $2,261 | $2,354 | $9,428 | $8,706 |
+| Stock-based and deferred compensation expense | 503 | 501 | 544 | 2,117 | 1,973 |
+| Impairment of goodwill | — | — | — | 70 | — |
+| Amortization of intangibles | 59 | 61 | 58 | 202 | 306 |
+| Acquisition-related expenses | 22 | 1 | 18 | 47 | 1 |
+| Loss contingency | — | — | — | 92 | — |
+| Restructuring and other related charges | 44 | — | — | 44 | — |
+| Non-GAAP operating income | $3,046 | $2,824 | $2,974 | $12,000 | $10,986 |
+| Net income: | | | | | |
+| GAAP net income | $1,865 | $1,856 | $1,827 | $7,293 | $7,130 |
+| Stock-based and deferred compensation expense | 503 | 501 | 544 | 2,117 | 1,973 |
+| Impairment of goodwill | — | — | — | 70 | — |
+| Amortization of intangibles | 59 | 61 | 58 | 202 | 306 |
+| Acquisition-related expenses | 22 | 1 | 18 | 47 | 1 |
+| Loss contingency | — | — | — | 92 | — |
+| Restructuring and other related charges | 44 | — | — | 44 | — |
+| Investment (gains) losses, net | 16 | (12) | (21) | (28) | (43) |
+| Income tax adjustments | (33) | (113) | (2) | (49) | (426) |
+| Non-GAAP net income | $2,476 | $2,294 | $2,424 | $9,788 | $8,941 |
+| Diluted net income per share: | | | | | |
+| GAAP diluted net income per share | $4.80 | $4.45 | $4.62 | $18.27 | $16.70 |
+| Stock-based and deferred compensation expense | 1.30 | 1.20 | 1.38 | 5.30 | 4.62 |
+| Impairment of goodwill | — | — | — | 0.17 | — |
+| Amortization of intangibles | 0.15 | 0.15 | 0.15 | 0.51 | 0.72 |
+| Acquisition-related expenses | 0.06 | — | 0.04 | 0.12 | — |
+| Loss contingency | — | — | — | 0.23 | — |
+| 
+
+[Showing characters 0 to 19989. Call web_fetch_exa with this URL and offset=19989 to read more.]

@@ -1,0 +1,19 @@
+# Nvidia-Backed Baseten Raises $3 Billion to Help Firms Run AI
+
+Baseten is one of several AI inferencing startups seeing strong investor demand.
+
+Photographer: Thomas Fuller/SOPA Images/LightRocket/Getty Images
+
+## **Takeaways** by Bloomberg AI
+
+Artificial intelligence startup Basetenhas raised $3 billion in fresh capital at roughly double its prior valuation, the latest sign of surging demand for infrastructure services that help businesses run AI models.  
+The financing, set to be announced Thursday, was split across two tranches — one that values the startup at $26 billion and the other at a $30 billion valuation. Sands Capital and Altimeter Capital Management co-led the round, with participation from other investors, including Nvidia Corp. Bloomberg News [previously reported](https://www.bloomberg.com/news/articles/2026-10-30/baseten-set-for-30-billion-valuation-with-new-funding) some of the funding details.  
+Based in San Francisco, Baseten is one of the most prominent companies working on AI inference, or the process of running artificial intelligence systems after they’ve been trained. Rival firms, including Modal Labs and Fal, have also recently [raised large funding rounds](https://www.bloomberg.com/news/articles/2026-09-23/startups-modal-baseten-in-funding-talks-to-help-businesses-run-ai). Sound Ventures, an early Anthropic PBC investor that previously backed Fal, has joined the new Baseten round, too.  
+“We have a war chest to really go after the market,” Baseten Chief Executive Officer Tuhin Srivastava said in an interview. The funding brings Baseten’s total capital raised to over $5 billion. The company was last valued at $13 billion in a June round.  
+Baseten said its annualized run rate revenue has tripled since that prior round. It declined to share more specific financials.  
+Srivastava chalked up the growth to a broader surge in business adoption for AI software as well as the rise of more effective — and affordable — open-weight models that have [emboldened](https://www.bloomberg.com/news/articles/2026-09-21/startups-like-harvey-embrace-open-models-to-cut-reliance-on-anthropic-openai?srnd=undefined) companies to develop their own alternatives internally.  
+Customers say that running and customizing their own internal models is a “muscle we need to have,” Srivastava said. As a result, Baseten has been investing more resources and making more acquisitions to build layers beyond its inferencing platform.
+
+Baseten previously bought Parsed, which helps with reinforcement learning, and Blaxel, a company that builds infrastructure to support AI agents. The startup also plans to buy its own data center capacity in the future, Srivastava said.  
+For now, Srivastava is confident his firm can raise enough capital on the private markets, but he said the company intends to pursue a public listing eventually.  
+“We want to be a large, independent company,” he said. “The public markets have a lower cost of capital than the private markets, and so it would make sense for us at some point.”

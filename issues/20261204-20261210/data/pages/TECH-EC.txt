@@ -1,0 +1,34 @@
+# Commission designates Amazon's and Microsoft's cloud services under the Digital Markets Act | Shaping Europe’s digital future
+URL: https://digital-strategy.ec.europa.eu/en/news/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act
+Published: 2026-12-08
+
+Commission designates Amazon's and Microsoft's cloud services under the Digital Markets Act | Shaping Europe’s digital future
+
+# Commission designates Amazon's and Microsoft's cloud services under the Digital Markets Act
+
+- PRESS RELEASE
+- Publication 08 December 2026
+
+The European Commission has today designated the first gatekeepers for cloud computing services under the Digital Markets Act (DMA): Amazon, with respect to Amazon Web Services (AWS), and Microsoft, with respect to Microsoft Azure (Azure).
+
+The companies now have six months to ensure full compliance of their cloud services with the applicable DMA obligations.
+
+## The investigation
+
+Today's decisions follow two separate investigations launched on 18 November 2025.
+
+During these investigations, the Commission had intense exchanges with the companies concerned as well as the cloud industry at large: cloud customers, alternative cloud providers, independent software vendors and other market players.
+
+Following these exchanges, on 25 June 2026, the Commission informed Amazon and Microsoft of its preliminary view that they meet the requirements to be designated as gatekeepers, in relation to their cloud computing services. Today's decisions confirm such findings, in particular that:
+
+- The two companies are the largest cloud providers in the EU.
+- AWS and Azure are important gateways for countless businesses that need to deploy, operate, and scale digital services for consumers, across a wide range of industries such as travel, healthcare, finance and retail.
+- They have held a durable leading market position for nearly two decades.
+- The size of AWS's and Azure's operations, together with the breadth of their cloud offerings create a strong dependence on the two ecosystems, where proprietary technical features in particular make it difficult for businesses to switch to alternative providers.
+- These structural characteristics are reinforced by large‑scale investments in artificial intelligence (AI) services, that are becoming increasingly relevant for businesses to deliver their services.
+
+## Next steps for AWS and Azure
+
+Amazon and Microsoft have six months to ensure that AWS and Azure are compliant with the relevant obligations under the DMA, offering more choice and innovation opportunities to users of gatekeepers' services. The Commission will continue the ongoing dialogue with the companies to ensure the effective implementation and compliance with these obligations.
+
+Read the full press release

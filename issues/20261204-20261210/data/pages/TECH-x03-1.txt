@@ -1,0 +1,30 @@
+© Adobe Ar_TH
+The investigation
+Today's decisions follow two separate investigations launched on
+18 November 2025
+.
+During these investigations, the Commission had intense exchanges with the companies concerned as well as the cloud industry at large: cloud customers, alternative cloud providers, independent software vendors and other market players.
+Following these exchanges, on
+25 June 2026
+, the Commission informed Amazon and Microsoft of its preliminary view that they meet the requirements to be designated as gatekeepers, in relation to their cloud computing services. Today's decisions confirm such findings, in particular that:
+The two companies are the largest cloud providers in the EU.
+AWS and Azure are important gateways for countless businesses that need to deploy, operate, and scale digital services for consumers, across a wide range of industries such as travel, healthcare, finance and retail.
+They have held a durable leading market position for nearly two decades.
+The size of AWS's and Azure's operations, together with the breadth of their cloud offerings create a strong dependence on the two ecosystems, where proprietary technical features in particular make it difficult for businesses to switch to alternative providers.
+These structural characteristics are reinforced by large‑scale investments in artificial intelligence (AI) services, that are becoming increasingly relevant for businesses to deliver their services.
+Next steps for AWS and Azure
+Amazon and Microsoft have six months to ensure that AWS and Azure are compliant with the relevant obligations under the DMA, offering more choice and innovation opportunities to users of gatekeepers' services. The Commission will continue the ongoing dialogue with the companies to ensure the effective implementation and compliance with these obligations.
+Background
+Cloud computing services have become an essential resource for today's economy. They provide the on-demand computing power, storage and software that support everyday digital services, from streaming and e-commerce websites to public service platforms. Cloud services are also the backbone for the development, deployment, and scaling of AI. The DMA aims to support innovation and fairness in the cloud sector, so that the wide range of industries relying on cloud can offer high-quality and reliable services to consumers.
+The DMA offers two routes to designate a gatekeeper. The quantitative route presumes that a company exceeding certain turnover and user number thresholds meets the requirements for designation. The qualitative route allows the Commission to consider a broader set of criteria, and can be used to undertake an investigation into potential gatekeeper status when the quantitative threshold is not met.
+When carrying out a qualitative investigation, as in this case, the Commission considers elements such as the provider's size, the number of users, network effects, scale and scope effects, lock-in and switching costs, and the conglomerate corporate structure or vertical integration of that company.
+Throughout the investigation, the companies concerned are given multiple opportunities to present their views and to exercise their right of defence, notably after the Commission communicates its preliminary findings to them.
+On 18 November 2025, the Commission also opened a third investigation to assess whether the current obligations under the DMA are fit to address practices that limit contestability of the cloud sector or are unfair. This investigation is still ongoing.
+In all three investigations, the Commission has been and is supported by the Dutch Authority for Consumers and Markets (ACM) in the form of a joint investigative team, as provided for in the cooperation rules under the DMA.
+Read the full press release.
+Publication date
+8 December 2026
+Authors
+Directorate-General for Competition
+|
+Directorate-General for Communications Networks, Content and Technology
