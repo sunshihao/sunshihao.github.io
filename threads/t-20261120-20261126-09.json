@@ -1,0 +1,39 @@
+{
+ "slug": "t-20261120-20261126-09",
+ "title": "主线九 · 11-25 商品去杠杆",
+ "first_issue": "20261120-20261126",
+ "last_issue": "20261120-20261126",
+ "updates": [
+  {
+   "issue": "20261120-20261126",
+   "uid": "20261120-20261126-fut-01",
+   "entry_id": "FUT-01",
+   "also_ids": [
+    "FUT-02",
+    "FUT-03",
+    "FUT-07"
+   ],
+   "headline": "沪银主力结算价跌5.65%，收盘9438元创阶段新低",
+   "event_at": "2026-11-25T07:00:00Z",
+   "category": "futures",
+   "delta": "首次",
+   "delta_note": "沪银收盘较前结算价 -8.34%、沪铜 -6.34%、沪锡 -9.42%，贵金属与有色在低库存下一起跌；沪金同日 -3.79%。",
+   "summary": "沪银收盘较前结算价 -8.34%、沪铜 -6.34%、沪锡 -9.42%，贵金属与有色在低库存下一起跌；沪金同日 -3.79%。",
+   "next_watch": "",
+   "sources": [
+    {
+     "outlet": "上海期货交易所",
+     "url": "https://www.shfe.com.cn/data/tradedata/future/dailydata/kx20261125.dat",
+     "tier": 1
+    },
+    {
+     "outlet": "证券日报",
+     "url": "http://www.zqrb.cn/money/gold/2026-11-25/A1795597064857.html",
+     "tier": 3
+    }
+   ],
+   "issue_url": "/issues/20261120-20261126/dashboard.html#FUT-01",
+   "item_url": "/items/20261120-20261126-fut-01/"
+  }
+ ]
+}

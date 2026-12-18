@@ -1,0 +1,72 @@
+{
+ "slug": "ukraine-ceasefire",
+ "title": "俄乌关于假期停火的三次 48 小时安排",
+ "first_issue": "20261204-20261210",
+ "last_issue": "20261211-20261217",
+ "updates": [
+  {
+   "issue": "20261204-20261210",
+   "uid": "20261204-20261210-fp-02",
+   "entry_id": "FP-02",
+   "also_ids": [
+    "FP-07",
+    "FP-08"
+   ],
+   "headline": "普京年度记者会：不谈结束时间表，称顿涅茨克「全境必取」",
+   "event_at": "2026-12-10T12:00:00Z",
+   "category": "foreign_politics",
+   "delta": "首次",
+   "delta_note": "俄乌互指违反能源停火协议；克宫称要「可持续和平」而非停火；普京在年度记者会上拒绝给出结束时间表，称将拿下顿涅茨克全境。",
+   "summary": "俄乌互指违反能源停火协议；克宫称要「可持续和平」而非停火；普京在年度记者会上拒绝给出结束时间表，称将拿下顿涅茨克全境。",
+   "next_watch": "",
+   "sources": [
+    {
+     "outlet": "Associated Press",
+     "url": "https://apnews.com/article/russia-putin-press-conference-ukraine-trump-9eab438ab3eb8f9149a6dc5b67d20d86",
+     "tier": 2
+    },
+    {
+     "outlet": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/europe/20261210-putin-declines-to-give-timeline-to-end-ukraine-war-at-annual-end-of-year-news-conference",
+     "tier": 2
+    }
+   ],
+   "issue_url": "/issues/20261204-20261210/dashboard.html#FP-02",
+   "item_url": "/items/20261204-20261210-fp-02/"
+  },
+  {
+   "issue": "20261211-20261217",
+   "uid": "20261211-20261217-fp-06",
+   "entry_id": "FP-06",
+   "also_ids": [
+    "FP-08"
+   ],
+   "headline": "俄国防部宣布圣诞与新年实施三次各48小时停火",
+   "event_at": "2026-12-14T14:00:00Z",
+   "category": "foreign_politics",
+   "delta": "推进",
+   "delta_note": "俄国防部把假期停火写成正式命令",
+   "summary": "泽连斯基 12 月 11 日称支持美方提出的假期停火方案，俄国防部 12 月 14 日宣布在圣诞节、新年与东正教圣诞实施三次各 48 小时停火。",
+   "next_watch": "12-24 起三个停火时段是否执行",
+   "sources": [
+    {
+     "outlet": "Associated Press",
+     "url": "https://apnews.com/article/russia-escalate-ukraine-war-nato-intelligence-cfb9b9cb8f9743284b4db78fe8a37f8f",
+     "tier": 2
+    },
+    {
+     "outlet": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o",
+     "tier": 2
+    },
+    {
+     "outlet": "Politico",
+     "url": "https://www.politico.com/news/2026/12/14/russia-confirms-ceasefire-over-christmas-and-new-year",
+     "tier": 3
+    }
+   ],
+   "issue_url": "/issues/20261211-20261217/dashboard.html#FP-06",
+   "item_url": "/items/20261211-20261217-fp-06/"
+  }
+ ]
+}

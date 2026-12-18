@@ -1,0 +1,37 @@
+{
+ "slug": "t-20261204-20261210-24",
+ "title": "主线二十四 · 农产品与黑色系的库存驱动",
+ "first_issue": "20261204-20261210",
+ "last_issue": "20261204-20261210",
+ "updates": [
+  {
+   "issue": "20261204-20261210",
+   "uid": "20261204-20261210-fut-05",
+   "entry_id": "FUT-05",
+   "also_ids": [
+    "FUT-06"
+   ],
+   "headline": "USDA 12 月 WASDE 上调玉米结转库存，玉米创阶段新低",
+   "event_at": "2026-12-10T17:53:00Z",
+   "category": "futures",
+   "delta": "首次",
+   "delta_note": "USDA 12 月 WASDE 上调玉米结转库存 1 亿蒲式耳，玉米收跌 9 美分；马棕油库存创 370 万吨纪录。",
+   "summary": "USDA 12 月 WASDE 上调玉米结转库存 1 亿蒲式耳，玉米收跌 9 美分；马棕油库存创 370 万吨纪录。",
+   "next_watch": "",
+   "sources": [
+    {
+     "outlet": "AgWeb",
+     "url": "https://www.agweb.com/markets/corn-hits-news-lows-usda-hikes-carryout-beans-wheat-hold-gains",
+     "tier": 3
+    },
+    {
+     "outlet": "Agriculture.com",
+     "url": "https://www.agriculture.com/grains-end-mixed-after-usda-report-cattle-close-higher-or-thursday-dec-10-2026-12364687",
+     "tier": 3
+    }
+   ],
+   "issue_url": "/issues/20261204-20261210/dashboard.html#FUT-05",
+   "item_url": "/items/20261204-20261210-fut-05/"
+  }
+ ]
+}

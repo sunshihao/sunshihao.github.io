@@ -1,0 +1,35 @@
+{
+ "slug": "sc-crude-1217",
+ "title": "SC 原油主力 sc2702 收涨 8.34% 至 579.3 元/桶",
+ "first_issue": "20261211-20261217",
+ "last_issue": "20261211-20261217",
+ "updates": [
+  {
+   "issue": "20261211-20261217",
+   "uid": "20261211-20261217-fut-01",
+   "entry_id": "FUT-01",
+   "also_ids": [],
+   "headline": "SC 原油主力 sc2702 收涨 8.34% 至 579.3 元/桶",
+   "event_at": "2026-12-17T07:00:00Z",
+   "category": "futures",
+   "delta": "首次",
+   "delta_note": "SC 原油 sc2702 收 579.3 元/桶",
+   "summary": "上海国际能源交易中心 sc2702 合约 12 月 17 日收盘 579.3 元/桶、结算价 562.6 元/桶。",
+   "next_watch": "霍尔木兹海峡通航与 EIA 库存",
+   "sources": [
+    {
+     "outlet": "上海国际能源交易中心 (INE)",
+     "url": "https://www.ine.cn/data/tradedata/future/dailydata/kx20261217.dat",
+     "tier": 1
+    },
+    {
+     "outlet": "澎湃新闻",
+     "url": "https://www.thepaper.cn/newsDetail_forward_34724720",
+     "tier": 3
+    }
+   ],
+   "issue_url": "/issues/20261211-20261217/dashboard.html#FUT-01",
+   "item_url": "/items/20261211-20261217-fut-01/"
+  }
+ ]
+}

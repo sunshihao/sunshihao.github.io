@@ -1,0 +1,35 @@
+{
+ "slug": "t-20261120-20261126-20",
+ "title": "主线二十 · 承销商行使超额配售",
+ "first_issue": "20261120-20261126",
+ "last_issue": "20261120-20261126",
+ "updates": [
+  {
+   "issue": "20261120-20261126",
+   "uid": "20261120-20261126-ai-08",
+   "entry_id": "AI-08",
+   "also_ids": [],
+   "headline": "Sierra以300亿美元估值完成17.5亿美元F轮融资",
+   "event_at": "2026-11-23T14:43:00Z",
+   "category": "foreign_ai",
+   "delta": "首次",
+   "delta_note": "Anthropic 的 greenshoe 全额行使，公开募资规模升至 935 亿美元。",
+   "summary": "Anthropic 的 greenshoe 全额行使，公开募资规模升至 935 亿美元。",
+   "next_watch": "",
+   "sources": [
+    {
+     "outlet": "Sierra",
+     "url": "https://sierra.ai/blog/series-f-30b",
+     "tier": 1
+    },
+    {
+     "outlet": "TechCrunch",
+     "url": "https://techcrunch.com/2026/11/23/sierra-doubles-valuation-to-30b-within-six-months-as-demand-for-ai-in-cx-takes-off/",
+     "tier": 3
+    }
+   ],
+   "issue_url": "/issues/20261120-20261126/dashboard.html#AI-08",
+   "item_url": "/items/20261120-20261126-ai-08/"
+  }
+ ]
+}

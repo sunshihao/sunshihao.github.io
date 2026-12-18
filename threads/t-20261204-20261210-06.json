@@ -1,0 +1,37 @@
+{
+ "slug": "t-20261204-20261210-06",
+ "title": "主线六 · 微软与霍利同时把 AI 监管推向立法",
+ "first_issue": "20261204-20261210",
+ "last_issue": "20261204-20261210",
+ "updates": [
+  {
+   "issue": "20261204-20261210",
+   "uid": "20261204-20261210-ai-03",
+   "entry_id": "AI-03",
+   "also_ids": [
+    "AI-05"
+   ],
+   "headline": "霍利提出 AI 数据中心暂停法案：不满足五项条件就停建一年",
+   "event_at": "2026-12-09T17:00:00Z",
+   "category": "foreign_ai",
+   "delta": "首次",
+   "delta_note": "微软总裁史密斯 12 月 8 日呼吁国会立法赋予政府叫停危险模型发布的权力；霍利 12 月 9 日提出 AI 数据中心一年暂停法案。",
+   "summary": "微软总裁史密斯 12 月 8 日呼吁国会立法赋予政府叫停危险模型发布的权力；霍利 12 月 9 日提出 AI 数据中心一年暂停法案。",
+   "next_watch": "",
+   "sources": [
+    {
+     "outlet": "Josh Hawley (U.S. Senate)",
+     "url": "https://www.hawley.senate.gov/hawley-introduces-ai-data-center-moratorium-bill-to-protect-american-families",
+     "tier": 1
+    },
+    {
+     "outlet": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/09/hawley-ai-data-center-moratorium-bill/",
+     "tier": 3
+    }
+   ],
+   "issue_url": "/issues/20261204-20261210/dashboard.html#AI-03",
+   "item_url": "/items/20261204-20261210-ai-03/"
+  }
+ ]
+}

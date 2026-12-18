@@ -1,0 +1,40 @@
+{
+ "slug": "t-20261127-20261203-05",
+ "title": "黄仁勋的国会三日",
+ "first_issue": "20261127-20261203",
+ "last_issue": "20261127-20261203",
+ "updates": [
+  {
+   "issue": "20261127-20261203",
+   "uid": "20261127-20261203-fp-01",
+   "entry_id": "FP-01",
+   "also_ids": [
+    "FP-09",
+    "AI-01",
+    "FM-01",
+    "FM-06"
+   ],
+   "headline": "黄仁勋参院银行委公开听证遭两党围攻，共和党人要求传唤董事",
+   "event_at": "2026-12-03T15:00:00Z",
+   "category": "foreign_politics",
+   "delta": "首次",
+   "delta_note": "11-23 复职后，12-01 众院闭门问询近 12 小时、12-03 参院公开听证三小时，委员会传票要求商务部长到场；英伟达股价听证前一日跌 3%。",
+   "summary": "11-23 复职后，12-01 众院闭门问询近 12 小时、12-03 参院公开听证三小时，委员会传票要求商务部长到场；英伟达股价听证前一日跌 3%。",
+   "next_watch": "",
+   "sources": [
+    {
+     "outlet": "U.S. Senate Banking Committee",
+     "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls",
+     "tier": 1
+    },
+    {
+     "outlet": "The Hill",
+     "url": "https://thehill.com/policy/technology/6258115-nvidia-ceo-senate-hearing-bipartisan",
+     "tier": 3
+    }
+   ],
+   "issue_url": "/issues/20261127-20261203/dashboard.html#FP-01",
+   "item_url": "/items/20261127-20261203-fp-01/"
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "slug": "nvidia-runai-court",
+ "title": "欧盟普通法院撤销对英伟达收购 Run:ai 的审查决定",
+ "first_issue": "20261211-20261217",
+ "last_issue": "20261211-20261217",
+ "updates": [
+  {
+   "issue": "20261211-20261217",
+   "uid": "20261211-20261217-tech-06",
+   "entry_id": "TECH-06",
+   "also_ids": [],
+   "headline": "欧盟普通法院撤销对英伟达收购Run:ai的审查决定",
+   "event_at": "2026-12-16T09:30:00Z",
+   "category": "foreign_tech",
+   "delta": "首次",
+   "delta_note": "欧盟普通法院撤销对英伟达收购 Run:ai 的审查决定",
+   "summary": "欧盟普通法院在 T-15/25 案裁定撤销委员会审查决定，同时确认委员会有权审查营业额很低的这类并购。",
+   "next_watch": "欧盟是否上诉",
+   "sources": [
+    {
+     "outlet": "Court of Justice of the European Union (EUR-Lex)",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A62025TJ0015",
+     "tier": 1
+    },
+    {
+     "outlet": "Reuters (via Euronext)",
+     "url": "https://live.euronext.com/en/financial-news/eu-has-right-vet-small-deals-was-too-late-nvidia-case-court-says",
+     "tier": 2
+    }
+   ],
+   "issue_url": "/issues/20261211-20261217/dashboard.html#TECH-06",
+   "item_url": "/items/20261211-20261217-tech-06/"
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "slug": "oracle-q2fy27",
+ "title": "Oracle Q2 FY27：营收增 38%，RPO 降至 6380 亿美元",
+ "first_issue": "20261211-20261217",
+ "last_issue": "20261211-20261217",
+ "updates": [
+  {
+   "issue": "20261211-20261217",
+   "uid": "20261211-20261217-fm-03",
+   "entry_id": "FM-03",
+   "also_ids": [],
+   "headline": "Oracle Q2营收221亿美元增38%，云收入增80%",
+   "event_at": "2026-12-14T21:00:00Z",
+   "category": "foreign_markets",
+   "delta": "首次",
+   "delta_note": "Oracle Q2 云收入 +80%，RPO 降至 6380 亿美元",
+   "summary": "Oracle 2027 财年第二季度营收 221 亿美元、同比增 38%，云收入 143 亿美元增 80%，剩余履约义务从 6640 亿美元降至 6380 亿美元。",
+   "next_watch": "下季 RPO 与资本开支",
+   "sources": [
+    {
+     "outlet": "Oracle",
+     "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Strong-Q2-Results-beating-revenue-guidance-by-nearly-1-billion/",
+     "tier": 1
+    },
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
+     "tier": 2
+    }
+   ],
+   "issue_url": "/issues/20261211-20261217/dashboard.html#FM-03",
+   "item_url": "/items/20261211-20261217-fm-03/"
+  }
+ ]
+}

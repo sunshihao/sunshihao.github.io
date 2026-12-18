@@ -1,0 +1,30 @@
+{
+ "slug": "gemini-4-science",
+ "title": "Google 披露 Gemini 4 科研案例，个别任务最多提速 96%",
+ "first_issue": "20261211-20261217",
+ "last_issue": "20261211-20261217",
+ "updates": [
+  {
+   "issue": "20261211-20261217",
+   "uid": "20261211-20261217-ai-09",
+   "entry_id": "AI-09",
+   "also_ids": [],
+   "headline": "Google 披露 Gemini 4 科研案例：开源模拟引擎最高提速 96%",
+   "event_at": "2026-12-15T17:00:00Z",
+   "category": "foreign_ai",
+   "delta": "首次",
+   "delta_note": "Google 披露 Gemini 4 科研案例",
+   "summary": "Google 12 月 15 日发布案例，代表性工作流耗时平均最多减少 54%、个别任务最多减少 96%。",
+   "next_watch": "是否有独立复现",
+   "sources": [
+    {
+     "outlet": "Google",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+     "tier": 1
+    }
+   ],
+   "issue_url": "/issues/20261211-20261217/dashboard.html#AI-09",
+   "item_url": "/items/20261211-20261217-ai-09/"
+  }
+ ]
+}

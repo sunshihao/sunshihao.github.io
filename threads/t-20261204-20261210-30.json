@@ -1,0 +1,35 @@
+{
+ "slug": "t-20261204-20261210-30",
+ "title": "主线二十 · Anthropic 与 OpenAI 联合披露未发布模型找到密码学弱点",
+ "first_issue": "20261204-20261210",
+ "last_issue": "20261204-20261210",
+ "updates": [
+  {
+   "issue": "20261204-20261210",
+   "uid": "20261204-20261210-ai-02",
+   "entry_id": "AI-02",
+   "also_ids": [],
+   "headline": "Anthropic 与 OpenAI 联合披露：未发布模型已找到现有密码学的弱点",
+   "event_at": "2026-12-05T14:00:00Z",
+   "category": "foreign_ai",
+   "delta": "首次",
+   "delta_note": "两家在测试未发布模型时各自独立发现部分密码学弱点，弱点在数学本身，不影响 NIST 后量子标准。",
+   "summary": "两家在测试未发布模型时各自独立发现部分密码学弱点，弱点在数学本身，不影响 NIST 后量子标准。",
+   "next_watch": "",
+   "sources": [
+    {
+     "outlet": "Anthropic",
+     "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+     "tier": 1
+    },
+    {
+     "outlet": "OpenAI",
+     "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+     "tier": 1
+    }
+   ],
+   "issue_url": "/issues/20261204-20261210/dashboard.html#AI-02",
+   "item_url": "/items/20261204-20261210-ai-02/"
+  }
+ ]
+}

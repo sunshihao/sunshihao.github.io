@@ -1,0 +1,35 @@
+{
+ "slug": "arm-anthropic-mhs",
+ "title": "Arm 成为 Anthropic 模型硬件标准（MHS）的主要共同开发者",
+ "first_issue": "20261211-20261217",
+ "last_issue": "20261211-20261217",
+ "updates": [
+  {
+   "issue": "20261211-20261217",
+   "uid": "20261211-20261217-ai-07",
+   "entry_id": "AI-07",
+   "also_ids": [],
+   "headline": "Arm 成为 Anthropic 模型硬件标准（MHS）的主要共同开发者",
+   "event_at": "2026-12-16T16:00:00Z",
+   "category": "foreign_ai",
+   "delta": "首次",
+   "delta_note": "Arm 成为 Anthropic 模型硬件标准的主要共同开发者",
+   "summary": "Anthropic 12 月 16 日宣布 Arm 成为 MHS 的主要共同开发者，MHS 目前为研究预览，让 agent 用统一接口控制不同设备。",
+   "next_watch": "MHS 正式版",
+   "sources": [
+    {
+     "outlet": "Anthropic",
+     "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+     "tier": 1
+    },
+    {
+     "outlet": "SiliconANGLE",
+     "url": "https://siliconangle.com/2026/12/16/anthropic-brings-arm-onboard-to-advance-the-model-hardware-standard-for-physical-ai-devices/",
+     "tier": 3
+    }
+   ],
+   "issue_url": "/issues/20261211-20261217/dashboard.html#AI-07",
+   "item_url": "/items/20261211-20261217-ai-07/"
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "slug": "t-20261127-20261203-02",
+ "title": "两融与减持两条新规落地",
+ "first_issue": "20261127-20261203",
+ "last_issue": "20261127-20261203",
+ "updates": [
+  {
+   "issue": "20261127-20261203",
+   "uid": "20261127-20261203-cn-02",
+   "entry_id": "CN-02",
+   "also_ids": [
+    "CN-03"
+   ],
+   "headline": "两融新规首日融资余额增572.65亿 创史上第二",
+   "event_at": "2026-12-01T03:15:00Z",
+   "category": "cn_markets",
+   "delta": "首次",
+   "delta_note": "两融保证金比例 11-30 起由 100% 调低至 80%，融资余额单日增 572.65 亿元；违规减持处罚新规同日施行。",
+   "summary": "两融保证金比例 11-30 起由 100% 调低至 80%，融资余额单日增 572.65 亿元；违规减持处罚新规同日施行。",
+   "next_watch": "",
+   "sources": [
+    {
+     "outlet": "证券时报",
+     "url": "https://m.21jingji.com/article/20261201/herald/e30870d5e551696e0df8138518725562.html",
+     "tier": 3
+    },
+    {
+     "outlet": "财新",
+     "url": "https://finance.caixin.com/2026-12-03/102511462.html",
+     "tier": 3
+    },
+    {
+     "outlet": "上海证券交易所",
+     "url": "https://www.sse.com.cn/lawandrules/sselawsrules2025/trade/specific/margin/c/c_20261122_10838633.shtml",
+     "tier": 1
+    }
+   ],
+   "issue_url": "/issues/20261127-20261203/dashboard.html#CN-02",
+   "item_url": "/items/20261127-20261203-cn-02/"
+  }
+ ]
+}

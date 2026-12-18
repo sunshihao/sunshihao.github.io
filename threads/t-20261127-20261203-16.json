@@ -1,0 +1,35 @@
+{
+ "slug": "t-20261127-20261203-16",
+ "title": "欧盟禁「脱衣」类 AI 系统",
+ "first_issue": "20261127-20261203",
+ "last_issue": "20261127-20261203",
+ "updates": [
+  {
+   "issue": "20261127-20261203",
+   "uid": "20261127-20261203-ai-03",
+   "entry_id": "AI-03",
+   "also_ids": [],
+   "headline": "欧盟 AI 法案“脱衣”应用禁令生效，违者最高罚全球营收 7%",
+   "event_at": "2026-12-02T00:00:00Z",
+   "category": "foreign_ai",
+   "delta": "首次",
+   "delta_note": "2026-12-02 起此类系统不得在欧盟投放或使用，最高罚 3,500 万欧元或全球营收 7%。",
+   "summary": "2026-12-02 起此类系统不得在欧盟投放或使用，最高罚 3,500 万欧元或全球营收 7%。",
+   "next_watch": "",
+   "sources": [
+    {
+     "outlet": "European Commission",
+     "url": "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply",
+     "tier": 1
+    },
+    {
+     "outlet": "Euronews",
+     "url": "https://www.euronews.com/2026/12/02/a-first-step-or-a-cure-all-how-effective-will-the-eus-nudification-ban-actually-be",
+     "tier": 3
+    }
+   ],
+   "issue_url": "/issues/20261127-20261203/dashboard.html#AI-03",
+   "item_url": "/items/20261127-20261203-ai-03/"
+  }
+ ]
+}

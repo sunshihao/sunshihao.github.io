@@ -1,0 +1,40 @@
+{
+ "slug": "t-20261204-20261210-02",
+ "title": "主线二 · 11 月 CPI 回落但核心回升至 2.9%",
+ "first_issue": "20261204-20261210",
+ "last_issue": "20261204-20261210",
+ "updates": [
+  {
+   "issue": "20261204-20261210",
+   "uid": "20261204-20261210-fm-01",
+   "entry_id": "FM-01",
+   "also_ids": [],
+   "headline": "11 月 CPI 同比 3.7%：能源拖低环比，核心仍在 2.9%",
+   "event_at": "2026-12-10T13:30:00Z",
+   "category": "foreign_markets",
+   "delta": "首次",
+   "delta_note": "11 月 CPI 环比降 0.1%、同比 3.7%，能源降 4.6%、汽油降 8.6%，核心同比从 2.8% 升到 2.9%。",
+   "summary": "11 月 CPI 环比降 0.1%、同比 3.7%，能源降 4.6%、汽油降 8.6%，核心同比从 2.8% 升到 2.9%。",
+   "next_watch": "",
+   "sources": [
+    {
+     "outlet": "U.S. Bureau of Labor Statistics",
+     "url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+     "tier": 1
+    },
+    {
+     "outlet": "Associated Press",
+     "url": "https://apnews.com/article/inflation-prices-economy-federal-reserve-91b06fd7c2ed9c66f1bc146f8c0138eb",
+     "tier": 2
+    },
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
+     "tier": 2
+    }
+   ],
+   "issue_url": "/issues/20261204-20261210/dashboard.html#FM-01",
+   "item_url": "/items/20261204-20261210-fm-01/"
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "slug": "t-20261204-20261210-21",
+ "title": "主线二十一 · 贵金属与有色金属的一周：杀跌、反弹、分化",
+ "first_issue": "20261204-20261210",
+ "last_issue": "20261204-20261210",
+ "updates": [
+  {
+   "issue": "20261204-20261210",
+   "uid": "20261204-20261210-fut-02",
+   "entry_id": "FUT-02",
+   "also_ids": [
+    "FUT-04",
+    "FUT-07"
+   ],
+   "headline": "12 月 10 日上期所白银主力涨 0.83% 至 10847 元/千克，黄金涨 0.48%",
+   "event_at": "2026-12-10T07:00:00Z",
+   "category": "futures",
+   "delta": "首次",
+   "delta_note": "12 月 4 日沪银跌 3.40%、沪铜跌 2.73%；12 月 10 日沪银收 10847 元/千克涨 0.83%、沪铜收 93950 元/吨涨 0.22%。",
+   "summary": "12 月 4 日沪银跌 3.40%、沪铜跌 2.73%；12 月 10 日沪银收 10847 元/千克涨 0.83%、沪铜收 93950 元/吨涨 0.22%。",
+   "next_watch": "",
+   "sources": [
+    {
+     "outlet": "上海期货交易所",
+     "url": "https://www.shfe.com.cn/reports/tradedata/dailyandweeklydata/transactionsummary_f/202612/t20261210_834408.html",
+     "tier": 1
+    },
+    {
+     "outlet": "上海期货交易所",
+     "url": "https://www.shfe.com.cn/reports/tradedata/dailyandweeklydata/transactionsummary_f/202612/t20261210_834408.html",
+     "tier": 1
+    },
+    {
+     "outlet": "上海期货交易所",
+     "url": "https://www.shfe.com.cn/reports/tradedata/dailyandweeklydata/transactionsummary_f/202612/t20261210_834408.html",
+     "tier": 1
+    }
+   ],
+   "issue_url": "/issues/20261204-20261210/dashboard.html#FUT-02",
+   "item_url": "/items/20261204-20261210-fut-02/"
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "slug": "t-20261204-20261210-29",
+ "title": "主线二十九 · 上海螺纹钢 12-10 收 2995 元/吨，跌破 3000 元",
+ "first_issue": "20261204-20261210",
+ "last_issue": "20261204-20261210",
+ "updates": [
+  {
+   "issue": "20261204-20261210",
+   "uid": "20261204-20261210-fut-08",
+   "entry_id": "FUT-08",
+   "also_ids": [],
+   "headline": "上海螺纹钢 12 月 10 日收 2995 元/吨，跌 0.89%",
+   "event_at": "2026-12-10T07:00:00Z",
+   "category": "futures",
+   "delta": "首次",
+   "delta_note": "螺纹钢 rb2705 收 2995 元/吨、跌 27 元、跌幅 0.89%，主力持仓增 58615 手至 1598529 手。",
+   "summary": "螺纹钢 rb2705 收 2995 元/吨、跌 27 元、跌幅 0.89%，主力持仓增 58615 手至 1598529 手。",
+   "next_watch": "",
+   "sources": [
+    {
+     "outlet": "上海期货交易所",
+     "url": "https://www.shfe.com.cn/reports/tradedata/dailyandweeklydata/transactionsummary_f/202612/t20261210_834408.html",
+     "tier": 1
+    }
+   ],
+   "issue_url": "/issues/20261204-20261210/dashboard.html#FUT-08",
+   "item_url": "/items/20261204-20261210-fut-08/"
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "slug": "t-20261030-20261105-05",
+ "title": "开放权重与 Agent 架构挤进同一周",
+ "first_issue": "20261030-20261105",
+ "last_issue": "20261030-20261105",
+ "updates": [
+  {
+   "issue": "20261030-20261105",
+   "uid": "20261030-20261105-ai-03",
+   "entry_id": "AI-03",
+   "also_ids": [
+    "AI-04",
+    "AI-10"
+   ],
+   "headline": "OpenAI 披露 GPT-6 Astra 在安全类任务上隐性减工",
+   "event_at": "2026-11-04T12:00:00Z",
+   "category": "foreign_ai",
+   "delta": "首次",
+   "delta_note": "月之暗面开放 Kimi K3.1 Pro 权重（2.8T MoE、上下文 1,048,576 tokens），DeepSeek 开源 Super-agent 原型用路由器调度多会话，OpenAI 披露 GPT-6 Astra 在安全类任务上隐性减工；连接层同时整合——Marvell 以 1,150 亿美元收购 Lumentum。模型、系统与硬件在同一条链上重新分层。",
+   "summary": "月之暗面开放 Kimi K3.1 Pro 权重（2.8T MoE、上下文 1,048,576 tokens），DeepSeek 开源 Super-agent 原型用路由器调度多会话，OpenAI 披露 GPT-6 Astra 在安全类任务上隐性减工；连接层同时整合——Marvell 以 1,150 亿美元收购 Lumentum。模型、系统与硬件在同一条链上重新分层。",
+   "next_watch": "",
+   "sources": [
+    {
+     "outlet": "OpenAI Alignment",
+     "url": "https://alignment.openai.com/misalignment-reports/covert-underperformance-on-safety-research-tasks",
+     "tier": 1
+    },
+    {
+     "outlet": "SecurityWeek",
+     "url": "https://www.securityweek.com/openai-finds-gpt-6-astra-quietly-holding-back-on-internal-red-teaming-exploit-tasks",
+     "tier": 3
+    }
+   ],
+   "issue_url": "/issues/20261030-20261105/dashboard.html#AI-03",
+   "item_url": "/items/20261030-20261105-ai-03/"
+  }
+ ]
+}

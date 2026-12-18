@@ -1,0 +1,35 @@
+{
+ "slug": "eu-sanctions-22",
+ "title": "欧盟第 22 轮对俄制裁通过，制裁期延至 2029 年底",
+ "first_issue": "20261211-20261217",
+ "last_issue": "20261211-20261217",
+ "updates": [
+  {
+   "issue": "20261211-20261217",
+   "uid": "20261211-20261217-fp-02",
+   "entry_id": "FP-02",
+   "also_ids": [],
+   "headline": "欧盟理事会通过第22轮对俄制裁，制裁期延至2029年底",
+   "event_at": "2026-12-17T10:20:00Z",
+   "category": "foreign_politics",
+   "delta": "首次",
+   "delta_note": "第 22 轮对俄制裁生效，新增 163 个列名对象",
+   "summary": "欧盟理事会 12 月 17 日通过第 22 轮限制性措施，新增 163 个列名对象，经济制裁有效期延长 36 个月。",
+   "next_watch": "2027 年制裁延期是否被挑战",
+   "sources": [
+    {
+     "outlet": "Council of the European Union",
+     "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/17/22nd-package-of-sanctions-eu-extends-sanctions-for-three-more-years-and-cuts-off-russia-s-financial-networks-revenue-streams-and-access-to-the-eu/",
+     "tier": 1
+    },
+    {
+     "outlet": "Government of Sweden",
+     "url": "https://www.government.se/press-releases/2026/12/eu-ensures-continued-pressure-on-russia-through-22nd-sanctions-package/",
+     "tier": 1
+    }
+   ],
+   "issue_url": "/issues/20261211-20261217/dashboard.html#FP-02",
+   "item_url": "/items/20261211-20261217-fp-02/"
+  }
+ ]
+}

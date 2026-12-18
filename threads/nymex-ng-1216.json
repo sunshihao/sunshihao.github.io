@@ -1,0 +1,35 @@
+{
+ "slug": "nymex-ng-1216",
+ "title": "NYMEX 1 月天然气结算涨至 3.897 美元/百万英热",
+ "first_issue": "20261211-20261217",
+ "last_issue": "20261211-20261217",
+ "updates": [
+  {
+   "issue": "20261211-20261217",
+   "uid": "20261211-20261217-fut-05",
+   "entry_id": "FUT-05",
+   "also_ids": [],
+   "headline": "NYMEX 天然气 1 月合约结算涨至 3.897 美元",
+   "event_at": "2026-12-16T19:30:00Z",
+   "category": "futures",
+   "delta": "首次",
+   "delta_note": "NYMEX 1 月天然气结算 3.897 美元",
+   "summary": "NYMEX 1 月天然气合约 12 月 16 日结算 3.897 美元/百万英热，上涨 4.5 美分。",
+   "next_watch": "库存与天气",
+   "sources": [
+    {
+     "outlet": "Energy Intelligence",
+     "url": "https://www.energyintel.com/000001a2-7f3e-db22-a3bb-ffff8bbc0000",
+     "tier": 3
+    },
+    {
+     "outlet": "FinancialJuice",
+     "url": "https://beta.financialjuice.com/news/1hBhv5/nymex-nat-gas-january-futures-settle-at-3-8520-mmbtu",
+     "tier": 4
+    }
+   ],
+   "issue_url": "/issues/20261211-20261217/dashboard.html#FUT-05",
+   "item_url": "/items/20261211-20261217-fut-05/"
+  }
+ ]
+}

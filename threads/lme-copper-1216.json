@@ -1,0 +1,35 @@
+{
+ "slug": "lme-copper-1216",
+ "title": "LME 三个月期铜收 11695 美元，脱离一年低点",
+ "first_issue": "20261211-20261217",
+ "last_issue": "20261211-20261217",
+ "updates": [
+  {
+   "issue": "20261211-20261217",
+   "uid": "20261211-20261217-fut-07",
+   "entry_id": "FUT-07",
+   "also_ids": [],
+   "headline": "LME 三个月期铜收 11695 美元 脱离一年低点",
+   "event_at": "2026-12-16T12:35:00Z",
+   "category": "futures",
+   "delta": "首次",
+   "delta_note": "LME 三个月期铜收 11695 美元",
+   "summary": "LME 三个月期铜 12 月 16 日官方场内报 11695 美元/吨、涨 0.8%，前一日曾触及 12 个月低点 11479.5 美元。",
+   "next_watch": "铜库存",
+   "sources": [
+    {
+     "outlet": "Reuters",
+     "url": "https://www.kitco.com/news/off-the-wire/2026-12-16/copper-price-rises-one-year-low-supply-worries-offset-demand-concerns",
+     "tier": 2
+    },
+    {
+     "outlet": "MeltValue",
+     "url": "https://meltvalue.com/lme-prices-on/2026-12-16",
+     "tier": 4
+    }
+   ],
+   "issue_url": "/issues/20261211-20261217/dashboard.html#FUT-07",
+   "item_url": "/items/20261211-20261217-fut-07/"
+  }
+ ]
+}

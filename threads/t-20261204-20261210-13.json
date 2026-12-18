@@ -1,0 +1,42 @@
+{
+ "slug": "t-20261204-20261210-13",
+ "title": "主线十三 · 国内价格数据与监管规则同周落地",
+ "first_issue": "20261204-20261210",
+ "last_issue": "20261204-20261210",
+ "updates": [
+  {
+   "issue": "20261204-20261210",
+   "uid": "20261204-20261210-cn-04",
+   "entry_id": "CN-04",
+   "also_ids": [
+    "CN-06"
+   ],
+   "headline": "11 月 CPI 同比涨 0.6%、PPI 涨 5.3%，核心 CPI 0.8%",
+   "event_at": "2026-12-09T01:30:00Z",
+   "category": "cn_markets",
+   "delta": "首次",
+   "delta_note": "11 月 CPI 同比 0.6%、核心 0.8%、PPI 同比 5.3%；证监会同日就内幕交易与利用未公开信息交易两份处罚规则公开征求意见。",
+   "summary": "11 月 CPI 同比 0.6%、核心 0.8%、PPI 同比 5.3%；证监会同日就内幕交易与利用未公开信息交易两份处罚规则公开征求意见。",
+   "next_watch": "",
+   "sources": [
+    {
+     "outlet": "国家统计局",
+     "url": "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261209_1966050.html",
+     "tier": 1
+    },
+    {
+     "outlet": "国家统计局",
+     "url": "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261209_1966049.html",
+     "tier": 1
+    },
+    {
+     "outlet": "经济观察网（新华财经）",
+     "url": "http://www.eeo.com.cn/2026/1209/1118442.shtml",
+     "tier": 3
+    }
+   ],
+   "issue_url": "/issues/20261204-20261210/dashboard.html#CN-04",
+   "item_url": "/items/20261204-20261210-cn-04/"
+  }
+ ]
+}

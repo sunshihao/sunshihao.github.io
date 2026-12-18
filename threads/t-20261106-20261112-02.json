@@ -1,0 +1,41 @@
+{
+ "slug": "t-20261106-20261112-02",
+ "title": "美联储从「何时降息」切到「加多少」",
+ "first_issue": "20261106-20261112",
+ "last_issue": "20261106-20261112",
+ "updates": [
+  {
+   "issue": "20261106-20261112",
+   "uid": "20261106-20261112-fm-02",
+   "entry_id": "FM-02",
+   "also_ids": [
+    "FM-04",
+    "FM-08",
+    "FM-09",
+    "FUT-08",
+    "FM-03"
+   ],
+   "headline": "美联储官员转向更快加息，12月加息概率升至90%",
+   "event_at": "2026-11-10T20:00:00Z",
+   "category": "foreign_markets",
+   "delta": "首次",
+   "delta_note": "10 月 CPI 环比涨 0.4%、核心涨 0.3%，但官员措辞转向更快加息：沃勒称只加 25 个基点会让信誉面临风险，Logan 支持再加两次。CME FedWatch 把 12 月 8-9 日会议加息概率推到 90%，10 年期收益率升逾 13 个基点至 5.125%，美元指数涨 0.57% 至 102.26，COMEX 黄金 11-10 结算 4020.70 美元、跌 2.05%。",
+   "summary": "10 月 CPI 环比涨 0.4%、核心涨 0.3%，但官员措辞转向更快加息：沃勒称只加 25 个基点会让信誉面临风险，Logan 支持再加两次。CME FedWatch 把 12 月 8-9 日会议加息概率推到 90%，10 年期收益率升逾 13 个基点至 5.125%，美元指数涨 0.57% 至 102.26，COMEX 黄金 11-10 结算 4020.70 美元、跌 2.05%。",
+   "next_watch": "",
+   "sources": [
+    {
+     "outlet": "Associated Press",
+     "url": "https://apnews.com/article/inflation-gas-federal-reserve-prices-1318a1694472e2926e0a4ab5d8ca6457",
+     "tier": 2
+    },
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/11/10/us-bonds-treasurys-yields.html",
+     "tier": 2
+    }
+   ],
+   "issue_url": "/issues/20261106-20261112/dashboard.html#FM-02",
+   "item_url": "/items/20261106-20261112-fm-02/"
+  }
+ ]
+}

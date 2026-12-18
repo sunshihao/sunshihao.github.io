@@ -1,0 +1,35 @@
+{
+ "slug": "first-majestic-endeavour",
+ "title": "First Majestic 拟 26 亿美元换股收购 Endeavour Silver",
+ "first_issue": "20261211-20261217",
+ "last_issue": "20261211-20261217",
+ "updates": [
+  {
+   "issue": "20261211-20261217",
+   "uid": "20261211-20261217-fm-07",
+   "entry_id": "FM-07",
+   "also_ids": [],
+   "headline": "First Majestic拟26亿美元换股收购Endeavour Silver",
+   "event_at": "2026-12-16T12:00:00Z",
+   "category": "foreign_markets",
+   "delta": "首次",
+   "delta_note": "First Majestic 拟 26 亿美元换股收购 Endeavour",
+   "summary": "First Majestic 以 0.752 股自身股票换 1 股 Endeavour，对应股权价值约 26 亿美元，Endeavour 股东将持合并公司约 31%。",
+   "next_watch": "股东投票",
+   "sources": [
+    {
+     "outlet": "First Majestic Silver (SEC 6-K Exhibit 99.1)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1308648/000106299326006563/exhibit99-1.htm",
+     "tier": 1
+    },
+    {
+     "outlet": "The Wall Street Journal",
+     "url": "https://www.wsj.com/business/deals/first-majestic-silver-to-acquire-endeavour-silver-in-2-6-billion-stock-deal-eafbad5b",
+     "tier": 2
+    }
+   ],
+   "issue_url": "/issues/20261211-20261217/dashboard.html#FM-07",
+   "item_url": "/items/20261211-20261217-fm-07/"
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "slug": "openai-skydive",
+ "title": "OpenAI 发布 Skydive：语音操作 Mac 桌面",
+ "first_issue": "20261211-20261217",
+ "last_issue": "20261211-20261217",
+ "updates": [
+  {
+   "issue": "20261211-20261217",
+   "uid": "20261211-20261217-ai-05",
+   "entry_id": "AI-05",
+   "also_ids": [],
+   "headline": "OpenAI 发布 Skydive：语音直接操作 Mac 桌面，速度提升逾 10 倍",
+   "event_at": "2026-12-14T19:33:00Z",
+   "category": "foreign_ai",
+   "delta": "首次",
+   "delta_note": "OpenAI 发布 Skydive，语音操作 Mac 桌面",
+   "summary": "OpenAI 12 月 14 日发布 Skydive，通过 ChatGPT macOS 应用按语音或文字指令操作桌面，速度比现有 computer use 快 10 倍以上。",
+   "next_watch": "欧洲经济区何时开放",
+   "sources": [
+    {
+     "outlet": "OpenAI",
+     "url": "https://openai.com/index/meet-skydive/",
+     "tier": 1
+    },
+    {
+     "outlet": "9to5Mac",
+     "url": "https://9to5mac.com/2026/12/14/openai-launches-skydive-a-new-way-to-control-your-mac-by-voice-with-chatgpt/",
+     "tier": 3
+    }
+   ],
+   "issue_url": "/issues/20261211-20261217/dashboard.html#AI-05",
+   "item_url": "/items/20261211-20261217-ai-05/"
+  }
+ ]
+}

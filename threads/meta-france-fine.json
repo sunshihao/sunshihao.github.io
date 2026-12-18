@@ -1,0 +1,32 @@
+{
+ "slug": "meta-france-fine",
+ "title": "法国竞争管理局对 Meta 罚款 2.75 亿欧元",
+ "first_issue": "20261211-20261217",
+ "last_issue": "20261211-20261217",
+ "updates": [
+  {
+   "issue": "20261211-20261217",
+   "uid": "20261211-20261217-tech-08",
+   "entry_id": "TECH-08",
+   "also_ids": [
+    "FM-09"
+   ],
+   "headline": "法国竞争管理局对Meta罚款2.75亿欧元",
+   "event_at": "2026-12-15T10:00:00Z",
+   "category": "foreign_tech",
+   "delta": "首次",
+   "delta_note": "法国竞争管理局对 Meta 罚款 2.75 亿欧元",
+   "summary": "法国竞争管理局 12 月 15 日对 Meta 罚款 2.75 亿欧元，认定其在社交媒体在线展示广告市场滥用主导地位。",
+   "next_watch": "Meta 是否上诉",
+   "sources": [
+    {
+     "outlet": "Autorité de la concurrence (France)",
+     "url": "https://www.autoritedelaconcurrence.fr/en/article/online-advertising-autorite-fines-meta-eu275-million-abusive-practices-against-independent",
+     "tier": 1
+    }
+   ],
+   "issue_url": "/issues/20261211-20261217/dashboard.html#TECH-08",
+   "item_url": "/items/20261211-20261217-tech-08/"
+  }
+ ]
+}

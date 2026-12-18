@@ -1,0 +1,32 @@
+{
+ "slug": "t-20261127-20261203-20",
+ "title": "原油跳涨",
+ "first_issue": "20261127-20261203",
+ "last_issue": "20261127-20261203",
+ "updates": [
+  {
+   "issue": "20261127-20261203",
+   "uid": "20261127-20261203-fut-05",
+   "entry_id": "FUT-05",
+   "also_ids": [
+    "FUT-06"
+   ],
+   "headline": "SC原油2701结算价升至618.7元/桶",
+   "event_at": "2026-12-02T07:26:07Z",
+   "category": "futures",
+   "delta": "首次",
+   "delta_note": "布伦特 2 月合约结算价 94.79 美元、涨 4.81%，WTI 1 月 86.41 美元；SC 原油 12-02 结算 618.7 元/桶。",
+   "summary": "布伦特 2 月合约结算价 94.79 美元、涨 4.81%，WTI 1 月 86.41 美元；SC 原油 12-02 结算 618.7 元/桶。",
+   "next_watch": "",
+   "sources": [
+    {
+     "outlet": "上海国际能源交易中心",
+     "url": "https://www.ine.cn/data/tradedata/future/dailydata/kx20261202.dat",
+     "tier": 1
+    }
+   ],
+   "issue_url": "/issues/20261127-20261203/dashboard.html#FUT-05",
+   "item_url": "/items/20261127-20261203-fut-05/"
+  }
+ ]
+}

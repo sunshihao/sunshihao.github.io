@@ -1,0 +1,44 @@
+{
+ "slug": "t-20261120-20261126-01",
+ "title": "主线一 · 董事会改口：把刚辞职的 CEO 请回来",
+ "first_issue": "20261120-20261126",
+ "last_issue": "20261120-20261126",
+ "updates": [
+  {
+   "issue": "20261120-20261126",
+   "uid": "20261120-20261126-fm-01",
+   "entry_id": "FM-01",
+   "also_ids": [
+    "TECH-01",
+    "TECH-04",
+    "TECH-06"
+   ],
+   "headline": "英伟达复职首日收涨31%至165.05美元，市值增9500亿",
+   "event_at": "2026-11-23T21:00:00Z",
+   "category": "foreign_markets",
+   "delta": "首次",
+   "delta_note": "黄仁勋本月初因婚外情辞职、董事会启动遴选并公开拒绝其回归 → 11-23 一致投票复职，公告称听取美国政府高层意见 → 复职当日收 165.05 美元、涨 31%，市值增约 9,500 亿美元，仍比风波前低约 5,000 亿 → 董事会保留独立调查、新设国安与出口管制委员会、招聘首席合规官。 同日 Arm 把 CEO 哈斯的协议延到 2033 年，并让他兼任软银副董事长。",
+   "summary": "黄仁勋本月初因婚外情辞职、董事会启动遴选并公开拒绝其回归 → 11-23 一致投票复职，公告称听取美国政府高层意见 → 复职当日收 165.05 美元、涨 31%，市值增约 9,500 亿美元，仍比风波前低约 5,000 亿 → 董事会保留独立调查、新设国安与出口管制委员会、招聘首席合规官。 同日 Arm 把 CEO 哈斯的协议延到 2033 年，并让他兼任软银副董事长。",
+   "next_watch": "",
+   "sources": [
+    {
+     "outlet": "The Guardian",
+     "url": "https://www.theguardian.com/business/live/2026/nov/23/tech-sell-off-ai-stock-market-support-measures-deployed-south-korea-taiwan-china-ftse-nasdaq-latest-news-updates",
+     "tier": 2
+    },
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html",
+     "tier": 2
+    },
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/11/22/stock-market-today-live-updates.html",
+     "tier": 2
+    }
+   ],
+   "issue_url": "/issues/20261120-20261126/dashboard.html#FM-01",
+   "item_url": "/items/20261120-20261126-fm-01/"
+  }
+ ]
+}

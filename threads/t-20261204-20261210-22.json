@@ -1,0 +1,32 @@
+{
+ "slug": "t-20261204-20261210-22",
+ "title": "主线二十二 · 12-09 油价结算跌 1.16%，美国库存超预期",
+ "first_issue": "20261204-20261210",
+ "last_issue": "20261204-20261210",
+ "updates": [
+  {
+   "issue": "20261204-20261210",
+   "uid": "20261204-20261210-fut-09",
+   "entry_id": "FUT-09",
+   "also_ids": [
+    "FUT-10"
+   ],
+   "headline": "12 月 9 日油价结算跌逾 1%：布伦特 89.70 美元，美国库存超预期",
+   "event_at": "2026-12-09T19:30:00Z",
+   "category": "futures",
+   "delta": "首次",
+   "delta_note": "布伦特结算跌 1.05 美元至 89.70 美元/桶，美国原油库存增 240 万桶至 4.246 亿桶、高于预期的 130 万桶。",
+   "summary": "布伦特结算跌 1.05 美元至 89.70 美元/桶，美国原油库存增 240 万桶至 4.246 亿桶、高于预期的 130 万桶。",
+   "next_watch": "",
+   "sources": [
+    {
+     "outlet": "Reuters (via CNBC)",
+     "url": "https://www.cnbc.com/2026/12/09/oil-eia-inventories-settle.html",
+     "tier": 2
+    }
+   ],
+   "issue_url": "/issues/20261204-20261210/dashboard.html#FUT-09",
+   "item_url": "/items/20261204-20261210-fut-09/"
+  }
+ ]
+}

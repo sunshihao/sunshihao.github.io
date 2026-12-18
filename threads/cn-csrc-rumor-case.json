@@ -1,0 +1,30 @@
+{
+ "slug": "cn-csrc-rumor-case",
+ "title": "证监会查处两起编造传播证券市场误导性信息案",
+ "first_issue": "20261211-20261217",
+ "last_issue": "20261211-20261217",
+ "updates": [
+  {
+   "issue": "20261211-20261217",
+   "uid": "20261211-20261217-cn-03",
+   "entry_id": "CN-03",
+   "also_ids": [],
+   "headline": "证监会查处两起编造传播证券市场误导性信息案，涉中公教育、共进股份",
+   "event_at": "2026-12-15T04:00:00Z",
+   "category": "cn_markets",
+   "delta": "首次",
+   "delta_note": "证监会查处两起编造传播误导性信息案",
+   "summary": "证监会 12 月 15 日对安某、乔某编造传播涉及中公教育、共进股份的误导性信息作出行政处罚。",
+   "next_watch": "是否追刑责",
+   "sources": [
+    {
+     "outlet": "中国证监会",
+     "url": "https://www.csrc.gov.cn/qingdao/c105643/c7677473/content.shtml",
+     "tier": 1
+    }
+   ],
+   "issue_url": "/issues/20261211-20261217/dashboard.html#CN-03",
+   "item_url": "/items/20261211-20261217-cn-03/"
+  }
+ ]
+}

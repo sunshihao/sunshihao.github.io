@@ -1,0 +1,35 @@
+{
+ "slug": "shfe-rebar-1216",
+ "title": "螺纹钢主力 rb2705 收 2961 元/吨",
+ "first_issue": "20261211-20261217",
+ "last_issue": "20261211-20261217",
+ "updates": [
+  {
+   "issue": "20261211-20261217",
+   "uid": "20261211-20261217-fut-10",
+   "entry_id": "FUT-10",
+   "also_ids": [],
+   "headline": "螺纹钢主力 rb2705 收 2961 元 黑色系飘红",
+   "event_at": "2026-12-16T07:00:00Z",
+   "category": "futures",
+   "delta": "首次",
+   "delta_note": "螺纹钢 rb2705 收 2961 元/吨",
+   "summary": "上期所螺纹钢 rb2705 合约 12 月 16 日收盘 2961 元/吨、结算价 2963 元/吨。",
+   "next_watch": "钢材库存",
+   "sources": [
+    {
+     "outlet": "上海期货交易所 (SHFE)",
+     "url": "https://www.shfe.com.cn/data/tradedata/future/dailydata/kx20261216.dat",
+     "tier": 1
+    },
+    {
+     "outlet": "我的钢铁网 (Mysteel)",
+     "url": "https://news.mysteel.com/a/26121618/FA634266EEF95288.html",
+     "tier": 3
+    }
+   ],
+   "issue_url": "/issues/20261211-20261217/dashboard.html#FUT-10",
+   "item_url": "/items/20261211-20261217-fut-10/"
+  }
+ ]
+}

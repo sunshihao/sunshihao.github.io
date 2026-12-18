@@ -1,0 +1,35 @@
+{
+ "slug": "brent-1215",
+ "title": "布伦特 2 月合约收 83.17 美元，创四个月新低",
+ "first_issue": "20261211-20261217",
+ "last_issue": "20261211-20261217",
+ "updates": [
+  {
+   "issue": "20261211-20261217",
+   "uid": "20261211-20261217-fut-03",
+   "entry_id": "FUT-03",
+   "also_ids": [],
+   "headline": "布伦特 2 月合约收 83.17 美元 创四个月新低",
+   "event_at": "2026-12-15T19:30:00Z",
+   "category": "futures",
+   "delta": "首次",
+   "delta_note": "布伦特 2 月合约收 83.17 美元，四个月低点",
+   "summary": "ICE 布伦特 2 月合约 12 月 15 日收盘 83.17 美元/桶、跌 1.9%，与 WTI 同为 8 月以来最低收盘。",
+   "next_watch": "地缘风险溢价",
+   "sources": [
+    {
+     "outlet": "CNBC (Reuters)",
+     "url": "https://www.cnbc.com/2026/12/15/oil-price-today-wti-brent-hormuz.html",
+     "tier": 2
+    },
+    {
+     "outlet": "Forbes Middle East",
+     "url": "https://www.forbesmiddleeast.com/industry/energy/oil-falls-over-2-as-strong-dollar-and-supply-surplus-fears-weigh-on-prices",
+     "tier": 3
+    }
+   ],
+   "issue_url": "/issues/20261211-20261217/dashboard.html#FUT-03",
+   "item_url": "/items/20261211-20261217-fut-03/"
+  }
+ ]
+}

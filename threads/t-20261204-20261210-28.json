@@ -1,0 +1,30 @@
+{
+ "slug": "t-20261204-20261210-28",
+ "title": "主线二十八 · 阿里开源 Qwen4-35B-A3B，权重以 Apache 2.0 发布",
+ "first_issue": "20261204-20261210",
+ "last_issue": "20261204-20261210",
+ "updates": [
+  {
+   "issue": "20261204-20261210",
+   "uid": "20261204-20261210-ai-08",
+   "entry_id": "AI-08",
+   "also_ids": [],
+   "headline": "阿里开源 Qwen4-35B-A3B：Apache 2.0，可在 24GB 内存设备上跑",
+   "event_at": "2026-12-04T13:25:00Z",
+   "category": "foreign_ai",
+   "delta": "首次",
+   "delta_note": "总参数约 350 亿、每 token 激活约 38 亿，上下文窗口约百万 token，24GB 内存设备可跑 4-bit 版本。",
+   "summary": "总参数约 350 亿、每 token 激活约 38 亿，上下文窗口约百万 token，24GB 内存设备可跑 4-bit 版本。",
+   "next_watch": "",
+   "sources": [
+    {
+     "outlet": "MLQ.ai",
+     "url": "https://mlq.ai/news/alibaba-releases-open-qwen4-35b-a3b-model-that-can-run-on-a-24-gb-mac/",
+     "tier": 3
+    }
+   ],
+   "issue_url": "/issues/20261204-20261210/dashboard.html#AI-08",
+   "item_url": "/items/20261204-20261210-ai-08/"
+  }
+ ]
+}

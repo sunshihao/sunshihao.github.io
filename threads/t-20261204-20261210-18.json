@@ -1,0 +1,37 @@
+{
+ "slug": "t-20261204-20261210-18",
+ "title": "主线十八 · 台积电扩产与月度营收同周披露",
+ "first_issue": "20261204-20261210",
+ "last_issue": "20261204-20261210",
+ "updates": [
+  {
+   "issue": "20261204-20261210",
+   "uid": "20261204-20261210-tech-04",
+   "entry_id": "TECH-04",
+   "also_ids": [
+    "TECH-08"
+   ],
+   "headline": "台积电 11 月营收 5619 亿新台币，同比增 63.5%",
+   "event_at": "2026-12-10T06:00:00Z",
+   "category": "foreign_tech",
+   "delta": "首次",
+   "delta_note": "台积电 12 月 4 日亚利桑那第五座厂动工、在美投资总额升至 2650 亿美元；11 月营收 5619.1 亿新台币、同比增 63.5%。",
+   "summary": "台积电 12 月 4 日亚利桑那第五座厂动工、在美投资总额升至 2650 亿美元；11 月营收 5619.1 亿新台币、同比增 63.5%。",
+   "next_watch": "",
+   "sources": [
+    {
+     "outlet": "TSMC",
+     "url": "https://pr.tsmc.com/system/files/newspdf/attachment/cb363a5a49f87b4a8f2c40fc1f2848b6c2271651/November%202026%20%28E%29_final_wmn.pdf",
+     "tier": 1
+    },
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/10/tsmcs-trade-surge-november.html",
+     "tier": 2
+    }
+   ],
+   "issue_url": "/issues/20261204-20261210/dashboard.html#TECH-04",
+   "item_url": "/items/20261204-20261210-tech-04/"
+  }
+ ]
+}

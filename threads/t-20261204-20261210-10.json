@@ -1,0 +1,42 @@
+{
+ "slug": "t-20261204-20261210-10",
+ "title": "主线十 · 中央经济工作会议定调适度宽松，12-10 沪指涨 0.49%",
+ "first_issue": "20261204-20261210",
+ "last_issue": "20261204-20261210",
+ "updates": [
+  {
+   "issue": "20261204-20261210",
+   "uid": "20261204-20261210-cn-01",
+   "entry_id": "CN-01",
+   "also_ids": [
+    "CN-03"
+   ],
+   "headline": "中央经济工作会议定调 2027：适度宽松货币政策，稳市机制入题",
+   "event_at": "2026-12-10T10:09:00Z",
+   "category": "cn_markets",
+   "delta": "首次",
+   "delta_note": "中央经济工作会议 12 月 9-10 日提出「要实施适度宽松的货币政策」，会后首个交易日沪指涨 0.49% 收 3652.71 点，成交 16673 亿元。",
+   "summary": "中央经济工作会议 12 月 9-10 日提出「要实施适度宽松的货币政策」，会后首个交易日沪指涨 0.49% 收 3652.71 点，成交 16673 亿元。",
+   "next_watch": "",
+   "sources": [
+    {
+     "outlet": "中国政府网（新华社）",
+     "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7088335.htm",
+     "tier": 1
+    },
+    {
+     "outlet": "中国政府网（新华社）",
+     "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7088335.htm",
+     "tier": 1
+    },
+    {
+     "outlet": "财新网",
+     "url": "https://china.caixin.com/2026-12-10/102514068.html",
+     "tier": 3
+    }
+   ],
+   "issue_url": "/issues/20261204-20261210/dashboard.html#CN-01",
+   "item_url": "/items/20261204-20261210-cn-01/"
+  }
+ ]
+}

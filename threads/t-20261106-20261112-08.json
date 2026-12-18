@@ -1,0 +1,33 @@
+{
+ "slug": "t-20261106-20261112-08",
+ "title": "财报与和解：边缘公司也在为这一周定价",
+ "first_issue": "20261106-20261112",
+ "last_issue": "20261106-20261112",
+ "updates": [
+  {
+   "issue": "20261106-20261112",
+   "uid": "20261106-20261112-fm-05",
+   "entry_id": "FM-05",
+   "also_ids": [
+    "FM-07",
+    "FM-10"
+   ],
+   "headline": "FTC与17州同Family Dollar达成6300万美元和解",
+   "event_at": "2026-11-12T13:00:00Z",
+   "category": "foreign_markets",
+   "delta": "首次",
+   "delta_note": "CoreWeave 三季度营收 36.61 亿美元、同比增 168%，全年指引上调至 130 亿–133 亿美元，并称未来三个月约有 90 亿美元客户预付款到账；Family Dollar 与 FTC 及 17 个州达成 6300 万美元和解，含 4000 万美元消费者赔偿基金；Skydance 完成华纳收购后首份财报净利 7300 万美元，营收 70 亿美元。",
+   "summary": "CoreWeave 三季度营收 36.61 亿美元、同比增 168%，全年指引上调至 130 亿–133 亿美元，并称未来三个月约有 90 亿美元客户预付款到账；Family Dollar 与 FTC 及 17 个州达成 6300 万美元和解，含 4000 万美元消费者赔偿基金；Skydance 完成华纳收购后首份财报净利 7300 万美元，营收 70 亿美元。",
+   "next_watch": "",
+   "sources": [
+    {
+     "outlet": "U.S. Federal Trade Commission",
+     "url": "https://www.ftc.gov/news-events/news/press-releases/2026/11/ftc-17-states-secure-63-million-settlement-family-dollar-stores-price-transparency-win-consumers",
+     "tier": 1
+    }
+   ],
+   "issue_url": "/issues/20261106-20261112/dashboard.html#FM-05",
+   "item_url": "/items/20261106-20261112-fm-05/"
+  }
+ ]
+}
