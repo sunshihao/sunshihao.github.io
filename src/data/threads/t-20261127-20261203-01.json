@@ -1,0 +1,53 @@
+{
+ "slug": "t-20261127-20261203-01",
+ "title": "国常会给「国家队」定名",
+ "first_issue": "20261127-20261203",
+ "last_issue": "20261127-20261203",
+ "updates": [
+  {
+   "issue": "20261127-20261203",
+   "uid": "20261127-20261203-cn-01",
+   "entry_id": "CN-01",
+   "also_ids": [
+    "CN-08",
+    "CN-09"
+   ],
+   "headline": "国常会首提汇金“国家队”定位 A股单日放量暴涨",
+   "event_at": "2026-11-27T07:00:00Z",
+   "category": "cn_markets",
+   "delta": "首次",
+   "delta_note": "国常会 11-27 首次把中央汇金写成「国家队」并提类「平准基金」，沪指当日涨 3.73%，科创 50 涨超 15%，成交重回 2 万亿。",
+   "summary": "国常会 11-27 首次把中央汇金写成「国家队」并提类「平准基金」，沪指当日涨 3.73%，科创 50 涨超 15%，成交重回 2 万亿。",
+   "next_watch": "",
+   "sources": [
+    {
+     "outlet": "财联社",
+     "url": "https://www.cls.cn/detail/2546679",
+     "tier": 3
+    },
+    {
+     "outlet": "中国基金报",
+     "url": "https://www.stcn.com/article/detail/4357894.html",
+     "tier": 3
+    },
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/11/27/china-chip-stocks-beijing-market-support.html",
+     "tier": 2
+    },
+    {
+     "outlet": "中国证监会（新华社通稿）",
+     "url": "https://www.csrc.gov.cn/csrc/c100028/c7673432/content.shtml",
+     "tier": 1
+    },
+    {
+     "outlet": "证券时报·数据宝",
+     "url": "https://www.stcn.com/article/detail/4357275.html",
+     "tier": 3
+    }
+   ],
+   "issue_url": "/issues/20261127-20261203/dashboard.html#CN-01",
+   "item_url": "/items/20261127-20261203-cn-01/"
+  }
+ ]
+}

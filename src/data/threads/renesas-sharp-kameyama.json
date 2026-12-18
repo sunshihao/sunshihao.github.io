@@ -1,0 +1,35 @@
+{
+ "slug": "renesas-sharp-kameyama",
+ "title": "瑞萨 850 亿日元收购夏普龟山第 2 工厂",
+ "first_issue": "20261211-20261217",
+ "last_issue": "20261211-20261217",
+ "updates": [
+  {
+   "issue": "20261211-20261217",
+   "uid": "20261211-20261217-tech-09",
+   "entry_id": "TECH-09",
+   "also_ids": [],
+   "headline": "瑞萨850亿日元收购夏普龟山第二工厂",
+   "event_at": "2026-12-15T05:00:00Z",
+   "category": "foreign_tech",
+   "delta": "首次",
+   "delta_note": "瑞萨 850 亿日元收购夏普龟山第 2 工厂",
+   "summary": "瑞萨与夏普 12 月 15 日宣布，瑞萨以 850 亿日元收购龟山第 2 工厂土地与设施，转让定于 2027 年 4 月 9 日。",
+   "next_watch": "2027-04-09 转让日",
+   "sources": [
+    {
+     "outlet": "Renesas Electronics",
+     "url": "https://www.renesas.com/en/about/newsroom/renesas-and-sharp-enter-agreement-renesas-acquire-sharp-s-kameyama-plant-no-2-and-begin-exploring",
+     "tier": 1
+    },
+    {
+     "outlet": "The Mainichi (Kyodo)",
+     "url": "https://mainichi.jp/english/articles/20261215/p2g/00m/0bu/055000c",
+     "tier": 2
+    }
+   ],
+   "issue_url": "/issues/20261211-20261217/dashboard.html#TECH-09",
+   "item_url": "/items/20261211-20261217-tech-09/"
+  }
+ ]
+}

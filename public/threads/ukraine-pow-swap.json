@@ -1,0 +1,35 @@
+{
+ "slug": "ukraine-pow-swap",
+ "title": "俄乌第二阶段换俘，两日累计逾 2000 人",
+ "first_issue": "20261211-20261217",
+ "last_issue": "20261211-20261217",
+ "updates": [
+  {
+   "issue": "20261211-20261217",
+   "uid": "20261211-20261217-fp-04",
+   "entry_id": "FP-04",
+   "also_ids": [],
+   "headline": "俄乌第二日各换俘502人，两日累计逾2000人",
+   "event_at": "2026-12-16T14:00:00Z",
+   "category": "foreign_politics",
+   "delta": "推进",
+   "delta_note": "第二阶段换俘 502 对 502",
+   "summary": "12 月 16 日双方在白俄罗斯边境各交换 502 名战俘，前一日各 500 人，为开战近 5 年来最大规模。",
+   "next_watch": "第三批换俘规模",
+   "sources": [
+    {
+     "outlet": "Associated Press",
+     "url": "https://apnews.com/article/russia-ukraine-war-prisoner-exchange-belarus-34d78ab93323acf8ffc1656803792968",
+     "tier": 2
+    },
+    {
+     "outlet": "Agence France-Presse",
+     "url": "https://www.afp.com/en/hundreds-freed-second-part-major-russia-ukraine-pow-swap",
+     "tier": 2
+    }
+   ],
+   "issue_url": "/issues/20261211-20261217/dashboard.html#FP-04",
+   "item_url": "/items/20261211-20261217-fp-04/"
+  }
+ ]
+}

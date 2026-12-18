@@ -1,0 +1,40 @@
+{
+ "slug": "cn-gem-1216",
+ "title": "创业板指 12-16 收涨 1.29%，CPO 与人形机器人走强",
+ "first_issue": "20261211-20261217",
+ "last_issue": "20261211-20261217",
+ "updates": [
+  {
+   "issue": "20261211-20261217",
+   "uid": "20261211-20261217-cn-02",
+   "entry_id": "CN-02",
+   "also_ids": [],
+   "headline": "创业板指12月16日收涨1.29%，CPO与人形机器人板块走强",
+   "event_at": "2026-12-16T07:00:00Z",
+   "category": "cn_markets",
+   "delta": "首次",
+   "delta_note": "创业板指 12-16 收涨 1.29%",
+   "summary": "12 月 16 日收盘，创业板指涨 1.29% 报 2359.21 点，沪深两市成交额约 14017 亿元。",
+   "next_watch": "下一交易日量能",
+   "sources": [
+    {
+     "outlet": "上海证券报·中国证券网",
+     "url": "https://www.cs.com.cn/gppd/gsyj/2026/12/16/detail_2026121610059694.html",
+     "tier": 3
+    },
+    {
+     "outlet": "上海证券报",
+     "url": "https://stcn.com/article/detail/4384492.html",
+     "tier": 3
+    },
+    {
+     "outlet": "界面新闻",
+     "url": "https://www.jiemian.com/article/15453972.html",
+     "tier": 3
+    }
+   ],
+   "issue_url": "/issues/20261211-20261217/dashboard.html#CN-02",
+   "item_url": "/items/20261211-20261217-cn-02/"
+  }
+ ]
+}

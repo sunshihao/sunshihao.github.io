@@ -1,0 +1,35 @@
+{
+ "slug": "shfe-silver-1211",
+ "title": "沪银主力 ag2702 收盘跌 6.81% 至 10199 元/千克",
+ "first_issue": "20261211-20261217",
+ "last_issue": "20261211-20261217",
+ "updates": [
+  {
+   "issue": "20261211-20261217",
+   "uid": "20261211-20261217-fut-04",
+   "entry_id": "FUT-04",
+   "also_ids": [],
+   "headline": "沪银主力 ag2702 收盘跌 6.81% 至 10199 元/千克",
+   "event_at": "2026-12-11T07:00:00Z",
+   "category": "futures",
+   "delta": "首次",
+   "delta_note": "沪银 ag2702 收 10199 元/千克",
+   "summary": "上期所白银 ag2702 合约 12 月 11 日收盘 10199 元/千克、结算价 10567 元/千克，前结算价 10944 元/千克。",
+   "next_watch": "贵金属追随金价",
+   "sources": [
+    {
+     "outlet": "证券时报网",
+     "url": "https://stcn.com/article/detail/4376867.html",
+     "tier": 3
+    },
+    {
+     "outlet": "上海期货交易所 (SHFE)",
+     "url": "https://www.shfe.com.cn/data/tradedata/future/dailydata/kx20261211.dat",
+     "tier": 1
+    }
+   ],
+   "issue_url": "/issues/20261211-20261217/dashboard.html#FUT-04",
+   "item_url": "/items/20261211-20261217-fut-04/"
+  }
+ ]
+}

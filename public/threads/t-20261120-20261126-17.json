@@ -1,0 +1,38 @@
+{
+ "slug": "t-20261120-20261126-17",
+ "title": "主线十七 · 前沿的小突破与小事故",
+ "first_issue": "20261120-20261126",
+ "last_issue": "20261120-20261126",
+ "updates": [
+  {
+   "issue": "20261120-20261126",
+   "uid": "20261120-20261126-ai-05",
+   "entry_id": "AI-05",
+   "also_ids": [
+    "TECH-09",
+    "AI-06",
+    "AI-07",
+    "AI-10",
+    "TECH-10",
+    "TECH-05",
+    "TECH-07"
+   ],
+   "headline": "OpenAI称GPT-6可自主设计蛋白质，湿实验现结合证据",
+   "event_at": "2026-11-24T18:00:00Z",
+   "category": "foreign_ai",
+   "delta": "首次",
+   "delta_note": "谷歌 105 比特量子处理器胜率 98.3%、GPT-6 自主设计蛋白、SWE-2.1 漏洞利用成功率升至 27.3%、Meta Muse 进私信、盖特威克支付系统泄露。",
+   "summary": "谷歌 105 比特量子处理器胜率 98.3%、GPT-6 自主设计蛋白、SWE-2.1 漏洞利用成功率升至 27.3%、Meta Muse 进私信、盖特威克支付系统泄露。",
+   "next_watch": "",
+   "sources": [
+    {
+     "outlet": "OpenAI",
+     "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/",
+     "tier": 1
+    }
+   ],
+   "issue_url": "/issues/20261120-20261126/dashboard.html#AI-05",
+   "item_url": "/items/20261120-20261126-ai-05/"
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "slug": "t-20261120-20261126-23",
+ "title": "主线二十三 · 交易所给杠杆松绑",
+ "first_issue": "20261120-20261126",
+ "last_issue": "20261120-20261126",
+ "updates": [
+  {
+   "issue": "20261120-20261126",
+   "uid": "20261120-20261126-cn-03",
+   "entry_id": "CN-03",
+   "also_ids": [
+    "CN-06"
+   ],
+   "headline": "沪深北交易所下调融资保证金比例下限至80%，11月30日起实施",
+   "event_at": "2026-11-22T10:39:00Z",
+   "category": "cn_markets",
+   "delta": "首次",
+   "delta_note": "沪深北三所把融资保证金比例下限从 100% 降到 80%，11 月 30 日起实施，理论上可带来近 4000 亿元增量资金。",
+   "summary": "沪深北三所把融资保证金比例下限从 100% 降到 80%，11 月 30 日起实施，理论上可带来近 4000 亿元增量资金。",
+   "next_watch": "",
+   "sources": [
+    {
+     "outlet": "上海证券交易所",
+     "url": "https://www.sse.com.cn/lawandrules/sselawsrules2025/trade/specific/margin/c/c_20261122_10838633.shtml",
+     "tier": 1
+    },
+    {
+     "outlet": "新华网",
+     "url": "https://www.news.cn/20261122/50bbccb787fe4658bd58259f073515eb/c.html",
+     "tier": 2
+    }
+   ],
+   "issue_url": "/issues/20261120-20261126/dashboard.html#CN-03",
+   "item_url": "/items/20261120-20261126-cn-03/"
+  }
+ ]
+}

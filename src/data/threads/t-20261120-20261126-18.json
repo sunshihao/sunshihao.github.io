@@ -1,0 +1,38 @@
+{
+ "slug": "t-20261120-20261126-18",
+ "title": "主线十八 · 国内政治的其他考卷",
+ "first_issue": "20261120-20261126",
+ "last_issue": "20261120-20261126",
+ "updates": [
+  {
+   "issue": "20261120-20261126",
+   "uid": "20261120-20261126-fp-06",
+   "entry_id": "FP-06",
+   "also_ids": [
+    "FP-07",
+    "FP-08"
+   ],
+   "headline": "印度宣布11月30日开特别会期，拟重推选区重划与妇女配额法案",
+   "event_at": "2026-11-26T12:00:00Z",
+   "category": "foreign_politics",
+   "delta": "首次",
+   "delta_note": "印度 11-30 特别会期重推修宪、法国社保预算谈崩拟动用 49.3 条、白宫备忘录扩大联邦死刑适用范围。",
+   "summary": "印度 11-30 特别会期重推修宪、法国社保预算谈崩拟动用 49.3 条、白宫备忘录扩大联邦死刑适用范围。",
+   "next_watch": "",
+   "sources": [
+    {
+     "outlet": "The Economic Times",
+     "url": "https://m.economictimes.com/news/politics-and-nation/centre-renews-bid-to-link-delimitation-with-womens-quota-faces-two-thirds-test/articleshow/136201453.cms",
+     "tier": 2
+    },
+    {
+     "outlet": "The New Indian Express",
+     "url": "https://www.newindianexpress.com/india/2026/Nov/26/centre-seeks-to-reconvene-lok-sabha-on-nov-30-rajya-sabha-on-dec-2-amid-delimitation-buzz",
+     "tier": 3
+    }
+   ],
+   "issue_url": "/issues/20261120-20261126/dashboard.html#FP-06",
+   "item_url": "/items/20261120-20261126-fp-06/"
+  }
+ ]
+}

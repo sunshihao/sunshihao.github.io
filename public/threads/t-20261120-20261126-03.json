@@ -1,0 +1,35 @@
+{
+ "slug": "t-20261120-20261126-03",
+ "title": "主线三 · 白宫收紧对国会的信息闸门",
+ "first_issue": "20261120-20261126",
+ "last_issue": "20261120-20261126",
+ "updates": [
+  {
+   "issue": "20261120-20261126",
+   "uid": "20261120-20261126-fp-05",
+   "entry_id": "FP-05",
+   "also_ids": [],
+   "headline": "特朗普签行政令：联邦承包商回应国会前须先报白宫",
+   "event_at": "2026-11-21T02:31:00Z",
+   "category": "foreign_politics",
+   "delta": "首次",
+   "delta_note": "第 14438 号行政令要求联邦承包商回应国会前先报白宫，不遵守者可被终止合同；众院监督委员会民主党人称这是对监督权的攻击。",
+   "summary": "第 14438 号行政令要求联邦承包商回应国会前先报白宫，不遵守者可被终止合同；众院监督委员会民主党人称这是对监督权的攻击。",
+   "next_watch": "",
+   "sources": [
+    {
+     "outlet": "The White House",
+     "url": "https://www.whitehouse.gov/presidential-actions/2026/11/protecting-the-executives-privileges-and-enhancing-efficiencies-in-federal-contracting/",
+     "tier": 1
+    },
+    {
+     "outlet": "Associated Press",
+     "url": "https://apnews.com/article/trump-executive-order-congress-oversight-investigation-contractors-9546e1d7acdf3e65b654d1c5162cb0bd",
+     "tier": 2
+    }
+   ],
+   "issue_url": "/issues/20261120-20261126/dashboard.html#FP-05",
+   "item_url": "/items/20261120-20261126-fp-05/"
+  }
+ ]
+}

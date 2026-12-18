@@ -1,0 +1,35 @@
+{
+ "slug": "cn-gansu-quake",
+ "title": "甘肃会宁地震后辖区上市公司累计捐款捐物 699.28 万元",
+ "first_issue": "20261211-20261217",
+ "last_issue": "20261211-20261217",
+ "updates": [
+  {
+   "issue": "20261211-20261217",
+   "uid": "20261211-20261217-cn-07",
+   "entry_id": "CN-07",
+   "also_ids": [],
+   "headline": "甘肃会宁地震后辖区上市公司累计捐款捐物699.28万元",
+   "event_at": "2026-12-16T11:36:00Z",
+   "category": "cn_markets",
+   "delta": "首次",
+   "delta_note": "会宁地震后上市公司累计捐款捐物 699.28 万元",
+   "summary": "12 月 14 日甘肃会宁县 5.8 级地震后，截至 12 月 16 日甘肃全省上市公司累计捐款捐物 699.28 万元。",
+   "next_watch": "灾后重建资金",
+   "sources": [
+    {
+     "outlet": "甘肃证监局",
+     "url": "http://www.csrc.gov.cn/gansu/c101379/c7677810/content.shtml",
+     "tier": 1
+    },
+    {
+     "outlet": "证券时报",
+     "url": "https://www.stcn.com/article/detail/4384143.html",
+     "tier": 3
+    }
+   ],
+   "issue_url": "/issues/20261211-20261217/dashboard.html#CN-07",
+   "item_url": "/items/20261211-20261217-cn-07/"
+  }
+ ]
+}

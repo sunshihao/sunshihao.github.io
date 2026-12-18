@@ -1,0 +1,44 @@
+{
+ "slug": "t-20261030-20261105-04",
+ "title": "选举后的第一个交易日：风险资产按“僵局”定价",
+ "first_issue": "20261030-20261105",
+ "last_issue": "20261030-20261105",
+ "updates": [
+  {
+   "issue": "20261030-20261105",
+   "uid": "20261030-20261105-fm-01",
+   "entry_id": "FM-01",
+   "also_ids": [
+    "FM-05",
+    "FM-06",
+    "FM-10"
+   ],
+   "headline": "中期选举后美股大涨，道指收涨1,569点创逾一年半最佳",
+   "event_at": "2026-11-04T21:00:00Z",
+   "category": "foreign_markets",
+   "delta": "首次",
+   "delta_note": "道指单日涨 1,569.40 点（+3.03%）至 53,356.12，为 2025 年 4 月 9 日以来最佳；医院与清洁能源股涨、监狱股跌，美元指数跌至 101.7、10 年期美债收益率降至 4.919%。分裂政府意味着 AI 监管与税收立法都难有变动，市场买的是“没有变化”。",
+   "summary": "道指单日涨 1,569.40 点（+3.03%）至 53,356.12，为 2025 年 4 月 9 日以来最佳；医院与清洁能源股涨、监狱股跌，美元指数跌至 101.7、10 年期美债收益率降至 4.919%。分裂政府意味着 AI 监管与税收立法都难有变动，市场买的是“没有变化”。",
+   "next_watch": "",
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/11/03/stock-market-today-live-updates.html",
+     "tier": 2
+    },
+    {
+     "outlet": "Associated Press",
+     "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-c0be7ca45b5875abe758e0570cb9a265",
+     "tier": 2
+    },
+    {
+     "outlet": "The Wall Street Journal",
+     "url": "https://www.wsj.com/finance/stocks/stocks-surge-oil-plummets-on-democrat-victory-d4f606b5",
+     "tier": 2
+    }
+   ],
+   "issue_url": "/issues/20261030-20261105/dashboard.html#FM-01",
+   "item_url": "/items/20261030-20261105-fm-01/"
+  }
+ ]
+}

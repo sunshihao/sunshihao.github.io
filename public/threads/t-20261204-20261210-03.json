@@ -1,0 +1,35 @@
+{
+ "slug": "t-20261204-20261210-03",
+ "title": "主线三 · 11 月非农减少 6000 人，失业率降至 4%",
+ "first_issue": "20261204-20261210",
+ "last_issue": "20261204-20261210",
+ "updates": [
+  {
+   "issue": "20261204-20261210",
+   "uid": "20261204-20261210-fm-07",
+   "entry_id": "FM-07",
+   "also_ids": [],
+   "headline": "11 月非农意外减少 6000 人，失业率降至 4%",
+   "event_at": "2026-12-04T13:30:00Z",
+   "category": "foreign_markets",
+   "delta": "首次",
+   "delta_note": "11 月非农减少 6000 人、预期增 8.6 万人，失业率降至 4.0%，10 月新增下修至 14.4 万人。",
+   "summary": "11 月非农减少 6000 人、预期增 8.6 万人，失业率降至 4.0%，10 月新增下修至 14.4 万人。",
+   "next_watch": "",
+   "sources": [
+    {
+     "outlet": "U.S. Bureau of Labor Statistics",
+     "url": "https://www.bls.gov/news.release/archives/empsit_12042026.htm",
+     "tier": 1
+    },
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
+     "tier": 2
+    }
+   ],
+   "issue_url": "/issues/20261204-20261210/dashboard.html#FM-07",
+   "item_url": "/items/20261204-20261210-fm-07/"
+  }
+ ]
+}

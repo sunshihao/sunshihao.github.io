@@ -1,0 +1,35 @@
+{
+ "slug": "ai-labs-russia-scam",
+ "title": "三家 AI 实验室首次联合打断俄罗斯征兵诈骗",
+ "first_issue": "20261211-20261217",
+ "last_issue": "20261211-20261217",
+ "updates": [
+  {
+   "issue": "20261211-20261217",
+   "uid": "20261211-20261217-ai-03",
+   "entry_id": "AI-03",
+   "also_ids": [],
+   "headline": "Anthropic、OpenAI、Meta 首次联合披露并打断俄罗斯征兵诈骗",
+   "event_at": "2026-12-15T13:00:00Z",
+   "category": "foreign_ai",
+   "delta": "首次",
+   "delta_note": "三家实验室首次联合披露并打断俄罗斯征兵诈骗",
+   "summary": "Anthropic、OpenAI 与 Meta 12 月 15 日联合披露并打断同一批欺骗性招募活动，Anthropic 称至少使用 12 个账号。",
+   "next_watch": "是否形成常态化联合披露",
+   "sources": [
+    {
+     "outlet": "Anthropic",
+     "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+     "tier": 1
+    },
+    {
+     "outlet": "AFP",
+     "url": "https://www.afp.com/en/ai-labs-take-down-russian-military-recruiting-scam",
+     "tier": 2
+    }
+   ],
+   "issue_url": "/issues/20261211-20261217/dashboard.html#AI-03",
+   "item_url": "/items/20261211-20261217-ai-03/"
+  }
+ ]
+}

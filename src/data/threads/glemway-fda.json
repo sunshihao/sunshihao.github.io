@@ -1,0 +1,35 @@
+{
+ "slug": "glemway-fda",
+ "title": "FDA 批准诺和诺德双靶点减重药 Glemway",
+ "first_issue": "20261211-20261217",
+ "last_issue": "20261211-20261217",
+ "updates": [
+  {
+   "issue": "20261211-20261217",
+   "uid": "20261211-20261217-tech-01",
+   "entry_id": "TECH-01",
+   "also_ids": [],
+   "headline": "FDA批准诺和诺德双靶点减重药Glemway",
+   "event_at": "2026-12-17T14:00:00Z",
+   "category": "foreign_tech",
+   "delta": "首次",
+   "delta_note": "FDA 批准诺和诺德双靶点减重药 Glemway",
+   "summary": "FDA 批准 semaglutide 与 cagrilintide 的固定剂量复方 Glemway，REDEFINE-1 中 68 周体重下降 20%、安慰剂组 3%。",
+   "next_watch": "上市定价与产能",
+   "sources": [
+    {
+     "outlet": "U.S. Food and Drug Administration",
+     "url": "https://www.fda.gov/drugs/news-events-human-drugs/fda-approves-new-fixed-dose-combination-therapy-weight-reduction-and-long-term-maintenance",
+     "tier": 1
+    },
+    {
+     "outlet": "Novo Nordisk",
+     "url": "https://www.novonordisk-us.com/media/press-releases/fda-approves-glemway-obesity.html",
+     "tier": 1
+    }
+   ],
+   "issue_url": "/issues/20261211-20261217/dashboard.html#TECH-01",
+   "item_url": "/items/20261211-20261217-tech-01/"
+  }
+ ]
+}

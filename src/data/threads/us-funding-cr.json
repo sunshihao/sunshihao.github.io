@@ -1,0 +1,37 @@
+{
+ "slug": "us-funding-cr",
+ "title": "美国临时拨款法案：参议院 82-14 通过，特朗普 12-12 签署",
+ "first_issue": "20261211-20261217",
+ "last_issue": "20261211-20261217",
+ "updates": [
+  {
+   "issue": "20261211-20261217",
+   "uid": "20261211-20261217-fp-07",
+   "entry_id": "FP-07",
+   "also_ids": [
+    "FP-10"
+   ],
+   "headline": "特朗普签署持续拨款法案，联邦资金维持至3月19日",
+   "event_at": "2026-12-12T19:00:00Z",
+   "category": "foreign_politics",
+   "delta": "首次",
+   "delta_note": "特朗普签署持续拨款法至 3 月 19 日",
+   "summary": "参议院 12 月 11 日以 82 对 14 票通过短期拨款，12 月 12 日特朗普签署 H.R. 1520，多数机构资金维持至 3 月 19 日。",
+   "next_watch": "2027-03-19 下一个截止日",
+   "sources": [
+    {
+     "outlet": "The White House",
+     "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-1520-signed-into-law/",
+     "tier": 1
+    },
+    {
+     "outlet": "Associated Press",
+     "url": "https://apnews.com/article/trump-government-shutdown-funding-march-deadline-f13c82f6a5b1f25e14dc8a0cf4792a03",
+     "tier": 2
+    }
+   ],
+   "issue_url": "/issues/20261211-20261217/dashboard.html#FP-07",
+   "item_url": "/items/20261211-20261217-fp-07/"
+  }
+ ]
+}

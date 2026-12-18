@@ -1,0 +1,35 @@
+{
+ "slug": "t-20261120-20261126-22",
+ "title": "主线二十二 · 网安整合：CrowdStrike 买 Zscaler",
+ "first_issue": "20261120-20261126",
+ "last_issue": "20261120-20261126",
+ "updates": [
+  {
+   "issue": "20261120-20261126",
+   "uid": "20261120-20261126-fm-08",
+   "entry_id": "FM-08",
+   "also_ids": [],
+   "headline": "CrowdStrike以439亿美元全股票收购Zscaler",
+   "event_at": "2026-11-23T14:38:00Z",
+   "category": "foreign_markets",
+   "delta": "首次",
+   "delta_note": "CrowdStrike 以约 439 亿美元全股票收购 Zscaler，公告当天买方跌 9%、卖方涨近 18%。",
+   "summary": "CrowdStrike 以约 439 亿美元全股票收购 Zscaler，公告当天买方跌 9%、卖方涨近 18%。",
+   "next_watch": "",
+   "sources": [
+    {
+     "outlet": "CrowdStrike IR",
+     "url": "https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-acquire-zscaler-bringing-network-security-and-zero/",
+     "tier": 1
+    },
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/11/23/crowdstrike-zscaler-aquisition-ai-cyberattacks.html",
+     "tier": 2
+    }
+   ],
+   "issue_url": "/issues/20261120-20261126/dashboard.html#FM-08",
+   "item_url": "/items/20261120-20261126-fm-08/"
+  }
+ ]
+}

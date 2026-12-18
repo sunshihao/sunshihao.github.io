@@ -1,0 +1,35 @@
+{
+ "slug": "astrazeneca-rhythm",
+ "title": "阿斯利康至多 112 亿美元收购 Rhythm Pharmaceuticals",
+ "first_issue": "20261211-20261217",
+ "last_issue": "20261211-20261217",
+ "updates": [
+  {
+   "issue": "20261211-20261217",
+   "uid": "20261211-20261217-fm-10",
+   "entry_id": "FM-10",
+   "also_ids": [],
+   "headline": "阿斯利康至多112亿美元收购Rhythm，加码罕见肥胖症",
+   "event_at": "2026-12-15T07:08:00Z",
+   "category": "foreign_markets",
+   "delta": "首次",
+   "delta_note": "阿斯利康至多 112 亿美元收购 Rhythm",
+   "summary": "阿斯利康以每股 128 美元现金收购 Rhythm，预付款对应股权价值约 101 亿美元，另有约 11 亿美元或有价值权。",
+   "next_watch": "交易交割",
+   "sources": [
+    {
+     "outlet": "AstraZeneca",
+     "url": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-to-acquire-rhythm-pharmaceuticals.html",
+     "tier": 1
+    },
+    {
+     "outlet": "The Guardian",
+     "url": "https://www.theguardian.com/business/2026/dec/15/astrazeneca-buy-us-obesity-drugmaker-rhythm-pharmaceuticals",
+     "tier": 2
+    }
+   ],
+   "issue_url": "/issues/20261211-20261217/dashboard.html#FM-10",
+   "item_url": "/items/20261211-20261217-fm-10/"
+  }
+ ]
+}

@@ -12,10 +12,12 @@ const briefAsHtml = {
       const issues = path.join(dist, 'issues');
       if (!fs.existsSync(issues)) return;
       for (const id of fs.readdirSync(issues)) {
-        const from = path.join(issues, id, 'brief', 'index.html');
-        if (!fs.existsSync(from)) continue;
-        fs.renameSync(from, path.join(issues, id, 'brief.html'));
-        fs.rmSync(path.join(issues, id, 'brief'), { recursive: true, force: true });
+        for (const name of ['brief', 'quotes']) {
+          const from = path.join(issues, id, name, 'index.html');
+          if (!fs.existsSync(from)) continue;
+          fs.renameSync(from, path.join(issues, id, `${name}.html`));
+          fs.rmSync(path.join(issues, id, name), { recursive: true, force: true });
+        }
       }
     },
   },

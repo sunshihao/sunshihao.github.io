@@ -1,0 +1,63 @@
+---
+import fs from 'node:fs';
+import path from 'node:path';
+import Base from '../../../layouts/Base.astro';
+import manifest from '../../../data/manifest.json';
+
+export function getStaticPaths() {
+  return manifest.map((issue) => ({ params: { id: issue.id }, props: { issue } }));
+}
+
+const { issue } = Astro.props;
+const ep = path.join(process.cwd(), 'public/issues', issue.id, 'data/entries.jsonl');
+const rows = fs.existsSync(ep)
+  ? fs.readFileSync(ep, 'utf8').split('\n').filter((l) => l.trim()).map((l) => JSON.parse(l)).filter((e) => !e._meta)
+  : [];
+const quote = (e) => !!e.instrument || e.kind === 'quote';
+const cn = rows.filter((e) => e.category === 'cn_markets' && quote(e)).sort((a, b) => String(b.event_at).localeCompare(String(a.event_at)));
+const fut = rows.filter((e) => e.category === 'futures' && quote(e)).sort((a, b) => String(b.event_at).localeCompare(String(a.event_at)));
+const hi = (e) => (e.category === 'cn_markets' ? (e.importance?.score || 0) <= 2 : false);
+---
+
+<Base title={`行情数据 · ${issue.id} · 见闻周刊`} description="本期国内股市与期货的逐日收盘、结算数据；行情条目按日单独列在这里，不进周刊正文。">
+<div class="wrap narrow">
+  <div class="kicker">行情数据 · 按日单列</div>
+  <h1>行情数据（{issue.id}）</h1>
+  <p class="lede">周刊正文只写结构性事件；A 股收盘与期货结算属于按日变动的行情，单独放在这一页，每条都挂来源与交易日。
+  口径：国内品种涨跌幅为收盘价对前一交易日结算价，注明「结算」的为结算价；内外盘分列，不混算。</p>
+  <p class="meta-row">
+    <span>{cn.length} 条国内行情</span><span>{fut.length} 条期货行情</span>
+    <span><a href={`/issues/${issue.id}/`}>← 读这一期</a></span>
+  </p>
+
+  <h2>国内股市</h2>
+  {cn.map((e) => (
+    <article class="card" style="padding:14px 18px;margin:10px 0">
+      <div class="sub">{e.event_at} · {e.confidence === 'confirmed' ? '已确认' : '单源'}</div>
+      <h3 style="margin:6px 0"><a href={`/items/${issue.id}-${String(e.id).toLowerCase()}/`}>{e.headline}</a></h3>
+      <ul>{ (e.facts || []).map((f) => <li>{f}</li>) }</ul>
+      <p class="sub">{(e.sources || []).map((s) => (
+        <span><span class="tier">T{s.tier}</span> <a href={s.url} rel="nofollow noopener" target="_blank">{s.outlet}</a>　</span>
+      ))}</p>
+    </article>
+  ))}
+
+  <h2>期货与商品</h2>
+  {fut.map((e) => (
+    <article class="card" style="padding:14px 18px;margin:10px 0">
+      <div class="sub">{e.trade_date || e.event_at} · {e.instrument || ''} · {e.price_status || ''} · {e.venue || ''}</div>
+      <h3 style="margin:6px 0"><a href={`/items/${issue.id}-${String(e.id).toLowerCase()}/`}>{e.headline}</a></h3>
+      <ul>{ (e.facts || []).map((f) => <li>{f}</li>) }</ul>
+      <p class="sub">{(e.sources || []).map((s) => (
+        <span><span class="tier">T{s.tier}</span> <a href={s.url} rel="nofollow noopener" target="_blank">{s.outlet}</a>　</span>
+      ))}</p>
+    </article>
+  ))}
+
+  <p class="meta-row" style="border:0">
+    <a href={`/issues/${issue.id}/`}>← 读这一期</a>
+    <a href={`/issues/${issue.id}/dashboard.html`}>全部 60 条审计页</a>
+    <a href="/">返回总目录</a>
+  </p>
+</div>
+</Base>

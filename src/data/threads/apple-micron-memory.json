@@ -1,0 +1,35 @@
+{
+ "slug": "apple-micron-memory",
+ "title": "苹果与美光签约 85 亿美元美国产存储协议",
+ "first_issue": "20261211-20261217",
+ "last_issue": "20261211-20261217",
+ "updates": [
+  {
+   "issue": "20261211-20261217",
+   "uid": "20261211-20261217-tech-02",
+   "entry_id": "TECH-02",
+   "also_ids": [],
+   "headline": "苹果与美光签约85亿美元美国产存储协议",
+   "event_at": "2026-12-16T14:00:00Z",
+   "category": "foreign_tech",
+   "delta": "首次",
+   "delta_note": "苹果与美光 85 亿美元美国产存储协议",
+   "summary": "苹果承诺约 85 亿美元从美光弗吉尼亚 Manassas 工厂采购存储，用于自研 5G 基带，预计 2028 年开始生产。",
+   "next_watch": "2028 年量产进度",
+   "sources": [
+    {
+     "outlet": "Apple Newsroom",
+     "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+     "tier": 1
+    },
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/16/apple-micron-memory-deal.html",
+     "tier": 2
+    }
+   ],
+   "issue_url": "/issues/20261211-20261217/dashboard.html#TECH-02",
+   "item_url": "/items/20261211-20261217-tech-02/"
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "slug": "t-20261113-20261119-01",
+ "title": "深圳那两天：一份不叫宣言的文件，和一份叫和平的宣言",
+ "first_issue": "20261113-20261119",
+ "last_issue": "20261113-20261119",
+ "updates": [
+  {
+   "issue": "20261113-20261119",
+   "uid": "20261113-20261119-fp-02",
+   "entry_id": "FP-02",
+   "also_ids": [
+    "FP-03",
+    "FP-08",
+    "FM-02",
+    "TECH-01",
+    "AI-04",
+    "CN-02"
+   ],
+   "headline": "中美俄领导人深圳首次三方会晤，发表《和平宣言》",
+   "event_at": "2026-11-19T08:30:00Z",
+   "category": "foreign_politics",
+   "delta": "首次",
+   "delta_note": "11-18 至 19 日，APEC 21 个成员经济体领导人在深圳开会，联合文件首次改称《2026 APEC Leaders' Shenzhen Outlook》而非惯用的 Declaration，内容重申供应链韧性与技术合作、欢迎《APEC 贸易数字化合作框架（2027-2030）》，但未提世界贸易组织、多边贸易体系或稀土；文件一度从 APEC 官网撤下显示 404，随后由中国官方通讯社发布中英文全文。11-19 下午，习近平与普京、特朗普在同一城市举行首次三方会晤并发表《和平宣言》，四点共识涵盖联合国改革、精炼油品供应、国际刑事法院管辖权与核风险对话。同一周，乌克兰导弹在会晤前两天重创克里米亚大桥，A 股大湾区概念五连跌，全球股指在峰会开幕当日下跌。",
+   "summary": "11-18 至 19 日，APEC 21 个成员经济体领导人在深圳开会，联合文件首次改称《2026 APEC Leaders' Shenzhen Outlook》而非惯用的 Declaration，内容重申供应链韧性与技术合作、欢迎《APEC 贸易数字化合作框架（2027-2030）》，但未提世界贸易组织、多边贸易体系或稀土；文件一度从 APEC 官网撤下显示 404，随后由中国官方通讯社发布中英文全文。11-19 下午，习近平与普京、特朗普在同一城市举行首次三方会晤并发表《和平宣言》，四点共识涵盖联合国改革、精炼油品供应、国际刑事法院管辖权与核风险对话。同一周，乌克兰导弹在会晤前两天重创克里米亚大桥，A 股大湾区概念五连跌，全球股指在峰会开幕当日下跌。",
+   "next_watch": "",
+   "sources": [
+    {
+     "outlet": "Reuters",
+     "url": "https://www.reuters.com/5f374b32b07b/world/china/trumps-historic-meeting-with-xi-putin-headlines-asia-trip-2026-11-18/",
+     "tier": 2
+    },
+    {
+     "outlet": "The White House",
+     "url": "https://www.whitehouse.gov/briefings-statements/2026/11/u-s-russia-china-heads-of-state-declaration-toward-peace/",
+     "tier": 1
+    },
+    {
+     "outlet": "BBC News 中文",
+     "url": "https://www.bbc.com/zhongwen/articles/c38x04eppnpdo/simp",
+     "tier": 2
+    }
+   ],
+   "issue_url": "/issues/20261113-20261119/dashboard.html#FP-02",
+   "item_url": "/items/20261113-20261119-fp-02/"
+  }
+ ]
+}

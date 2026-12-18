@@ -1,0 +1,37 @@
+{
+ "slug": "t-20261120-20261126-05",
+ "title": "主线五 · Anthropic 的上市与破发",
+ "first_issue": "20261120-20261126",
+ "last_issue": "20261120-20261126",
+ "updates": [
+  {
+   "issue": "20261120-20261126",
+   "uid": "20261120-20261126-ai-01",
+   "entry_id": "AI-01",
+   "also_ids": [
+    "FM-06"
+   ],
+   "headline": "Anthropic完成935亿美元IPO交割，含私募总募资1195亿",
+   "event_at": "2026-11-20T13:11:00Z",
+   "category": "foreign_ai",
+   "delta": "首次",
+   "delta_note": "11-20 交割募资约 1,195 亿美元（含超额配售与产业资本私募）→ 11-24 跌破 83 美元发行价、收跌 6.5%，距挂牌不足一周。",
+   "summary": "11-20 交割募资约 1,195 亿美元（含超额配售与产业资本私募）→ 11-24 跌破 83 美元发行价、收跌 6.5%，距挂牌不足一周。",
+   "next_watch": "",
+   "sources": [
+    {
+     "outlet": "Anthropic",
+     "url": "https://www.anthropic.com/news/ipo-close",
+     "tier": 1
+    },
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/11/20/anthropic-ipo-greenshoe.html",
+     "tier": 2
+    }
+   ],
+   "issue_url": "/issues/20261120-20261126/dashboard.html#AI-01",
+   "item_url": "/items/20261120-20261126-ai-01/"
+  }
+ ]
+}

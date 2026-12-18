@@ -1,0 +1,33 @@
+{
+ "slug": "t-20261127-20261203-23",
+ "title": "黑色与农产品",
+ "first_issue": "20261127-20261203",
+ "last_issue": "20261127-20261203",
+ "updates": [
+  {
+   "issue": "20261127-20261203",
+   "uid": "20261127-20261203-fut-08",
+   "entry_id": "FUT-08",
+   "also_ids": [
+    "FUT-09",
+    "FUT-10"
+   ],
+   "headline": "硅铁SF701结算价回落至5928元/吨",
+   "event_at": "2026-12-03T07:30:00Z",
+   "category": "futures",
+   "delta": "首次",
+   "delta_note": "螺纹 rb2705 结算价持平 3053 元、硅铁 SF701 回落至 5928 元、菜粕 RM701 升至 2356 元。",
+   "summary": "螺纹 rb2705 结算价持平 3053 元、硅铁 SF701 回落至 5928 元、菜粕 RM701 升至 2356 元。",
+   "next_watch": "",
+   "sources": [
+    {
+     "outlet": "郑州商品交易所",
+     "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20261203/FutureDataDaily.txt",
+     "tier": 1
+    }
+   ],
+   "issue_url": "/issues/20261127-20261203/dashboard.html#FUT-08",
+   "item_url": "/items/20261127-20261203-fut-08/"
+  }
+ ]
+}

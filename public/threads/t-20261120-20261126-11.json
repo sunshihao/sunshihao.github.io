@@ -1,0 +1,40 @@
+{
+ "slug": "t-20261120-20261126-11",
+ "title": "主线十一 · 科威特遭无人机袭击",
+ "first_issue": "20261120-20261126",
+ "last_issue": "20261120-20261126",
+ "updates": [
+  {
+   "issue": "20261120-20261126",
+   "uid": "20261120-20261126-fp-02",
+   "entry_id": "FP-02",
+   "also_ids": [],
+   "headline": "伊朗无人机袭击科威特军事设施，两名意大利技术人员死亡",
+   "event_at": "2026-11-26T09:00:00Z",
+   "category": "foreign_politics",
+   "delta": "首次",
+   "delta_note": "伊朗无人机袭击科威特一处驻有美军的设施，两名意大利莱茵金属技术人员死亡，伊朗称事件可疑。",
+   "summary": "伊朗无人机袭击科威特一处驻有美军的设施，两名意大利莱茵金属技术人员死亡，伊朗称事件可疑。",
+   "next_watch": "",
+   "sources": [
+    {
+     "outlet": "Italian Ministry of Foreign Affairs",
+     "url": "https://www.esteri.it/en/sala_stampa/archivionotizie/comunicati/2026/11/attacco-con-droni-in-kuwait-due-cittadini-italiani-deceduti/",
+     "tier": 1
+    },
+    {
+     "outlet": "BBC News",
+     "url": "https://www.bbc.com/news/articles/c39w9y5dx4k5o",
+     "tier": 2
+    },
+    {
+     "outlet": "Deutsche Welle",
+     "url": "https://www.dw.com/en/iranian-drone-kills-2-italian-workers-in-kuwait-meloni-says/a-80064974",
+     "tier": 2
+    }
+   ],
+   "issue_url": "/issues/20261120-20261126/dashboard.html#FP-02",
+   "item_url": "/items/20261120-20261126-fp-02/"
+  }
+ ]
+}

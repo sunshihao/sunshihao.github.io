@@ -1,0 +1,30 @@
+{
+ "slug": "jabil-outlook",
+ "title": "Jabil 上调 2027 财年指引，AI 相关收入预计增 92%",
+ "first_issue": "20261211-20261217",
+ "last_issue": "20261211-20261217",
+ "updates": [
+  {
+   "issue": "20261211-20261217",
+   "uid": "20261211-20261217-fm-08",
+   "entry_id": "FM-08",
+   "also_ids": [],
+   "headline": "Jabil上调2027财年指引，AI相关收入预计增92%",
+   "event_at": "2026-12-16T11:00:00Z",
+   "category": "foreign_markets",
+   "delta": "首次",
+   "delta_note": "Jabil 上调 2027 财年指引，AI 相关收入预计 +92%",
+   "summary": "Jabil 2027 财年第一季度净营收 125 亿美元，上调全年营收指引至 504 亿美元，预计 AI 相关收入约 276 亿美元、同比增 92%。",
+   "next_watch": "AI 订单落地",
+   "sources": [
+    {
+     "outlet": "Jabil (SEC 8-K Exhibit 99.1)",
+     "url": "https://www.sec.gov/Archives/edgar/data/898293/000162828026079456/jbl-20261216ex991.htm",
+     "tier": 1
+    }
+   ],
+   "issue_url": "/issues/20261211-20261217/dashboard.html#FM-08",
+   "item_url": "/items/20261211-20261217-fm-08/"
+  }
+ ]
+}

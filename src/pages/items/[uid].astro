@@ -1,0 +1,58 @@
+---
+import fs from 'node:fs';
+import path from 'node:path';
+import Base from '../../layouts/Base.astro';
+
+export function getStaticPaths() {
+  const itemsPath = path.join(process.cwd(), 'src/data/items.json');
+  const items = fs.existsSync(itemsPath) ? JSON.parse(fs.readFileSync(itemsPath, 'utf8')) : [];
+  return items.map((it) => ({ params: { uid: it.uid }, props: { item: it } }));
+}
+
+const { item } = Astro.props;
+const CAT_LABEL = {
+  foreign_politics: '国外政治', foreign_markets: '国外财经', foreign_tech: '国外科技',
+  foreign_ai: '国外 AI', cn_markets: '国内股市', futures: '期货与商品',
+};
+const CONF = { confirmed: '已确认', single_source: '单源', disputed: '两源冲突', unverified: '未核实' };
+---
+
+<Base
+  title={`${item.headline} · 见闻周刊`}
+  description={item.why || item.headline}
+  canonical={`/items/${item.uid}/`}
+>
+<div class="wrap narrow">
+  <div class="kicker">
+    条目 {item.uid} · {CAT_LABEL[item.category] || item.category}
+    {item.kind === 'quote' ? ' · 行情条目（不入周刊正文）' : ''}
+  </div>
+  <h1>{item.headline}</h1>
+  <p class="meta-row">
+    <span>{item.event_at}</span>
+    <span>{CONF[item.confidence] || item.confidence}</span>
+    {item.thread ? <span>事件线：<a href={`/threads/${item.thread}/`}>{item.thread_title}</a>（{item.delta}）</span> : null}
+  </p>
+
+  {item.why ? <p class="lede">{item.why}</p> : null}
+
+  <h2>事实</h2>
+  <ul>
+    {item.facts.map((f) => <li>{f}</li>)}
+  </ul>
+  {item.instrument ? <p class="sub">合约：{item.instrument}（{item.venue}）· 交易日 {item.trade_date} · {item.price_status}</p> : null}
+
+  <h2>来源</h2>
+  <ul>
+    {item.sources.map((s) => (
+      <li><span class="tier">T{s.tier}</span> <a href={s.url} rel="nofollow noopener" target="_blank">{s.outlet}</a></li>
+    ))}
+  </ul>
+
+  <p class="meta-row" style="border:0">
+    <a href={item.issue_url}>← 第 {item.issue} 期</a>
+    {item.thread ? <a href={`/threads/${item.thread}/`}>事件线时间线</a> : null}
+    <a href="/">返回总目录</a>
+  </p>
+</div>
+</Base>

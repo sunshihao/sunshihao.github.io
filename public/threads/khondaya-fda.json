@@ -1,0 +1,30 @@
+{
+ "slug": "khondaya-fda",
+ "title": "FDA 批准首个重度干燥综合征疗法 Khondaya",
+ "first_issue": "20261211-20261217",
+ "last_issue": "20261211-20261217",
+ "updates": [
+  {
+   "issue": "20261211-20261217",
+   "uid": "20261211-20261217-tech-07",
+   "entry_id": "TECH-07",
+   "also_ids": [],
+   "headline": "FDA批准首个重度干燥综合征疗法Khondaya",
+   "event_at": "2026-12-15T15:00:00Z",
+   "category": "foreign_tech",
+   "delta": "首次",
+   "delta_note": "FDA 批准首个重度干燥综合征疗法 Khondaya",
+   "summary": "FDA 12 月 15 日批准 ianalumab-bdux 注射液，用于成人重度干燥综合征，为该病首个获批疗法。",
+   "next_watch": "上市与定价",
+   "sources": [
+    {
+     "outlet": "U.S. Food and Drug Administration",
+     "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-severe-sjogrens-disease-chronic-autoimmune-condition",
+     "tier": 1
+    }
+   ],
+   "issue_url": "/issues/20261211-20261217/dashboard.html#TECH-07",
+   "item_url": "/items/20261211-20261217-tech-07/"
+  }
+ ]
+}

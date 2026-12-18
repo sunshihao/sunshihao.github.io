@@ -1,0 +1,44 @@
+{
+ "slug": "t-20261106-20261112-03",
+ "title": "中期选举之后：跛脚鸭会期里的每一次投票",
+ "first_issue": "20261106-20261112",
+ "last_issue": "20261106-20261112",
+ "updates": [
+  {
+   "issue": "20261106-20261112",
+   "uid": "20261106-20261112-fp-01",
+   "entry_id": "FP-01",
+   "also_ids": [
+    "FP-04",
+    "FP-05",
+    "FP-09",
+    "FP-07",
+    "FP-10",
+    "FP-03",
+    "FP-06",
+    "FP-08"
+   ],
+   "headline": "特朗普会后称对伊战争军事上「基本结束」",
+   "event_at": "2026-11-09T17:00:00Z",
+   "category": "foreign_politics",
+   "delta": "首次",
+   "delta_note": "民主党 11-03 赢回两院，但新国会 2027-01 才就职。本周众院以 211 比 204 挡下赫格塞斯弹劾案；乔丹以 106 比 73 当选众院共和党领袖；图恩连任参院共和党领袖；司法部一周内三名高层辞职；拨款 12-11 到期。对伊战争被总统称为「军事上基本结束」，俄乌在阿布扎比谈成大规模换俘，最高法院 8 比 1 放行大弯边境墙施工。",
+   "summary": "民主党 11-03 赢回两院，但新国会 2027-01 才就职。本周众院以 211 比 204 挡下赫格塞斯弹劾案；乔丹以 106 比 73 当选众院共和党领袖；图恩连任参院共和党领袖；司法部一周内三名高层辞职；拨款 12-11 到期。对伊战争被总统称为「军事上基本结束」，俄乌在阿布扎比谈成大规模换俘，最高法院 8 比 1 放行大弯边境墙施工。",
+   "next_watch": "",
+   "sources": [
+    {
+     "outlet": "Reuters",
+     "url": "https://www.reuters.com/world/middle-east/trump-meet-iran-war-mediator-qatar-no-imminent-deal-seen-end-war-2026-11-09",
+     "tier": 2
+    },
+    {
+     "outlet": "Associated Press",
+     "url": "https://apnews.com/article/iran-us-war-trump-qatar-c38770b168faf5e094e96c1e1e212cff",
+     "tier": 2
+    }
+   ],
+   "issue_url": "/issues/20261106-20261112/dashboard.html#FP-01",
+   "item_url": "/items/20261106-20261112-fp-01/"
+  }
+ ]
+}

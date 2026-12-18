@@ -1,0 +1,47 @@
+{
+ "slug": "t-20261113-20261119-04",
+ "title": "金属和原油一起被卖：一次跨市场的去杠杆",
+ "first_issue": "20261113-20261119",
+ "last_issue": "20261113-20261119",
+ "updates": [
+  {
+   "issue": "20261113-20261119",
+   "uid": "20261113-20261119-fut-01",
+   "entry_id": "FUT-01",
+   "also_ids": [
+    "FUT-02",
+    "FUT-03",
+    "FUT-09",
+    "FUT-10",
+    "FUT-05",
+    "FUT-08"
+   ],
+   "headline": "沪铜主力结算价单日跌 5.06%，报 95,600 元/吨",
+   "event_at": "2026-11-19T07:00:00Z",
+   "category": "futures",
+   "delta": "首次",
+   "delta_note": "11-19 上期所铜 2701 结算价 95,600 元/吨、单日跌 5.06%，成交 258,837 手、增仓 20,926 手；沪银 2702 结算价跌 3.9%、成交 131 万手为本周最高。原油同步走弱：INE 原油 2701 结算价 576.9 元/桶，11-13 至 19 日累计跌 4.97%；ICE 布伦特 11-18 结算 91.95 美元、跌 1.28%，EIA 显示美国商业原油库存增加 340 万桶。黑色系里，大商所铁矿石 2701 收 640.5 元/吨、跌 2.44%，上期所螺纹 2701 结算价跌 1.46% 并放量至 109 万手。唯一逆势的是天然气，NYMEX 12 月合约盘中涨至 3.38 美元、为近五个月最高。",
+   "summary": "11-19 上期所铜 2701 结算价 95,600 元/吨、单日跌 5.06%，成交 258,837 手、增仓 20,926 手；沪银 2702 结算价跌 3.9%、成交 131 万手为本周最高。原油同步走弱：INE 原油 2701 结算价 576.9 元/桶，11-13 至 19 日累计跌 4.97%；ICE 布伦特 11-18 结算 91.95 美元、跌 1.28%，EIA 显示美国商业原油库存增加 340 万桶。黑色系里，大商所铁矿石 2701 收 640.5 元/吨、跌 2.44%，上期所螺纹 2701 结算价跌 1.46% 并放量至 109 万手。唯一逆势的是天然气，NYMEX 12 月合约盘中涨至 3.38 美元、为近五个月最高。",
+   "next_watch": "",
+   "sources": [
+    {
+     "outlet": "上海期货交易所",
+     "url": "https://www.shfe.com.cn/data/tradedata/future/dailydata/kx20261119.dat",
+     "tier": 1
+    },
+    {
+     "outlet": "21世纪经济报道",
+     "url": "https://www.21jingji.com/article/20261119/herald/b96532175cf47dbdae38029b81fd40d1.html",
+     "tier": 3
+    },
+    {
+     "outlet": "SMM 上海有色网",
+     "url": "https://news.metal.com/newscontent/F3XROEGK2SYB36DZLQUKPPZME5FNNOJKDVA5EPY-metals-fell-almost-across-the-board-lme-tin-and-shfe-copper-plunged-gold-and-silver-continued-to-dive-crude-oil-closed-lower-overnight-market",
+     "tier": 3
+    }
+   ],
+   "issue_url": "/issues/20261113-20261119/dashboard.html#FUT-01",
+   "item_url": "/items/20261113-20261119-fut-01/"
+  }
+ ]
+}

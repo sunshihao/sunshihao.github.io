@@ -1,0 +1,35 @@
+{
+ "slug": "mistral-5",
+ "title": "Mistral 发布 Mistral 5 Nano 与 Flash 预览",
+ "first_issue": "20261211-20261217",
+ "last_issue": "20261211-20261217",
+ "updates": [
+  {
+   "issue": "20261211-20261217",
+   "uid": "20261211-20261217-ai-01",
+   "entry_id": "AI-01",
+   "also_ids": [],
+   "headline": "Mistral 发布 Mistral 5 Nano 与 Flash 预览，与英伟达联合预训练",
+   "event_at": "2026-12-17T13:00:00Z",
+   "category": "foreign_ai",
+   "delta": "首次",
+   "delta_note": "Mistral 5 Nano 与 Flash 预览发布",
+   "summary": "Mistral 12 月 17 日发布两个开放权重预览模型，与 Nvidia 合作从零预训练，Nano 可在单块 H100 上运行。",
+   "next_watch": "开放权重与基准复核",
+   "sources": [
+    {
+     "outlet": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+     "tier": 3
+    },
+    {
+     "outlet": "The Next Web",
+     "url": "http://thenextweb.com/news/mistral-5-nano-flash-open-weight-nvidia",
+     "tier": 3
+    }
+   ],
+   "issue_url": "/issues/20261211-20261217/dashboard.html#AI-01",
+   "item_url": "/items/20261211-20261217-ai-01/"
+  }
+ ]
+}

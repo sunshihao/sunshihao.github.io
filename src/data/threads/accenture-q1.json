@@ -1,0 +1,30 @@
+{
+ "slug": "accenture-q1",
+ "title": "埃森哲 Q1：营收 194 亿美元，新订单 215 亿",
+ "first_issue": "20261211-20261217",
+ "last_issue": "20261211-20261217",
+ "updates": [
+  {
+   "issue": "20261211-20261217",
+   "uid": "20261211-20261217-fm-04",
+   "entry_id": "FM-04",
+   "also_ids": [],
+   "headline": "埃森哲Q1营收194亿美元增4%，新订单215亿",
+   "event_at": "2026-12-17T11:00:00Z",
+   "category": "foreign_markets",
+   "delta": "首次",
+   "delta_note": "埃森哲 Q1 新订单 215 亿美元",
+   "summary": "埃森哲 2027 财年第一季度营收 194 亿美元按当地货币增 5%，新订单 215 亿美元，全年 EPS 指引降至 14.11—14.53 美元。",
+   "next_watch": "2027 财年指引兑现",
+   "sources": [
+    {
+     "outlet": "Accenture",
+     "url": "https://newsroom.accenture.com/content/1qfy27-earnings/accenture-reports-first-quarter-fiscal-2027-results.pdf",
+     "tier": 1
+    }
+   ],
+   "issue_url": "/issues/20261211-20261217/dashboard.html#FM-04",
+   "item_url": "/items/20261211-20261217-fm-04/"
+  }
+ ]
+}

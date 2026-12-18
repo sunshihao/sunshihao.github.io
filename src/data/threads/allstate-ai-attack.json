@@ -1,0 +1,35 @@
+{
+ "slug": "allstate-ai-attack",
+ "title": "Allstate 向 SEC 承认系统中断源于 AI 驱动的网络攻击",
+ "first_issue": "20261211-20261217",
+ "last_issue": "20261211-20261217",
+ "updates": [
+  {
+   "issue": "20261211-20261217",
+   "uid": "20261211-20261217-ai-08",
+   "entry_id": "AI-08",
+   "also_ids": [],
+   "headline": "Allstate 向 SEC 承认系统中断源于 AI 驱动的网络攻击",
+   "event_at": "2026-12-15T21:30:00Z",
+   "category": "foreign_ai",
+   "delta": "首次",
+   "delta_note": "Allstate 向 SEC 承认系统中断源于 AI 驱动的网络攻击",
+   "summary": "Allstate 12 月 15 日提交的 8-K 称，自 11 月 18 日起发现可疑活动，现认为属 AI 驱动的网络攻击。",
+   "next_watch": "8-K 后续披露",
+   "sources": [
+    {
+     "outlet": "Allstate (SEC 8-K)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000899051/000089905126000166/all-20261215.htm",
+     "tier": 1
+    },
+    {
+     "outlet": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks",
+     "tier": 3
+    }
+   ],
+   "issue_url": "/issues/20261211-20261217/dashboard.html#AI-08",
+   "item_url": "/items/20261211-20261217-ai-08/"
+  }
+ ]
+}

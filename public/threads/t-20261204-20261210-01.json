@@ -1,0 +1,42 @@
+{
+ "slug": "t-20261204-20261210-01",
+ "title": "主线一 · 美联储加息 25bp → 点阵图上修 → 资产重定价",
+ "first_issue": "20261204-20261210",
+ "last_issue": "20261204-20261210",
+ "updates": [
+  {
+   "issue": "20261204-20261210",
+   "uid": "20261204-20261210-fm-02",
+   "entry_id": "FM-02",
+   "also_ids": [
+    "FM-05",
+    "FM-04",
+    "FM-09",
+    "FUT-03",
+    "FP-05",
+    "FM-10"
+   ],
+   "headline": "美联储加息 25 个基点至 4.00–4.25%，12 比 0 全票通过",
+   "event_at": "2026-12-09T19:00:00Z",
+   "category": "foreign_markets",
+   "delta": "首次",
+   "delta_note": "FOMC 以 12 比 0 加息至 4.00%–4.25%，点阵图把 2027 年中位数从 4.1% 提到 4.6%，美元对日元跳涨，美股议息日几乎收平，COMEX 黄金却涨 2.1% 到 3834.65 美元。",
+   "summary": "FOMC 以 12 比 0 加息至 4.00%–4.25%，点阵图把 2027 年中位数从 4.1% 提到 4.6%，美元对日元跳涨，美股议息日几乎收平，COMEX 黄金却涨 2.1% 到 3834.65 美元。",
+   "next_watch": "",
+   "sources": [
+    {
+     "outlet": "Federal Reserve Board",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+     "tier": 1
+    },
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html",
+     "tier": 2
+    }
+   ],
+   "issue_url": "/issues/20261204-20261210/dashboard.html#FM-02",
+   "item_url": "/items/20261204-20261210-fm-02/"
+  }
+ ]
+}

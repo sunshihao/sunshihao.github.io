@@ -1,0 +1,38 @@
+{
+ "slug": "t-20261113-20261119-06",
+ "title": "算力管制的第二只靴子落在「远程算力」上",
+ "first_issue": "20261113-20261119",
+ "last_issue": "20261113-20261119",
+ "updates": [
+  {
+   "issue": "20261113-20261119",
+   "uid": "20261113-20261119-ai-02",
+   "entry_id": "AI-02",
+   "also_ids": [
+    "CN-05",
+    "TECH-02"
+   ],
+   "headline": "美收紧 AI 芯片出口管制，堵境外数据中心远程算力漏洞",
+   "event_at": "2026-11-16T14:00:00Z",
+   "category": "foreign_ai",
+   "delta": "首次",
+   "delta_note": "美国商务部 BIS 11-16 发布临时最终规则，对「向总部位于 D:5 组国家或澳门的公司远程提供大量算力」的海外数据中心新增出口、再出口与境内转移限制，门槛是超过 1200 万 TPP 总算力，并新增对印尼、马来西亚、新加坡、泰国、巴西的先进半导体许可要求，同时撤销拜登时期的 AI Diffusion Rule。A 股 11-19 的反应是结构分化：中芯国际涨 6.21%、产能利用率 97.3%，而科创芯片设计指数跌 2.02%、云计算指数跌 3.75%。代工另一侧，英特尔称签下 18A-P 首个外部客户。",
+   "summary": "美国商务部 BIS 11-16 发布临时最终规则，对「向总部位于 D:5 组国家或澳门的公司远程提供大量算力」的海外数据中心新增出口、再出口与境内转移限制，门槛是超过 1200 万 TPP 总算力，并新增对印尼、马来西亚、新加坡、泰国、巴西的先进半导体许可要求，同时撤销拜登时期的 AI Diffusion Rule。A 股 11-19 的反应是结构分化：中芯国际涨 6.21%、产能利用率 97.3%，而科创芯片设计指数跌 2.02%、云计算指数跌 3.75%。代工另一侧，英特尔称签下 18A-P 首个外部客户。",
+   "next_watch": "",
+   "sources": [
+    {
+     "outlet": "Federal Register (BIS)",
+     "url": "https://www.federalregister.gov/documents/full_text/html/2026/11/19/2026-23529.html",
+     "tier": 1
+    },
+    {
+     "outlet": "TechCrunch",
+     "url": "https://techcrunch.com/2026/11/16/us-tightens-ai-chip-export-controls-to-deter-chinese-companies-from-accessing-compute-remotely/",
+     "tier": 3
+    }
+   ],
+   "issue_url": "/issues/20261113-20261119/dashboard.html#AI-02",
+   "item_url": "/items/20261113-20261119-ai-02/"
+  }
+ ]
+}

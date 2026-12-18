@@ -1,0 +1,37 @@
+{
+ "slug": "t-20261127-20261203-13",
+ "title": "加拿大政府网络被 AI 辅助攻击",
+ "first_issue": "20261127-20261203",
+ "last_issue": "20261127-20261203",
+ "updates": [
+  {
+   "issue": "20261127-20261203",
+   "uid": "20261127-20261203-tech-01",
+   "entry_id": "TECH-01",
+   "also_ids": [
+    "AI-05"
+   ],
+   "headline": "加拿大政府网络遭 AI 辅助攻击致数据泄露，总理卡尼警告威胁将扩大",
+   "event_at": "2026-12-01T16:00:00Z",
+   "category": "foreign_tech",
+   "delta": "首次",
+   "delta_note": "出口管制系统至少 125,000 份文件被盗，约 4,600 名个人或机构受影响，卡尼称攻击者使用 AI 工具。",
+   "summary": "出口管制系统至少 125,000 份文件被盗，约 4,600 名个人或机构受影响，卡尼称攻击者使用 AI 工具。",
+   "next_watch": "",
+   "sources": [
+    {
+     "outlet": "The Hindu（路透稿）",
+     "url": "https://www.thehindu.com/news/international/hackers-breached-some-canadian-government-data-pm-carney/article71767572.ece",
+     "tier": 2
+    },
+    {
+     "outlet": "TechXplore",
+     "url": "https://techxplore.com/news/2026-12-carney-compromised-canadian-cyberattack-ai.html",
+     "tier": 3
+    }
+   ],
+   "issue_url": "/issues/20261127-20261203/dashboard.html#TECH-01",
+   "item_url": "/items/20261127-20261203-tech-01/"
+  }
+ ]
+}

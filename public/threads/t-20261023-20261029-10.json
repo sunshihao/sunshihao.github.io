@@ -1,0 +1,42 @@
+{
+ "slug": "t-20261023-20261029-10",
+ "title": "主线十 · 硬件与制程：触屏 MacBook、三星 2nm、英特尔量子、被禁 B300 现身中国电信网络",
+ "first_issue": "20261023-20261029",
+ "last_issue": "20261023-20261029",
+ "updates": [
+  {
+   "issue": "20261023-20261029",
+   "uid": "20261023-20261029-tech-01",
+   "entry_id": "TECH-01",
+   "also_ids": [
+    "TECH-10",
+    "TECH-07",
+    "TECH-09",
+    "TECH-02",
+    "TECH-03",
+    "TECH-08"
+   ],
+   "headline": "苹果发布首款触屏 MacBook Pro，配 PROLED XDR 屏",
+   "event_at": "2026-10-28T17:00:00Z",
+   "category": "foreign_tech",
+   "delta": "首次",
+   "delta_note": "苹果 10-28 发布首款触屏 MacBook Pro（PROLED XDR、M5 Pro/Max、11-06 开售）；三星为德州泰勒 1 号厂追加每月 6,000 片 2nm 产能，目标 2027 下半年达 2 万片/月；英特尔 10-26 宣布收购量子软件公司 Classiq，交易预计 2027 上半年完成；Lava 称在中国电信网络中识别出 32 颗被禁的 Nvidia B300。生物科技侧礼来 retatrutide 头对头 III 期 A1C 降 2.2%，优于 Ozempic 组 1.8%。",
+   "summary": "苹果 10-28 发布首款触屏 MacBook Pro（PROLED XDR、M5 Pro/Max、11-06 开售）；三星为德州泰勒 1 号厂追加每月 6,000 片 2nm 产能，目标 2027 下半年达 2 万片/月；英特尔 10-26 宣布收购量子软件公司 Classiq，交易预计 2027 上半年完成；Lava 称在中国电信网络中识别出 32 颗被禁的 Nvidia B300。生物科技侧礼来 retatrutide 头对头 III 期 A1C 降 2.2%，优于 Ozempic 组 1.8%。",
+   "next_watch": "",
+   "sources": [
+    {
+     "outlet": "Apple Newsroom",
+     "url": "https://www.apple.com/newsroom/2026/10/apple-unveils-groundbreaking-macbook-pro-with-proled-xdr-display/",
+     "tier": 1
+    },
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/10/28/apple-mac-touchscreen-launch.html",
+     "tier": 2
+    }
+   ],
+   "issue_url": "/issues/20261023-20261029/dashboard.html#TECH-01",
+   "item_url": "/items/20261023-20261029-tech-01/"
+  }
+ ]
+}

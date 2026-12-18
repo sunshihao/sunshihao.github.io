@@ -1,0 +1,35 @@
+{
+ "slug": "t-20261127-20261203-08",
+ "title": "特斯拉与 SpaceX 的合并传闻",
+ "first_issue": "20261127-20261203",
+ "last_issue": "20261127-20261203",
+ "updates": [
+  {
+   "issue": "20261127-20261203",
+   "uid": "20261127-20261203-fm-03",
+   "entry_id": "FM-03",
+   "also_ids": [],
+   "headline": "马斯克称 Tesla 与 SpaceX 各设特别委员会谈合并，SpaceX 盘中涨 8%",
+   "event_at": "2026-12-02T18:00:00Z",
+   "category": "foreign_markets",
+   "delta": "首次",
+   "delta_note": "马斯克 12-02 称两家公司各设特别委员会讨论合并，SpaceX 盘中涨 8%，合并后市值约 3.2 万亿美元。",
+   "summary": "马斯克 12-02 称两家公司各设特别委员会讨论合并，SpaceX 盘中涨 8%，合并后市值约 3.2 万亿美元。",
+   "next_watch": "",
+   "sources": [
+    {
+     "outlet": "Associated Press",
+     "url": "https://apnews.com/article/spacex-tesla-musk-merger-ai-e828348887c5855c22cb2be5c83beb46",
+     "tier": 2
+    },
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/11/30/tesla-spacex-merger-investors.html",
+     "tier": 2
+    }
+   ],
+   "issue_url": "/issues/20261127-20261203/dashboard.html#FM-03",
+   "item_url": "/items/20261127-20261203-fm-03/"
+  }
+ ]
+}

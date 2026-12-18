@@ -1,0 +1,41 @@
+{
+ "slug": "t-20261030-20261105-02",
+ "title": "伊朗战争成了美国中期选举的结算单",
+ "first_issue": "20261030-20261105",
+ "last_issue": "20261030-20261105",
+ "updates": [
+  {
+   "issue": "20261030-20261105",
+   "uid": "20261030-20261105-fp-01",
+   "entry_id": "FP-01",
+   "also_ids": [
+    "FP-02",
+    "FP-04",
+    "FUT-04",
+    "FUT-02",
+    "FUT-07"
+   ],
+   "headline": "伊朗革命卫队称霍尔木兹海峡两油轮与一拖船起火",
+   "event_at": "2026-11-05T06:00:00Z",
+   "category": "foreign_politics",
+   "delta": "首次",
+   "delta_note": "民主党夺回参众两院后，副总统万斯公开把败选归因于伊朗战争，特朗普称这一说法“大体属实”；市场随即按停火预期定价，WTI 12 月合约结算价跌至 88.12 美元（-8.29%）、布伦特 1 月合约 94.62 美元（-8.67%），SC 原油 2612 结算价跌 6.75%，霍尔木兹海峡的两起油轮起火事件则提醒这条定价随时可能反转。",
+   "summary": "民主党夺回参众两院后，副总统万斯公开把败选归因于伊朗战争，特朗普称这一说法“大体属实”；市场随即按停火预期定价，WTI 12 月合约结算价跌至 88.12 美元（-8.29%）、布伦特 1 月合约 94.62 美元（-8.67%），SC 原油 2612 结算价跌 6.75%，霍尔木兹海峡的两起油轮起火事件则提醒这条定价随时可能反转。",
+   "next_watch": "",
+   "sources": [
+    {
+     "outlet": "Tasnim News Agency",
+     "url": "https://www.tasnimnews.ir/en/news/2026/11/05/3740900/two-oil-tankers-a-tugboat-catch-fire-after-passing-through-hormuz-strait-illegally-irgc",
+     "tier": 3
+    },
+    {
+     "outlet": "Iran International",
+     "url": "https://www.iranintl.com/en/202611054282",
+     "tier": 2
+    }
+   ],
+   "issue_url": "/issues/20261030-20261105/dashboard.html#FP-01",
+   "item_url": "/items/20261030-20261105-fp-01/"
+  }
+ ]
+}

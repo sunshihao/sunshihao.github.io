@@ -1,0 +1,42 @@
+{
+ "slug": "t-20261127-20261203-03",
+ "title": "高位科技股退潮",
+ "first_issue": "20261127-20261203",
+ "last_issue": "20261127-20261203",
+ "updates": [
+  {
+   "issue": "20261127-20261203",
+   "uid": "20261127-20261203-cn-04",
+   "entry_id": "CN-04",
+   "also_ids": [
+    "CN-07"
+   ],
+   "headline": "12月3日A股缩量微跌 化工板块掀涨停潮",
+   "event_at": "2026-12-03T07:00:00Z",
+   "category": "cn_markets",
+   "delta": "首次",
+   "delta_note": "12-01 沪指跌 0.58%、科创 50 跌 3.54%，资金转向稀土与地产，中科磁业 20% 涨停。",
+   "summary": "12-01 沪指跌 0.58%、科创 50 跌 3.54%，资金转向稀土与地产，中科磁业 20% 涨停。",
+   "next_watch": "",
+   "sources": [
+    {
+     "outlet": "财联社",
+     "url": "https://www.cls.cn/detail/2552023",
+     "tier": 3
+    },
+    {
+     "outlet": "国际金融报",
+     "url": "https://www.stcn.com/article/detail/4365792.html",
+     "tier": 3
+    },
+    {
+     "outlet": "国务院国资委",
+     "url": "http://www.sasac.gov.cn/n2588035/c36282435/content.html",
+     "tier": 1
+    }
+   ],
+   "issue_url": "/issues/20261127-20261203/dashboard.html#CN-04",
+   "item_url": "/items/20261127-20261203-cn-04/"
+  }
+ ]
+}

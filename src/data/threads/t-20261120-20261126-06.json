@@ -1,0 +1,37 @@
+{
+ "slug": "t-20261120-20261126-06",
+ "title": "主线六 · AI 服务器需求仍在",
+ "first_issue": "20261120-20261126",
+ "last_issue": "20261120-20261126",
+ "updates": [
+  {
+   "issue": "20261120-20261126",
+   "uid": "20261120-20261126-fm-05",
+   "entry_id": "FM-05",
+   "also_ids": [
+    "AI-09"
+   ],
+   "headline": "戴尔Q3营收549亿美元同比翻倍，AI订单积压1323亿",
+   "event_at": "2026-11-24T21:05:00Z",
+   "category": "foreign_markets",
+   "delta": "首次",
+   "delta_note": "戴尔 FY27 第三财季营收 549 亿美元、同比增 103%，AI 订单积压 1,323 亿美元；美国数据中心每瓦造价被推到 14–16 美元。",
+   "summary": "戴尔 FY27 第三财季营收 549 亿美元、同比增 103%，AI 订单积压 1,323 亿美元；美国数据中心每瓦造价被推到 14–16 美元。",
+   "next_watch": "",
+   "sources": [
+    {
+     "outlet": "Dell Technologies IR",
+     "url": "https://investors.delltechnologies.com/news-events/press-releases/detail/1665/dell-technologies-delivers-third-quarter-fiscal-2027-financial-results",
+     "tier": 1
+    },
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/11/24/dell-earnings-report-q3-2027.html",
+     "tier": 2
+    }
+   ],
+   "issue_url": "/issues/20261120-20261126/dashboard.html#FM-05",
+   "item_url": "/items/20261120-20261126-fm-05/"
+  }
+ ]
+}

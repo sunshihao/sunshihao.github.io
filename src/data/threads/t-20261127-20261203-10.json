@@ -1,0 +1,35 @@
+{
+ "slug": "t-20261127-20261203-10",
+ "title": "印度修宪扩大女性保留",
+ "first_issue": "20261127-20261203",
+ "last_issue": "20261127-20261203",
+ "updates": [
+  {
+   "issue": "20261127-20261203",
+   "uid": "20261127-20261203-fp-02",
+   "entry_id": "FP-02",
+   "also_ids": [],
+   "headline": "印度两院通过第132宪法修正案：女性保留 33%，议席扩容五成",
+   "event_at": "2026-12-03T10:30:00Z",
+   "category": "foreign_politics",
+   "delta": "首次",
+   "delta_note": "人民院 363-166、联邦院 177-65 通过第 132 修正案，女性保留 33%，议席扩容 50%。",
+   "summary": "人民院 363-166、联邦院 177-65 通过第 132 修正案，女性保留 33%，议席扩容 50%。",
+   "next_watch": "",
+   "sources": [
+    {
+     "outlet": "India Today",
+     "url": "https://www.indiatoday.in/india/story/delimitation-bill-breezes-through-rajya-sabha-177-mps-vote-in-favour-65-vote-against-3052881-2026-12-03",
+     "tier": 3
+    },
+    {
+     "outlet": "The Hindu",
+     "url": "https://www.thehindu.com/news/national/delimitation-bill-2026-how-lok-sabha-voted-in-december-vs-april/article71767886.ece",
+     "tier": 2
+    }
+   ],
+   "issue_url": "/issues/20261127-20261203/dashboard.html#FP-02",
+   "item_url": "/items/20261127-20261203-fp-02/"
+  }
+ ]
+}

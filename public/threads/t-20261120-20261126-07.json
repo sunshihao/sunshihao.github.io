@@ -1,0 +1,35 @@
+{
+ "slug": "t-20261120-20261126-07",
+ "title": "主线七 · 赛诺菲买下 Insmed",
+ "first_issue": "20261120-20261126",
+ "last_issue": "20261120-20261126",
+ "updates": [
+  {
+   "issue": "20261120-20261126",
+   "uid": "20261120-20261126-fm-07",
+   "entry_id": "FM-07",
+   "also_ids": [],
+   "headline": "赛诺菲410亿美元现金收购Insmed，三年最大药企并购",
+   "event_at": "2026-11-24T05:30:00Z",
+   "category": "foreign_markets",
+   "delta": "首次",
+   "delta_note": "赛诺菲以每股 175 美元现金收购 Insmed，总额 410 亿美元，为 2023 年 12 月辉瑞买 Seagen 以来制药业最大并购。",
+   "summary": "赛诺菲以每股 175 美元现金收购 Insmed，总额 410 亿美元，为 2023 年 12 月辉瑞买 Seagen 以来制药业最大并购。",
+   "next_watch": "",
+   "sources": [
+    {
+     "outlet": "Sanofi",
+     "url": "https://www.sanofi.com/en/media-room/press-releases/2026/2026-11-24-06-30-00-3409002",
+     "tier": 1
+    },
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/11/24/insmed-sanofi-deal-stock-pharma.html",
+     "tier": 2
+    }
+   ],
+   "issue_url": "/issues/20261120-20261126/dashboard.html#FM-07",
+   "item_url": "/items/20261120-20261126-fm-07/"
+  }
+ ]
+}

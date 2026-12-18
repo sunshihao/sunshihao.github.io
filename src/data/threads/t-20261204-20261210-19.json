@@ -1,0 +1,32 @@
+{
+ "slug": "t-20261204-20261210-19",
+ "title": "主线十九 · AI 算力配套的并购与运力合同",
+ "first_issue": "20261204-20261210",
+ "last_issue": "20261204-20261210",
+ "updates": [
+  {
+   "issue": "20261204-20261210",
+   "uid": "20261204-20261210-tech-03",
+   "entry_id": "TECH-03",
+   "also_ids": [
+    "TECH-06"
+   ],
+   "headline": "相对论空间拿下亚马逊 Leo 70 次以上发射订单",
+   "event_at": "2026-12-10T15:00:00Z",
+   "category": "foreign_tech",
+   "delta": "首次",
+   "delta_note": "三星以约 145 亿美元收购 Modexus 补齐数据中心冷却；亚马逊与相对论空间签下 70 次以上发射协议。",
+   "summary": "三星以约 145 亿美元收购 Modexus 补齐数据中心冷却；亚马逊与相对论空间签下 70 次以上发射协议。",
+   "next_watch": "",
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/10/amazon-relativity-space-leo-launches.html",
+     "tier": 2
+    }
+   ],
+   "issue_url": "/issues/20261204-20261210/dashboard.html#TECH-03",
+   "item_url": "/items/20261204-20261210-tech-03/"
+  }
+ ]
+}

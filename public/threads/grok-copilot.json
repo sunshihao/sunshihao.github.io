@@ -1,0 +1,35 @@
+{
+ "slug": "grok-copilot",
+ "title": "微软把 Grok 扩至全部 Copilot 客户，2027-01-21 默认全员可用",
+ "first_issue": "20261211-20261217",
+ "last_issue": "20261211-20261217",
+ "updates": [
+  {
+   "issue": "20261211-20261217",
+   "uid": "20261211-20261217-ai-04",
+   "entry_id": "AI-04",
+   "also_ids": [],
+   "headline": "微软把 Grok 扩至全部 Copilot 客户，2027-01-21 默认全员可用",
+   "event_at": "2026-12-15T08:00:00Z",
+   "category": "foreign_ai",
+   "delta": "首次",
+   "delta_note": "Grok 扩至全部 Copilot 客户，2027-01-21 默认全员可用",
+   "summary": "微软 12 月 15 日起把 Grok 模型扩大到 Frontier 计划以外的 Copilot 客户，2027 年 1 月 21 日起默认设为 All users。",
+   "next_watch": "2027-01-21 生效",
+   "sources": [
+    {
+     "outlet": "Microsoft Learn",
+     "url": "https://learn.microsoft.com/en-us/copilot/implement/spacexsi-subprocessor",
+     "tier": 1
+    },
+    {
+     "outlet": "TechRepublic",
+     "url": "https://www.techrepublic.com/article/news-microsoft-365-copilot-grok-access-setting/",
+     "tier": 3
+    }
+   ],
+   "issue_url": "/issues/20261211-20261217/dashboard.html#AI-04",
+   "item_url": "/items/20261211-20261217-ai-04/"
+  }
+ ]
+}

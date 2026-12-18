@@ -1,0 +1,37 @@
+{
+ "slug": "t-20261204-20261210-25",
+ "title": "主线二十五 · 模型与工具的同周更新",
+ "first_issue": "20261204-20261210",
+ "last_issue": "20261204-20261210",
+ "updates": [
+  {
+   "issue": "20261204-20261210",
+   "uid": "20261204-20261210-ai-04",
+   "entry_id": "AI-04",
+   "also_ids": [
+    "AI-07"
+   ],
+   "headline": "Google 把 Gemini 商业代理推到全球，并允许接入 Anthropic 与 OpenAI 模型",
+   "event_at": "2026-12-09T14:00:00Z",
+   "category": "foreign_ai",
+   "delta": "首次",
+   "delta_note": "Midjourney 全量切到 V9 并加入思考模式与 4K 放大；Google 把 Gemini 商业代理推向全球并允许接入 Anthropic 与 OpenAI 模型。",
+   "summary": "Midjourney 全量切到 V9 并加入思考模式与 4K 放大；Google 把 Gemini 商业代理推向全球并允许接入 Anthropic 与 OpenAI 模型。",
+   "next_watch": "",
+   "sources": [
+    {
+     "outlet": "Google (Official Blog)",
+     "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion",
+     "tier": 1
+    },
+    {
+     "outlet": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
+     "tier": 3
+    }
+   ],
+   "issue_url": "/issues/20261204-20261210/dashboard.html#AI-04",
+   "item_url": "/items/20261204-20261210-ai-04/"
+  }
+ ]
+}

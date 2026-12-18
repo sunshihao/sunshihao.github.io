@@ -1,0 +1,57 @@
+{
+ "slug": "cn-stabilization-fund",
+ "title": "证监会党委会部署稳市：支持中央汇金发挥类「平准基金」功能",
+ "first_issue": "20261204-20261210",
+ "last_issue": "20261211-20261217",
+ "updates": [
+  {
+   "issue": "20261204-20261210",
+   "uid": "20261204-20261210-cn-02",
+   "entry_id": "CN-02",
+   "also_ids": [],
+   "headline": "政治局会议 12 月 7 日提「完善资本市场稳市机制」",
+   "event_at": "2026-12-07T06:11:00Z",
+   "category": "cn_markets",
+   "delta": "首次",
+   "delta_note": "政治局 12 月 7 日会议要求「完善资本市场稳市机制，促进资本市场平稳健康发展」，定下明年「稳中求进、以进促稳」。",
+   "summary": "政治局 12 月 7 日会议要求「完善资本市场稳市机制，促进资本市场平稳健康发展」，定下明年「稳中求进、以进促稳」。",
+   "next_watch": "",
+   "sources": [
+    {
+     "outlet": "中国政府网（新华社）",
+     "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7088062.htm",
+     "tier": 1
+    },
+    {
+     "outlet": "财新网",
+     "url": "https://china.caixin.com/2026-12-07/102512673.html",
+     "tier": 3
+    }
+   ],
+   "issue_url": "/issues/20261204-20261210/dashboard.html#CN-02",
+   "item_url": "/items/20261204-20261210-cn-02/"
+  },
+  {
+   "issue": "20261211-20261217",
+   "uid": "20261211-20261217-cn-05",
+   "entry_id": "CN-05",
+   "also_ids": [],
+   "headline": "证监会党委会部署稳市：支持中央汇金发挥类“平准基金”功能",
+   "event_at": "2026-12-14T04:00:00Z",
+   "category": "cn_markets",
+   "delta": "推进",
+   "delta_note": "证监会党委会支持中央汇金发挥类「平准基金」功能",
+   "summary": "证监会党委（扩大）会议要求进一步健全用好稳市机制，支持中央汇金公司发挥类「平准基金」功能。",
+   "next_watch": "汇金是否实际增持",
+   "sources": [
+    {
+     "outlet": "中国证监会",
+     "url": "https://www.csrc.gov.cn/csrc/c100028/c7677230/content.shtml",
+     "tier": 1
+    }
+   ],
+   "issue_url": "/issues/20261211-20261217/dashboard.html#CN-05",
+   "item_url": "/items/20261211-20261217-cn-05/"
+  }
+ ]
+}

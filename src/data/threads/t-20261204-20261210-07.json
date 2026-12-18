@@ -1,0 +1,37 @@
+{
+ "slug": "t-20261204-20261210-07",
+ "title": "主线七 · 英伟达的三项联邦调查与 CEO 问责",
+ "first_issue": "20261204-20261210",
+ "last_issue": "20261204-20261210",
+ "updates": [
+  {
+   "issue": "20261204-20261210",
+   "uid": "20261204-20261210-tech-01",
+   "entry_id": "TECH-01",
+   "also_ids": [
+    "TECH-05"
+   ],
+   "headline": "英伟达补交 10-Q：SEC、司法部、商务部同时在查",
+   "event_at": "2026-12-09T21:42:00Z",
+   "category": "foreign_tech",
+   "delta": "首次",
+   "delta_note": "英伟达补交拖延的 10-Q，披露 SEC、司法部与商务部同时在查其客户关系与出口管制合规；黄仁勋 11 月辞职时放弃约 1.89 亿美元未归属股权，复职后年薪 1 美元。",
+   "summary": "英伟达补交拖延的 10-Q，披露 SEC、司法部与商务部同时在查其客户关系与出口管制合规；黄仁勋 11 月辞职时放弃约 1.89 亿美元未归属股权，复职后年薪 1 美元。",
+   "next_watch": "",
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html",
+     "tier": 2
+    },
+    {
+     "outlet": "NVIDIA (SEC 8-K)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm",
+     "tier": 1
+    }
+   ],
+   "issue_url": "/issues/20261204-20261210/dashboard.html#TECH-01",
+   "item_url": "/items/20261204-20261210-tech-01/"
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "slug": "spacex-sdn-launch",
+ "title": "SpaceX 为美太空军发射 SDN 骨干星座卫星",
+ "first_issue": "20261211-20261217",
+ "last_issue": "20261211-20261217",
+ "updates": [
+  {
+   "issue": "20261211-20261217",
+   "uid": "20261211-20261217-tech-05",
+   "entry_id": "TECH-05",
+   "also_ids": [],
+   "headline": "SpaceX为美太空军发射SDN骨干星座卫星",
+   "event_at": "2026-12-17T06:19:00Z",
+   "category": "foreign_tech",
+   "delta": "首次",
+   "delta_note": "SpaceX 为美太空军发射 SDN 骨干星座卫星",
+   "summary": "Falcon 9 于 12 月 17 日 06:19 UTC 发射 USSF-491 任务，助推器完成第 19 次飞行，太空军 5 月授予 22.9 亿美元合同。",
+   "next_watch": "星座组网进度",
+   "sources": [
+    {
+     "outlet": "SpaceX",
+     "url": "https://www.spacex.com/launches/ussf491",
+     "tier": 1
+    },
+    {
+     "outlet": "Spaceflight Now",
+     "url": "https://spaceflightnow.com/2026/12/16/live-coverage-spacex-falcon-to-launch-data-satellites-for-the-u-s-space-force/",
+     "tier": 3
+    }
+   ],
+   "issue_url": "/issues/20261211-20261217/dashboard.html#TECH-05",
+   "item_url": "/items/20261211-20261217-tech-05/"
+  }
+ ]
+}

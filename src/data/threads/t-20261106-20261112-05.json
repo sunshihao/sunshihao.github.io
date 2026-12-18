@@ -1,0 +1,44 @@
+{
+ "slug": "t-20261106-20261112-05",
+ "title": "AI 的第二次价格战：模型在降价，公司在上市",
+ "first_issue": "20261106-20261112",
+ "last_issue": "20261106-20261112",
+ "updates": [
+  {
+   "issue": "20261106-20261112",
+   "uid": "20261106-20261112-ai-02",
+   "entry_id": "AI-02",
+   "also_ids": [
+    "AI-05",
+    "AI-03",
+    "AI-08",
+    "AI-04",
+    "AI-06",
+    "AI-07",
+    "AI-09",
+    "AI-10"
+   ],
+   "headline": "谷歌向公众开放 Gemini 4 Carbon，主打长周期 agent",
+   "event_at": "2026-11-10T16:00:00Z",
+   "category": "foreign_ai",
+   "delta": "首次",
+   "delta_note": "谷歌开放 Gemini 4 Carbon，入门价每百万输入 token 2 美元；Anthropic 把 Fable 输入价从 10 美元降到 8 美元，同时设定 IPO 定价区间 70–78 美元、按上限估值至多 1.405 万亿美元；Meta 的 Muse Ember 把输入价压到每百万 token 10 美分。监管侧，澳大利亚设立 AI 安全监管机构并强制事件报告，纽约开放 RAISE Act 登记。",
+   "summary": "谷歌开放 Gemini 4 Carbon，入门价每百万输入 token 2 美元；Anthropic 把 Fable 输入价从 10 美元降到 8 美元，同时设定 IPO 定价区间 70–78 美元、按上限估值至多 1.405 万亿美元；Meta 的 Muse Ember 把输入价压到每百万 token 10 美分。监管侧，澳大利亚设立 AI 安全监管机构并强制事件报告，纽约开放 RAISE Act 登记。",
+   "next_watch": "",
+   "sources": [
+    {
+     "outlet": "Google Blog",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/",
+     "tier": 1
+    },
+    {
+     "outlet": "The Verge",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1030787/google-gemini-4-carbon-public-rollout",
+     "tier": 3
+    }
+   ],
+   "issue_url": "/issues/20261106-20261112/dashboard.html#AI-02",
+   "item_url": "/items/20261106-20261112-ai-02/"
+  }
+ ]
+}

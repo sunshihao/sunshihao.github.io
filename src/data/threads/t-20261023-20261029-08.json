@@ -1,0 +1,38 @@
+{
+ "slug": "t-20261023-20261029-08",
+ "title": "主线八 · 一周三场选举：以色列失去过半、巴西卢拉第四次当选、委内瑞拉给时间表",
+ "first_issue": "20261023-20261029",
+ "last_issue": "20261023-20261029",
+ "updates": [
+  {
+   "issue": "20261023-20261029",
+   "uid": "20261023-20261029-fp-02",
+   "entry_id": "FP-02",
+   "also_ids": [
+    "FP-03",
+    "FP-05"
+   ],
+   "headline": "马查多返委后首度公开讲话，称 2027 年大选不可逆",
+   "event_at": "2026-10-29T14:00:00Z",
+   "category": "foreign_politics",
+   "delta": "首次",
+   "delta_note": "以色列最终计票显示内塔尼亚胡阵营在 120 席议会中拿 53 席，反对派阵营 48 席、阿拉伯政党 19 席，结果 11-04 提交总统赫尔佐格；巴西第二轮卢拉得票 51.8%、领先 Flávio Bolsonaro 近 440 万票，对手拒绝认输；委内瑞拉马查多流亡 10 个月后于 10-25 返国，10-29 首次公开讲话称 2027 年大选不可逆。",
+   "summary": "以色列最终计票显示内塔尼亚胡阵营在 120 席议会中拿 53 席，反对派阵营 48 席、阿拉伯政党 19 席，结果 11-04 提交总统赫尔佐格；巴西第二轮卢拉得票 51.8%、领先 Flávio Bolsonaro 近 440 万票，对手拒绝认输；委内瑞拉马查多流亡 10 个月后于 10-25 返国，10-29 首次公开讲话称 2027 年大选不可逆。",
+   "next_watch": "",
+   "sources": [
+    {
+     "outlet": "Associated Press",
+     "url": "https://apnews.com/article/venezuela-maria-corina-machado-elections-b2b023d18eadfa57e701bd554503017a",
+     "tier": 2
+    },
+    {
+     "outlet": "The Washington Post",
+     "url": "https://www.washingtonpost.com/world/2026/10/29/back-venezuela-opposition-leader-endorses-us-plan-elections/",
+     "tier": 2
+    }
+   ],
+   "issue_url": "/issues/20261023-20261029/dashboard.html#FP-02",
+   "item_url": "/items/20261023-20261029-fp-02/"
+  }
+ ]
+}

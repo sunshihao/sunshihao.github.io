@@ -1,0 +1,35 @@
+{
+ "slug": "t-20261204-20261210-23",
+ "title": "主线二十三 · 布伦特 12-10 收 90.18 美元，WTI 收 81.91 美元",
+ "first_issue": "20261204-20261210",
+ "last_issue": "20261204-20261210",
+ "updates": [
+  {
+   "issue": "20261204-20261210",
+   "uid": "20261204-20261210-fut-01",
+   "entry_id": "FUT-01",
+   "also_ids": [],
+   "headline": "布伦特 2 月合约 12 月 10 日收 90.18 美元，涨 48 美分",
+   "event_at": "2026-12-10T19:30:00Z",
+   "category": "futures",
+   "delta": "首次",
+   "delta_note": "中东油轮遇袭托住欧洲基准，供应过剩预期压住美国基准，两者价差拉到 8 美元以上。",
+   "summary": "中东油轮遇袭托住欧洲基准，供应过剩预期压住美国基准，两者价差拉到 8 美元以上。",
+   "next_watch": "",
+   "sources": [
+    {
+     "outlet": "Reuters (via CNBC)",
+     "url": "https://www.cnbc.com/2026/12/10/oil-wti-brent-hormuz-dollar.html",
+     "tier": 2
+    },
+    {
+     "outlet": "Reuters (via CNBC)",
+     "url": "https://www.cnbc.com/2026/12/10/oil-wti-brent-hormuz-dollar.html",
+     "tier": 2
+    }
+   ],
+   "issue_url": "/issues/20261204-20261210/dashboard.html#FUT-01",
+   "item_url": "/items/20261204-20261210-fut-01/"
+  }
+ ]
+}

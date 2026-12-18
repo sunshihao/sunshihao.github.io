@@ -1,0 +1,35 @@
+{
+ "slug": "t-20261120-20261126-21",
+ "title": "主线二十一 · 农产品与交易所规则",
+ "first_issue": "20261120-20261126",
+ "last_issue": "20261120-20261126",
+ "updates": [
+  {
+   "issue": "20261120-20261126",
+   "uid": "20261120-20261126-fut-08",
+   "entry_id": "FUT-08",
+   "also_ids": [],
+   "headline": "苹果主力结算价涨4.99%，郑商所调整最小开仓手数",
+   "event_at": "2026-11-23T07:00:00Z",
+   "category": "futures",
+   "delta": "首次",
+   "delta_note": "郑商所苹果主力结算价涨 4.99%，同日交易所调整最小开仓手数。",
+   "summary": "郑商所苹果主力结算价涨 4.99%，同日交易所调整最小开仓手数。",
+   "next_watch": "",
+   "sources": [
+    {
+     "outlet": "郑州商品交易所",
+     "url": "https://www.czce.com.cn/cn/DFSStaticFiles/Future/2026/20261123/FutureDataDaily.txt",
+     "tier": 1
+    },
+    {
+     "outlet": "新华财经",
+     "url": "https://www.cnfin.com/yw-lb/detail/20261123/4499158_1.html",
+     "tier": 3
+    }
+   ],
+   "issue_url": "/issues/20261120-20261126/dashboard.html#FUT-08",
+   "item_url": "/items/20261120-20261126-fut-08/"
+  }
+ ]
+}

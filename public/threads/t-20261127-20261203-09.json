@@ -1,0 +1,38 @@
+{
+ "slug": "t-20261127-20261203-09",
+ "title": "西班牙右转",
+ "first_issue": "20261127-20261203",
+ "last_issue": "20261127-20261203",
+ "updates": [
+  {
+   "issue": "20261127-20261203",
+   "uid": "20261127-20261203-fp-03",
+   "entry_id": "FP-03",
+   "also_ids": [
+    "FP-07",
+    "FM-04"
+   ],
+   "headline": "西班牙组阁谈判启动：费霍与阿巴斯卡尔会面，Vox 索要内政部",
+   "event_at": "2026-12-02T16:00:00Z",
+   "category": "foreign_politics",
+   "delta": "首次",
+   "delta_note": "人民党 132 席、Vox 52 席，合计超过 176 席门槛；12-02 两党启动组阁谈判，IBEX 35 在大选后首个交易日高开 0.8% 后收平。",
+   "summary": "人民党 132 席、Vox 52 席，合计超过 176 席门槛；12-02 两党启动组阁谈判，IBEX 35 在大选后首个交易日高开 0.8% 后收平。",
+   "next_watch": "",
+   "sources": [
+    {
+     "outlet": "Associated Press",
+     "url": "https://apnews.com/article/spain-election-feijoo-abascal-popular-party-far-right-f05f82bccd96dde2c6a22c2eef3ccdcc",
+     "tier": 2
+    },
+    {
+     "outlet": "Agence France-Presse",
+     "url": "https://www.afp.com/en/spanish-right-far-right-begin-talks-form-next-govt-0",
+     "tier": 2
+    }
+   ],
+   "issue_url": "/issues/20261127-20261203/dashboard.html#FP-03",
+   "item_url": "/items/20261127-20261203-fp-03/"
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "slug": "claude-auto-router",
+ "title": "Anthropic 为 Claude Enterprise 推出模型路由 Auto 测试版",
+ "first_issue": "20261211-20261217",
+ "last_issue": "20261211-20261217",
+ "updates": [
+  {
+   "issue": "20261211-20261217",
+   "uid": "20261211-20261217-ai-10",
+   "entry_id": "AI-10",
+   "also_ids": [],
+   "headline": "Anthropic 为 Claude Enterprise 推出模型路由 Auto 测试版",
+   "event_at": "2026-12-14T15:00:00Z",
+   "category": "foreign_ai",
+   "delta": "首次",
+   "delta_note": "Anthropic 为 Claude Enterprise 推出模型路由 Auto 测试版",
+   "summary": "Anthropic 12 月 14 日推出模型路由器测试版，Claude 读取首条消息在 Haiku 5.5、Sonnet 5.5、Opus 5.5 间选择模型与思考力度。",
+   "next_watch": "正式发布范围",
+   "sources": [
+    {
+     "outlet": "Anthropic (Claude)",
+     "url": "https://claude.com/resources/articles/auto-model-router",
+     "tier": 1
+    }
+   ],
+   "issue_url": "/issues/20261211-20261217/dashboard.html#AI-10",
+   "item_url": "/items/20261211-20261217-ai-10/"
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+---
+import fs from 'node:fs';
+import path from 'node:path';
+import Base from '../../layouts/Base.astro';
+
+const store = path.join(process.cwd(), 'src/data/threads');
+const idxPath = path.join(store, 'index.json');
+const index = fs.existsSync(idxPath)
+  ? JSON.parse(fs.readFileSync(idxPath, 'utf8'))
+  : { threads: [], threads_count: 0 };
+const threads = (index.threads || []).slice().sort((a, b) =>
+  String(b.last_issue).localeCompare(String(a.last_issue)) ||
+  String(b.latest_event_at).localeCompare(String(a.latest_event_at))
+);
+const multi = threads.filter((t) => (t.updates || 0) > 1);
+---
+
+<Base title="事件线 · 见闻周刊" description="跨期跟踪同一件事：每条事件线记首次出现、每期增量、下一观察点；可按 JSON / RSS 单独订阅。">
+<div class="wrap narrow">
+  <div class="kicker">跨期账本 · 以事件线为单位</div>
+  <h1>事件线</h1>
+  <p class="lede">周刊以「一件事」为账本单位：同一件事跨期只占一条线，每期只记增量（反转 / 推进 / 首次 / 确认 / 延续 / 降温）与下一观察点。
+  规则公开、每条可回到原文；对谁重要由你按线订阅或读 <a href="/threads/index.json">JSON</a> 自己判断。</p>
+  <p class="meta-row"><span>{index.threads_count} 条事件线</span><span>{multi.length} 条跨期</span><span>更新 {String(index.generated || '').slice(0, 10)}</span></p>
+
+  <div class="cards">
+    {threads.map((t) => (
+      <div class="card">
+        <div class="body">
+          <div class="sub">{t.last_issue}　<span class="delta">{t.latest_delta}</span>　{t.updates} 次更新{t.updates > 1 ? ` · 首次 ${t.first_issue}` : ''}</div>
+          <h3>{t.title}</h3>
+          <p class="excerpt">{t.latest_note || t.latest_headline}</p>
+          {t.next_watch ? <div class="sub">下一观察：{t.next_watch}</div> : null}
+          <div class="sub"><a href={`/threads/${t.slug}/`}>看时间线 →</a> · <a href={`/threads/${t.slug}.json`}>JSON</a> · <a href={`/threads/${t.slug}.xml`}>RSS</a></div>
+        </div>
+      </div>
+    ))}
+  </div>
+  <p class="meta-row" style="border:0">
+    <a href="/threads/index.json">全部事件线 JSON</a>
+    <a href="/">← 返回总目录</a>
+  </p>
+</div>
+</Base>

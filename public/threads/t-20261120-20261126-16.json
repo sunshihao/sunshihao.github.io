@@ -1,0 +1,40 @@
+{
+ "slug": "t-20261120-20261126-16",
+ "title": "主线十六 · 出口管制下沉到成熟制程",
+ "first_issue": "20261120-20261126",
+ "last_issue": "20261120-20261126",
+ "updates": [
+  {
+   "issue": "20261120-20261126",
+   "uid": "20261120-20261126-ai-02",
+   "entry_id": "AI-02",
+   "also_ids": [
+    "TECH-08",
+    "FP-10",
+    "AI-04",
+    "TECH-03"
+   ],
+   "headline": "美商务部将Megaspeed等7家实体列入实体清单",
+   "event_at": "2026-11-23T21:15:00Z",
+   "category": "foreign_ai",
+   "delta": "首次",
+   "delta_note": "商务部把 Megaspeed 等 7 家实体列入实体清单 → 台积电、三星暂停向中国客户交付 16nm 及以下订单 → 参院 62-33 通过许可改革法案。",
+   "summary": "商务部把 Megaspeed 等 7 家实体列入实体清单 → 台积电、三星暂停向中国客户交付 16nm 及以下订单 → 参院 62-33 通过许可改革法案。",
+   "next_watch": "",
+   "sources": [
+    {
+     "outlet": "Federal Register / BIS",
+     "url": "https://www.federalregister.gov/documents/2026/11/25/2026-23999/additions-to-the-entity-list",
+     "tier": 1
+    },
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/11/24/us-adds-megaspeed-to-trade-blacklist-over-export-control-concerns-.html",
+     "tier": 2
+    }
+   ],
+   "issue_url": "/issues/20261120-20261126/dashboard.html#AI-02",
+   "item_url": "/items/20261120-20261126-ai-02/"
+  }
+ ]
+}

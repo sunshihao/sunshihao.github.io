@@ -1,0 +1,35 @@
+{
+ "slug": "t-20261127-20261203-15",
+ "title": "硬科技的其余一周",
+ "first_issue": "20261127-20261203",
+ "last_issue": "20261127-20261203",
+ "updates": [
+  {
+   "issue": "20261127-20261203",
+   "uid": "20261127-20261203-tech-04",
+   "entry_id": "TECH-04",
+   "also_ids": [
+    "TECH-05",
+    "TECH-06",
+    "TECH-07",
+    "TECH-08"
+   ],
+   "headline": "Biogen 狼疮药 litifilimab 三期皮肤型达标、两项系统性红斑狼疮未达主要终点",
+   "event_at": "2026-12-03T11:30:00Z",
+   "category": "foreign_tech",
+   "delta": "首次",
+   "delta_note": "Biogen 狼疮药三期一成一败、Quantinuum 完成容错逻辑计算、中国对大型足式机器人实施出口许可、两次 SpaceX 发射。",
+   "summary": "Biogen 狼疮药三期一成一败、Quantinuum 完成容错逻辑计算、中国对大型足式机器人实施出口许可、两次 SpaceX 发射。",
+   "next_watch": "",
+   "sources": [
+    {
+     "outlet": "Biogen（GlobeNewswire 新闻稿）",
+     "url": "https://www.globenewswire.com/news-release/2026/12/03/3414567/0/en/biogen-announces-topline-phase-3-results-from-the-litifilimab-program-in-both-cutaneous-lupus",
+     "tier": 1
+    }
+   ],
+   "issue_url": "/issues/20261127-20261203/dashboard.html#TECH-04",
+   "item_url": "/items/20261127-20261203-tech-04/"
+  }
+ ]
+}

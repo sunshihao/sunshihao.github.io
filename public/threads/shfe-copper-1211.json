@@ -1,0 +1,35 @@
+{
+ "slug": "shfe-copper-1211",
+ "title": "沪铜主力 cu2701 收跌 1.61% 至 92180 元/吨",
+ "first_issue": "20261211-20261217",
+ "last_issue": "20261211-20261217",
+ "updates": [
+  {
+   "issue": "20261211-20261217",
+   "uid": "20261211-20261217-fut-08",
+   "entry_id": "FUT-08",
+   "also_ids": [],
+   "headline": "沪铜主力 cu2701 收跌 1.61% 至 92180 元/吨",
+   "event_at": "2026-12-11T07:00:00Z",
+   "category": "futures",
+   "delta": "首次",
+   "delta_note": "沪铜 cu2701 收 92180 元/吨",
+   "summary": "上期所铜 cu2701 合约 12 月 11 日收盘 92180 元/吨、结算价 92820 元/吨。",
+   "next_watch": "跟随 LME",
+   "sources": [
+    {
+     "outlet": "上海证券报·中国证券网",
+     "url": "https://www.cs.com.cn/zzqh2020/2026/12/11/detail_2026121110058478.html",
+     "tier": 3
+    },
+    {
+     "outlet": "上海期货交易所 (SHFE)",
+     "url": "https://www.shfe.com.cn/data/tradedata/future/dailydata/kx20261211.dat",
+     "tier": 1
+    }
+   ],
+   "issue_url": "/issues/20261211-20261217/dashboard.html#FUT-08",
+   "item_url": "/items/20261211-20261217-fut-08/"
+  }
+ ]
+}

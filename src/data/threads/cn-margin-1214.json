@@ -1,0 +1,30 @@
+{
+ "slug": "cn-margin-1214",
+ "title": "沪深北两融余额升至 22313.03 亿元",
+ "first_issue": "20261211-20261217",
+ "last_issue": "20261211-20261217",
+ "updates": [
+  {
+   "issue": "20261211-20261217",
+   "uid": "20261211-20261217-cn-09",
+   "entry_id": "CN-09",
+   "also_ids": [],
+   "headline": "沪深北两融余额升至22313.03亿元，单日增45.39亿元",
+   "event_at": "2026-12-15T01:30:00Z",
+   "category": "cn_markets",
+   "delta": "首次",
+   "delta_note": "沪深北两融余额 22313.03 亿元",
+   "summary": "截至 12 月 14 日，深沪北两融余额合计 22313.03 亿元，较前一交易日增加 45.39 亿元。",
+   "next_watch": "杠杆资金是否继续加仓",
+   "sources": [
+    {
+     "outlet": "证券时报",
+     "url": "https://www.stcn.com/article/detail/4381153.html",
+     "tier": 3
+    }
+   ],
+   "issue_url": "/issues/20261211-20261217/dashboard.html#CN-09",
+   "item_url": "/items/20261211-20261217-cn-09/"
+  }
+ ]
+}

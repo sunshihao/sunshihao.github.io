@@ -1,0 +1,40 @@
+{
+ "slug": "t-20261204-20261210-14",
+ "title": "主线十四 · 以色列政府更替",
+ "first_issue": "20261204-20261210",
+ "last_issue": "20261204-20261210",
+ "updates": [
+  {
+   "issue": "20261204-20261210",
+   "uid": "20261204-20261210-fp-01",
+   "entry_id": "FP-01",
+   "also_ids": [],
+   "headline": "以色列议会 58 比 50 通过埃森科特政府，内塔尼亚胡下台",
+   "event_at": "2026-12-10T19:00:00Z",
+   "category": "foreign_politics",
+   "delta": "首次",
+   "delta_note": "以色列议会 58 比 50 通过埃森科特政府，内塔尼亚胡结束近 17 年连续执政，新政府依赖阿拉伯政党支持。",
+   "summary": "以色列议会 58 比 50 通过埃森科特政府，内塔尼亚胡结束近 17 年连续执政，新政府依赖阿拉伯政党支持。",
+   "next_watch": "",
+   "sources": [
+    {
+     "outlet": "Associated Press",
+     "url": "https://apnews.com/live/israel-parliament-netanyahu-eisenkot-government-news-updates-12-10-2026",
+     "tier": 2
+    },
+    {
+     "outlet": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm",
+     "tier": 3
+    },
+    {
+     "outlet": "The Times of Israel",
+     "url": "https://www.timesofisrael.com/liveblog_entry/gadi-eisenkot-voted-in-as-israels-15th-prime-minister-ousting-benjamin-netanyahu",
+     "tier": 3
+    }
+   ],
+   "issue_url": "/issues/20261204-20261210/dashboard.html#FP-01",
+   "item_url": "/items/20261204-20261210-fp-01/"
+  }
+ ]
+}

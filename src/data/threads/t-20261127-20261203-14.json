@@ -1,0 +1,35 @@
+{
+ "slug": "t-20261127-20261203-14",
+ "title": "欧盟对美芯片法案的异议",
+ "first_issue": "20261127-20261203",
+ "last_issue": "20261127-20261203",
+ "updates": [
+  {
+   "issue": "20261127-20261203",
+   "uid": "20261127-20261203-tech-03",
+   "entry_id": "TECH-03",
+   "also_ids": [],
+   "headline": "欧盟贸易专员对美《MATCH 法案》限制 ASML 对华销售表示严重关切",
+   "event_at": "2026-11-30T12:00:00Z",
+   "category": "foreign_tech",
+   "delta": "首次",
+   "delta_note": "欧盟贸易专员 11-30 就 MATCH 法案表示严重关切，该法案可能迫使 ASML 停止对华销售与维护。",
+   "summary": "欧盟贸易专员 11-30 就 MATCH 法案表示严重关切，该法案可能迫使 ASML 停止对华销售与维护。",
+   "next_watch": "",
+   "sources": [
+    {
+     "outlet": "EUobserver",
+     "url": "https://euobserver.com/252617/eu-trade-boss-sefcovic-raises-serious-concerns-over-us-chip-law-targeting-dutch-giant-asml",
+     "tier": 3
+    },
+    {
+     "outlet": "France 24",
+     "url": "https://www.france24.com/en/technology/20261201-eu-us-curbs-chip-sales-china",
+     "tier": 2
+    }
+   ],
+   "issue_url": "/issues/20261127-20261203/dashboard.html#TECH-03",
+   "item_url": "/items/20261127-20261203-tech-03/"
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "slug": "t-20261120-20261126-13",
+ "title": "主线十三 · 特朗普改写北约声明的射程",
+ "first_issue": "20261120-20261126",
+ "last_issue": "20261120-20261126",
+ "updates": [
+  {
+   "issue": "20261120-20261126",
+   "uid": "20261120-20261126-fp-01",
+   "entry_id": "FP-01",
+   "also_ids": [],
+   "headline": "特朗普单方面改写与吕特的联合声明，把“不扩大战争”指向乌克兰",
+   "event_at": "2026-11-26T10:45:00Z",
+   "category": "foreign_politics",
+   "delta": "首次",
+   "delta_note": "北约 11-26 联合声明只写俄罗斯不应扩大战争，特朗普随后把这句话指向乌克兰。",
+   "summary": "北约 11-26 联合声明只写俄罗斯不应扩大战争，特朗普随后把这句话指向乌克兰。",
+   "next_watch": "",
+   "sources": [
+    {
+     "outlet": "NATO",
+     "url": "https://www.nato.int/en/news-and-events/articles/news/2026/11/26/joint-statement-by-the-president-of-the-united-states-of-america-and-the-nato-secretary-general",
+     "tier": 1
+    },
+    {
+     "outlet": "Politico Europe",
+     "url": "https://www.politico.eu/article/donald-trump-diverges-from-nato-statement-emphasizing-ukraine-mustnt-expand-war/",
+     "tier": 3
+    }
+   ],
+   "issue_url": "/issues/20261120-20261126/dashboard.html#FP-01",
+   "item_url": "/items/20261120-20261126-fp-01/"
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "slug": "cn-index-1217",
+ "title": "沪指 12-17 收跌 0.17% 报 3616.04 点，成交 1.36 万亿元",
+ "first_issue": "20261211-20261217",
+ "last_issue": "20261211-20261217",
+ "updates": [
+  {
+   "issue": "20261211-20261217",
+   "uid": "20261211-20261217-cn-06",
+   "entry_id": "CN-06",
+   "also_ids": [],
+   "headline": "沪指12月17日收跌0.17%报3616.04点，成交缩至1.36万亿元",
+   "event_at": "2026-12-17T07:00:00Z",
+   "category": "cn_markets",
+   "delta": "首次",
+   "delta_note": "沪指 12-17 收 3616.04 点",
+   "summary": "12 月 17 日收盘，沪指跌 0.17% 报 3616.04 点，深证成指涨 0.07%，创业板指涨 0.31%。",
+   "next_watch": "成交能否放大",
+   "sources": [
+    {
+     "outlet": "新华财经",
+     "url": "https://www.cnfin.com/yw-lb/detail/20261217/4510397_1.html",
+     "tier": 3
+    },
+    {
+     "outlet": "界面新闻",
+     "url": "https://www.jiemian.com/article/15458988.html",
+     "tier": 3
+    }
+   ],
+   "issue_url": "/issues/20261211-20261217/dashboard.html#CN-06",
+   "item_url": "/items/20261211-20261217-cn-06/"
+  }
+ ]
+}

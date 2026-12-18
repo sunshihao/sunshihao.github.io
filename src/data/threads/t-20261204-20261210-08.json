@@ -1,0 +1,30 @@
+{
+ "slug": "t-20261204-20261210-08",
+ "title": "主线八 · 欧盟把云服务纳入 DMA 事前监管",
+ "first_issue": "20261204-20261210",
+ "last_issue": "20261204-20261210",
+ "updates": [
+  {
+   "issue": "20261204-20261210",
+   "uid": "20261204-20261210-tech-02",
+   "entry_id": "TECH-02",
+   "also_ids": [],
+   "headline": "欧盟首次把云服务列为「守门人」：AWS 与 Azure 须六个月内合规",
+   "event_at": "2026-12-08T11:00:00Z",
+   "category": "foreign_tech",
+   "delta": "首次",
+   "delta_note": "欧盟委员会 12 月 8 日首次把 AWS 与 Azure 指定为云计算守门人，两家须在六个月内合规。",
+   "summary": "欧盟委员会 12 月 8 日首次把 AWS 与 Azure 指定为云计算守门人，两家须在六个月内合规。",
+   "next_watch": "",
+   "sources": [
+    {
+     "outlet": "European Commission",
+     "url": "https://digital-strategy.ec.europa.eu/en/news/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act",
+     "tier": 1
+    }
+   ],
+   "issue_url": "/issues/20261204-20261210/dashboard.html#TECH-02",
+   "item_url": "/items/20261204-20261210-tech-02/"
+  }
+ ]
+}

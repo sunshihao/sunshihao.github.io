@@ -1,0 +1,40 @@
+{
+ "slug": "t-20261120-20261126-10",
+ "title": "主线十 · 供给风险把能化拉回来",
+ "first_issue": "20261120-20261126",
+ "last_issue": "20261120-20261126",
+ "updates": [
+  {
+   "issue": "20261120-20261126",
+   "uid": "20261120-20261126-fut-04",
+   "entry_id": "FUT-04",
+   "also_ids": [
+    "FUT-06",
+    "FUT-05",
+    "FUT-09",
+    "FUT-10"
+   ],
+   "headline": "燃料油主力结算价涨5.83%，收盘涨6.95%领涨商品",
+   "event_at": "2026-11-26T07:00:00Z",
+   "category": "futures",
+   "delta": "首次",
+   "delta_note": "11-26 胡塞袭击沙特炼厂后，燃料油收盘涨 6.95%、SC 原油涨 2.66%、甲醇涨 3.43%、PTA 涨 2.60%。",
+   "summary": "11-26 胡塞袭击沙特炼厂后，燃料油收盘涨 6.95%、SC 原油涨 2.66%、甲醇涨 3.43%、PTA 涨 2.60%。",
+   "next_watch": "",
+   "sources": [
+    {
+     "outlet": "上海期货交易所",
+     "url": "https://www.shfe.com.cn/data/tradedata/future/dailydata/kx20261126.dat",
+     "tier": 1
+    },
+    {
+     "outlet": "新华财经",
+     "url": "https://m.cnfin.com/yw-lb//zixun/20261126/4500795_1.html",
+     "tier": 3
+    }
+   ],
+   "issue_url": "/issues/20261120-20261126/dashboard.html#FUT-04",
+   "item_url": "/items/20261120-20261126-fut-04/"
+  }
+ ]
+}

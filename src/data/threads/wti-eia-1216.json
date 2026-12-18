@@ -1,0 +1,40 @@
+{
+ "slug": "wti-eia-1216",
+ "title": "EIA 原油库存降 210 万桶，WTI 1 月合约结算涨 2.97%",
+ "first_issue": "20261211-20261217",
+ "last_issue": "20261211-20261217",
+ "updates": [
+  {
+   "issue": "20261211-20261217",
+   "uid": "20261211-20261217-fut-06",
+   "entry_id": "FUT-06",
+   "also_ids": [],
+   "headline": "EIA 原油库存降 210 万桶 WTI 结算涨 2.97%",
+   "event_at": "2026-12-16T19:30:00Z",
+   "category": "futures",
+   "delta": "首次",
+   "delta_note": "EIA 库存 -210 万桶，WTI 结算 +2.97%",
+   "summary": "EIA 称截至 12 月 11 日当周美国商业原油库存减少 210 万桶至 4.225 亿桶。",
+   "next_watch": "下周 EIA",
+   "sources": [
+    {
+     "outlet": "Reuters",
+     "url": "https://live.euronext.com/en/financial-news/oil-settles-3-higher-surprise-us-crude-draw-middle-east-tanker-attacks",
+     "tier": 2
+    },
+    {
+     "outlet": "Oil & Gas Journal",
+     "url": "https://www.ogj.com/print/content/55425734",
+     "tier": 3
+    },
+    {
+     "outlet": "Newsquawk",
+     "url": "https://www.newsquawk.com/headlines/crude-wrap-wti-f7-settles-usd-226-higher-at-usd-7834bbl-brent-g7-settles-usd-301-higher-at-usd-8618bbl",
+     "tier": 4
+    }
+   ],
+   "issue_url": "/issues/20261211-20261217/dashboard.html#FUT-06",
+   "item_url": "/items/20261211-20261217-fut-06/"
+  }
+ ]
+}

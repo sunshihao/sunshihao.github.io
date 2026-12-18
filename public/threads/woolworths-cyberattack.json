@@ -1,0 +1,40 @@
+{
+ "slug": "woolworths-cyberattack",
+ "title": "Woolworths 网袭致销售损失约 1.8 亿澳元",
+ "first_issue": "20261211-20261217",
+ "last_issue": "20261211-20261217",
+ "updates": [
+  {
+   "issue": "20261211-20261217",
+   "uid": "20261211-20261217-tech-03",
+   "entry_id": "TECH-03",
+   "also_ids": [],
+   "headline": "Woolworths：网袭致销售损失约1.8亿澳元",
+   "event_at": "2026-12-16T06:30:00Z",
+   "category": "foreign_tech",
+   "delta": "首次",
+   "delta_note": "Woolworths 网袭销售损失约 1.8 亿澳元",
+   "summary": "Woolworths 公告称截至 12 月 13 日集团销售额受约 1.8 亿澳元负面影响，约 1400 万澳大利亚客户记录被泄露。",
+   "next_watch": "线上服务何时恢复",
+   "sources": [
+    {
+     "outlet": "Woolworths Group (ASX 公告)",
+     "url": "https://announcements.asx.com.au/asxpdf/20261214/pdf/077t1md67r9rgq.pdf",
+     "tier": 1
+    },
+    {
+     "outlet": "Woolworths Group",
+     "url": "https://www.woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/16-december-update-on-woolworths-services-australia.html",
+     "tier": 1
+    },
+    {
+     "outlet": "Associated Press",
+     "url": "https://apnews.com/article/woolworths-cyberattack-bunnings-australia-customer-data-hackers-40cfabe0729ebd9aa6aef460ac64d43b",
+     "tier": 2
+    }
+   ],
+   "issue_url": "/issues/20261211-20261217/dashboard.html#TECH-03",
+   "item_url": "/items/20261211-20261217-tech-03/"
+  }
+ ]
+}

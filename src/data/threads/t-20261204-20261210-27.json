@@ -1,0 +1,35 @@
+{
+ "slug": "t-20261204-20261210-27",
+ "title": "主线二十七 · 本周其余值得记的两条",
+ "first_issue": "20261204-20261210",
+ "last_issue": "20261204-20261210",
+ "updates": [
+  {
+   "issue": "20261204-20261210",
+   "uid": "20261204-20261210-tech-07",
+   "entry_id": "TECH-07",
+   "also_ids": [
+    "TECH-10",
+    "TECH-09",
+    "FP-09",
+    "FP-10"
+   ],
+   "headline": "礼来三重激动剂 retatrutide 头对头胜出，减重 28.9% 优于 Zepbound",
+   "event_at": "2026-12-07T12:00:00Z",
+   "category": "foreign_tech",
+   "delta": "首次",
+   "delta_note": "IBM 称十年内量子年收入潜力 300 亿美元；联合国难民署难民健康系统遭入侵，约 66 万人数据受影响；礼来 retatrutide 头对头减重 28.9% 优于 Zepbound；日本自民党议员要求五年 86 万亿日元防卫预算；西班牙交接期权限之争。",
+   "summary": "IBM 称十年内量子年收入潜力 300 亿美元；联合国难民署难民健康系统遭入侵，约 66 万人数据受影响；礼来 retatrutide 头对头减重 28.9% 优于 Zepbound；日本自民党议员要求五年 86 万亿日元防卫预算；西班牙交接期权限之争。",
+   "next_watch": "",
+   "sources": [
+    {
+     "outlet": "Eli Lilly",
+     "url": "http://investor.lilly.com/news-releases/news-release-details/lillys-retatrutide-first-therapy-deliver-superior-weight-loss-vs",
+     "tier": 1
+    }
+   ],
+   "issue_url": "/issues/20261204-20261210/dashboard.html#TECH-07",
+   "item_url": "/items/20261204-20261210-tech-07/"
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "slug": "t-20261023-20261029-03",
+ "title": "主线三 · AI 资本化加速：Anthropic 递 S-1、英伟达两头下注、算力融资上 90 亿美元",
+ "first_issue": "20261023-20261029",
+ "last_issue": "20261023-20261029",
+ "updates": [
+  {
+   "issue": "20261023-20261029",
+   "uid": "20261023-20261029-ai-01",
+   "entry_id": "AI-01",
+   "also_ids": [
+    "AI-06",
+    "AI-02",
+    "AI-04",
+    "AI-05",
+    "AI-03",
+    "AI-07",
+    "AI-08",
+    "AI-10"
+   ],
+   "headline": "Anthropic 递交 S-1，拟以代码 ANT 登陆纳斯达克",
+   "event_at": "2026-10-26T00:00:00Z",
+   "category": "foreign_ai",
+   "delta": "首次",
+   "delta_note": "Anthropic 10-26 递交 S-1 拟以代码 ANT 登陆纳斯达克，招股书显示 2026 年上半年净亏损 807.48 亿美元；英伟达 10-26 向 Meta 股权发行投资 30 亿美元并扩产 Vera Rubin，10-28 其 129 亿美元收购 Hugging Face 遭司法部问询；Naver 与 Brookfield 签至多 90 亿美元算力融资、为英伟达 10 亿美元入股铺路；模型侧 OpenAI GPT-6.1 Terra 价格降 50%，Google Gemini 4 Carbon 在 Intelligence Index v5.0 以 59 分居首。监管侧众议院三委员会要求五家前沿实验室 48 小时内上报事故。研究侧 OpenAI 另称其模型给出全维局部光滑猜想的证明、据此解决 Kakeya 猜想与 Stein 限制猜想，并称已证伪指数时间假设（ETH）。",
+   "summary": "Anthropic 10-26 递交 S-1 拟以代码 ANT 登陆纳斯达克，招股书显示 2026 年上半年净亏损 807.48 亿美元；英伟达 10-26 向 Meta 股权发行投资 30 亿美元并扩产 Vera Rubin，10-28 其 129 亿美元收购 Hugging Face 遭司法部问询；Naver 与 Brookfield 签至多 90 亿美元算力融资、为英伟达 10 亿美元入股铺路；模型侧 OpenAI GPT-6.1 Terra 价格降 50%，Google Gemini 4 Carbon 在 Intelligence Index v5.0 以 59 分居首。监管侧众议院三委员会要求五家前沿实验室 48 小时内上报事故。研究侧 OpenAI 另称其模型给出全维局部光滑猜想的证明、据此解决 Kakeya 猜想与 Stein 限制猜想，并称已证伪指数时间假设（ETH）。",
+   "next_watch": "",
+   "sources": [
+    {
+     "outlet": "Anthropic",
+     "url": "https://www.anthropic.com/news/s1-sec",
+     "tier": 1
+    },
+    {
+     "outlet": "SEC / Anthropic S-1",
+     "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm",
+     "tier": 1
+    },
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/10/26/anthropic-ipo-live-updates-ai-s-1-filing.html",
+     "tier": 2
+    }
+   ],
+   "issue_url": "/issues/20261023-20261029/dashboard.html#AI-01",
+   "item_url": "/items/20261023-20261029-ai-01/"
+  }
+ ]
+}

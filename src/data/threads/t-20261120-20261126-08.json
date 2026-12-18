@@ -1,0 +1,38 @@
+{
+ "slug": "t-20261120-20261126-08",
+ "title": "主线八 · 通胀 3.8%，12 月加息完全定价",
+ "first_issue": "20261120-20261126",
+ "last_issue": "20261120-20261126",
+ "updates": [
+  {
+   "issue": "20261120-20261126",
+   "uid": "20261120-20261126-fm-04",
+   "entry_id": "FM-04",
+   "also_ids": [
+    "FM-10",
+    "FM-09"
+   ],
+   "headline": "美国10月PCE同比涨3.8%，核心PCE涨3.3%",
+   "event_at": "2026-11-25T13:30:00Z",
+   "category": "foreign_markets",
+   "delta": "首次",
+   "delta_note": "10 月 PCE 同比 3.8%、核心 3.3%，比 9 月高 0.1 个百分点 → 威廉姆斯称仍有工作要做 → 12 月 8-9 日加息完全定价，美元指数 103.81。",
+   "summary": "10 月 PCE 同比 3.8%、核心 3.3%，比 9 月高 0.1 个百分点 → 威廉姆斯称仍有工作要做 → 12 月 8-9 日加息完全定价，美元指数 103.81。",
+   "next_watch": "",
+   "sources": [
+    {
+     "outlet": "U.S. Bureau of Economic Analysis",
+     "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-october-2026",
+     "tier": 1
+    },
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/11/25/pce-inflation-report-october-2026.html",
+     "tier": 2
+    }
+   ],
+   "issue_url": "/issues/20261120-20261126/dashboard.html#FM-04",
+   "item_url": "/items/20261120-20261126-fm-04/"
+  }
+ ]
+}

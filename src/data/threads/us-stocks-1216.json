@@ -1,0 +1,35 @@
+{
+ "slug": "us-stocks-1216",
+ "title": "12-16 美股反弹：标普 500 涨 1.17% 收 6974 点",
+ "first_issue": "20261211-20261217",
+ "last_issue": "20261211-20261217",
+ "updates": [
+  {
+   "issue": "20261211-20261217",
+   "uid": "20261211-20261217-fm-05",
+   "entry_id": "FM-05",
+   "also_ids": [],
+   "headline": "科技股反弹，标普500收涨1.17%至6974点",
+   "event_at": "2026-12-16T21:00:00Z",
+   "category": "foreign_markets",
+   "delta": "首次",
+   "delta_note": "标普 500 12-16 收涨 1.17% 至 6974 点",
+   "summary": "12 月 16 日美股收盘，标普 500 涨 1.17% 收 6974.08 点、纳指涨 1.48%，美光涨近 8%、AMD 涨 9%。",
+   "next_watch": "AI 交易降温是否延续",
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/15/stock-market-today-live-updates.html",
+     "tier": 2
+    },
+    {
+     "outlet": "Associated Press",
+     "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-06c2cab741b294aee574c10ebe5e6073",
+     "tier": 2
+    }
+   ],
+   "issue_url": "/issues/20261211-20261217/dashboard.html#FM-05",
+   "item_url": "/items/20261211-20261217-fm-05/"
+  }
+ ]
+}

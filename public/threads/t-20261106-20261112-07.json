@@ -1,0 +1,44 @@
+{
+ "slug": "t-20261106-20261112-07",
+ "title": "算力链的其他坐标：产能、营收与供应链",
+ "first_issue": "20261106-20261112",
+ "last_issue": "20261106-20261112",
+ "updates": [
+  {
+   "issue": "20261106-20261112",
+   "uid": "20261106-20261112-fp-02",
+   "entry_id": "FP-02",
+   "also_ids": [
+    "TECH-07",
+    "TECH-03",
+    "TECH-04",
+    "TECH-06",
+    "TECH-10",
+    "TECH-05",
+    "TECH-08",
+    "TECH-09"
+   ],
+   "headline": "黄仁勋辞职后，众院三委员会协商其闭门作证",
+   "event_at": "2026-11-12T14:00:00Z",
+   "category": "foreign_politics",
+   "delta": "首次",
+   "delta_note": "台积电 10 月营收 5868.9 亿新台币、同比增 59.7%；IBM 发布 Nighthawk r3，2027 年把两颗芯片连成超 1000 量子比特的系统；微软 365 全球大范围中断；Grok Build 约 3.6 万个应用公开暴露。消费电子端，马斯克宣布 Cybertruck 2027 年年中停产。",
+   "summary": "台积电 10 月营收 5868.9 亿新台币、同比增 59.7%；IBM 发布 Nighthawk r3，2027 年把两颗芯片连成超 1000 量子比特的系统；微软 365 全球大范围中断；Grok Build 约 3.6 万个应用公开暴露。消费电子端，马斯克宣布 Cybertruck 2027 年年中停产。",
+   "next_watch": "",
+   "sources": [
+    {
+     "outlet": "CBS News",
+     "url": "https://www.cbsnews.com/news/jensen-huang-nvidia-congress-testify",
+     "tier": 2
+    },
+    {
+     "outlet": "The Hill",
+     "url": "https://thehill.com/homenews/senate/6217057-congress-jensen-huang-nvidia-national-security",
+     "tier": 3
+    }
+   ],
+   "issue_url": "/issues/20261106-20261112/dashboard.html#FP-02",
+   "item_url": "/items/20261106-20261112-fp-02/"
+  }
+ ]
+}

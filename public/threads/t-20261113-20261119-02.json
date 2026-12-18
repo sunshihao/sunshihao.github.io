@@ -1,0 +1,44 @@
+{
+ "slug": "t-20261113-20261119-02",
+ "title": "英伟达去掉黄仁勋的第一周：财报赢了，董事会把门关上",
+ "first_issue": "20261113-20261119",
+ "last_issue": "20261113-20261119",
+ "updates": [
+  {
+   "issue": "20261113-20261119",
+   "uid": "20261113-20261119-ai-01",
+   "entry_id": "AI-01",
+   "also_ids": [
+    "TECH-03",
+    "AI-06",
+    "FM-05",
+    "TECH-07",
+    "TECH-04",
+    "FP-06",
+    "FP-10",
+    "TECH-09"
+   ],
+   "headline": "英伟达 Q3 营收 1158 亿美元，数据中心同比增 110%",
+   "event_at": "2026-11-17T21:20:00Z",
+   "category": "foreign_ai",
+   "delta": "首次",
+   "delta_note": "11-17 财季营收 1158 亿美元、数据中心 1076 亿美元同比增 110%，调整后 EPS 2.68 美元，指引约 1300 亿美元；同一天董事长 Harvey Jones 在电话会开场称董事会「一致接受其辞呈，不打算恢复 Jensen 的 CEO 职务」，并宣布由 Heidrick and Struggles 主导遴选永久 CEO。黄仁勋当日发帖称若董事会需要他愿回归，财政部长贝森特要求彻底清理、特朗普次日公开支持其回归，均未改变结果。11-18 首次全员会上临时 CEO Kress 称「新时代」，员工意见分裂；公司市值已降至 3.66 万亿美元，11 月股价累跌约 24%。国会一侧，黄仁勋 12-01 赴三个众议院委员会闭门作证、总法律顾问 12-02，参议院银行委员会另发传唤；公司新设国家安全与出口管制监督委员会。供货端未见松动：三星电机扩大先进封装基板供货，SK 海力士推进 HBM4 设备订单。",
+   "summary": "11-17 财季营收 1158 亿美元、数据中心 1076 亿美元同比增 110%，调整后 EPS 2.68 美元，指引约 1300 亿美元；同一天董事长 Harvey Jones 在电话会开场称董事会「一致接受其辞呈，不打算恢复 Jensen 的 CEO 职务」，并宣布由 Heidrick and Struggles 主导遴选永久 CEO。黄仁勋当日发帖称若董事会需要他愿回归，财政部长贝森特要求彻底清理、特朗普次日公开支持其回归，均未改变结果。11-18 首次全员会上临时 CEO Kress 称「新时代」，员工意见分裂；公司市值已降至 3.66 万亿美元，11 月股价累跌约 24%。国会一侧，黄仁勋 12-01 赴三个众议院委员会闭门作证、总法律顾问 12-02，参议院银行委员会另发传唤；公司新设国家安全与出口管制监督委员会。供货端未见松动：三星电机扩大先进封装基板供货，SK 海力士推进 HBM4 设备订单。",
+   "next_watch": "",
+   "sources": [
+    {
+     "outlet": "NVIDIA",
+     "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/default.aspx",
+     "tier": 1
+    },
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/11/17/nvidia-nvda-earnings-report-q3-2027.html",
+     "tier": 2
+    }
+   ],
+   "issue_url": "/issues/20261113-20261119/dashboard.html#AI-01",
+   "item_url": "/items/20261113-20261119-ai-01/"
+  }
+ ]
+}

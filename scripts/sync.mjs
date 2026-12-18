@@ -126,6 +126,67 @@ for (const [oldId, newId] of Object.entries(LEGACY)) {
   );
 }
 
+
+// ---- 事件线（跨期账本）+ 条目稳定 uid（/items/<uid>/）----------------------
+const TSTORE = path.join(BRIEFS, '_threads');
+const pubThreads = path.join(PUBLIC, 'threads');
+const dataThreads = path.join(DATA, 'threads');
+for (const d of [pubThreads, dataThreads]) {
+  rm(d);
+  fs.mkdirSync(d, { recursive: true });
+}
+const threadByUid = {};
+if (fs.existsSync(TSTORE)) {
+  fs.cpSync(TSTORE, pubThreads, { recursive: true });
+  fs.cpSync(TSTORE, dataThreads, { recursive: true });
+  for (const f of fs.readdirSync(TSTORE)) {
+    if (!f.endsWith('.json') || f === 'index.json' || f === 'slugs.json') continue;
+    const d = JSON.parse(fs.readFileSync(path.join(TSTORE, f), 'utf8'));
+    if (!d.slug) continue;
+    for (const u of d.updates || []) threadByUid[u.uid] = { slug: d.slug, title: d.title, delta: u.delta, note: u.delta_note };
+  }
+}
+
+const items = [];
+for (const dir of fs.readdirSync(BRIEFS)) {
+  const src = path.join(BRIEFS, dir);
+  if (!fs.statSync(src).isDirectory()) continue;
+  const ep = path.join(src, 'entries.jsonl');
+  if (!fs.existsSync(ep)) continue;
+  for (const line of fs.readFileSync(ep, 'utf8').split('\n')) {
+    if (!line.trim()) continue;
+    const e = JSON.parse(line);
+    if (e._meta) continue;
+    const uid = `${dir}-${String(e.id).toLowerCase()}`;
+    const tr = threadByUid[uid] || {};
+    items.push({
+      uid,
+      issue: dir,
+      entry_id: e.id,
+      headline: e.headline || '',
+      why: e.why_it_matters || '',
+      facts: e.facts || [],
+      event_at: e.event_at || '',
+      category: e.category || '',
+      kind: e.kind || (e.instrument ? 'quote' : ''),
+      confidence: e.confidence || '',
+      instrument: e.instrument || '',
+      venue: e.venue || '',
+      trade_date: e.trade_date || '',
+      price_status: e.price_status || '',
+      sources: (e.sources || []).map((s) => ({ outlet: s.outlet, url: s.url, tier: s.tier })),
+      thread: tr.slug || '',
+      thread_title: tr.title || '',
+      delta: tr.delta || '',
+      delta_note: tr.note || '',
+      issue_url: `/issues/${dir}/`,
+      item_url: `/items/${uid}/`,
+    });
+  }
+}
+fs.writeFileSync(path.join(DATA, 'items.json'), JSON.stringify(items));
+console.log(`threads=${Object.keys(threadByUid).length} uid(s), items=${items.length}`);
+
 issues.sort((a, b) => String(b.id).localeCompare(String(a.id)));
 fs.writeFileSync(path.join(DATA, 'manifest.json'), JSON.stringify(issues, null, 1));
 console.log(`synced ${issues.length} issue(s): ${issues.map((i) => i.id).join(', ')}`);

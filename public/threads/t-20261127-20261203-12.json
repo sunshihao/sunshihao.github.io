@@ -1,0 +1,37 @@
+{
+ "slug": "t-20261127-20261203-12",
+ "title": "中东两条线",
+ "first_issue": "20261127-20261203",
+ "last_issue": "20261127-20261203",
+ "updates": [
+  {
+   "issue": "20261127-20261203",
+   "uid": "20261127-20261203-fp-08",
+   "entry_id": "FP-08",
+   "also_ids": [
+    "FP-10"
+   ],
+   "headline": "以色列组阁谈崩：内塔尼亚胡号召上街，艾森科特逼近组阁期限",
+   "event_at": "2026-11-29T10:30:00Z",
+   "category": "foreign_politics",
+   "delta": "首次",
+   "delta_note": "以色列组阁谈判破裂、内塔尼亚胡号召集会；联合国报告指以军在黎巴嫩犯下战争罪。",
+   "summary": "以色列组阁谈判破裂、内塔尼亚胡号召集会；联合国报告指以军在黎巴嫩犯下战争罪。",
+   "next_watch": "",
+   "sources": [
+    {
+     "outlet": "Associated Press",
+     "url": "https://apnews.com/article/israel-netanyahu-eisenkot-elections-ab7a16233495af365228392d626d5dfb",
+     "tier": 2
+    },
+    {
+     "outlet": "Al Jazeera English",
+     "url": "https://www.aljazeera.com/news/2026/12/2/whats-behind-netanyahus-call-for-protests-against-eisenkots-coalition",
+     "tier": 2
+    }
+   ],
+   "issue_url": "/issues/20261127-20261203/dashboard.html#FP-08",
+   "item_url": "/items/20261127-20261203-fp-08/"
+  }
+ ]
+}

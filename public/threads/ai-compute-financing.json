@@ -1,0 +1,62 @@
+{
+ "slug": "ai-compute-financing",
+ "title": "Anthropic 洽谈约 170 亿美元贷款购买英伟达芯片",
+ "first_issue": "20261204-20261210",
+ "last_issue": "20261211-20261217",
+ "updates": [
+  {
+   "issue": "20261204-20261210",
+   "uid": "20261204-20261210-ai-01",
+   "entry_id": "AI-01",
+   "also_ids": [],
+   "headline": "Nscale 因融资停滞暂停为 Anthropic 建设的西弗吉尼亚数据中心",
+   "event_at": "2026-12-10T02:04:00Z",
+   "category": "foreign_ai",
+   "delta": "首次",
+   "delta_note": "Nscale 因与英伟达的信用背书谈判延误、推迟 IPO，开始缩减西弗吉尼亚 Monarch 园区施工，并放弃 16.5 亿美元收购 Anyscale。",
+   "summary": "Nscale 因与英伟达的信用背书谈判延误、推迟 IPO，开始缩减西弗吉尼亚 Monarch 园区施工，并放弃 16.5 亿美元收购 Anyscale。",
+   "next_watch": "",
+   "sources": [
+    {
+     "outlet": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-10/nscale-pauses-work-on-anthropic-data-hub-after-cash-crunch",
+     "tier": 2
+    },
+    {
+     "outlet": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+     "tier": 3
+    }
+   ],
+   "issue_url": "/issues/20261204-20261210/dashboard.html#AI-01",
+   "item_url": "/items/20261204-20261210-ai-01/"
+  },
+  {
+   "issue": "20261211-20261217",
+   "uid": "20261211-20261217-ai-02",
+   "entry_id": "AI-02",
+   "also_ids": [],
+   "headline": "Anthropic 洽谈约 170 亿美元贷款购买英伟达芯片",
+   "event_at": "2026-12-16T22:00:00Z",
+   "category": "foreign_ai",
+   "delta": "推进",
+   "delta_note": "Anthropic 洽谈约 170 亿美元贷款购买英伟达芯片",
+   "summary": "据报 Anthropic 正与贷款方洽谈约 170 亿美元融资用于购买 Nvidia 芯片，Apollo、Blackstone 与 Goldman Sachs 参与讨论。",
+   "next_watch": "交易是否落地",
+   "sources": [
+    {
+     "outlet": "The Business Times",
+     "url": "https://www.businesstimes.com.sg/companies-markets/anthropic-seeks-us17-billion-debt-deal-buy-nvidia-chips",
+     "tier": 3
+    },
+    {
+     "outlet": "Quartz",
+     "url": "https://qz.com/anthropic-nvidia-chips-17-billion-debt-talks-121626",
+     "tier": 3
+    }
+   ],
+   "issue_url": "/issues/20261211-20261217/dashboard.html#AI-02",
+   "item_url": "/items/20261211-20261217-ai-02/"
+  }
+ ]
+}

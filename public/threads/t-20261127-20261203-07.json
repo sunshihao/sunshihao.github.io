@@ -1,0 +1,40 @@
+{
+ "slug": "t-20261127-20261203-07",
+ "title": "加息前的债市定价",
+ "first_issue": "20261127-20261203",
+ "last_issue": "20261127-20261203",
+ "updates": [
+  {
+   "issue": "20261127-20261203",
+   "uid": "20261127-20261203-fm-02",
+   "entry_id": "FM-02",
+   "also_ids": [
+    "FM-05",
+    "FM-07",
+    "FM-08",
+    "FM-09"
+   ],
+   "headline": "12-09 议息前：10 年期美债站上 5.066%，交易员定价加息 25bp 概率逾 90%",
+   "event_at": "2026-12-02T21:00:00Z",
+   "category": "foreign_markets",
+   "delta": "首次",
+   "delta_note": "12-02 收盘 10 年期美债收益率升至 5.066%，CME FedWatch 显示 12-09 加息 25bp 概率超过 90%；同期标普 500 与道指分别录得三连涨与七连涨。",
+   "summary": "12-02 收盘 10 年期美债收益率升至 5.066%，CME FedWatch 显示 12-09 加息 25bp 概率超过 90%；同期标普 500 与道指分别录得三连涨与七连涨。",
+   "next_watch": "",
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/02/treasury-yields-bonds-fed.html",
+     "tier": 2
+    },
+    {
+     "outlet": "Associated Press",
+     "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-75aba9fb5759b3e8046092cf4f69f3f3",
+     "tier": 2
+    }
+   ],
+   "issue_url": "/issues/20261127-20261203/dashboard.html#FM-02",
+   "item_url": "/items/20261127-20261203-fm-02/"
+  }
+ ]
+}

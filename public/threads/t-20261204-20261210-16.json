@@ -1,0 +1,37 @@
+{
+ "slug": "t-20261204-20261210-16",
+ "title": "主线十六 · 美国国内的立法与司法冲突",
+ "first_issue": "20261204-20261210",
+ "last_issue": "20261204-20261210",
+ "updates": [
+  {
+   "issue": "20261204-20261210",
+   "uid": "20261204-20261210-fp-03",
+   "entry_id": "FP-03",
+   "also_ids": [
+    "FP-04"
+   ],
+   "headline": "韩国国会 169 比 4 弹劾最高法院院长赵熙大，宪政史上首次",
+   "event_at": "2026-12-10T11:28:00Z",
+   "category": "foreign_politics",
+   "delta": "首次",
+   "delta_note": "众议院以 344 比 74 通过临时拨款案，参议院另推打包版本；韩国国会 169 比 4 弹劾最高法院院长，为宪政史上首次。",
+   "summary": "众议院以 344 比 74 通过临时拨款案，参议院另推打包版本；韩国国会 169 比 4 弹劾最高法院院长，为宪政史上首次。",
+   "next_watch": "",
+   "sources": [
+    {
+     "outlet": "Associated Press",
+     "url": "https://apnews.com/article/south-korea-seoul-judge-impeachment-martial-law-a3dc201c382033fb6e8afaebb1b7aa0c",
+     "tier": 2
+    },
+    {
+     "outlet": "Yonhap News Agency",
+     "url": "https://en.yna.co.kr/view/AEN20261210005054315",
+     "tier": 3
+    }
+   ],
+   "issue_url": "/issues/20261204-20261210/dashboard.html#FP-03",
+   "item_url": "/items/20261204-20261210-fp-03/"
+  }
+ ]
+}

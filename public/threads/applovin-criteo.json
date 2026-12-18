@@ -1,0 +1,35 @@
+{
+ "slug": "applovin-criteo",
+ "title": "AppLovin 拟 15 亿美元现金收购 Criteo",
+ "first_issue": "20261211-20261217",
+ "last_issue": "20261211-20261217",
+ "updates": [
+  {
+   "issue": "20261211-20261217",
+   "uid": "20261211-20261217-fm-06",
+   "entry_id": "FM-06",
+   "also_ids": [],
+   "headline": "AppLovin拟15亿美元现金收购Criteo",
+   "event_at": "2026-12-16T13:00:00Z",
+   "category": "foreign_markets",
+   "delta": "首次",
+   "delta_note": "AppLovin 拟 15 亿美元现金收购 Criteo",
+   "summary": "AppLovin 提出以每股 27.50 美元收购 Criteo，对应股权价值约 15 亿美元。",
+   "next_watch": "交易能否通过反垄断审查",
+   "sources": [
+    {
+     "outlet": "Reuters",
+     "url": "https://live.euronext.com/en/financial-news/applovin-offers-about-15-billion-french-adtech-firm-criteo",
+     "tier": 2
+    },
+    {
+     "outlet": "Criteo",
+     "url": "https://criteo.investorroom.com/2026-12-16-AppLovin-Submits-Binding-Offer-to-Acquire-Criteo-for-27-50-Per-Share-in-Cash-to-Accelerate-Growth-of-Consumer-Advertising-Business",
+     "tier": 1
+    }
+   ],
+   "issue_url": "/issues/20261211-20261217/dashboard.html#FM-06",
+   "item_url": "/items/20261211-20261217-fm-06/"
+  }
+ ]
+}

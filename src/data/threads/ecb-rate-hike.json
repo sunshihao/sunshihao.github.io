@@ -1,0 +1,32 @@
+{
+ "slug": "ecb-rate-hike",
+ "title": "ECB 12-17 加息 25 个基点，存款利率升至 2.75%",
+ "first_issue": "20261211-20261217",
+ "last_issue": "20261211-20261217",
+ "updates": [
+  {
+   "issue": "20261211-20261217",
+   "uid": "20261211-20261217-fp-01",
+   "entry_id": "FP-01",
+   "also_ids": [
+    "FM-01"
+   ],
+   "headline": "欧洲央行加息25个基点，存款利率升至2.75%",
+   "event_at": "2026-12-17T13:15:00Z",
+   "category": "foreign_politics",
+   "delta": "首次",
+   "delta_note": "欧洲央行 12-17 加息 25bp 至存款 2.75%",
+   "summary": "欧洲央行 12 月 17 日把三大关键利率各上调 25 个基点，存款便利利率 2.50% 升至 2.75%，称 3 月以来的能源冲击更为持久。",
+   "next_watch": "2027-02 议息与能源价格",
+   "sources": [
+    {
+     "outlet": "European Central Bank",
+     "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+     "tier": 1
+    }
+   ],
+   "issue_url": "/issues/20261211-20261217/dashboard.html#FP-01",
+   "item_url": "/items/20261211-20261217-fp-01/"
+  }
+ ]
+}

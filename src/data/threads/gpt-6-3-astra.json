@@ -1,0 +1,35 @@
+{
+ "slug": "gpt-6-3-astra",
+ "title": "OpenAI 发布 GPT-6.3 Astra，首次原生理解音视频",
+ "first_issue": "20261211-20261217",
+ "last_issue": "20261211-20261217",
+ "updates": [
+  {
+   "issue": "20261211-20261217",
+   "uid": "20261211-20261217-ai-06",
+   "entry_id": "AI-06",
+   "also_ids": [],
+   "headline": "OpenAI 发布 GPT-6.3 Astra：首次原生理解音视频，用量提至 3 倍",
+   "event_at": "2026-12-11T19:00:00Z",
+   "category": "foreign_ai",
+   "delta": "首次",
+   "delta_note": "OpenAI 发布 GPT-6.3 Astra，首次原生理解音视频",
+   "summary": "OpenAI 12 月 11 日发布 GPT-6.3 Astra，原生理解音频与视频，付费用户可用量提升至 6.2 的 3 倍。",
+   "next_watch": "第三方评测与用量",
+   "sources": [
+    {
+     "outlet": "OpenAI",
+     "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+     "tier": 1
+    },
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html",
+     "tier": 2
+    }
+   ],
+   "issue_url": "/issues/20261211-20261217/dashboard.html#AI-06",
+   "item_url": "/items/20261211-20261217-ai-06/"
+  }
+ ]
+}

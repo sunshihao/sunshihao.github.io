@@ -1,0 +1,30 @@
+{
+ "slug": "t-20261127-20261203-06",
+ "title": "出口合规往前推一步",
+ "first_issue": "20261127-20261203",
+ "last_issue": "20261127-20261203",
+ "updates": [
+  {
+   "issue": "20261127-20261203",
+   "uid": "20261127-20261203-tech-02",
+   "entry_id": "TECH-02",
+   "also_ids": [],
+   "headline": "英伟达扩展国安与出口管制合规，强制非美 Neocloud 装机队情报追踪",
+   "event_at": "2026-11-30T21:00:00Z",
+   "category": "foreign_tech",
+   "delta": "首次",
+   "delta_note": "英伟达 11-30 要求非美 Neocloud 部署 Fleet Intelligence，覆盖在役超过 10 万块数据中心 GPU，并新设首席合规官。",
+   "summary": "英伟达 11-30 要求非美 Neocloud 部署 Fleet Intelligence，覆盖在役超过 10 万块数据中心 GPU，并新设首席合规官。",
+   "next_watch": "",
+   "sources": [
+    {
+     "outlet": "NVIDIA Newsroom",
+     "url": "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs",
+     "tier": 1
+    }
+   ],
+   "issue_url": "/issues/20261127-20261203/dashboard.html#TECH-02",
+   "item_url": "/items/20261127-20261203-tech-02/"
+  }
+ ]
+}

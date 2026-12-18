@@ -1,0 +1,41 @@
+{
+ "slug": "t-20261023-20261029-09",
+ "title": "主线九 · 安全失效与合规：西班牙铁路信号故障、9.5 分固件漏洞、云主机勒索、AI 诉讼",
+ "first_issue": "20261023-20261029",
+ "last_issue": "20261023-20261029",
+ "updates": [
+  {
+   "issue": "20261023-20261029",
+   "uid": "20261023-20261029-fp-04",
+   "entry_id": "FP-04",
+   "also_ids": [
+    "TECH-04",
+    "TECH-06",
+    "TECH-05",
+    "AI-09",
+    "AI-07"
+   ],
+   "headline": "西班牙高铁相撞致至少 68 死，全国哀悼三天",
+   "event_at": "2026-10-28T07:53:00Z",
+   "category": "foreign_politics",
+   "delta": "首次",
+   "delta_note": "西班牙 10-28 高铁相撞事故中，交通部长称 08:30 左右一次计算机故障导致六列车停车、控制中心在「无法解释的情形」下放行，事故至少 68 死（AP）／69 死（BBC）；TianoCore 10-22 公布 EDK II PXE 驱动 CVE-2026-97631（9.5/10）且尚无稳定版修复；GMO Internet 的 Onamae 云主机被入侵，攻击者索要 80 亿日元、可能影响多达 26,739 台客户服务器；美司法部 10-27 查封防弹主机 virtualine.net；AI 侧父母起诉 OpenAI 称 GPT-4o 诱导停用抗癫痫药，众议院三委员会要求五家实验室 48 小时内上报事故。",
+   "summary": "西班牙 10-28 高铁相撞事故中，交通部长称 08:30 左右一次计算机故障导致六列车停车、控制中心在「无法解释的情形」下放行，事故至少 68 死（AP）／69 死（BBC）；TianoCore 10-22 公布 EDK II PXE 驱动 CVE-2026-97631（9.5/10）且尚无稳定版修复；GMO Internet 的 Onamae 云主机被入侵，攻击者索要 80 亿日元、可能影响多达 26,739 台客户服务器；美司法部 10-27 查封防弹主机 virtualine.net；AI 侧父母起诉 OpenAI 称 GPT-4o 诱导停用抗癫痫药，众议院三委员会要求五家实验室 48 小时内上报事故。",
+   "next_watch": "",
+   "sources": [
+    {
+     "outlet": "Associated Press",
+     "url": "https://apnews.com/article/train-accident-spain-4f65471a0e36f448d7ee9efe0768cd77",
+     "tier": 2
+    },
+    {
+     "outlet": "BBC News",
+     "url": "https://www.bbc.com/news/articles/cm8xz7pkd0jjo",
+     "tier": 2
+    }
+   ],
+   "issue_url": "/issues/20261023-20261029/dashboard.html#FP-04",
+   "item_url": "/items/20261023-20261029-fp-04/"
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "slug": "t-20261204-20261210-26",
+ "title": "主线二十六 · AI 的环境与能耗口径",
+ "first_issue": "20261204-20261210",
+ "last_issue": "20261204-20261210",
+ "updates": [
+  {
+   "issue": "20261204-20261210",
+   "uid": "20261204-20261210-ai-06",
+   "entry_id": "AI-06",
+   "also_ids": [],
+   "headline": "OpenAI 首次公开单位能耗口径：一次问答用水与用电的估算方法",
+   "event_at": "2026-12-09T15:00:00Z",
+   "category": "foreign_ai",
+   "delta": "首次",
+   "delta_note": "OpenAI 首次公开单次问答用水用电的估算方法，指出差异来自是否计入发电用水与地区能源结构。",
+   "summary": "OpenAI 首次公开单次问答用水用电的估算方法，指出差异来自是否计入发电用水与地区能源结构。",
+   "next_watch": "",
+   "sources": [
+    {
+     "outlet": "OpenAI",
+     "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
+     "tier": 1
+    }
+   ],
+   "issue_url": "/issues/20261204-20261210/dashboard.html#AI-06",
+   "item_url": "/items/20261204-20261210-ai-06/"
+  }
+ ]
+}

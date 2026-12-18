@@ -1,0 +1,35 @@
+{
+ "slug": "bis-quantum-controls",
+ "title": "美国对四类量子与半导体物项实施全球许可",
+ "first_issue": "20261211-20261217",
+ "last_issue": "20261211-20261217",
+ "updates": [
+  {
+   "issue": "20261211-20261217",
+   "uid": "20261211-20261217-tech-04",
+   "entry_id": "TECH-04",
+   "also_ids": [],
+   "headline": "美国对四类量子与半导体技术实施全球许可",
+   "event_at": "2026-12-15T13:45:00Z",
+   "category": "foreign_tech",
+   "delta": "首次",
+   "delta_note": "BIS 对四类量子与半导体物项实施全球许可",
+   "summary": "BIS 12 月 15 日生效的暂行最终规则，对大型氦制冷系统、Cryo-ECAD 软件、超稳谐振腔与背面供电软件实施全球范围许可要求。",
+   "next_watch": "2027-02-16 评论期结束",
+   "sources": [
+    {
+     "outlet": "Bureau of Industry and Security (Federal Register)",
+     "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25447/implementation-of-certain-controls-on-critical-quantum-and-semiconductor-technologies",
+     "tier": 1
+    },
+    {
+     "outlet": "Tom's Hardware",
+     "url": "https://www.tomshardware.com/tech-industry/semiconductors/u-s-imposes-worldwide-export-curbs-on-backside-power-delivery-eda-tools-and-process-node-recipes-rules-hit-intels-overseas-fabs-and-tsmc-a16-customers",
+     "tier": 3
+    }
+   ],
+   "issue_url": "/issues/20261211-20261217/dashboard.html#TECH-04",
+   "item_url": "/items/20261211-20261217-tech-04/"
+  }
+ ]
+}

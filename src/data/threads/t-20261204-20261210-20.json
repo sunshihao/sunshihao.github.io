@@ -1,0 +1,38 @@
+{
+ "slug": "t-20261204-20261210-20",
+ "title": "主线二十 · 企业财报与估值：博通翻倍、Adobe AI 收入、特斯拉与 SpaceX 谈崩",
+ "first_issue": "20261204-20261210",
+ "last_issue": "20261204-20261210",
+ "updates": [
+  {
+   "issue": "20261204-20261210",
+   "uid": "20261204-20261210-fm-03",
+   "entry_id": "FM-03",
+   "also_ids": [
+    "FM-08",
+    "FM-06"
+   ],
+   "headline": "博通第四财季营收 354 亿美元同比翻倍，AI 芯片是主引擎",
+   "event_at": "2026-12-09T21:05:00Z",
+   "category": "foreign_markets",
+   "delta": "首次",
+   "delta_note": "博通第四财季营收 354 亿美元同比增 97%；Adobe 全年 AI-first 收入超 4.5 亿美元；特斯拉与 SpaceX 因估值谈不拢终止合并，特斯拉当日跌 10.36%。",
+   "summary": "博通第四财季营收 354 亿美元同比增 97%；Adobe 全年 AI-first 收入超 4.5 亿美元；特斯拉与 SpaceX 因估值谈不拢终止合并，特斯拉当日跌 10.36%。",
+   "next_watch": "",
+   "sources": [
+    {
+     "outlet": "Broadcom（公司通稿）",
+     "url": "https://www.prnewswire.com/news-releases/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026-financial-results-and-quarterly-dividend-302962491.html",
+     "tier": 3
+    },
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/09/stocks-moving-the-most-today-live-updates.html",
+     "tier": 2
+    }
+   ],
+   "issue_url": "/issues/20261204-20261210/dashboard.html#FM-03",
+   "item_url": "/items/20261204-20261210-fm-03/"
+  }
+ ]
+}

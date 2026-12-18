@@ -1,0 +1,35 @@
+{
+ "slug": "comex-gold-1216",
+ "title": "COMEX 2 月期金结算跌 2.65% 至 3617.80 美元",
+ "first_issue": "20261211-20261217",
+ "last_issue": "20261211-20261217",
+ "updates": [
+  {
+   "issue": "20261211-20261217",
+   "uid": "20261211-20261217-fut-02",
+   "entry_id": "FUT-02",
+   "also_ids": [],
+   "headline": "COMEX 2 月期金结算跌 2.65% 至 3617.80 美元",
+   "event_at": "2026-12-16T18:30:00Z",
+   "category": "futures",
+   "delta": "首次",
+   "delta_note": "COMEX 2 月期金结算 3617.80 美元",
+   "summary": "COMEX 2 月期金 12 月 16 日结算 3617.80 美元/盎司，跌 98.30 美元，为 12 月 1 日以来最低结算。",
+   "next_watch": "美元指数与美债收益率",
+   "sources": [
+    {
+     "outlet": "Reuters",
+     "url": "https://www.kitco.com/news/off-the-wire/2026-12-16/gold-dips-two-week-low-dollar-yields-rise-fed-hike-concerns-loom",
+     "tier": 2
+    },
+    {
+     "outlet": "Daily Market Digest",
+     "url": "https://dailymarketdigest.com/article/gold-price-falls-2-65-percent-3617-dollar-21-month-high",
+     "tier": 4
+    }
+   ],
+   "issue_url": "/issues/20261211-20261217/dashboard.html#FUT-02",
+   "item_url": "/items/20261211-20261217-fut-02/"
+  }
+ ]
+}

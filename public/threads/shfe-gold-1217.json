@@ -1,0 +1,35 @@
+{
+ "slug": "shfe-gold-1217",
+ "title": "沪金主力 au2702 结算 790.6 元/克，收盘微跌 0.1%",
+ "first_issue": "20261211-20261217",
+ "last_issue": "20261211-20261217",
+ "updates": [
+  {
+   "issue": "20261211-20261217",
+   "uid": "20261211-20261217-fut-09",
+   "entry_id": "FUT-09",
+   "also_ids": [],
+   "headline": "沪金主力 au2702 结算 790.6 元/克 收盘微跌 0.1%",
+   "event_at": "2026-12-17T07:00:00Z",
+   "category": "futures",
+   "delta": "首次",
+   "delta_note": "沪金 au2702 结算 790.6 元/克",
+   "summary": "上期所黄金 au2702 合约 12 月 17 日收盘 797.5 元/克、结算价 790.6 元/克。",
+   "next_watch": "跟随 COMEX",
+   "sources": [
+    {
+     "outlet": "证券之星",
+     "url": "https://futures.stockstar.com/RB2026121700019862.shtml",
+     "tier": 4
+    },
+    {
+     "outlet": "上海期货交易所 (SHFE)",
+     "url": "https://www.shfe.com.cn/data/tradedata/future/dailydata/kx20261217.dat",
+     "tier": 1
+    }
+   ],
+   "issue_url": "/issues/20261211-20261217/dashboard.html#FUT-09",
+   "item_url": "/items/20261211-20261217-fut-09/"
+  }
+ ]
+}

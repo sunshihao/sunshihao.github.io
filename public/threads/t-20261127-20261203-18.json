@@ -1,0 +1,39 @@
+{
+ "slug": "t-20261127-20261203-18",
+ "title": "模型与算力供给",
+ "first_issue": "20261127-20261203",
+ "last_issue": "20261127-20261203",
+ "updates": [
+  {
+   "issue": "20261127-20261203",
+   "uid": "20261127-20261203-ai-04",
+   "entry_id": "AI-04",
+   "also_ids": [
+    "AI-08",
+    "AI-09",
+    "AI-10"
+   ],
+   "headline": "AWS 在 re:Invent 发布开放权重模型 Amazon Ergo",
+   "event_at": "2026-12-01T17:00:00Z",
+   "category": "foreign_ai",
+   "delta": "首次",
+   "delta_note": "AWS 发布 1.1 万亿参数开放权重模型 Ergo，谷歌把 Gemini 4 Live 首音频延迟压到 0.39 秒，Hut 8 签 18 年 72 亿美元租约，Mistral 开源嵌入模型。",
+   "summary": "AWS 发布 1.1 万亿参数开放权重模型 Ergo，谷歌把 Gemini 4 Live 首音频延迟压到 0.39 秒，Hut 8 签 18 年 72 亿美元租约，Mistral 开源嵌入模型。",
+   "next_watch": "",
+   "sources": [
+    {
+     "outlet": "Amazon (About Amazon)",
+     "url": "https://www.aboutamazon.com/amazon-ergo",
+     "tier": 1
+    },
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html",
+     "tier": 2
+    }
+   ],
+   "issue_url": "/issues/20261127-20261203/dashboard.html#AI-04",
+   "item_url": "/items/20261127-20261203-ai-04/"
+  }
+ ]
+}

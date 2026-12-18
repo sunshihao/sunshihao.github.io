@@ -1,0 +1,39 @@
+{
+ "slug": "t-20261023-20261029-07",
+ "title": "主线七 · 战事与人道：奥莱什基停火、苏丹无人机、约旦越境空袭、海地维和",
+ "first_issue": "20261023-20261029",
+ "last_issue": "20261023-20261029",
+ "updates": [
+  {
+   "issue": "20261023-20261029",
+   "uid": "20261023-20261029-fp-01",
+   "entry_id": "FP-01",
+   "also_ids": [
+    "FP-10",
+    "FP-09",
+    "FP-06"
+   ],
+   "headline": "奥莱什基局部停火进入第三天，人道车队待命周五入境",
+   "event_at": "2026-10-29T10:00:00Z",
+   "category": "foreign_politics",
+   "delta": "首次",
+   "delta_note": "俄占奥莱什基的六天局部停火自 10-27 生效、10-29 进入第三天，人道车队定于 10-30 入境，市内仍有约 2000 名居民；联合国称苏丹 10 月前三周无人机袭击致至少 306 人死亡；约旦 10-26 空袭叙利亚致平民死亡后，两国 10-27 同意成立联合安全委员会；海地把大选首轮定在 2027-07-18，萨尔瓦多已部署 2000 余名士兵。",
+   "summary": "俄占奥莱什基的六天局部停火自 10-27 生效、10-29 进入第三天，人道车队定于 10-30 入境，市内仍有约 2000 名居民；联合国称苏丹 10 月前三周无人机袭击致至少 306 人死亡；约旦 10-26 空袭叙利亚致平民死亡后，两国 10-27 同意成立联合安全委员会；海地把大选首轮定在 2027-07-18，萨尔瓦多已部署 2000 余名士兵。",
+   "next_watch": "",
+   "sources": [
+    {
+     "outlet": "Associated Press",
+     "url": "https://apnews.com/article/russia-ukraine-war-oleshky-melania-trump-putin-aab99d86fccb26294711ef40407b416c",
+     "tier": 2
+    },
+    {
+     "outlet": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/oct/29/ukraine-war-briefing-oleshky-truce-holding-and-demining-under-way-to-enable-humanitarian-corridor-kyiv-says",
+     "tier": 2
+    }
+   ],
+   "issue_url": "/issues/20261023-20261029/dashboard.html#FP-01",
+   "item_url": "/items/20261023-20261029-fp-01/"
+  }
+ ]
+}

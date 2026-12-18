@@ -1,0 +1,35 @@
+{
+ "slug": "cn-index-1211",
+ "title": "沪指 12-11 收跌 0.65% 报 3629.10 点，大消费领涨",
+ "first_issue": "20261211-20261217",
+ "last_issue": "20261211-20261217",
+ "updates": [
+  {
+   "issue": "20261211-20261217",
+   "uid": "20261211-20261217-cn-10",
+   "entry_id": "CN-10",
+   "also_ids": [],
+   "headline": "沪指12月11日收跌0.65%报3629.10点，大消费板块领涨",
+   "event_at": "2026-12-11T07:00:00Z",
+   "category": "cn_markets",
+   "delta": "首次",
+   "delta_note": "沪指 12-11 收 3629.10 点",
+   "summary": "12 月 11 日收盘，沪指跌 0.65% 报 3629.10 点，沪深两市合计成交 17142 亿元。",
+   "next_watch": "下一交易日",
+   "sources": [
+    {
+     "outlet": "上海证券报·中国证券网",
+     "url": "https://www.cs.com.cn/gppd/gsyj/2026/12/11/detail_2026121110058483.html",
+     "tier": 3
+    },
+    {
+     "outlet": "第一财经",
+     "url": "https://m.yicai.com/news/103478591.html",
+     "tier": 3
+    }
+   ],
+   "issue_url": "/issues/20261211-20261217/dashboard.html#CN-10",
+   "item_url": "/items/20261211-20261217-cn-10/"
+  }
+ ]
+}

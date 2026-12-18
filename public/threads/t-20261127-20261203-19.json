@@ -1,0 +1,37 @@
+{
+ "slug": "t-20261127-20261203-19",
+ "title": "Anthropic 主动减速",
+ "first_issue": "20261127-20261203",
+ "last_issue": "20261127-20261203",
+ "updates": [
+  {
+   "issue": "20261127-20261203",
+   "uid": "20261127-20261203-ai-06",
+   "entry_id": "AI-06",
+   "also_ids": [
+    "AI-07"
+   ],
+   "headline": "Anthropic 称未发布 Claude 模型发现格密码理论攻击方法",
+   "event_at": "2026-12-01T00:30:00Z",
+   "category": "foreign_ai",
+   "delta": "首次",
+   "delta_note": "下一代模型预训练从 11 月推迟到 1 月；同期公司称未发布模型在格密码上找到理论攻击方法。",
+   "summary": "下一代模型预训练从 11 月推迟到 1 月；同期公司称未发布模型在格密码上找到理论攻击方法。",
+   "next_watch": "",
+   "sources": [
+    {
+     "outlet": "Australian Cyber Security Centre",
+     "url": "https://www.cyber.gov.au/blog/ai-and-the-future-of-cryptography",
+     "tier": 1
+    },
+    {
+     "outlet": "Associated Press",
+     "url": "https://apnews.com/article/anthropic-encryption-cryptography-lattice-88c9148acb39fb23fc344f0f53cd1596",
+     "tier": 2
+    }
+   ],
+   "issue_url": "/issues/20261127-20261203/dashboard.html#AI-06",
+   "item_url": "/items/20261127-20261203-ai-06/"
+  }
+ ]
+}

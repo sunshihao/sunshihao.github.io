@@ -1,0 +1,46 @@
+{
+ "slug": "t-20261023-20261029-04",
+ "title": "主线四 · 美股财报与并购周：云计算撑起财报，本地生活与安防同时被私有化/并购",
+ "first_issue": "20261023-20261029",
+ "last_issue": "20261023-20261029",
+ "updates": [
+  {
+   "issue": "20261023-20261029",
+   "uid": "20261023-20261029-fm-03",
+   "entry_id": "FM-03",
+   "also_ids": [
+    "FM-04",
+    "FM-05",
+    "FM-08",
+    "FM-10",
+    "FM-09"
+   ],
+   "headline": "DoorDash 以 170 亿美元收购 Instacart",
+   "event_at": "2026-10-29T11:00:00Z",
+   "category": "foreign_markets",
+   "delta": "首次",
+   "delta_note": "微软 FY27Q1 营收 923 亿美元（+19%）、云业务 639 亿美元（+30%）；Alphabet Q3 营收 +25%、Google Cloud +103%、自由现金流为 -90.7 亿美元；DoorDash 以每股 65.00 美元、约 170 亿美元收购 Instacart（溢价 26%）；Thrive Holdings 以每股 10.00 美元、153 亿美元企业价值私有化 ADT；波音 Q3 营收 242 亿美元、GAAP 每股亏 0.26 美元。指数层面 10-28 标普 500 收 7,743.98、道指 52,475.10、纳指 26,549.85。",
+   "summary": "微软 FY27Q1 营收 923 亿美元（+19%）、云业务 639 亿美元（+30%）；Alphabet Q3 营收 +25%、Google Cloud +103%、自由现金流为 -90.7 亿美元；DoorDash 以每股 65.00 美元、约 170 亿美元收购 Instacart（溢价 26%）；Thrive Holdings 以每股 10.00 美元、153 亿美元企业价值私有化 ADT；波音 Q3 营收 242 亿美元、GAAP 每股亏 0.26 美元。指数层面 10-28 标普 500 收 7,743.98、道指 52,475.10、纳指 26,549.85。",
+   "next_watch": "",
+   "sources": [
+    {
+     "outlet": "Instacart Newsroom",
+     "url": "https://company.instacart.com/pressreleases/doordash-to-acquire-instacart-to-help-local-stores-win",
+     "tier": 1
+    },
+    {
+     "outlet": "Instacart Newsroom",
+     "url": "https://company.instacart.com/pressreleases/doordash-to-acquire-instacart-to-help-local-stores-win",
+     "tier": 1
+    },
+    {
+     "outlet": "DoorDash Newsroom",
+     "url": "https://about.doordash.com/en-us/news/doordash-to-acquire-instacart",
+     "tier": 1
+    }
+   ],
+   "issue_url": "/issues/20261023-20261029/dashboard.html#FM-03",
+   "item_url": "/items/20261023-20261029-fm-03/"
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "slug": "t-20261120-20261126-04",
+ "title": "主线四 · AI 股的两次定价",
+ "first_issue": "20261120-20261126",
+ "last_issue": "20261120-20261126",
+ "updates": [
+  {
+   "issue": "20261120-20261126",
+   "uid": "20261120-20261126-fm-01",
+   "entry_id": "FM-01",
+   "also_ids": [
+    "FM-02",
+    "FM-03"
+   ],
+   "headline": "英伟达复职首日收涨31%至165.05美元，市值增9500亿",
+   "event_at": "2026-11-23T21:00:00Z",
+   "category": "foreign_markets",
+   "delta": "首次",
+   "delta_note": "11-20 标普 500 跌 3.7% 至 6,910.39 进入技术性调整、纳指跌 5.28% → 11-23 复职带动纳指涨 6.51%、标普涨 4.73% → 11-25 道指盘中跌逾 1,100 点后收涨 0.33%。",
+   "summary": "11-20 标普 500 跌 3.7% 至 6,910.39 进入技术性调整、纳指跌 5.28% → 11-23 复职带动纳指涨 6.51%、标普涨 4.73% → 11-25 道指盘中跌逾 1,100 点后收涨 0.33%。",
+   "next_watch": "",
+   "sources": [
+    {
+     "outlet": "The Guardian",
+     "url": "https://www.theguardian.com/business/live/2026/nov/23/tech-sell-off-ai-stock-market-support-measures-deployed-south-korea-taiwan-china-ftse-nasdaq-latest-news-updates",
+     "tier": 2
+    },
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html",
+     "tier": 2
+    },
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/11/22/stock-market-today-live-updates.html",
+     "tier": 2
+    }
+   ],
+   "issue_url": "/issues/20261120-20261126/dashboard.html#FM-01",
+   "item_url": "/items/20261120-20261126-fm-01/"
+  }
+ ]
+}

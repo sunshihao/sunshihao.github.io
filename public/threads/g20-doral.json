@@ -1,0 +1,38 @@
+{
+ "slug": "g20-doral",
+ "title": "G20 迈阿密峰会：《多拉尔宣言》与美越贸易声明",
+ "first_issue": "20261211-20261217",
+ "last_issue": "20261211-20261217",
+ "updates": [
+  {
+   "issue": "20261211-20261217",
+   "uid": "20261211-20261217-fp-05",
+   "entry_id": "FP-05",
+   "also_ids": [
+    "FP-09",
+    "TECH-10"
+   ],
+   "headline": "白宫公布G20《多拉尔宣言》，全文未提乌克兰与俄罗斯",
+   "event_at": "2026-12-15T22:22:00Z",
+   "category": "foreign_politics",
+   "delta": "首次",
+   "delta_note": "G20 迈阿密峰会通过《多拉尔宣言》",
+   "summary": "白宫 12 月 15 日公布《多拉尔宣言》，全文未提乌克兰或俄罗斯；期间特朗普与苏林签署美越贸易联合声明，波音获 132 亿美元订单。",
+   "next_watch": "宣言落实与下一届主办",
+   "sources": [
+    {
+     "outlet": "The White House",
+     "url": "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/",
+     "tier": 1
+    },
+    {
+     "outlet": "Council of the European Union",
+     "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/15/g20-summit-doral-declaration-miami-united-states-14-15-december-2026/",
+     "tier": 1
+    }
+   ],
+   "issue_url": "/issues/20261211-20261217/dashboard.html#FP-05",
+   "item_url": "/items/20261211-20261217-fp-05/"
+  }
+ ]
+}

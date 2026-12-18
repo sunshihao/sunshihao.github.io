@@ -1,0 +1,35 @@
+{
+ "slug": "cn-activity-nov",
+ "title": "11 月工业增加值增 4.6%，社零增 0.5%、固定资产投资降 8.9%",
+ "first_issue": "20261211-20261217",
+ "last_issue": "20261211-20261217",
+ "updates": [
+  {
+   "issue": "20261211-20261217",
+   "uid": "20261211-20261217-cn-08",
+   "entry_id": "CN-08",
+   "also_ids": [],
+   "headline": "11月规模以上工业增加值增4.6%，社零增0.5%、固投降8.9%",
+   "event_at": "2026-12-15T02:00:00Z",
+   "category": "cn_markets",
+   "delta": "首次",
+   "delta_note": "11 月工业增加值 +4.6%、社零 +0.5%、固投 -8.9%",
+   "summary": "11 月规模以上工业增加值同比增长 4.6%，社会消费品零售总额 44096 亿元、同比增长 0.5%。",
+   "next_watch": "12 月数据",
+   "sources": [
+    {
+     "outlet": "国家统计局",
+     "url": "https://www.stats.gov.cn/sj/xwfbh/fbhwd/202612/t20261215_1966084.html",
+     "tier": 1
+    },
+    {
+     "outlet": "证券日报",
+     "url": "http://www.zqrb.cn/finance/hongguanjingji/2026-12-15/A1797298385627.html",
+     "tier": 3
+    }
+   ],
+   "issue_url": "/issues/20261211-20261217/dashboard.html#CN-08",
+   "item_url": "/items/20261211-20261217-cn-08/"
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "slug": "t-20261120-20261126-12",
+ "title": "主线十二 · 加沙停火一周年",
+ "first_issue": "20261120-20261126",
+ "last_issue": "20261120-20261126",
+ "updates": [
+  {
+   "issue": "20261120-20261126",
+   "uid": "20261120-20261126-fp-03",
+   "entry_id": "FP-03",
+   "also_ids": [],
+   "headline": "加沙停火一周年之际以军连夜空袭，单日致10人死亡",
+   "event_at": "2026-11-26T04:00:00Z",
+   "category": "foreign_politics",
+   "delta": "首次",
+   "delta_note": "以军连续第三夜空袭，单日 10 人死亡，含哈马斯政治局成员、教育部副部长 Abu Nada。",
+   "summary": "以军连续第三夜空袭，单日 10 人死亡，含哈马斯政治局成员、教育部副部长 Abu Nada。",
+   "next_watch": "",
+   "sources": [
+    {
+     "outlet": "Al Arabiya English (AFP)",
+     "url": "https://english.alarabiya.net/News/middle-east/2026/11/26/israel-kills-nine-in-gaza-including-hamasappointed-deputy-minister-officials-say",
+     "tier": 3
+    },
+    {
+     "outlet": "Associated Press",
+     "url": "https://apnews.com/article/gaza-iran-israel-uae-hormuz-november-26-2026-522676f17532b878878ff7a4347d0e31",
+     "tier": 2
+    }
+   ],
+   "issue_url": "/issues/20261120-20261126/dashboard.html#FP-03",
+   "item_url": "/items/20261120-20261126-fp-03/"
+  }
+ ]
+}

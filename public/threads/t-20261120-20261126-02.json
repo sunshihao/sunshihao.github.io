@@ -1,0 +1,38 @@
+{
+ "slug": "t-20261120-20261126-02",
+ "title": "主线二 · 国会把复职变成听证日程",
+ "first_issue": "20261120-20261126",
+ "last_issue": "20261120-20261126",
+ "updates": [
+  {
+   "issue": "20261120-20261126",
+   "uid": "20261120-20261126-fp-04",
+   "entry_id": "FP-04",
+   "also_ids": [
+    "FP-09",
+    "AI-03"
+   ],
+   "headline": "美参院银行委定12月3日听证，黄仁勋同日面对众院三委闭门笔录",
+   "event_at": "2026-11-24T15:44:00Z",
+   "category": "foreign_politics",
+   "delta": "首次",
+   "delta_note": "11-23 两党议员要求宣誓作证、民主党称动用全部调查权 → 12-01 众院三委闭门笔录、12-03 参院银行委公开听证，唯一证人 → 众院索要简报，加州总检察长、司法部与 SEC 各有调查。",
+   "summary": "11-23 两党议员要求宣誓作证、民主党称动用全部调查权 → 12-01 众院三委闭门笔录、12-03 参院银行委公开听证，唯一证人 → 众院索要简报，加州总检察长、司法部与 SEC 各有调查。",
+   "next_watch": "",
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/11/24/jensen-huang-nvidia-congress-gtc.html",
+     "tier": 2
+    },
+    {
+     "outlet": "The Hill",
+     "url": "https://thehill.com/homenews/senate/6238064-nvidia-ceo-ai-hearing-december/",
+     "tier": 3
+    }
+   ],
+   "issue_url": "/issues/20261120-20261126/dashboard.html#FP-04",
+   "item_url": "/items/20261120-20261126-fp-04/"
+  }
+ ]
+}

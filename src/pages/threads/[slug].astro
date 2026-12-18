@@ -1,0 +1,62 @@
+---
+import fs from 'node:fs';
+import path from 'node:path';
+import Base from '../../layouts/Base.astro';
+
+export function getStaticPaths() {
+  const store = path.join(process.cwd(), 'src/data/threads');
+  const files = fs.existsSync(store)
+    ? fs.readdirSync(store).filter((f) => f.endsWith('.json') && f !== 'index.json' && f !== 'slugs.json')
+    : [];
+  return files.map((f) => {
+    const d = JSON.parse(fs.readFileSync(path.join(store, f), 'utf8'));
+    return { params: { slug: d.slug }, props: { thread: d } };
+  });
+}
+
+const { thread } = Astro.props;
+const updates = (thread.updates || []).slice().sort((a, b) => String(b.issue).localeCompare(String(a.issue)));
+const latest = updates[0] || {};
+const CAT_LABEL = {
+  foreign_politics: '国外政治', foreign_markets: '国外财经', foreign_tech: '国外科技',
+  foreign_ai: '国外 AI', cn_markets: '国内股市', futures: '期货与商品',
+};
+---
+
+<Base
+  title={`${thread.title} · 事件线`}
+  description={`${thread.title}：跨期时间线，共 ${updates.length} 次更新，最近一次 ${latest.issue}（${latest.delta}）。`}
+  canonical={`/threads/${thread.slug}/`}
+>
+<div class="wrap narrow">
+  <div class="kicker">事件线 · 首次 {thread.first_issue} · 最近 {thread.last_issue}</div>
+  <h1>{thread.title}</h1>
+  <p class="lede">{latest.summary || latest.delta_note}</p>
+  <p class="meta-row">
+    <span>{updates.length} 次更新</span>
+    {latest.next_watch ? <span>下一观察：{latest.next_watch}</span> : null}
+    <span><a href={`/threads/${thread.slug}.json`}>JSON</a> · <a href={`/threads/${thread.slug}.xml`}>RSS</a></span>
+  </p>
+
+  {updates.map((u) => (
+    <article class="card" style="padding:18px 20px;margin:14px 0">
+      <div class="sub">
+        <a href={`/issues/${u.issue}/`}>{u.issue}</a>　<span class="delta">{u.delta}</span>　
+        {u.delta_note}　·　{CAT_LABEL[u.category] || u.category}
+      </div>
+      <h3 style="margin:6px 0"><a href={u.item_url}>{u.headline}</a></h3>
+      {u.summary ? <p>{u.summary}</p> : null}
+      {u.also_ids && u.also_ids.length ? <p class="sub">同一事件的其他条目：{u.also_ids.join('、')}</p> : null}
+      <p class="sub">
+        <a href={u.item_url}>条目页 →</a>　<a href={`/issues/${u.issue}/dashboard.html#${u.entry_id}`}>本期审计条目</a>
+        {(u.sources || []).slice(0, 2).map((s) => (<span>　<a href={s.url} rel="nofollow noopener" target="_blank">{s.outlet}</a></span>))}
+      </p>
+    </article>
+  ))}
+
+  <p class="meta-row" style="border:0">
+    <a href="/threads/">← 全部事件线</a>
+    <a href="/">返回总目录</a>
+  </p>
+</div>
+</Base>

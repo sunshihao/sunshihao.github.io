@@ -1,0 +1,30 @@
+{
+ "slug": "cn-consumption-tax",
+ "title": "财政部等三部门调整消费税征收环节，2027-01-01 起实施",
+ "first_issue": "20261211-20261217",
+ "last_issue": "20261211-20261217",
+ "updates": [
+  {
+   "issue": "20261211-20261217",
+   "uid": "20261211-20261217-cn-01",
+   "entry_id": "CN-01",
+   "also_ids": [],
+   "headline": "财政部等三部门调整消费税征收环节，2027年起小汽车改在零售环节征收",
+   "event_at": "2026-12-14T08:30:00Z",
+   "category": "cn_markets",
+   "delta": "首次",
+   "delta_note": "消费税征收环节调整，2027-01-01 实施",
+   "summary": "财政部、海关总署、税务总局发布 2026 年第 31 号公告，小汽车、摩托车、游艇消费税改为零售环节征收，乘用车按气缸容量设 1% 至 40% 税率。",
+   "next_watch": "2027-01-01 落地与终端价格",
+   "sources": [
+    {
+     "outlet": "中国财政部",
+     "url": "https://szs.mof.gov.cn/zhengcefabu/202612/t20261214_4006479.htm",
+     "tier": 1
+    }
+   ],
+   "issue_url": "/issues/20261211-20261217/dashboard.html#CN-01",
+   "item_url": "/items/20261211-20261217-cn-01/"
+  }
+ ]
+}
