@@ -1,0 +1,2 @@
+# U.S. imposes worldwide export curbs on backside power delivery EDA tools and process node recipes — rules hit Intel's overseas fabs and TSMC A16 customers
+The U.S. Department of Commerce's Bureau of Industry and [Security](https://www.tomshardware.com/tag/security) (BIS) on Friday [announced](https://public-inspection.federalregister.gov/2026-25447.pdf) worldwide export controls on software and technologies used to design and produce chips with backside power delivery networks (BSPDN).

@@ -1,0 +1,2 @@
+# OpenAI says GPT-6.3 Astra now natively understands video and audio
+OpenAI is [rolling out GPT-6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/) , its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and text transcripts first, [GPT-6.3 Astra](https://deploymentsafety.openai.com/gpt-6-3-astra) can process this information directly.

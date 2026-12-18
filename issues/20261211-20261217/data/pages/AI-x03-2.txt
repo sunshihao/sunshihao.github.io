@@ -1,0 +1,7 @@
+# AI labs take down Russian military recruiting scam
+Anthropic, OpenAI and Meta said Tuesday they were for the first time jointly exposing a disinformation campaign, disrupting a Russian firm that used AI tools to power a scam that duped young men into fighting in Ukraine.
+
+...
+
+Jacob Klein, head of threat intelligence at Anthropic, said it intended to continue to collaborate with other AI labs.
+"We want to try to kind of raise the bar on how to push safety across the whole industry," he said.

@@ -1,0 +1,138 @@
+# Online advertising: the Autorité fines Meta €275 million for abusive practices against independent ad verifiers | Autorité de la concurrence
+URL: https://www.autoritedelaconcurrence.fr/en/press-release/online-advertising-autorite-fines-meta-eu275-million-abusive-practices-against
+Published: 2026-12-15
+Author: Maxence Lepinoy Chargé de communication, responsable des relations avec les médias
+
+Online advertising: the Autorité fines Meta €275 million for abusive practices against independent ad verifiers | Autorité de la concurrence
+
+# Online advertising: the Autorité fines Meta €275 million for abusive practices against independent ad verifiers 
+
+Published on December 15, 2026
+
+ 
+
+### Background
+
+The Autorité de la concurrence has fined Meta for abusing its dominant position in the French market for online display advertising on social media. This market was valued at €4.18 billion in 2025 and is growing rapidly.
+
+This decision closes the proceedings on the merits opened in 2022 when Adloox (now P39 France) filed a complaint with the Autorité regarding Meta’s practices in the ad verification sector.
+
+Ad verification enables advertisers and media agencies to check that their advertising budgets are being spent effectively, including by determining whether their adverts are actually being seen by users rather than by bots, and ensuring that they are not displayed in inappropriate environments, for example alongside hateful content.
+
+Ad verification services can be provided to advertisers and media agencies directly by social media platforms or by independent third parties, namely ad verifiers. In order to offer their services on Meta’s platform, these companies must be part of Meta’s dedicated partnership programmes, which give them access to the necessary data on its advertising inventory.
+
+Considering that the absence of objective, transparent and non-discriminatory criteria for accessing Meta’s ad verification partnerships, together with Meta’s opaque admissions process, could constitute an abuse of dominant position, the Autorité issued interim measures against the platform in May 2023 (Decision 23-MC-01).
+
+While Meta complied with these measures by redefining the admissions criteria for its ad verification partnerships in July 2023 and subsequently admitting Adloox, the investigation into the merits of the case confirmed that Meta had abused its dominant position by:
+
+- imposing unfair conditions for accessing its ad verification partnerships, thereby penalising both independent ad verifiers and advertisers, who were denied the opportunity to use the verification services of their choice, even though Meta is a key player in online display advertising on social media; and
+
+- refusing to grant Adloox access to its partnerships on discriminatory grounds, thereby undermining Adloox’s competitiveness and financial position.
+
+Furthermore, these practices took place against the backdrop of the opening up of the independent ad verification market, a process actively encouraged by the EU legislator through the adoption of the Digital Markets Act (DMA). The Autorité also notes that, beyond the harm caused to the interests of independent verifiers and advertisers, these practices may have implications that go beyond the mere competitive functioning of the market, by undermining the objectives set out in the Digital Services Act (DSA), which seeks to ensure that online platforms take greater responsibility for preventing the monetisation of illegal content, hate speech and disinformation.
+
+Considering these practices to be particularly serious, given their deliberate nature, their duration and the circumstances of the company and the group to which it belongs, the Autorité has imposed a fine of €275 million on Meta.
+
+## The ad verification sector 
+
+In the online advertising sector, ad verification refers to the technical processes used to assess the quality of ad inventory or individual ad impressions. It has three main objectives, all aimed at ensuring the quality of adverts displayed online:
+
+- viewability, which consists in checking that an advert has actually been seen by a user;
+- detection of fraud and invalid traffic from machines or bots; and
+- brand safety, which is intended to verify that an advert is not displayed in an inappropriate environment, for example on pornographic websites or alongside hateful content, and brand suitability, which is intended to ensure than an advert is not displayed in an environment that does not meet the advertiser’s own criteria, generally linked to the brand’s values and strategy. 
+
+Ad verification services are offered both by social media platforms, such as Meta, in relation to their own advertising services, and by specialist independent operators, who act as trusted third parties. The two industry leaders, DoubleVerify and IAS, recorded turnover of US$572.5 million and US$474.4 million, respectively, in 2023. 
+
+To offer their services in relation to social media platforms’ ad inventory, independent ad verifiers must have access to those platforms. In the case of Meta, the “viewability” and “brand safety and suitability” partnerships under the Meta Business Partners (MBP) programme provide access to ad verification data collected by Meta via application programming interfaces (APIs) on its various social media platforms, such as Facebook and Instagram.
+
+## Interim measures issued in 2023
+
+After receiving a complaint from Adloox, which had been refused access by Meta to its “viewability” and “brand safety and suitability” partnerships, the Autorité, in Decision 23-MC-01 of 4 May 2023, found, first, that Meta may have defined criteria for accessing its partnerships that lacked objectivity and transparency and, second, that Meta’s refusal to admit Adloox could constitute a discriminatory practice.
+
+The Autorité therefore ordered Meta to publish criteria for accessing and maintaining its partnerships that complied with competition law and, in the event that Adloox’s application was accepted based on these new criteria, to grant the company access within a reasonable timeframe.
+
+Meta complied with these interim measures by redefining the admissions criteria for its “viewability” and “brand safety and suitability” partnerships in July 2023 and subsequently admitting Adloox into the MBP programme.
+
+The investigation into the merits of the case confirmed that Meta had infringed Article 102 of the Treaty on the Functioning of the European Union (TFEU) and Article L. 420-2 of the French Commercial Code (Code de commerce).
+
+## Meta’s dominant position in the market for online display advertising on social media
+
+The Autorité de la concurrence first established that, with a market share of over 60%, Meta holds a dominant position in the French market for online display advertising on social media, which constitutes a separate relevant market within the online display advertising sector. This market definition and finding of dominance were also confirmed by the European Commission in its decision of 14 November 2024, Facebook Marketplace (Case AT.40684). The French market for online display advertising on social media is growing rapidly and was valued at €4.18 billion in 2025.
+
+The market test carried out by the Investigation Services confirmed that Meta is essential to advertisers, with a majority of them stating that the platform was a vital partner for their advertising spend.
+
+## Meta abused its dominant position by imposing unfair access conditions on independent ad verifiers and discriminatorily rejecting Adloox’s request for access 
+
+- ### Imposition of unfair access conditions 
+
+Until January 2023, in the absence of any formal process for accessing the “viewability” and “brand safety and suitability” partnerships, Meta’s decision on whether or not to admit an independent ad verifier was based solely on its strategic interests, assessed in terms of the number of advertisers that wanted the verifier in question to be admitted, and the resources that Meta could allocate to admitting a new parter. Access to the partnerships was also subject to prior invitation by Meta.
+
+Although redefined by Meta in January 2023, the new “criteria” for admission to the “viewability” and “brand safety and suitability” partnerships remained opaque until being overhauled in July 2023, following the interim measures issued the Autorité. On the one hand, Meta kept its invitation system in place, enabling the platform to choose, at its discretion, the partners to be admitted. On the other hand, Meta added a list of “criteria”, which appeared to be non-objective, non-transparent and disproportionate, for new independent verifiers to access the two partnerships. 
+
+These restrictions, considered by the Autorité to be contrary to Article 102(a) TFEU and Article L. 420-2 of the French Commercial Code, penalised both independent ad verifiers and advertisers. 
+
+- ### Discriminatory treatment of Adloox
+
+Despite repeated requests from Adloox between October 2016 and August 2022, Meta refused to admit the company to its ad verification partnerships, despite Adloox being in a similar situation to the independent ad verifiers already partnering with Meta.
+
+The Autorité considered that Meta’s refusals to grant Adloox access constituted discriminatory treatment within the meaning of Article 102(c) TFEU and Article L. 420-2 of the French Commercial Code, insofar as these refusals amounted to treating an economic partner less favourably, without objective justification, despite this company being in a situation equivalent to that of the independent ad verifiers admitted to Meta’s platform.
+
+This discriminatory practice undermined Adloox’s competitiveness, placing the company at a competitive disadvantage in the independent ad verification market, as it was effectively prevented from offering services to advertisers on Meta’s platform, with none of the reasons put forward by Meta providing an objective justification. Adloox thus faced a sudden halt to its growth from 2017-2018, when Meta first refused access, followed by a drop in turnover from 2018-2019, which led the company to implement drastic cost-cutting measures, including staff redundancies. 
+
+Meta was fully aware of this risk, as confirmed in an internal email sent in 2017: “ I don’t think admitting Adloox is a strategic requirement for us, but it’ll likely kill their business”.
+
+## Particularly serious practices that harmed independent ad verifiers and advertisers
+
+Meta’s practices are particularly serious, given their deliberate nature, duration and context. 
+
+- ### Adverse effects on independent ad verifiers
+
+In a context where online display advertising on social media is vitally important for advertisers, access to Meta’s platform, which holds more than 60% of the market for online advertising on social media, appears to be essential for independent ad verifiers to remain competitive. This is all the more so given that most advertisers, in order to reduce costs, tend to use only one independent verifier for all their needs, thereby requiring their sole provider to have access to Meta’s platform.
+
+Meta’s practices are therefore likely to increase concentration in the independent ad verification market, with a reduced number of players chosen by Meta to compete for a significant share of advertisers’ verification spend.
+
+Lastly, these practices may also have implications that go beyond the mere competitive functioning of the market, by undermining the objectives set out in the DSA, which seeks to ensure that online platforms take greater responsibility for preventing the monetisation of illegal content, hate speech and disinformation. In this regard, on 3 December 2026, the Commission announced that it had reached a preliminary conclusion that Meta had breached the DSA by failing to protect Instagram and Facebook users from fraudulent adverts.
+
+- ### Adverse effects on advertisers 
+
+Meta’s practices have also harmed the interests of advertisers by unjustifiably reducing the number of independent providers from which they can chose for the verification of the quality of their adverts purchased from Meta. This limitation on the number of providers in the independent ad verification market is likely to slow innovation and improvements in service quality.
+
+Furthermore, these practices took place against a backdrop of growing concern among public authorities about the conduct of social media platforms, which effectively assess their own performance by verifying advertisers’ inventory through their own ad verification services. Certain provisions of the DMA are intended to enable advertisers to access independent verification by ensuring that independent ad verifiers can access the necessary data from platforms designated as gatekeepers.
+
+## The Autorité imposes a fine of €275,000,000 on Meta
+
+Departing from the notice on fines on the grounds that its application would result in a fine that would be disproportionate to the seriousness of the practices and would not adequately reflect the economic scale of the infringement, the Autorité has imposed a fine of €275,000,000 on Meta. 
+
+The Autorité has also ordered Meta to publish a summary of the decision in the print and online editions of the daily newspaper Le Monde and in the specialist journal Stratégies.
+
+## Decision 26-D-11 of 15 November 2026
+
+The full text of the decision (in French) will be available soon
+
+## Presentation slides
+
+See the press conference slides
+
+ Download - PDF - 2 470.32 ko 
+
+## Contact(s)
+
+ 
+
+Maxence Lepinoy
+
+Chargé de communication, responsable des relations avec les médias
+
+06 21 91 77 11
+
+ Contact us by e-mail (maxence.lepinoy@autoritedelaconcurrence.fr)
+
+## Contact(s)
+
+ 
+
+Nicola Crawford Communications Officer
+
++33155040151
+
+ Contact us by e-mail (nicola.crawford@autoritedelaconcurrence.fr)

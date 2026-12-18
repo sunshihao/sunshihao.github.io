@@ -1,0 +1,42 @@
+Toggle main menu
+[Go to the 9to5Mac home page](https://9to5mac.com/) Switch site
+
+...
+
+* [Apps](https://9to5mac.com/guides/apps/)
+* [AI](https://9to5mac.com/guides/ai/)
+* [OpenAI](https://9to5mac.com/guides/openai/)
+* [ChatGPT](https://9to5mac.com/guides/chatgpt/)
+
+# OpenAI launches Skydive, a new way to control your Mac by voice with ChatGPT
+[Avatar for Zac Hall](https://9to5mac.com/author/apollozac/) [Zac Hall](https://9to5mac.com/author/apollozac/) | Dec 14 2026 - 11:33 am PT
+0 Comments
+Following [this morning’s “Dive in” teaser](https://9to5mac.com/2026/12/14/openai-teases-mysterious-livestream-announcement-today-dive-in/) , OpenAI has unveiled Skydive, a new feature in ChatGPT for Mac. OpenAI says Skydive can often get to work before you’ve even finished telling it what to do.
+
+## How Skydive works in ChatGPT for Mac
+Back in April, OpenAI [added background computer use to Codex for Mac](https://9to5mac.com/2026/04/16/openais-codex-app-adds-three-key-features-for-expanding-beyond-agentic-coding/) . That gave Codex its own set of cursors so it could use one app while you worked in another.
+With Skydive, you can give ChatGPT directions by voice or text as it clicks and types on your Mac.
+For example, imagine asking ChatGPT to add a layer mask to a photo. A few clicks in, you change your mind.
+“Wait, can you show me how to do that?”
+Skydive can actually circle the button you need to click, right in your photo editing app.
+ChatGPT previously relied on a series of screenshots to see your Mac. Skydive gets a live video feed of your entire desktop, which OpenAI says it doesn’t save or use for training.
+Skydive uses GPT-6.1 Terra as the model at launch. On Friday, OpenAI released its latest flagship model, [GPT-6.3 Astra](https://9to5mac.com/2026/12/11/openai-gpt-6-3-astra-announcement/) .
+> You speak. Skydive does.Introducing Skydive in ChatGPT: a whole new way of using your computer. Just tell it what you want, by speaking or typing, and watch it happen at lightning speed.Rolling out today in the ChatGPT desktop app for macOS to Pro users outside the EEA, UK,… [pic.twitter.com/ZPcwFNgi4P](https://t.co/ZPcwFNgi4P)— OpenAI (@OpenAI) [December 14, 2026](https://x.com/OpenAI/status/2132557293476823050?ref_src=twsrc%5Etfw)
+Skydive is rolling out today to ChatGPT Pro subscribers outside the European Economic Area, UK, and Switzerland, and to Business Premium users worldwide.
+To get started, click the new icon next to your profile in the latest version of ChatGPT for Mac.
+
+...
+
+[Beats USB-A to USB-C Cable | The official CarPlay cable](https://amzn.to/4mpKs7K)
+[Add 9to5Mac as a preferred source on Google Add 9to5Mac as a preferred source on Google](https://google.com/preferences/source?q=https://9to5mac.com)
+
+...
+
+## Guides
+[Apps ### Apps Lead the curve on tomorrow’s iOS and Mac app h…](https://9to5mac.com/guides/apps/)
+[AI ### AI](https://9to5mac.com/guides/ai/)
+
+...
+
+## Author
+Zac Hall is a Senior Editor, covering Apple, apps, and AI. He joined 9to5Mac in 2013.

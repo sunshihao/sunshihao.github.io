@@ -1,0 +1,232 @@
+# EUR-Lex - 62025TJ0015 - EN - EUR-Lex
+URL: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A62025TJ0015
+Published: 2026-12-16
+
+EUR-Lex - 62025TJ0015 - EN - EUR-Lex
+
+Judgment of the General Court (Seventh Chamber, sitting with five Judges) of 16 December 2026. Nvidia Corp. v European Commission. Competition – Mergers – Information and communication technology sector – Article 22(1) of Regulation (EC) No 139/2004 – Referral request to the Commission from a national authority competent to examine the concentration based on call-in powers – Time limit for submitting the referral request – Concept of ‘made known’ – Commission decision to examine the concentration – Call-in powers of Member State competition authorities. Case T-15/25.
+
+ JUDGMENT OF THE GENERAL COURT (Seventh Chamber, sitting with five Judges)
+
+16 December 2026 ( *1 )
+
+(Competition – Mergers – Information and communication technology sector – Article 22(1) of Regulation (EC) No 139/2004 – Referral request to the Commission from a national authority competent to examine the concentration based on call-in powers – Time limit for submitting the referral request – Concept of ‘made known’ – Commission decision to examine the concentration – Call-in powers of Member State competition authorities)
+
+In Case T‑15/25,
+
+ Nvidia Corp., established in Santa Clara, California (United States), represented by F. González Díaz, A. Magraner Oliver, T. Verheyden, lawyers, and P. Stuart, Barrister-at-Law,
+
+applicant,
+
+supported by
+
+ Chamber of Progress, represented by E. Barbier de La Serre and A.‑S. Perraut, lawyers,
+
+intervener,
+
+v
+
+ European Commission, represented by S. Baches Opi, P. Berghe and B. Cullen, acting as Agents,
+
+defendant,
+
+supported by
+
+ Kingdom of Belgium, represented by M. Van Regemorter and P. Cottin, acting as Agents,
+
+by
+
+ Hellenic Republic, represented by K. Boskovits, acting as Agent,
+
+by
+
+ Kingdom of Spain, represented by M. Morales Puerta and A. Gavela Llopis, acting as Agents,
+
+by
+
+ French Republic, represented by B. Dourthe, T. Lechevallier and B. Travard, acting as Agents,
+
+by
+
+ Italian Republic, represented by S. Fiorentino, acting as Agent, and by D. D’Alberti and P. Fernandes, avvocati dello stato,
+
+by
+
+ Republic of Latvia, represented by K. Pommere, J. Davidoviča and S. Zellis, acting as Agents,
+
+by
+
+ Kingdom of the Netherlands, represented by M. Bulterman, C. Schillemans, E. Besselink and J. Langer, acting as Agents,
+
+by
+
+ Portuguese Republic, represented by P. Barros da Costa, C. Alves, A. Nogueira and L. Bordalo e Sá, acting as Agents,
+
+and by
+
+ Kingdom of Norway, represented by K. Aarvik, H. Schulstad and O. Nordén, acting as Agents,
+
+interveners,
+
+THE GENERAL COURT (Seventh Chamber, sitting with five Judges),
+
+composed of K. Kecsmár, President, L. Madise, P. Nihoul, U. Öberg (Rapporteur), and L. Truchot, Judges,
+
+Registrar: I. Kurme, Administrator,
+
+having regard to the written part of the procedure,
+
+further to the hearing on 11 March 2026,
+
+gives the following
+
+ Judgment 
+
+| 1 | By its action under Article 263 TFEU, the applicant, Nvidia Corp., seeks the annulment of the European Commission decision of 31 October 2024, pursuant to Article 22(3) of Council Regulation (EC) No 139/2004 of 20 January 2004 on the control of concentrations between undertakings (OJ 2004 L 24, p. 1), and Article 57 of the Agreement on the European Economic Area (EEA), by which the Commission accepted the referral request by the Autorità Garante della Concorrenza e del Mercato (AGCM, the Competition and Market Authority, Italy) in relation to the acquisition of exclusive control over Run:ai Labs Ltd (‘Run:ai’) by the applicant (Case M.11766 – Nvidia / Run:ai) (‘the contested decision’). |
+| --- | --- |
+
+ The undertakings concerned and the concentration at issue 
+
+| 2 | The applicant is a publicly traded company active in the information and communication technology sector, established in the United States, that designs and supplies accelerated computing platforms including Graphics Processing Units for gaming, data centres and other applications. |
+| --- | --- |
+
+| 3 | Run:ai is a start-up incorporated under Israeli law, founded in 2018, that develops software that helps its customers schedule workloads on clusters of the applicant’s Graphics Processing Units for use in datacentres. In 2023, Run:ai generated an EEA-wide turnover of less than EUR 500000, of which less than EUR 30000 was generated in Italy, and a worldwide turnover of less than EUR 5 million. |
+| --- | --- |
+
+| 4 | On 19 April 2024, the applicant and Run:ai signed a merger agreement relating to the acquisition of exclusive control by the applicant over Run:ai (‘the concentration at issue’). |
+| --- | --- |
+
+| 5 | The concentration at issue did not have a European dimension for the purposes of Article 1 of Regulation No 139/2004 and was therefore not notified to the Commission, in accordance with Article 4(1) of that regulation. |
+| --- | --- |
+
+| 6 | On 24 April 2024, the applicant issued a press release announcing the concentration at issue. |
+| --- | --- |
+
+ The referral request to the Commission 
+
+| 7 | On 15 May and 19 June 2024, the Commission sent the applicant requests for information relating to the concentration at issue (respectively, ‘RFI 1’ and ‘RFI 2’) ‘in the context of a potential application of Article 22 of [Regulation No 139/2004] to the [concentration at issue]’. The applicant responded to RFIs 1 and 2 on 10 June 2024 and 17 July 2024, respectively. |
+| --- | --- |
+
+| 8 | On 17 July 2024, the Commission shared the applicant’s responses to RFIs 1 and 2 with the AGCM. On 18 July 2024, the Commission had a telephone call with the AGCM. |
+| --- | --- |
+
+| 9 | On 19 July 2024, following the exchanges initiated by the Commission, the AGCM sent the applicant a request for information, to be answered by 29 July 2024. The request for information was addressed to the applicant’s Chief Executive Officer (CEO) and to a generic email address under an Italian domain name. |
+| --- | --- |
+
+| 10 | The applicant did not reply to the request for information of 19 July 2024. At the hearing, the applicant clarified that it did not receive that request, as the generic email address to which it was sent was not monitored. |
+| --- | --- |
+
+| 11 | On 31 July 2024, ‘in line with the [Commission]’s commitment to ensure effective and fair competition on AI markets’, the Commission’s Director-General of the Directorate-General ‘Competition’ sent a letter to the AGCM informing it of the concentration at issue ‘to give [that authority] an opportunity to assess and determine whether it could be appropriate to exercise the powers, conferred on it under national law, to assert jurisdiction over the transaction’. |
+| --- | --- |
+
+| 12 | On 6 August 2024, the AGCM called in the concentration at issue for review pursuant to Article 16(1-bis) of the legge No 287 – norme per la tutela della concorrenza e del mercato (Law No 287 adopting provisions for the protection of competition and the market) of 10 October 1990 (GURI No 240 of 13 October 1990, p. 3, ‘the Italian Law on competition (Law No 287)’). |
+| --- | --- |
+
+| 13 | In accordance with Article 16(1-bis) of the Italian Law on competition (Law No 287), which provides for an alternative to the compulsory notification thresholds laid down in Article 16 of that law, the AGCM may call in a concentration for review if, first, the combined turnover in Italy of all the undertakings concerned exceeds EUR 492 million, the individual turnover in Italy of at least two of the undertakings concerned exceeds EUR 30 million, or the combined worldwide turnover of all the undertakings concerned exceeds EUR 5 billion, second, there are genuine risks to competition on the national market, or on a substantial part of it, taking into account also the detrimental effects on the development and growth of small businesses pursuing innovative strategies, and, third, no more than six months have elapsed since the transaction was completed. |
+| --- | --- |
+
+| 14 | On 7 August 2024, the AGCM informed the applicant of its decision, referred to in paragraph 12 above. It formally notified the applicant of that decision on 12 August 2024. |
+| --- | --- |
+
+| 15 | On 11 September 2024, the applicant notified the concentration at issue to the AGCM without prejudice to its position that the AGCM ‘d[id] not have jurisdiction to review the [concentration at issue] and with [Nvidia] reserving all rights and prerogatives in that respect’. |
+| --- | --- |
+
+| 16 | On 30 September 2024, the AGCM asked the Commission, pursuant to Article 22(1) of Regulation No 139/2004, to examine the concentration at issue (‘the referral request’). On 1 October 2024, the Commission, in accordance with Article 22(2) of Regulation No 139/2004, informed the national competition authorities and the European Free Trade Association (EFTA) Surveillance Authority of that request. On the same day, the Commission informed the applicant and Run:ai of the referral request, stating that the concentration at issue could not be implemented. |
+| --- | --- |
+
+| 17 | On 15 and 25 October 2024, the applicant submitted observations to the Commission opposing the referral request. |
+| --- | --- |
+
+| 18 | By the contested decision, the Commission accepted the referral request. |
+| --- | --- |
+
+| 19 | On 15 November 2024, the applicant notified the concentration at issue to the Commission. |
+| --- | --- |
+
+| 20 | On 20 December 2024, the Commission unconditionally cleared the concentration at issue pursuant to Article 6(1)(b) of Regulation No 139/2004. |
+| --- | --- |
+
+ The contested decision 
+
+| 21 | By the contested decision, the Commission accepted the referral request. |
+| --- | --- |
+
+| 22 | On the one hand, the Commission found that the referral request had been submitted by a Member State that was competent to review the concentration at issue pursuant to its national merger control system and within the 15-working day time limit laid down in the second subparagraph of Article 22(1) of Regulation No 139/2004. In that regard, the Commission considered that Article 16(1-bis) of the Italian Law on competition (Law No 287) prima facie allowed the AGCM to call in the concentration at issue. In addition, the Commission considered that the starting point for the time limit of 15 working days was the date on which the applicant and Run:ai had notified the concentration at issue to the AGCM. |
+| --- | --- |
+
+| 23 | On the other hand, the Commission found that the concentration at issue met the criteria set out in Article 22(1) of Regulation No 139/2004, with the result that the Italian Republic could request the Commission to examine that concentration, even though it did not have a European dimension. |
+| --- | --- |
+
+ Forms of order sought 
+
+| 24 | The applicant, supported by Chamber of Progress, claims that the Court should: – annul the contested decision; – order the Commission to pay the costs, except those incurred by the intervening Member States, which must be borne by those Member States themselves. |
+| --- | --- |
+
+| 25 | The Commission, supported by the Kingdom of Belgium, the Hellenic Republic, the Kingdom of Spain, the French Republic, the Italian Republic, the Kingdom of the Netherlands, the Portuguese Republic and the Kingdom of Norway, contends, in essence, that the Court should: – dismiss the application as inadmissible: – in the alternative, dismiss the application as unfounded; – order the applicant to pay the costs. |
+| --- | --- |
+
+ Admissibility 
+
+| 26 | Without formally raising an objection of inadmissibility under Article 130(1) of the Rules of Procedure of General Court, the Commission, supported by the French Republic, the Italian Republic, the Kingdom of the Netherlands, the Portuguese Republic and the Kingdom of Spain, contends that the applicant does not have a present and vested interest in bringing proceedings. It submits that, first, as the Commission unconditionally cleared the concentration at issue, annulment of the contested decision is not capable of procuring any benefit to the applicant; second, any future repetition of the alleged illegality is inherently uncertain and therefore hypothetical; and, third, the applicant’s argument that its action is admissible based on its possibility of bringing an action for damages is inadmissible as this argument was raised for the first time only in the applicant’s reply. |
+| --- | --- |
+
+| 27 | The applicant, supported by Chamber of Progress, submits that the present action is admissible. |
+| --- | --- |
+
+| 28 | It is settled case-law that in order for an applicant to be able to bring an action for annulment before the EU Courts, the applicant must have an interest in bringing proceedings, namely an interest in having the contested measure annulled. Such an interest presupposes that the annulment of the contested measure is in itself capable of having legal consequences and that the action may thus, if successful, procure an advantage for the party who brought it (see, to that effect, judgments of 21 December 2011, ACEA v Commission, C‑319/09 P, not published, EU:C:2011:857, paragraph 67 and the case-law cited, and of 27 February 2014, Stichting Woonlinie and Others v Commission, C‑133/12 P, EU:C:2014:105, paragraph 54 and the case-law cited). |
+| --- | --- |
+
+| 29 | A party retains its interest in continuing an action for annulment where that action may constitute the basis of an action for damages. The possibility of an action for damages suffices to justify such an interest in bringing proceedings, in so far as that interest is not hypothetical (see judgment of 15 July 2025, ECB and Commission v Corneli, C‑777/22 P and C‑789/22 P, EU:C:2025:580, paragraph 94 and the case-law cited). |
+| --- | --- |
+
+| 30 | An applicant’s interest in bringing proceedings does not necessarily disappear on account of the fact that the act challenged has ceased to produce effects during the proceedings, or, as the Commission contends in the present case, on the basis that the Commission has unconditionally cleared the concentration which is the subject of a referral request under Article 22 of Regulation No 139/2004. Indeed, an applicant may retain an interest in obtaining a declaration that the act in question is unlawful for the period during which it was applicable and had effect, and such a declaration continues to be at least of interest as a basis for a possible action for damages (see, to that effect, judgment of 12 December 2024, Nemea Bank v ECB and Others, C‑181/22 P, EU:C:2024:1020, paragraph 41 and the case-law cited). |
+| --- | --- |
+
+| 31 | In the present case, on 1 October 2024, the Commission informed the applicant and Run:ai of the referral request, indicating that the concentration at issue could not be implemented. On 31 October 2024, by the contested decision, the Commission accepted that request. The applicant then notified the concentration at issue to the Commission on 15 November 2024, which unconditionally cleared that concentration on 20 December 2024. |
+| --- | --- |
+
+| 32 | As such, pursuant to the standstill obligation laid down in Article 7 of Regulation No 139/2004, read in conjunction with the second sentence of the first subparagraph of Article 22(4) of that regulation, the applicant was barred from implementing the concentration at issue between 1 October 2024 and 20 December 2024. |
+| --- | --- |
+
+| 33 | In that regard, it follows from the Italian Law on competition (Law No 287) that concentrations which are called in by the AGCM pursuant to Article 16(1-bis) of that law are not, on that basis, automatically subject to a standstill obligation. Pursuant to Article 17 of the Italian Law on competition (Law No 287), the AGCM ‘may order’ suspension of the implementation of a concentration until the investigation has been completed. |
+| --- | --- |
+
+| 34 | Moreover, it follows from the case file that, as of 26 November 2024 at the latest, the concentration at issue was no longer subject to a similar standstill obligation in any other jurisdiction. |
+| --- | --- |
+
+| 35 | In that regard, the applicant submits that the statutory waiting period in the United States expired on 26 October 2024, following which it agreed to suspend the implementation of the concentration at issue until 25 November 2024. The Commission has not produced any evidence that could call into question the accuracy of these statements. |
+| --- | --- |
+
+| 36 | Absent the contested decision, the applicant could therefore have closed the transaction on 26 November 2024 at the latest. |
+| --- | --- |
+
+| 37 | In addition, the contested decision had adverse legal effects on the applicant by subjecting the applicant to an administrative burden and a number of costs not originally envisaged, by requiring the applicant to notify the concentration at issue to the Commission and to respond to its requests for information. |
+| --- | --- |
+
+| 38 | Accordingly, the applicant has established that it has a present and vested interest in bringing the present action based on the possibility of bringing an action for damages against the European Union for the harm caused by the contested decision, should it be considered unlawful. |
+| --- | --- |
+
+| 39 | That conclusion is not called into question by the Commission’s plea of inadmissibility, which alleges that the applicant did not raise the possibility of bringing an action for damages in its application and therefore that it is inadmissible under Article 84(1) of the Rules of Procedure. |
+| --- | --- |
+
+| 40 | In that regard, Article 84(1) of the Rules of Procedure provides that no new plea in law may be introduced in the course of proceedings unless it is based on matters of law or of fact which come to light in the course of the procedure. |
+| --- | --- |
+
+| 41 | However, a plea or an argument which may be regarded as amplifying a plea put forward previously, whether directly or by implication, in the original application and which is closely connected therewith must be declared admissible (judgment of 11 July 2013, Ziegler v Commission, C‑439/11 P, EU:C:2013:513, paragraph 46). |
+| --- | --- |
+
+| 42 | In the present case, the applicant’s argument on the possibility of bringing an action for damages does not constitute a new plea in law or, as argued by the Commission, a new argument, but seeks to respond to the argument raised by the Commission in its defence, that the applicant does not have a present and vested interest in bringing proceedings. As a result, such an argument cannot be dismissed as inadmissible within the meaning of Article 84(1) of the Rules of Procedure. |
+| --- | --- |
+
+| 43 | Therefore, the applicant has a present and vested interest in bringing the present action, aimed at clarifying whether the contested decision was unlawful ab initio, in so far as, under that hypothesis, it would then have the possibility of bringing an action for damages. |
+| --- | --- |
+
+| 44 | The applicant submits that it also has a present and vested interest in obtaining clarity as to whether the contested decision and its consequences are lawful. Moreover, the applicant claims that it has a present and vested interest in preventing repetition of the illegality, in a context where, as a multinational corporation operating in a dynamic environment, the applicant is likely to pursue further acquisitions in the future. |
+| --- | --- |
+
+| 45 | The Commission argues that the future repetition of the alleged illegality is inevitably uncertain and, therefore, hypothetical. According to the Commission, the case-law relied upon by the applicant concerns instances in which either future repetitions of the illegality were likely to materialise or where the decision had a negative impact on the applicants’ legal position. |
+| --- | --- |
+
+| 46 | In this regard, an applicant may retain an interest in claiming the annulment of an act of an EU institution to prevent its alleged unlawfulness recurring in the future (see judgment of 7 June 2007, Wunenburger v Commission, C‑362/05 P, 
+
+[Showing characters 0 to 19992. Call web_fetch_exa with this URL and offset=19992 to read more.]

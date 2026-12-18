@@ -1,0 +1,114 @@
+Skip to main content [Oracle Corporation Logo](https://www.oracle.com/)
+
+...
+
+# News details
+## Oracle announces Strong Q2 Results, beating revenue guidance by nearly $1 billion
+December 14, 2026
+* Q2 Total Revenues up 38% in USD and constant currency to $22.1 billion
+* Q2 Total Cloud Revenues up 80% in USD and constant currency to $14.3 billion
++ Q2 Cloud Infra (IaaS) Revenue up 146% in USD and constant currency to $10.0 billion
++ Q2 Cloud Apps (SaaS) Revenue up 10% in USD and constant currency to $4.3 billion
+* Q2 GAAP earnings per share of $1.58 and Q2 Non-GAAP earnings per share of $2.04.
+Excluding a one-time gain in Q2 FY26 ¹ non-GAAP earnings rose 33% in USD and constant currency
+* Remaining Performance Obligations or RPO up $115 billion year-over-year to $638 billion
+* New Cloud Infrastructure contracts totaling $42 billion signed with Google, Meta and other customers during the quarter
+* Completed gigawatt-scale AI datacenter ahead of schedule in Abilene, Texas
+AUSTIN, Texas , Dec. 14, 2026 /PRNewswire/ -- Oracle Corporation (NYSE: ORCL) today announced Q2 FY27 results with strong revenue and profit growth. Total quarterly revenues increased 38% to $22.1 billion driven by continued strong execution in infrastructure, with early delivery to key customers, and double-digit growth in cloud applications. Cloud revenues (IaaS + SaaS) increased 80% to $14.3 billion.
+Cloud Infrastructure (IaaS) grew 146% to $10.0 billion and Cloud Applications (SaaS) grew 10% to $4.3 billion. Software revenues were down 4% to $5.6 billion and Hardware revenues were down 7% to $0.7 billion, reflecting our customers' continuing migration from on-premises to the Cloud. Services revenues were down 2% to $1.4 billion.
+Oracle's GAAP operating income was up 57% to $7.4 billion and non-GAAP operating income was up 39% to $9.3 billion, driven by continued broad-based demand in Cloud Infrastructure and Cloud Applications. Non-GAAP earnings per share reached $2.04, up 33% in USD and constant currency (excluding a one-time gain in Q2 FY26) ¹ .
+Oracle is also today announcing the completion of its gigawatt-scale AI datacenter campus in Abilene, Texas, a major milestone in its cloud infrastructure growth plan. Early delivery of cloud capacity to customers, including Abilene, contributed to this quarter's rapid cloud revenue growth.
+Oracle generated Q2 operating cash flow of $6.4 billion, up 210%. Early delivery of datacenter capacity brought forward related capital expenditures. Free cash flow for the quarter was negative $24.4 billion reflecting the accelerated capital expenditures.
+Oracle does not expect this shift in capital expenditures timing to impact overall spending for the full year and reaffirms its full-year fiscal 2027 capital expenditures guidance of $90 to $95 billion and net cash outlay for capital expenditures of approximately $70 billion ² .
+Based on the timing of capital expenditures, customer prepayments and vendor financing, the company expects free cash flow in the second half of fiscal 2027 (2H FY27) to be approximately negative $5 billion.
+**Remaining Performance Obligations
+** Remaining Performance Obligations, or RPO, ended the quarter at $638 billion, up $115 billion year-over-year. Customer demand remained very strong. During the quarter, new Cloud Infrastructure contracts totaling $42 billion were signed with Google, Meta and several other customers.
+**Capital Investment Program and Capital Funding
+** During Q2 FY 2027, Oracle completed concurrent underwritten public offerings of common stock and senior notes, raising $20 billion in combined gross proceeds. The offerings comprised approximately $10 billion from the issuance of 86.2 million shares of common stock at $116.00 per share and $10 billion of senior notes.
+These offerings completed the $20 billion capital markets raise outlined at Investor Day. With these issuances complete, Oracle confirms that it is fully funded for its fiscal 2027 through fiscal 2030 investment cycle, excluding refinancing of existing debt.
+All contractual agreements needed to support the ~50% reduction in capital requirements outlined by the company at its Investor Day are fully in place.
+While it transitions back to positive free cash flow from Q2 FY 2027 through second half of FY 2028, Oracle expects to defer approximately $110 billion in upfront cash outlays through $40 billion in contracted customer prepayments, $45 billion in contracted customer provided hardware, and $25 billion in contracted vendor financing.
+Together, these arrangements substantially reduce Oracle's upfront capital funding requirements and better align cash outflows with cash generated from customer contracts. Current contractually committed customer prepayments and vendor financing are in excess of $110 billion and will continue to offset capital expenditures into FY 2029 and beyond.
+Oracle reaffirms the medium-term outlook presented at Investor Day. The company expects to reach free cash flow positive during the second half of its fiscal year 2028 and is targeting more than $30 billion in free cash flow in fiscal year 2029.
+Oracle continues to expect total revenue of $225 billion or more in fiscal year 2030, representing a compound annual growth rate of more than 35% from fiscal 2026 through fiscal 2030.
+**Guidance for Q3 FY 2027
+** Oracle is providing the following forward-looking guidance for Q3 FY 2027:
+* Total revenues are expected to grow between 38% and 42% in constant currency and between 36% and 40% in USD.
+* Total Cloud revenue is expected to grow between 77% and 83% in constant currency and between 75% and 81% in USD.
+* Non-GAAP earnings per share ³ is expected to be between $2.07 and $2.15 in constant currency and between $2.03 and $2.11 in USD.
+**Guidance for Full FY 2027
+** For fiscal year 2027, Oracle continues to expect total revenue above $90 billion and non-GAAP earnings per share ⁴ above $8.10.
+**Common Stock Quarterly Dividend
+** The board of directors declared a quarterly cash dividend of $0.50 per share of outstanding common stock. This dividend will be paid to stockholders of record as of the close of business on January 8, 2027, with a payment date of January 25, 2027.
+
+...
+
+| **Footnotes** |
+|  |
+| ¹ Fiscal Q2 2026 non-GAAP earnings per share benefited from a $2.7 billion pre-tax gain in the sale of Oracle's interest in Ampere chip company. |
+| ² Net cash outlay for capital expenditures is defined as capital expenditures, less short-term financing cash flow related to capital expenditures, customer prepayments, and long-term supplier financing for capital expenditures, net of repayments and principal payments. |
+| ⁴ Fiscal year 2027 non-GAAP earnings per share guidance assumes approximately 3.1 billion diluted weighted-average common shares outstanding. |
+
+...
+
+**"Safe Harbor" Statement:** Statements in this press release relating to future plans, expectations, beliefs, intentions and prospects, including statements regarding the timing and amount of our capital expenditures and related net cash outlays, the expected effect of accelerated spending on full-year capital expenditures, the sufficiency of our funding for the fiscal year 2027 through fiscal year 2030
+
+...
+
+Movements in international currencies relative to the United States dollar during the three months ended November 30, 2026 compared with the corresponding prior year period decreased our total operating expenses by 1 percentage point. |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |
+|**ORACLE CORPORATION** | | | | | | | | | |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|**Q2 FISCAL 2027 FINANCIAL RESULTS** | | | | | | | | | |
+|**RECONCILIATION OF SELECTED GAAP MEASURES TO NON-GAAP MEASURES (1)** | | | | | | | | | |
+|**($ in millions, except per share data)** | | | | | | | | | |
+
+...
+
+The difference in our GAAP and non-GAAP tax rates in each of the second quarters of fiscal 2027 and 2026 was primarily due to the net tax effects related to stock-based compensation expense, amortization of intangible assets and restructuring and other expenses, partially offset by the net deferred tax effects related to an income tax benefit that was previously recorded due to the partial realignment of
+
+...
+
+| **ORACLE CORPORATION** |  |  |  |  |  |  |  |  |
+| **Q2 FISCAL 2027 YEAR TO DATE FINANCIAL RESULTS** |  |  |  |  |  |  |  |  |
+| **CONDENSED CONSOLIDATED STATEMENTS OF OPERATIONS** |  |  |  |  |  |  |  |  |
+| **($ in millions, except per share data)** |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |
+|  |  | **Six Months Ended November 30,** |  |  |  |  | **% Increase** |  |
+|  |  | **% Increase** | **(Decrease)** |  |  |  |  |  |
+|  |  | **2026** | **% of** | **2025** | **% of** | **(Decrease)** | **in Constant** |  |
+|  |  | **Revenues** | **Revenues** | **in US $** | **Currency (1)** |  |  |  |
+| **REVENUES** |  |  |  |  |  |  |  |  |
+|  | Cloud | $ 25,936 | 63 % | $ 15,162 | 49 % | 71 % | 71 % |  |
+|  | Software | 11,187 | 27 % | 11,598 | 37 % | (4 %) | (3 %) |  |
+|  | Hardware | 1,496 | 3 % | 1,446 | 5 % | 3 % | 4 % |  |
+|  | Services | 2,815 | 7 % | 2,777 | 9 % | 1 % | 2 % |  |
+
+...
+
+Movements in international currencies relative to the United States dollar during the six months ended November 30, 2026 compared with the corresponding prior year period decreased our total operating expenses by 1 percentage point. |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |
+| (2) | Provision for income taxes for the six months ended November 30, 2025 includes the impact of the U.S. One, Big, Beautiful Bill Act, which was signed into law on July 4, 2025. |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |
+
+...
+
+|(1) To supplement our statements of cash flows presented on a GAAP basis, we use non-GAAP measures of cash flows to analyze cash flow generated from operations. We believe free cash flow is also useful as one of the bases for comparing our performance with our competitors.
+The presentation of non-GAAP free cash flow is not meant to be considered in isolation or as an alternative to net income as an indicator of our performance, or as an alternative to cash flows from operating activities as a measure of liquidity. | | | | | | | | | | |
+| | | | | | | | | | | | |
+| | | | | | | | | | | | | |
+| | | | | | | | | | | | | |
+|**ORACLE CORPORATION** | | | | | | | | | |
+
+...
+
+**APPENDIX A**
+**ORACLE CORPORATION
+Q2 FISCAL 2027 FINANCIAL RESULTS
+EXPLANATION OF NON-GAAP MEASURES**
+
+...
+
+Cision View original content to download multimedia: https://www.prnewswire.com/news-releases/oracle-announces-strong-q2-results-beating-revenue-guidance-by-nearly-1-billion-302966986.html
+SOURCE Oracle
+[View All News](https://investor.oracle.com/investor-news/default.aspx)

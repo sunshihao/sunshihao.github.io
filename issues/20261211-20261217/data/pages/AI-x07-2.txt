@@ -1,0 +1,64 @@
+# Mistral takes aim at China’s open AI dominance with two new models | TechCrunch
+URL: https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/
+Published: 2026-12-17
+Author: Rebecca Bellan
+
+Mistral takes aim at China’s open AI dominance with two new models | TechCrunch
+
+Image Credits: Photo by Thomas Fuller/NurPhoto / Getty Images
+
+# Mistral takes aim at China’s open AI dominance with two new models
+
+ Rebecca Bellan 
+
+10:29 AM PST · December 17, 2026
+
+French AI startup Mistral released two new open-weight models on Thursday — Mistral Nano and Mistral Flash 5. The latter, says VP of Science Pierre Stock, is on par with Chinese AI giant DeepSeek’s latest model, released earlier this week.
+
+“These two models significantly advance the frontier of open-weight models,” Stock told TechCrunch. “The level of intelligence you get is unprecedented for the size of the models.” 
+
+The release comes just four months after the launch of its latest flagship model Mistral Flash 4, and could put Mistral ahead of Chinese competitors with two models that are cheap to run and highly capable. 
+
+Mistral Nano is just a tenth of the size of standard frontier models, yet it outperforms larger models like Thinking Machines’s Inkling 2 Small by “a good margin with six times fewer parameters,” said Stock. He also noted that Mistral Nano is on par, performance-wise, with Anthropic’s Claude Haiku 5.5. 
+
+Mistral’s latest models are more efficient than many competitors, per Artificial Analysis. Image Credits: Mistral
+
+According to an evaluation from Artificial Analysis, Flash 5 even beats Amazon’s impressive new Ergo model on the intelligence index. 
+
+As for the Chinese competition, Mistral Flash 5 is on par with DeepSeek’s V4.1 Flash, but not yet as capable as Moonshot’s Kimi K3.1. But at 422B parameters, Mistral’s latest model is seven times smaller than Kimi, which might give businesses a reason to switch, said Stock.
+
+Both models were pre-trained from scratch in collaboration with Nvidia, which Stock says was necessary for the novel architecture. The executive said Mistral put a lot of emphasis on the models’ “attention mechanism” to make them more suited for long and agentic sequences.
+
+Stock says Nano is best suited for high-frequency work that requires a lot of tokens, like document analysis. Flash 5, on the other hand, is best for finance, agentic engineering, and cyber defense, he said. 
+
+Mistral 5 Flash outperforms rival deepseek’s latest model. Image Credits: Mistral
+
+“By using Nano and Flash, you get frontier agents with a fraction of the cost, and also way, way faster,” Stock said. “The smaller the model, the cheaper the cost, the faster the generation.”
+
+He added that Nano can run on a single Nvidia H100 GPU, making it attractive for small labs and academics to use. Flash 5 would eight H100s, four H200s, or two newer generation B200s or B300s, he said. 
+
+“Most of our customers care about having the model on-prem, so their data and IP stays within their ecosystem,” Stock said.
+
+Stock said the gains in both efficiency and performance mean there’s no reason for European companies to bother with Chinese open models anymore. 
+
+“I think it’s important to remind everyone that just because a model is open source,doesn’t mean that it is safe,” Stock said. “What we can guarantee is that Mistral’s models are trained with our data, or NVIDIA’s, and post-trained on our own infrastructure in Europe. The lineage and the traceability of the model is important.”
+
+Stock added that Mistral tests its models extensively to ensure they refuse to comply with malicious requests. 
+
+“We found internally that our model refuses to do malicious actions way more than all the open-source competitors,” Stock said.
+
+Mistral’s ambitions are broader than just beating Chinese open models. The plucky French company sees its latest releases as evidence that it can compete with the world’s leading AI labs, open or closed.
+
+“The ambition of Mistral is to dictate the pace of the frontier on our own terms by 2027,” Stock said, noting the company announced earlier this week €229 million (~$250 million) in debt financing to expand data centers in France. “For that, I believe we have everything. We have the talent, we have the proof points with these models, and we have a super aggressive plan to onboard compute in 2027.”
+
+ 
+
+ Rebecca Bellan 
+
+ Senior Reporter 
+
+Rebecca Bellan is a senior reporter at TechCrunch where she covers the business, policy, and emerging trends shaping artificial intelligence. Her work has also appeared in Forbes, Bloomberg, The Atlantic, The Daily Beast, and other publications. 
+
+You can contact or verify outreach from Rebecca by emailing rebecca.bellan@techcrunch.com or via encrypted message at rebeccabellan.491 on Signal.
+
+© 2026 TechCrunch Media LLC.

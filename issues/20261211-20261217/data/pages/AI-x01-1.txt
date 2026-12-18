@@ -1,0 +1,55 @@
+Log in [Try ChatGPT (opens in a new window)](https://chatgpt.com/?openaicom-did=ff2db26a-11c0-4791-afef-8a300d614c3b&openaicom_referred=true)
+* Research
+* Products
+* Business
+* Developers
+* Company
+* [Foundation (opens in a new window)](https://openaifoundation.org/)
+Meet Skydive | OpenAI
+December 14, 2026
+
+# Meet Skydive
+Use your computer at the speed of thought.
+Liftoff — Game flow
+Calendar
+Liftoff — Players
+Liftoff — Trailer
+Plane Studio
+Notes
+Listen to article 8:19
+Share
+How Skydive works
+
+...
+
+Skydive is a new interface for your computer that turns words into actions. Just tell it what you want, by speaking or typing, and watch it happen in real-time at speeds **over 10× faster** ⁠ **than ChatGPT’s existing computer use capabilities** . You can access Skydive through the ChatGPT desktop app for macOS.
+With Skydive, you can see what’s on your screen and click, type, and navigate through your apps on your desktop. You can watch what it’s doing, give feedback, and change direction as you go. When using Skydive with your voice, you can perform any task on your computer just by talking to it.
+Skydive’s speed lets you work at the pace of your ideas. You make the creative decisions while Skydive handles the execution. As you watch your idea take shape, you can jump in at any moment to guide, refine, or take it in an entirely new direction. Skydive can also overlay graphics on top of your screen to tell you what it’s doing, draw simple visuals, or annotate apps while you work together.
+This is made possible by recent advancements in computer use speed, accuracy, and alignment from the [GPT‑6 model family](https://openai.com/index/gpt-6-astra/) . These breakthroughs allow Skydive to complete complex tasks in a fraction of the time it would take a human.
+We’re rolling out Skydive today in the ChatGPT desktop app for macOS to all Pro users outside of the European Economic Area, United Kingdom, and Switzerland, and all Business Premium users globally. We’re working to bring it to Pro users in these areas, and to Windows, soon.
+
+...
+
+## How Skydive works
+To start working with Skydive, just tell it what to do. You can type or use your voice for quick, natural collaboration. Skydive can keep up with your pace, and will often start working on the first step of a task while you’re still describing the full request. You can also switch between text and voice during the same session, so you never have to commit to one way of working.
+
+...
+
+For more details, visit the [Help Center ⁠ (opens in a new window)](https://help.openai.com/articles/20001745) .
+
+...
+
+## A faster safety stack, built for Skydive
+You can find more details in the Skydive appendix of the [GPT‑6.1 Terra system card ⁠ (opens in a new window)](https://deploymentsafety.openai.com/gpt-6-1-terra/skydive) .
+
+## Limitations
+Skydive still has to wait for apps and websites to respond just as you do. If a page is slow to load or an app takes a while to render a preview, that may limit how fast Skydive can go. Some apps may also put a limit on how fast users can operate them. We plan to continue refining and improving the product over time.
+
+...
+
+## Looking ahead
+Steve and Danny discuss what Skydive means for working with computers.
+Skydive Steve and Danny video poster
+00:00
+* [ChatGPT](https://openai.com/news/?tags=chatgpt)
+* [2026](https://openai.com/news/?tags=2026)

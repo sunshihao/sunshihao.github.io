@@ -1,0 +1,48 @@
+# Anthropic brings Arm onboard to advance the Model Hardware Standard for physical AI devices - SiliconANGLE
+URL: https://siliconangle.com/2026/12/16/anthropic-brings-arm-onboard-to-advance-the-model-hardware-standard-for-physical-ai-devices/
+Published: 2026-12-16
+Author: Mike Wheatley
+
+Anthropic brings Arm onboard to advance the Model Hardware Standard for physical AI devices - SiliconANGLE
+
+ UPDATED 11:00 EST / DECEMBER 16 2026 
+
+ EMERGING TECH 
+
+### Anthropic brings Arm onboard to advance the Model Hardware Standard for physical AI devices
+
+ by Mike Wheatley 
+
+Artificial intelligence agents are absolute wizards when it comes to using a computer. They can whip up the codebase for almost any kind of business application, they can automate invoice processing workflows, draft emails and fill in Excel fields like there’s no tomorrow. But all of the work they do is done digitally, rather than out here in the real world.
+
+Anthropic PBC wants to address these physical limitations of autonomous agents, and to do so it has enlisted the help of the British chip design company Arm Holdings Ltd. Together, they’re collaborating on the open-source Model Hardware Standard, which gives AI agents a way to operate physical equipment safely.
+
+The company first unveiled MHS in August. The project was born out of a collaboration between Anthropic and the Howard Hughes Medical Institute’s Janelia Research Campus, and seeks to do for physical AI what the Model Context Protocol did for traditional AI.
+
+MCP gives AI agents a single, model-agnostic way to connect with third-party software and data sources, and MHS is essentially doing the same thing, only for physical devices. Until now, developers have had to spend weeks designing custom integrations to give AI models control of devices such as robotic arms, and it’s this work that Anthropic and Arm seek to eliminate.
+
+The idea is that MHS will allow agents to discover and control unfamiliar machines while being governed by strict, device-specific safety rules. According to Anthropic, the project has already been a big hit, with 46 times more organizations requesting to get involved than it had anticipated when it first launched in preview.
+
+Already, early adopters are using the standard to give Claude-powered agents the ability to orchestrate complex workflows such as unifying multi-vendor microscopy rigs for drug discovery projects and automating laser stabilization in quantum computers.
+
+But Anthropic believes there’s a lot more potential for MHS, and its work with Arm intends to make it simpler for AI agents to operate a wide range of hardware, from industrial robots to tiny sensors. Arm has joined the initiative as a co-developer, helping to build out the standard’s networking capabilities so it can orchestrate large fleets of physical devices.
+
+The partners outlined a number of projects they’ve been working on, such as using MHS so agents can discover and manage robots and cameras within factory environments, regardless of who manufactured that equipment. Arm is also looking for ways to integrate MHS with low-powered embedded systems, such as directly on a chip inside a temperature sensor.
+
+In a blog post, Anthropic said it believes MHS is going to be vital in advancing physical AI. It points out that modern factories, data centers and laboratories are jam-packed with all kinds of highly specialized equipment. These machines rarely speak the same language, hence the need for a universal one.
+
+That’s why Anthropic and Arm are working with dozens of chipmakers, robotics firms and cloud providers to build and test MHS. For instance, they’re working with Infineon Technologies AG to make its computer chips compatible with the standard, while NXP Semiconductors N.V. is exploring ways to embed MHS inside the AI software that manages its automotive devices.
+
+Another key partner is Amazon Web Services Inc., which has added MHS support for Strands Agents, its open-source agent-building toolkit. Oracle Corp. is also involved, looking at how MHS can help cloud-based agents to coordinate robots across its data centers.
+
+MHS remains in research preview as Anthropic and its partners continue refining the specification, but in the coming months it hopes to release it as an open-source standard that will become just as relevant as the MCP protocol is today.
+
+##### Image: Anthropic
+
+##### About SiliconANGLE Media
+
+SiliconANGLE Media is a recognized leader in digital media innovation, uniting breakthrough technology, strategic insights and real-time audience engagement. As the parent company of SiliconANGLE, theCUBE Network, theCUBE Research, CUBE365, theCUBE AI and theCUBE SuperStudios — with flagship locations in Silicon Valley and the New York Stock Exchange — SiliconANGLE Media operates at the intersection of media, technology and AI.
+
+Founded by tech visionaries John Furrier and Dave Vellante, SiliconANGLE Media has built a dynamic ecosystem of industry-leading digital media brands that reach 15+ million elite tech professionals. Our new proprietary theCUBE AI Video Cloud is breaking ground in audience interaction, leveraging theCUBEai.com neural network to help technology companies make data-driven decisions and stay at the forefront of industry conversations.
+
+© 2026 SiliconANGLE Media Inc. All rights reserved.

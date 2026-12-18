@@ -1,0 +1,85 @@
+# SpaceXSI as a subprocessor in Microsoft Online Services | Microsoft Learn
+URL: https://learn.microsoft.com/en-us/copilot/implement/spacexsi-subprocessor
+Published: 2026-12-15
+Author: DHB-MSFT
+
+SpaceXSI as a subprocessor in Microsoft Online Services | Microsoft Learn
+
+# SpaceXSI as a subprocessor in Microsoft Online Services
+
+Note
+
+- Starting on December 15, 2026, Microsoft is expanding the availability of Grok models from SpaceXSI as a subprocessor in Microsoft Copilot beyond just organizations enrolled in the Microsoft Frontier program.
+- Currently SpaceXSI as a subprocessor is disabled for all customers. You can choose to enable SpaceXSI as a subprocessor in the Microsoft 365 admin center at any time based on your organization's preference.
+- Starting on January 21, 2027, SpaceXSI as a subprocessor will be enabled (set to All users) for any eligible customers who haven't made a selection before that date. Eligible EU Data Boundary customers will continue to be disabled by default.
+
+Microsoft is expanding model choice across Microsoft Online Services by making SpaceXSI operated models available in supported Microsoft Copilot experiences through SpaceXSI as a subprocessor.<sup>[1]</sup> This gives organizations access to additional model options and new AI innovations. Grok models provided by SpaceXSI as a subprocessor are supported in Copilot Studio, Copilot Cowork, Copilot Chat, and Microsoft Copilot in Excel, PowerPoint, and Word.
+
+As a subprocessor, SpaceXSI operates with Microsoft oversight through contractual safeguards and appropriate technical and organizational measures. The Microsoft Product Terms and Microsoft Data Protection Addendum (DPA) apply to use of SpaceXSI models through Microsoft's enterprise Online Services, except as otherwise disclosed in the Exclusions section at the end of this article. Such use is also covered under our Enterprise Data Protection. Microsoft's Customer Copyright Commitment applies to SpaceXSI models used within products covered by that commitment.
+
+Before new or updated models are introduced, they undergo extensive testing and safety validation, and are reviewed against Microsoft's Responsible AI requirements.
+
+For more information about subprocessor data access, see Microsoft Data Access. To see a list of Microsoft subprocessors, see the Service Trust Portal.
+
+## Manage SpaceXSI as a subprocessor in the Microsoft 365 admin center
+
+Currently SpaceXSI operated models are disabled for all customers. You can choose to enable these models in the Microsoft 365 admin center at any time based on your organization's preference.
+
+- This subprocessor setting in the Microsoft 365 admin center is different than the SpaceXSI setting under AI providers operating as independent processors. For more information on that setting, see Connect to SpaceXSI models (as an independent processor).
+- If you previously used the SpaceXSI setting under AI providers operating as independent processors to provide your users with access to SpaceXSI models, and you now want to use SpaceXSI as a subprocessor, you need to enable the new subprocessor setting and assign the appropriate users or groups. Your previous settings aren't automatically carried over to the new subprocessor setting.
+
+## Enable the use of SpaceXSI operated models
+
+You can choose to enable SpaceXSI operated models so that they're available for your organization.
+
+You must be a member of the AI Administrator or Global Administrator role to perform this task. For more information, see About administrator roles in the Microsoft 365 admin center.
+
+To enable the use of SpaceXSI operated models:
+
+1. Go to the Microsoft 365 admin center and select Copilot > Settings > View all.
+2. Select AI providers operating as Microsoft subprocessors.
+3. On the AI providers operating as Microsoft subprocessors page, under Available subprocessors for your organization, select SpaceXSI.
+4. Under Choose which users can access SpaceXSI operated models, select All users, or specify users and groups, and then select Save.
+
+If enabled, you can restrict user access to AI provider subprocessors by assigning permissions to specific users or Microsoft Entra ID security groups in the Microsoft 365 admin center. These assignments are applied at the provider level and enforced across Microsoft Copilot experiences. When access is limited by user or group membership, only the assigned users can use Copilot features or agents that rely on that AI provider. Review existing user or group assignments and update policies or configurations as needed. For more information on user and security group access, see Assign AI provider access to users and groups. For more information on creating security groups, see Create, edit, or delete a security group in the Microsoft 365 admin center.
+
+Some features or models are only available when SpaceXSI operated models are enabled. If you disable SpaceXSI as a subprocessor, certain features or models may no longer be accessible.
+
+Important
+
+- To make Grok models available to your users in available Copilot experiences, such as Copilot Cowork, you need to configure user-based billing (UBB).
+- For more information, see the following articles: 
+
+- Understand usage-based billing and cost management for Copilot Credits
+- Set up usage-based billing for Copilot Credits
+- If you've already configured user-based billing for a Copilot experience, such as Copilot Cowork, Grok models will be available to your users in that experience without any additional configuration.
+
+## Disable the use of SpaceXSI operated models
+
+You can disable the use of SpaceXSI operated models in the Microsoft 365 admin center.
+
+You must be a member of the AI Administrator or Global Administrator role to perform this task. For more information, see About administrator roles in the Microsoft 365 admin center.
+
+To disable the use of SpaceXSI operated models:
+
+1. Go to the Microsoft 365 admin center and select Copilot > Settings > View all.
+2. Select AI providers operating as Microsoft subprocessors.
+3. On the AI providers operating as Microsoft subprocessors page, under Available subprocessors for your organization, select SpaceXSI.
+4. Under Choose which users can access SpaceXSI operated models, select No users, and then select Save.
+
+After you disable SpaceXSI as a subprocessor, users won't have the option to use SpaceXSI operated models. You can choose to enable SpaceXSI operated models at a later date if desired.
+
+## Exclusions
+
+The following exclusions apply:
+
+- Certifications for SpaceXSI operated models in Microsoft Online Services are maintained and managed by SpaceXSI. You should refer to SpaceXSI's own certification landing page to understand the availability of their certifications, additional exclusions, and audit reports.
+- SpaceXSI as a subprocessor isn't available to federal customers in Government Community Cloud (GCC) or for any customers in GCC High and Department of Defense (DoD) environments. It's also not available in other sovereign clouds. The option to use SpaceXSI as a subprocessor doesn't appear in the Microsoft 365 admin center for these government and sovereign cloud customers.
+- SpaceXSI operated models available through Microsoft aren't FedRAMP High authorized. If your organization requires FedRAMP High prior to use, consult with your authorization official to determine whether use of SpaceXSI operated models is permitted within your environment.
+- SpaceXSI operated models in Copilot experiences are currently excluded from the EU Data Boundary and in-country processing commitments when applicable.
+
+## Footnote
+
+<sup>[1]</sup> SpaceXSI was added to the Microsoft Online Services Subprocessors List on September 10, 2026. SpaceXSI as a subprocessor is available for use to eligible customers as of September 18, 2026
+
+© Microsoft 2026
