@@ -1,0 +1,44 @@
+# Allstate finally admits massive tech outage was caused by AI-driven cyberattacks | TechCrunch
+URL: https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks
+Published: 2026-12-15
+Author: Sarah Perez
+
+Allstate finally admits massive tech outage was caused by AI-driven cyberattacks | TechCrunch
+
+Image Credits: Allstate
+
+# Allstate finally admits massive tech outage was caused by AI-driven cyberattacks
+
+ Sarah Perez 
+
+3:48 PM PST · December 15, 2026
+
+After telling employees its massive systems outage was “necessary,” Allstate on Tuesday finally admitted as to why: The company had experienced a cyberattack. In a new SEC filing, the company revealed that its systems had been hit by what it now believes to be AI-driven cyberattacks. This resulted in Allstate needing to take its applications offline and suspend access to other systems, the filing states.
+
+“Beginning November 18, 2026, The Allstate Corporation identified periods of suspicious activity in its technology environment,” the filing explained. The outages came to the public’s attention just ahead of the Thanksgiving holiday in the U.S., as the Allstate website was no longer able to serve its customers. 
+
+The company says it’s still investigating the “full scope, nature, and impact of the incident,” which are not yet known. Despite this, Allstate says it does not believe the incident had or will have a “material impact” on its financial condition. 
+
+Allstate agents may disagree with that assessment, having lost business due not only to the outages themselves but also to the customer frustrations and distrust arising from Allstate’s lack of transparency during the attacks. Customers were not informed as to whether Allstate was under attack or if their personal information was safe. Meanwhile, they couldn’t access their accounts and, when calling their agents, found their agents were in the dark as to what was going on as well.
+
+The insurer says that it will remediate any losses that impacted customers, but agencies are still dealing with the fallout. In a recent internal meeting, details of which were shared with TechCrunch by sources, Allstate leadership acknowledged that agencies incurred operating expenses during the outage and offered them financial assistance. This ranges from a minimum of $500 per agent to a maximum of $15,000, with it averaging out to around $2,000 per agent.
+
+By law, public companies are required to disclose material cybersecurity incidents in a Form 8-K filing with the SEC within four business days of determining that an incident is material — meaning it’s significant enough to matter to investors. Allstate didn’t file anything with the SEC until now and, despite its promised payouts, still says the impacts are immaterial.
+
+Allstate’s new filing also says that it’s working with law enforcement and is responding to inquiries from regulatory authorities. 
+
+The U.S.-based insurer is not alone in facing AI-driven cyberattacks as of late. The insurance giant Athene also said on Monday that hackers stole the personal information of a “substantial number” of people following a cyberattack. MetLife confirmed a data breach after a November cyberattack in November. And the U.S. insurer Principal Financial says it’s still recovering from a cyberattack last week.
+
+In a letter to customers posted on its website, Allstate CEO Tom Wilson said the company would advocate for “appropriate regulation of artificial intelligence,” as cyberattacks are now a daily occurrence that have affected areas of people’s lives like healthcare, investments, and unemployment benefits.
+
+Updated after publication with a link to Wilson’s letter. 
+
+ 
+
+ Sarah Perez 
+
+ Consumer News Editor 
+
+ Sarah has worked as a reporter for TechCrunch since August 2011. She joined the company after having previously spent over three years at ReadWriteWeb. Prior to her work as a reporter, Sarah worked in I.T. across a number of industries, including banking, retail and software. You can contact or verify outreach from Sarah by emailing sarahp@techcrunch.com or via encrypted message at sarahperez.01 on Signal.
+
+© 2026 TechCrunch Media LLC.

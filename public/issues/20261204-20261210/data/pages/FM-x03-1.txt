@@ -1,0 +1,323 @@
+# The Fed - December 9, 2026: FOMC Projections materials, accessible version
+URL: https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm
+
+The Fed - December 9, 2026: FOMC Projections materials, accessible version
+
+# Board of Governors of the Federal Reserve System 
+
+## Federal Open Market Committee 
+
+### Accessible version
+
+For release at 2:00 p.m., EST, December 9, 2026
+
+#### Summary of Economic Projections
+
+In conjunction with the Federal Open Market Committee (FOMC) meeting held on December 8–9, 2026, meeting participants submitted their projections of the most likely outcomes for real gross domestic product (GDP) growth, the unemployment rate, and inflation for each year from 2026 to 2029 and over the longer run. Each participant's projections were based on information available at the time of the meeting, together with her or his assessment of appropriate monetary policy—including a path for the federal funds rate and its longer-run value—and assumptions about other factors likely to affect economic outcomes. The longer-run projections represent each participant's assessment of the value to which each variable would be expected to converge, over time, under appropriate monetary policy and in the absence of further shocks to the economy. "Appropriate monetary policy" is defined as the future path of policy that each participant deems most likely to foster outcomes for economic activity and inflation that best satisfy his or her individual interpretation of the statutory mandate to promote maximum employment and price stability.
+
+#### Table 1. Economic projections of Federal Reserve Board members and Federal Reserve Bank presidents, under their individual assumptions of projected appropriate monetary policy, December 2026
+
+Percent
+
+| Variable | Median 1 | | | | | Central Tendency 2 | | | | | Range 3 | | | | |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| | 2026 | 2027 | 2028 | 2029 | Longer run | 2026 | 2027 | 2028 | 2029 | Longer run | 2026 | 2027 | 2028 | 2029 | Longer run |
+| Change in real GDP | 2.9 | 2.5 | 2.2 | 2.3 | 2.2 | 2.8–2.9 | 2.2–2.5 | 2.2–2.4 | 2.1–2.4 | 2.0–2.2 | 2.7–3.2 | 1.5–2.7 | 1.6–2.6 | 1.8–2.5 | 1.7–2.5 |
+| September projection | 2.3 | 2.4 | 2.2 | 2.1 | 2.0 | 2.2–2.4 | 2.2–2.6 | 2.1–2.3 | 2.0–2.2 | 2.0–2.2 | 2.1–2.6 | 2.0–2.9 | 1.8–2.6 | 1.8–2.4 | 1.7–2.5 |
+| Unemployment rate | 4.1 | 4.2 | 4.2 | 4.2 | 4.2 | 4.1 | 4.1–4.4 | 4.1–4.5 | 4.0–4.3 | 4.0–4.3 | 4.0–4.2 | 4.0–4.6 | 3.9–4.7 | 3.8–4.5 | 3.8–4.5 |
+| September projection | 4.1 | 4.1 | 4.1 | 4.1 | 4.2 | 4.1–4.2 | 4.0–4.2 | 4.0–4.2 | 4.0–4.3 | 4.0–4.3 | 4.0–4.3 | 4.0–4.5 | 3.9–4.4 | 3.8–4.4 | 3.8–4.4 |
+| PCE inflation | 3.7 | 2.4 | 2.2 | 2.0 | 2.0 | 3.6–3.7 | 2.2–2.6 | 2.1–2.3 | 2.0–2.1 | 2.0 | 3.2–3.8 | 2.0–2.6 | 2.0–2.4 | 2.0–2.1 | 2.0 |
+| September projection | 3.7 | 2.3 | 2.1 | 2.0 | 2.0 | 3.5–3.7 | 2.2–2.5 | 2.0–2.2 | 2.0 | 2.0 | 2.9–3.8 | 2.0–2.6 | 2.0–2.2 | 2.0 | 2.0 |
+| Core PCE inflation 4 | 3.3 | 2.7 | 2.3 | 2.0 | | 3.3–3.4 | 2.6–2.9 | 2.2–2.4 | 2.0–2.1 | | 3.1–3.6 | 2.2–3.0 | 2.1–2.4 | 2.0–2.1 | |
+| September projection | 3.4 | 2.5 | 2.2 | 2.0 | | 3.3–3.4 | 2.3–2.6 | 2.0–2.2 | 2.0 | | 2.8–3.5 | 2.1–2.7 | 2.0–2.3 | 2.0–2.1 | |
+| Memo: Projected appropriate policy path | | | | | | | | | | | | | | | |
+| Federal funds rate | 4.1 | 4.6 | 4.1 | 3.6 | 3.4 | 4.1 | 4.6–4.9 | 3.9–4.6 | 3.4–3.9 | 3.1–3.6 | 4.1 | 3.6–4.9 | 3.6–4.9 | 3.1–4.1 | 3.0–4.0 |
+| September projection | 4.1 | 4.1 | 3.9 | 3.6 | 3.2 | 4.1–4.4 | 3.6–4.4 | 3.1–4.1 | 3.1–3.6 | 3.0–3.6 | 3.9–4.4 | 3.1–4.4 | 3.1–4.1 | 2.9–3.9 | 2.9–3.9 |
+
+Note: Projections of change in real gross domestic product (GDP) and projections for both measures of inflation are percent changes from the fourth quarter of the previous year to the fourth quarter of the year indicated. PCE inflation and core PCE inflation are the percentage rates of change in, respectively, the price index for personal consumption expenditures (PCE) and the price index for PCE excluding food and energy. Projections for the unemployment rate are for the average civilian unemployment rate in the fourth quarter of the year indicated. Each participant's projections are based on his or her assessment of appropriate monetary policy. Longer-run projections represent each participant's assessment of the rate to which each variable would be expected to converge under appropriate monetary policy and in the absence of further shocks to the economy. The projections for the federal funds rate are the value of the midpoint of the projected appropriate target range for the federal funds rate or the projected appropriate target level for the federal funds rate at the end of the specified calendar year or over the longer run. The September projections were made in conjunction with the meeting of the Federal Open Market Committee on September 15–16, 2026. Eighteen participants submitted information in conjunction with the September 15–16, 2026, meeting; one of these 18 participants did not submit projections for 2028 and 2029. Eighteen participants submitted information in conjunction with the December 8–9, 2026, meeting; one of these 18 participants did not submit projections for 2028 and 2029.
+
+1. For each period, the median is the middle projection when the projections are arranged from lowest to highest. When the number of projections is even, the median is the average of the two middle projections. Return to table
+
+2. The central tendency excludes the three highest and three lowest projections for each variable in each year. Return to table
+
+3. The range for a variable in a given year includes all participants' projections, from lowest to highest, for that variable in that year. Return to table
+
+4. Longer-run projections for core PCE inflation are not collected. Return to table
+
+#### Figure 1. Medians, central tendencies, and ranges of economic projections, 2026–29 and over the longer run
+
+##### Change in real GDP
+
+Percent
+
+| | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 | 2027 | 2028 | 2029 | Longer run |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Actual | 5.8 | 1.2 | 3.4 | 2.6 | 2.0 | - | - | - | - | - |
+| Upper End of Range | - | - | - | - | - | 3.2 | 2.7 | 2.6 | 2.5 | 2.5 |
+| Upper End of Central Tendency | - | - | - | - | - | 2.9 | 2.5 | 2.4 | 2.4 | 2.2 |
+| Median | - | - | - | - | - | 2.9 | 2.5 | 2.2 | 2.3 | 2.2 |
+| Lower End of Central Tendency | - | - | - | - | - | 2.8 | 2.2 | 2.2 | 2.1 | 2.0 |
+| Lower End of Range | - | - | - | - | - | 2.7 | 1.5 | 1.6 | 1.8 | 1.7 |
+
+##### Unemployment rate
+
+Percent
+
+| | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 | 2027 | 2028 | 2029 | Longer run |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Actual | 4.2 | 3.6 | 3.8 | 4.1 | 4.5 | - | - | - | - | - |
+| Upper End of Range | - | - | - | - | - | 4.2 | 4.6 | 4.7 | 4.5 | 4.5 |
+| Upper End of Central Tendency | - | - | - | - | - | 4.1 | 4.4 | 4.5 | 4.3 | 4.3 |
+| Median | - | - | - | - | - | 4.1 | 4.2 | 4.2 | 4.2 | 4.2 |
+| Lower End of Central Tendency | - | - | - | - | - | 4.1 | 4.1 | 4.1 | 4.0 | 4.0 |
+| Lower End of Range | - | - | - | - | - | 4.0 | 4.0 | 3.9 | 3.8 | 3.8 |
+
+##### PCE inflation
+
+Percent
+
+| | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 | 2027 | 2028 | 2029 | Longer run |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Actual | 5.7 | 6.1 | 3.0 | 2.5 | 2.7 | - | - | - | - | - |
+| Upper End of Range | - | - | - | - | - | 3.8 | 2.6 | 2.4 | 2.1 | 2.0 |
+| Upper End of Central Tendency | - | - | - | - | - | 3.7 | 2.6 | 2.3 | 2.1 | 2.0 |
+| Median | - | - | - | - | - | 3.7 | 2.4 | 2.2 | 2.0 | 2.0 |
+| Lower End of Central Tendency | - | - | - | - | - | 3.6 | 2.2 | 2.1 | 2.0 | 2.0 |
+| Lower End of Range | - | - | - | - | - | 3.2 | 2.0 | 2.0 | 2.0 | 2.0 |
+
+##### Core PCE inflation
+
+Percent
+
+| | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 | 2027 | 2028 | 2029 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Actual | 4.8 | 5.3 | 3.4 | 2.9 | 2.8 | - | - | - | - |
+| Upper End of Range | - | - | - | - | - | 3.6 | 3.0 | 2.4 | 2.1 |
+| Upper End of Central Tendency | - | - | - | - | - | 3.4 | 2.9 | 2.4 | 2.1 |
+| Median | - | - | - | - | - | 3.3 | 2.7 | 2.3 | 2.0 |
+| Lower End of Central Tendency | - | - | - | - | - | 3.3 | 2.6 | 2.2 | 2.0 |
+| Lower End of Range | - | - | - | - | - | 3.1 | 2.2 | 2.1 | 2.0 |
+
+Note: Definitions of variables and other explanations are in the notes to table 1. The data for the actual values of the variables are annual.
+
+#### Figure 2. FOMC participants' assessments of appropriate monetary policy: Midpoint of target range or target level for the federal funds rate
+
+Number of participants with projected midpoint of target range or target level
+
+| Midpoint of target range or target level (Percent) | 2026 | 2027 | 2028 | 2029 | Longer run |
+| --- | --- | --- | --- | --- | --- |
+| 5.000 | | | | | |
+| 4.875 | | 8 | 1 | | |
+| 4.750 | | | | | |
+| 4.625 | | 9 | 3 | | |
+| 4.500 | | | | | |
+| 4.375 | | | 2 | | |
+| 4.250 | | | | | |
+| 4.125 | 18 | | 5 | 2 | |
+| 4.000 | | | | | 1 |
+| 3.875 | | | 5 | 6 | 2 |
+| 3.750 | | | | | |
+| 3.625 | | 1 | 1 | 4 | 3 |
+| 3.500 | | | | | 3 |
+| 3.375 | | | | 3 | 3 |
+| 3.250 | | | | | 2 |
+| 3.125 | | | | 2 | 1 |
+| 3.000 | | | | | 3 |
+| 2.875 | | | | | |
+
+Note: Each shaded circle indicates the value (rounded to the nearest 1/8 percentage point) of an individual participant's judgment of the midpoint of the appropriate target range for the federal funds rate or the appropriate target level for the federal funds rate at the end of the specified calendar year or over the longer run.
+
+#### Figure 3.A. Distribution of participants' projections for the change in real GDP, 2026–29 and over the longer run
+
+Histograms, five panels.
+
+Number of participants
+
+| Percent Range | 2026 | | 2027 | | 2028 | | 2029 | | Longer Run | |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| | September projections | December projections | September projections | December projections | September projections | December projections | September projections | December projections | September projections | December projections |
+| 1.2- 1.3 | | | | | | | | | | |
+| 1.4- 1.5 | | | | 1 | | | | | | |
+| 1.6- 1.7 | | | | | | 1 | | | 1 | 1 |
+| 1.8- 1.9 | | | | 1 | 2 | | 2 | 1 | 2 | 1 |
+| 2.0- 2.1 | 1 | | 3 | 1 | 2 | 2 | 8 | 5 | 10 | 7 |
+| 2.2- 2.3 | 11 | | 6 | 2 | 10 | 10 | 6 | 5 | 4 | 8 |
+| 2.4- 2.5 | 5 | | 5 | 10 | 2 | 1 | 1 | 6 | 1 | 1 |
+| 2.6- 2.7 | 1 | 2 | 3 | 3 | 1 | 3 | | | | |
+| 2.8- 2.9 | | 13 | 1 | | | | | | | |
+| 3.0- 3.1 | | 2 | | | | | | | | |
+| 3.2- 3.3 | | 1 | | | | | | | | |
+
+Note: Definitions of variables and other explanations are in the notes to table 1.
+
+#### Figure 3.B. Distribution of participants' projections for the unemployment rate, 2026–29 and over the longer run
+
+Histograms, five panels.
+
+Number of participants
+
+| Percent Range | 2026 | | 2027 | | 2028 | | 2029 | | Longer Run | |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| | September projections | December projections | September projections | December projections | September projections | December projections | September projections | December projections | September projections | December projections |
+| 3.6- 3.7 | | | | | | | | | | |
+| 3.8- 3.9 | | | | | 2 | 1 | 1 | 1 | 1 | 1 |
+| 4.0- 4.1 | 10 | 17 | 10 | 7 | 7 | 6 | 8 | 5 | 6 | 6 |
+| 4.2- 4.3 | 8 | 1 | 7 | 6 | 7 | 6 | 7 | 9 | 10 | 10 |
+| 4.4- 4.5 | | | 1 | 3 | 1 | 3 | 1 | 2 | 1 | 1 |
+| 4.6- 4.7 | | | | 2 | | 1 | | | | |
+
+Note: Definitions of variables and other explanations are in the notes to table 1.
+
+#### Figure 3.C. Distribution of participants' projections for PCE inflation, 2026–29 and over the longer run
+
+Histograms, five panels.
+
+Number of participants
+
+| Percent Range | 2026 | | 2027 | | 2028 | | 2029 | | Longer Run | |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| | September projections | December projections | September projections | December projections | September projections | December projections | September projections | December projections | September projections | December projections |
+| 1.7- 1.8 | | | | | | | | | | |
+| 1.9- 2.0 | | | 1 | 2 | 6 | 2 | 17 | 13 | 18 | 18 |
+| 2.1- 2.2 | | | 6 | 2 | 11 | 11 | | 4 | | |
+| 2.3- 2.4 | | | 7 | 7 | | 4 | | | | |
+| 2.5- 2.6 | | | 4 | 7 | | | | | | |
+| 2.7- 2.8 | | | | | | | | | | |
+| 2.9- 3.0 | 1 | | | | | | | | | |
+| 3.1- 3.2 | | 1 | | | | | | | | |
+| 3.3- 3.4 | 1 | | | | | | | | | |
+| 3.5- 3.6 | 4 | 6 | | | | | | | | |
+| 3.7- 3.8 | 12 | 11 | | | | | | | | |
+
+Note: Definitions of variables and other explanations are in the notes to table 1.
+
+#### Figure 3.D. Distribution of participants' projections for core PCE inflation, 2026–29
+
+Histograms, four panels.
+
+Number of participants
+
+| Percent Range | 2026 | | 2027 | | 2028 | | 2029 | |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| | September projections | December projections | September projections | December projections | September projections | December projections | September projections | December projections |
+| 1.7- 1.8 | | | | | | | | |
+| 1.9- 2.0 | | | | | 4 | | 16 | 12 |
+| 2.1- 2.2 | | | 1 | 1 | 10 | 8 | 1 | 5 |
+| 2.3- 2.4 | | | 6 | 1 | 3 | 9 | | |
+| 2.5- 2.6 | | | 9 | 4 | | | | |
+| 2.7- 2.8 | 1 | | 2 | 7 | | | | |
+| 2.9- 3.0 | | | | 5 | | | | |
+| 3.1- 3.2 | 2 | 1 | | | | | | |
+| 3.3- 3.4 | 12 | 16 | | | | | | |
+| 3.5- 3.6 | 3 | 1 | | | | | | |
+
+Note: Definitions of variables and other explanations are in the notes to table 1.
+
+#### Figure 3.E. Distribution of participants' judgments of the midpoint of the appropriate target range for the federal funds rate or the appropriate target level for the federal funds rate, 2026–29 and over the longer run
+
+Histograms, five panels.
+
+Number of participants
+
+| Percent Range | 2026 | | 2027 | | 2028 | | 2029 | | Longer Run | |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| | September projections | December projections | September projections | December projections | September projections | December projections | September projections | December projections | September projections | December projections |
+| 2.63- 2.87 | | | | | | | | | | |
+| 2.88- 3.12 | | | | | | | 1 | | 7 | 3 |
+| 3.13- 3.37 | | | 1 | | 4 | | 4 | 2 | 3 | 3 |
+| 3.38- 3.62 | | | | | 1 | | 2 | 3 | 3 | 6 |
+| 3.63- 3.87 | | | 3 | 1 | 3 | 1 | 7 | 4 | 3 | 3 |
+| 3.88- 4.12 | 2 | | | | 5 | 5 | 3 | 6 | 2 | 3 |
+| 4.13- 4.37 | 12 | 18 | 6 | | 4 | 5 | | 2 | | |
+| 4.38- 4.62 | 4 | | 8 | | | 2 | | | | |
+| 4.63- 4.87 | | | | 9 | | 3 | | | | |
+| 4.88- 5.12 | | | | 8 | | 1 | | | | |
+
+Note: Definitions of variables and other explanations are in the notes to table 1.
+
+#### Figure 4.A. Uncertainty and risks in projections of GDP growth
+
+##### Change in Real GDP
+
+Percent
+
+| | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 | 2027 | 2028 | 2029 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Actual | 5.8 | 1.2 | 3.4 | 2.6 | 2.0 | - | - | - | - |
+| Upper End of 70% Confidence Interval | - | - | - | - | - | 3.8 | 4.3 | 4.3 | 4.6 |
+| Median | - | - | - | - | - | 2.9 | 2.5 | 2.2 | 2.3 |
+| Lower End of 70% Confidence Interval | - | - | - | - | - | 2.0 | 0.7 | 0.1 | 0.0 |
+
+##### FOMC participants' assessments of uncertainty and risks around their economic projections
+
+Histograms, two panels.
+
+##### Uncertainty about GDP growth
+
+Number of participants
+
+| | Lower | Broadly Similar | Higher |
+| --- | --- | --- | --- |
+| December projections | 1 | 9 | 8 |
+| September projections | 0 | 10 | 8 |
+
+##### Risks to GDP growth
+
+Number of participants
+
+| | Weighted to Downside | Broadly Balanced | Weighted to Upside |
+| --- | --- | --- | --- |
+| December projections | 0 | 13 | 5 |
+| September projections | 0 | 13 | 5 |
+
+Note: The blue and red lines in the top panel show actual values and median projected values, respectively, of the percent change in real gross domestic product (GDP) from the fourth quarter of the previous year to the fourth quarter of the year indicated. The confidence interval around the median projected values is assumed to be symmetric and is based on root mean squared errors of various private and government forecasts made over the previous 20 years; more information about these data is available in table 2. Because current conditions may differ from those that prevailed, on average, over the previous 20 years, the width and shape of the confidence interval estimated on the basis of the historical forecast errors may not reflect FOMC participants' current assessments of the uncertainty and risks around their projections; these current assessments are summarized in the lower panels. Generally speaking, participants who judge the uncertainty about their projections as "broadly similar" to the average levels of the past 20 years would view the width of the confidence interval shown in the historical fan chart as largely consistent with their assessments of the uncertainty about their projections. Likewise, participants who judge the risks to their projections as "broadly balanced" would view the confidence interval around their projections as approximately symmetric. For definitions of uncertainty and risks in economic projections, see the box "Forecast Uncertainty."
+
+#### Figure 4.B. Uncertainty and risks in projections of the unemployment rate
+
+##### Unemployment rate
+
+Percent
+
+| | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 | 2027 | 2028 | 2029 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Actual | 4.2 | 3.6 | 3.8 | 4.1 | 4.5 | - | - | - | - |
+| Upper End of 70% Confidence Interval | - | - | - | - | - | 4.3 | 5.3 | 5.8 | 6.2 |
+| Median | - | - | - | - | - | 4.1 | 4.2 | 4.2 | 4.2 |
+| Lower End of 70% Confidence Interval | - | - | - | - | - | 3.9 | 3.1 | 2.6 | 2.2 |
+
+##### FOMC participants' assessments of uncertainty and risks around their economic projections
+
+Histograms, two panels.
+
+##### Uncertainty about the unemployment rate
+
+Number of participants
+
+| | Lower | Broadly Similar | Higher |
+| --- | --- | --- | --- |
+| December projections | 1 | 10 | 7 |
+| September projections | 1 | 10 | 7 |
+
+##### Risks to the unemployment rate
+
+Number of participants
+
+| | Weighted to Downside | Broadly Balanced | Weighted to Upside |
+| --- | --- | --- | --- |
+| December projections | 1 | 16 | 1 |
+| September projections | 1 | 17 | 0 |
+
+Note: The blue and red lines in the top panel show actual values and median projected values, respectively, of the average civilian unemployment rate in the fourth quarter of the year indicated. The confidence interval around the median projected values is assumed to be symmetric and is based on root mean squared errors of various private and government forecasts made over the previous 20 years; more information about these data is available in table 2. Because current conditions may differ from those that prevailed, on average, over the previous 20 years, the width and shape of the confidence interval estimated on the basis of the historical forecast errors may not reflect FOMC participants' current assessments of the uncertainty and risks around their projections; these current assessments are summarized in the lower panels. Generally speaking, participants who judge the uncertainty about their projections as "broadly similar" to the average levels of the past 20 years would view the width of the confidence interval shown in the historical fan chart as largely consistent with their assessments of the uncertainty about their projections. Likewise, participants who judge the risks to their projections as "broadly balanced" would view the confidence interval around their projections as approximately symmetric. For definitions of uncertainty and risks in economic projections, see the box "Forecast Uncertainty."
+
+#### Figure 4.C. Uncertainty and risks in projections of PCE inflation
+
+##### PCE inflation
+
+Percent
+
+| | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 | 2027 | 2028 | 2029 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Actual | 5.7 | 6.1 | 3.0 | 2.5 | 2.7 | - | - | - | - |
+| Upper End of 70% Confidence Interval | - | - | - | - | - | 4.0 | 3.9 
+
+[Showing characters 0 to 20000. Call web_fetch_exa with this URL and offset=20000 to read more.]

@@ -1,0 +1,41 @@
+# Introducing a model router for Claude Enterprise
+* Category [Product updates](https://claude.com/resources/product-updates)
+* Product Claude Enterprise, Claude apps
+* Date December 14, 2026
+* Reading time 5 min
+* Share Copy link
+Contents
+
+...
+
+A model router for the [unified Claude experience](https://claude.com/resources/articles/unified-claude-enterprise) , which brings chat and Cowork together, is available today in beta for Claude Enterprise. Once an admin turns it on, Auto becomes the default in the model picker. Claude then reads the first message of each new chat to choose the model (Claude Haiku 5.5, Sonnet 5.5, or Opus 5.5) and effort level.
+
+...
+
+The model router is designed to match the model to the task, so complex work gets a more capable model and simple work doesn't use more than it needs. That helps balance cost and intelligence, and team members don't have to choose a model for every chat.
+
+...
+
+## Matching the model to the task
+* **Haiku 5.5** takes on short, simple tasks, such as summarizing an email thread, extracting data, or fixing grammar.
+* **Sonnet 5.5** handles everyday work, such as drafting documents, updating records across connected apps, and completing finance and accounting tasks.
+* **Opus 5.5** takes on multi-step or high-stakes work, such as data analysis, and strategy and planning.
+
+...
+
+With prompt caching, Claude can reuse the earlier conversation, typically at about 5–10% of the standard input cost, instead of reprocessing it with every message. Each model has its own cache, so switching mid-chat means reprocessing the full conversation at a higher cost.
+
+...
+
+## Measuring impact
+Admins can see how Auto is working for their organization on a new page in Analytics, which shows how many members and chats use Auto, which models handle those chats, and how usage and spend have changed since Auto was enabled.
+
+...
+
+## Managing Auto access
+Turning on Auto overrides any model and effort limits you’ve set for Haiku 5.5, Sonnet 5.5, and Opus 5.5 in the unified Claude experience, so members with Auto can use all three models. Your limits for other models, including Fable, won’t change.
+
+...
+
+## Related articles
+Claude Duet](https://claude.com/resources/articles/claude-duet-waitlist-lifted) [Article Dec 9, 2026 ### Keep agents working while they wait for tools Claude Platform Claude Managed Agents](https://claude.com/resources/articles/async-tools) [Article Dec 9, 2026 ### Find and build on artifacts your coworkers share A new Explore page helps your team find what coworkers share, plus a public page for ideas Claude

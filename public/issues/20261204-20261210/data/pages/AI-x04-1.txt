@@ -1,0 +1,943 @@
+[![Image 1: Hugging Face's logo](https://huggingface.co/front/assets/huggingface_logo-noborder.svg)Hugging Face](https://huggingface.co/)
+
+Search models, datasets, users...Ctrl K
+
+*   [Models](https://huggingface.co/models)
+*   [Datasets](https://huggingface.co/datasets)
+*   [Spaces](https://huggingface.co/spaces)
+*   [Buckets](https://huggingface.co/storage)
+*   [Docs](https://huggingface.co/docs)
+*   [Enterprise](https://huggingface.co/enterprise)
+*   [Pricing](https://huggingface.co/pricing)
+*   
+More
+    *   Website
+
+        *   [Tasks](https://huggingface.co/tasks)
+        *   [HuggingChat](https://huggingface.co/chat)
+        *   [Collections](https://huggingface.co/collections)
+        *   [Languages](https://huggingface.co/languages)
+        *   [Organizations](https://huggingface.co/organizations)
+
+    *   Community
+
+        *   [Blog](https://huggingface.co/blog)
+        *   [Posts](https://huggingface.co/posts)
+        *   [Daily Papers](https://huggingface.co/papers)
+        *   [Hardware](https://huggingface.co/hardware)
+        *   [Learn](https://huggingface.co/learn)
+        *   [Discord](https://huggingface.co/join/discord)
+        *   [Forum](https://discuss.huggingface.co/)
+        *   [GitHub](https://github.com/huggingface)
+
+    *   Solutions
+
+        *   [Team & Enterprise](https://huggingface.co/enterprise)
+        *   [Hugging Face PRO](https://huggingface.co/pro)
+        *   [Enterprise Support](https://huggingface.co/support)
+        *   [Inference Providers](https://huggingface.co/inference/models)
+        *   [Inference Endpoints](https://huggingface.co/inference-endpoints)
+        *   [Storage Buckets](https://huggingface.co/storage)
+
+*   
+* * *
+
+*   [Log In](https://huggingface.co/login)
+*   [Sign Up](https://huggingface.co/join)
+
+[Back to Articles](https://huggingface.co/blog)
+
+# [](https://huggingface.co/blog/qwen4#welcome-qwen-4-cutting-edge-intelligence-on-device) Welcome Qwen 4: Cutting-edge intelligence on-device
+
+Published December 4, 2026
+
+[Update on GitHub](https://github.com/huggingface/blog/blob/main/qwen4.md)
+
+[- [x] Upvote 366](https://huggingface.co/login?next=%2Fblog%2Fqwen4)
+*   [![Image 2](https://cdn-avatars.huggingface.co/v1/production/uploads/1617264212503-603d25b75f9d390ab190b777.jpeg)](https://huggingface.co/pcuenq "pcuenq")
+*   [![Image 3](https://cdn-avatars.huggingface.co/v1/production/uploads/61b253b7ac5ecaae3d1efe0c/hwiQ0uvz3t-L5a-NtBIO6.png)](https://huggingface.co/Xenova "Xenova")
+*   [![Image 4](https://cdn-avatars.huggingface.co/v1/production/uploads/1675286031561-noauth.jpeg)](https://huggingface.co/vladkoch "vladkoch")
+*   [![Image 5](https://cdn-avatars.huggingface.co/v1/production/uploads/63a369d98c0c89dcae3b8329/YjjgueSHGmBLtEb7k2PYF.png)](https://huggingface.co/AdinaY "AdinaY")
+*   [![Image 6](https://cdn-avatars.huggingface.co/v1/production/uploads/608aabf24955d2bfc3cd99c6/-YxmtpzEmf3NKOTktODRP.jpeg)](https://huggingface.co/ariG23498 "ariG23498")
+*   [![Image 7](https://huggingface.co/avatars/2d7118c07f8f3b3a458712c6a54bdbaa.svg)](https://huggingface.co/rhdchase "rhdchase")
+*   +360
+
+[![Image 8: merve's avatar](https://cdn-avatars.huggingface.co/v1/production/uploads/6141a88b3a0ec78603c9e784/DJsxSmWV39M33JFheLobC.jpeg)](https://huggingface.co/merve)
+
+[merve merve Follow](https://huggingface.co/merve)
+
+[![Image 9: Adina Yakefu's avatar](https://cdn-avatars.huggingface.co/v1/production/uploads/63a369d98c0c89dcae3b8329/YjjgueSHGmBLtEb7k2PYF.png)](https://huggingface.co/AdinaY)
+
+[Adina Yakefu AdinaY Follow](https://huggingface.co/AdinaY)
+
+[![Image 10: Pedro Cuenca's avatar](https://cdn-avatars.huggingface.co/v1/production/uploads/1617264212503-603d25b75f9d390ab190b777.jpeg)](https://huggingface.co/pcuenq)
+
+[Pedro Cuenca pcuenq Follow](https://huggingface.co/pcuenq)
+
+[![Image 11: Albert Villanova del Moral's avatar](https://cdn-avatars.huggingface.co/v1/production/uploads/1606406298765-noauth.jpeg)](https://huggingface.co/albertvillanova)
+
+[Albert Villanova del Moral albertvillanova Follow](https://huggingface.co/albertvillanova)
+
+[![Image 12: Jun Kim's avatar](https://cdn-avatars.huggingface.co/v1/production/uploads/noauth/P4AE_DXqeRdnfzXp-shec.jpeg)](https://huggingface.co/Jundot)
+
+[Jun Kim Jundot Follow](https://huggingface.co/Jundot)
+
+[![Image 13: Anton Vlasjuk's avatar](https://cdn-avatars.huggingface.co/v1/production/uploads/630dc8e6ab0894318469dcc5/joJcu4NWpb36zNDsfQm7U.jpeg)](https://huggingface.co/AntonV)
+
+[Anton Vlasjuk AntonV Follow](https://huggingface.co/AntonV)
+
+[![Image 14: Xuan-Son Nguyen's avatar](https://cdn-avatars.huggingface.co/v1/production/uploads/1674191139776-noauth.png)](https://huggingface.co/ngxson)
+
+[Xuan-Son Nguyen ngxson Follow](https://huggingface.co/ngxson)
+
+[![Image 15: ben burtenshaw's avatar](https://cdn-avatars.huggingface.co/v1/production/uploads/62d648291fa3e4e7ae3fa6e8/oatOwf8Xqe5eDbCSuYqCd.png)](https://huggingface.co/burtenshaw)
+
+[ben burtenshaw burtenshaw Follow](https://huggingface.co/burtenshaw)
+
+[![Image 16: Aritra Roy Gosthipaty's avatar](https://cdn-avatars.huggingface.co/v1/production/uploads/608aabf24955d2bfc3cd99c6/-YxmtpzEmf3NKOTktODRP.jpeg)](https://huggingface.co/ariG23498)
+
+[Aritra Roy Gosthipaty ariG23498 Follow](https://huggingface.co/ariG23498)
+
+[![Image 17: Alvaro Bartolome's avatar](https://cdn-avatars.huggingface.co/v1/production/uploads/60f0608166e5701b80ed3f02/H9LNnlf0W4fiOJhQMxnbW.jpeg)](https://huggingface.co/alvarobartt)
+
+[Alvaro Bartolome alvarobartt Follow](https://huggingface.co/alvarobartt)
+
+*   [What is new with Qwen4?](https://huggingface.co/blog/qwen4#what-is-new-with-qwen4 "What is new with Qwen4?")
+
+*   [Benchmark Results](https://huggingface.co/blog/qwen4#benchmark-results "Benchmark Results")
+
+*   [Inference Support](https://huggingface.co/blog/qwen4#inference-support "Inference Support")
+    *   [Transformers](https://huggingface.co/blog/qwen4#transformers "Transformers")
+
+    *   [llama.cpp](https://huggingface.co/blog/qwen4#llamacpp "llama.cpp")
+
+    *   [MLX](https://huggingface.co/blog/qwen4#mlx "MLX")
+
+    *   [SGLang and vLLM](https://huggingface.co/blog/qwen4#sglang-and-vllm "SGLang and vLLM")
+
+*   [**Reinforcement Learning of Qwen 4 for cyber defense with TRL**](https://huggingface.co/blog/qwen4#reinforcement-learning-of-qwen-4-for-cyber-defense-with-trl "Reinforcement Learning of Qwen 4 for cyber defense with TRL")
+    *   [The pipeline](https://huggingface.co/blog/qwen4#the-pipeline "The pipeline")
+
+    *   [Run the pipeline on Hugging Face Jobs](https://huggingface.co/blog/qwen4#run-the-pipeline-on-hugging-face-jobs "Run the pipeline on Hugging Face Jobs")
+
+    *   [Training reward and cyber evaluation](https://huggingface.co/blog/qwen4#training-reward-and-cyber-evaluation "Training reward and cyber evaluation")
+
+*   [Demos](https://huggingface.co/blog/qwen4#demos "Demos")
+
+*   [Cloud Deployments](https://huggingface.co/blog/qwen4#cloud-deployments "Cloud Deployments")
+    *   [AWS SageMaker AI](https://huggingface.co/blog/qwen4#aws-sagemaker-ai "AWS SageMaker AI")
+
+    *   [Google Cloud](https://huggingface.co/blog/qwen4#google-cloud "Google Cloud")
+
+    *   [Inference Endpoints](https://huggingface.co/blog/qwen4#inference-endpoints "Inference Endpoints")
+
+    *   [Dell Enterprise Hub](https://huggingface.co/blog/qwen4#dell-enterprise-hub "Dell Enterprise Hub")
+
+*   [**Wrapping Up**](https://huggingface.co/blog/qwen4#wrapping-up "Wrapping Up")
+
+[**Qwen4-35B-A3B**](https://huggingface.co/Qwen/Qwen4-35B-A3B/) by the Alibaba Qwen Team is out on Hugging Face!
+
+Following the architectural preview in Qwen3.8-Flash-Next, **Qwen4-35B-A3B** brings Qwen's full next-generation hybrid design into production. It is a natively multimodal Mixture-of-Experts (MoE) model with **~35B main parameters and ~3.8B active parameters per token** and **~20.5B Per-Layer N-gram Embedding (PLE) parameters** (~56B total). It supports native **text, image, and video** inputs, a **1M token context window**, and is licensed under **Apache-2.0**.
+
+We collaborated with the Qwen Team to ship day-0 support across transformers, llama.cpp, Llama App, vLLM, SGLang, MLX, Inference Providers, and Inference Endpoints. This post walks through the salient features of the architecture, how to run it, and how to fine-tune it for your own tasks.
+
+**TL;DR**
+
+*   **Architecture:** Multimodal MoE with 256 routed experts, ~35B parameters with ~3.8B active, plus ~20.5B per-layer n-gram embeddings.
+*   **Modalities & Context:** Native text, image, and video inputs → text output, with a 1M token native context window. 
+*   **Checkpoints:** BF16, FP8, OMLX, GGUF quantized versions 
+*   **Inference:** Multi-Token Prediction (MTP) drafter for GGUF and OMLX, adjustable reasoning_effort levels ("xhigh", "high", "low", "off"). 
+*   **Day-0 Ecosystem support:** transformers, llama.cpp / Llama App, vLLM, SGLang, TRL, Inference Providers, and Inference Endpoints.
+
+## [](https://huggingface.co/blog/qwen4#what-is-new-with-qwen4) What is new with Qwen4?
+
+[![Image 18: Qwen4-35B-A3B architecture showing text and vision inputs, sparse attention, gated residual connections, and expert routing."](https://huggingface.co/buckets/huggingface-projects/qwen-release-assets/resolve/qwen4-arch.png)](https://huggingface.co/buckets/huggingface-projects/qwen-release-assets/resolve/qwen4-arch.png)
+
+Qwen4-35B-A3B is a multimodal mixture-of-experts model with 1M-token context window. The text decoder repeats the same four-layer pattern ten times. The first three layers use Gated DeltaNet, which updates a fixed-size memory as it reads each token. The fourth uses Qwen Sparse Attention (QSA), which lets the current token look back at individual tokens from anywhere in the context. To decide where to look, a small indexer groups tokens in groups of four tokens and averages their keys. For each query, it picks up to 512 groups. The attention layer then reads the individual tokens in those groups, plus any tokens in the last unfinished group. That gives it up to 2,048 selected tokens and at most three more at the end.
+
+Qwen4-35B-A3B also changes how information moves between layers. Each token starts with four copies of its 2,048-dimensional embedding. These become four residual streams. Before each attention or MoE block, learned gates mix the streams into a single input. The eight selected experts and the shared expert process that input and produce one combined output. Each stream then adds a scaled copy of that same output to its own state. A learned gate sets the scale separately for each stream.  
+One of the biggest pieces of the model sits in the second decoder layer. This layer has a per-layer embedding table (PLE), which consists of 20.5B parameters. Each token reads just 16 rows of the PLE table. Eight lookups encode the last two tokens and the other eight lookups encode the last three tokens (the current token and two tokens immediately before that). The layer joins those 16 embeddings into one, gates their contribution to each residual stream, and uses a short convolution to mix in nearby patterns.
+
+The model employs a vision transformer to encode images and video. The ViT reads images into 16 × 16 patches and merges each 2 × 2 group of spatial patches into one visual token, which is passed to the text decoder. For video, the processor samples 2 frames per second and groups consecutive sampled frames into pairs. The vision transformer then lets every patch attend to every other patch within that frame pair.
+
+## [](https://huggingface.co/blog/qwen4#benchmark-results) Benchmark Results
+
+Qwen team has published the model benchmarks in the model card, we have picked community favorites across different tasks below. Qwen4-35B-A3B punches way above its size and class across various benchmarks. For example, it is comparable to the much larger Qwen 3.8 Flash Next, or even better in some tasks.
+
+[![Image 19: "Eight Frontier List benchmarks comparing Qwen4-35B-A3B, Qwen3.8-Flash-Next, Qwen3.8-27B, and Inkling2 Mini.](https://huggingface.co/buckets/huggingface-projects/qwen-release-assets/resolve/qwen-frontier-list-benchmarks.png)](https://huggingface.co/buckets/huggingface-projects/qwen-release-assets/resolve/qwen-frontier-list-benchmarks.png)
+
+## [](https://huggingface.co/blog/qwen4#inference-support) Inference Support
+
+Qwen4-35B-A3B ships with day-0 support in transformers, llama.cpp, vLLM, SGLang, Inference Providers, and Inference Endpoints.
+
+### [](https://huggingface.co/blog/qwen4#transformers) Transformers
+
+The quickest way to run the model is the `any-to-any` pipeline:
+
+```py
+from transformers import pipeline
+
+pipe = pipeline("image-text-to-text", model="Qwen/Qwen4-35B-A3B", processor="huggingface/Qwen4-35B-A3B-processor", device_map="auto")
+
+messages = [{"role": "user", "content": "Who are you?"}]
+outputs = pipe(messages, max_new_tokens=2048, return_full_text=False)
+print(outputs[0]["generated_text"])
+```
+
+Going one level lower, you can load the model and processor with the auto classes, `AutoModelForMultimodalLM` and `AutoProcessor`. You can control reasoning effort directly, it takes four values (`"xhigh"`, `"high"`, `"low"`, or `"off”`) and defaults to high if no value is provided.
+
+```py
+from transformers import AutoModelForMultimodalLM, AutoProcessor
+
+model_id = "Qwen/Qwen4-35B-A3B"
+
+processor = AutoProcessor.from_pretrained("huggingface/Qwen4-35B-A3B-processor")
+model = AutoModelForMultimodalLM.from_pretrained(
+    model_id,
+    device_map="auto"
+)
+
+messages = [{"role": "user", "content": "Who are you?"}]
+inputs = processor.apply_chat_template(
+    messages,
+    add_generation_prompt=True,
+    tokenize=True,
+    return_dict=True,
+    return_tensors="pt",
+    reasoning_effort="off", # "xhigh", "high", "low", or "off
+).to(model.device)
+
+outputs = model.generate(**inputs, max_new_tokens=512)
+print(processor.batch_decode(outputs, skip_special_tokens=True))
+```
+
+#### [](https://huggingface.co/blog/qwen4#inference-with-different-modalities)**Inference with different modalities**
+
+In the following sections we will showcase how to run inference on different modalities. A common setup for all the sections will be to load the model and the processor.
+
+```py
+from transformers import AutoModelForMultimodalLM, AutoProcessor
+
+model_id = "Qwen/Qwen4-35B-A3B"
+
+processor = AutoProcessor.from_pretrained("huggingface/Qwen4-35B-A3B-processor")
+model = AutoModelForMultimodalLM.from_pretrained(
+    model_id,
+    device_map="auto"
+)
+```
+
+**Text-only inference**
+
+```py
+messages = [
+    {"role": "system", "content": "You should only answer with a number."},
+    {"role": "user", "content": "What is 17 * 23?"},
+]
+
+inputs = processor.apply_chat_template(
+    messages,
+    add_generation_prompt=True,
+    tokenize=True,
+    return_dict=True,
+    return_tensors="pt",
+    reasoning_effort="off", # "xhigh", "high", "low", or "off
+).to(model.device)
+
+outputs = model.generate(**inputs, max_new_tokens=512)
+print(processor.batch_decode(outputs, skip_special_tokens=True))
+```
+
+**Images and text**
+
+To run inference with image and text you can simply add images to the messages and pass them to `apply_chat_template`.
+
+```py
+messages = [
+    {
+    "role": "user",
+    "content": [
+        {"type": "image", "image": "https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/llama.cpp/pills.jpg"},
+        {"type": "text", "text": "Do the components of these drugs interact with each other?"},
+    ],
+    }
+]
+
+inputs = processor.apply_chat_template(
+    messages,
+    add_generation_prompt=True,
+    tokenize=True,
+    return_dict=True,
+    return_tensors="pt",
+    reasoning_effort="off", 
+).to(model.device)
+
+outputs = model.generate(**inputs, max_new_tokens=512)
+print(processor.batch_decode(outputs, skip_special_tokens=True))
+```
+
+**Video inference**
+
+Similarly, you can also add videos to the messages and pass them to `apply_chat_template`. Note that you need to have `torchcodec` and `ffmpeg` installed.
+
+```py
+messages = [
+    {
+        "role": "user",
+        "content": [
+            {"type": "video", "video": "https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/llama.cpp/pf.mp4"},
+            {"type": "text", "text": "What is this video about?"},
+        ],
+    }
+]
+
+inputs = processor.apply_chat_template(
+    messages,
+    add_generation_prompt=True,
+    tokenize=True,
+    return_dict=True,
+    return_tensors="pt",
+    reasoning_effort="off",
+).to(model.device)
+
+outputs = model.generate(**inputs, max_new_tokens=512)
+print(processor.batch_decode(outputs, skip_special_tokens=True))
+```
+
+**Tool calling**
+
+We can also provide tools that the model can use to solve the request. This is how you would do it.
+
+```py
+def get_current_temperature(location: str, unit: str):
+    """
+    Get the current temperature at a location.
+
+    Args:
+        location: The location to get the temperature for, in the format "City, Country"
+        unit: The unit to return the temperature in. (choices: ["celsius", "fahrenheit"])
+    """
+    return 22.0  # A real function would call a weather API here
+
+messages = [{"role": "user", "content": "Hey, what's the temperature in Paris right now?"}]
+inputs = processor.apply_chat_template(
+    messages,
+    tools=[get_current_temperature],
+    add_generation_prompt=True,
+    tokenize=True,
+    return_dict=True,
+    return_tensors="pt",
+    reasoning_effort="off", 
+).to(model.device)
+
+outputs = model.generate(**inputs, max_new_tokens=512)
+print(processor.batch_decode(outputs, skip_special_tokens=True))
+```
+
+### [](https://huggingface.co/blog/qwen4#llamacpp) llama.cpp
+
+Qwen4-35B-A3B comes with day-0 llama.cpp and Llama App support. We ship 3 quantized versions to the Hub, specifically `Q4_K_M` 4-bit, `Q6_K` 6-bit and `Q8_0` 8-bit. You can find them [in this GGUF repository](https://huggingface.co/ggml-org/Qwen4-35B-A3B-GGUF).
+
+```sh
+# llama serve  
+llama serve -hf ggml-org/Qwen4-35B-A3B-GGUF:Q6_K
+```
+
+```sh
+# llama cli  
+llama cli -hf ggml-org/Qwen4-35B-A3B-GGUF:Q6_K
+```
+
+MTP speculative decoding is supported out of the box. You simply need to enable it using the `--spec-type` and `--spec-draft-n-max` options. We got great results using 3 draft tokens: generation speed increased 22% on an Apple Silicon M5 with the Q4 quant.
+
+```sh
+llama serve -hf ggml-org/Qwen4-35B-A3B-GGUF:Q4_K_M --spec-type draft-mtp --spec-draft-n-max 3
+```
+
+### [](https://huggingface.co/blog/qwen4#mlx) MLX
+
+Qwen4-35B-A3B runs on Apple Silicon with oMLX and mlx-lm.
+
+oMLX uses custom Metal kernels for QSA and the gated residual. It also supports image input, MTP and PLE offloading to SSD, with [oQ quants](https://huggingface.co/mlx-community/Qwen4-35B-A3B-oQ4e) optimized for oMLX and mlx-lm.
+
+mlx-lm support for the language model is on its way to the official repository. Pass `--chat-template-config '{"reasoning_effort": "low"}'` to change the reasoning effort.
+
+```sh
+mlx_lm.generate --model mlx-community/Qwen4-35B-A3B-4bit-text \ 
+  --prompt "Explain sparse attention like I am 5" \
+  --max-tokens 4096
+```
+
+### [](https://huggingface.co/blog/qwen4#sglang-and-vllm) SGLang and vLLM
+
+Qwen4-35B-A3B runs on vLLM and SGLang with their dedicated `qwen4` images. The recipes below serve the BF16 checkpoint on a single NVIDIA H200 141GB, with MTP speculative decoding (2 draft tokens), and with tool calling and reasoning enabled. For more recipes, check the [vLLM docs](https://recipes.vllm.ai/Qwen/Qwen4-35B-A3B) and the [SGLang docs](https://docs.sglang.io/cookbook/autoregressive/Qwen/Qwen4-35B-A3B).
+
+#### [](https://huggingface.co/blog/qwen4#vllm) vLLM
+
+```sh
+docker run --gpus all --shm-size 16g -p 8000:8000 \
+    -v ~/.cache/huggingface:/root/.cache/huggingface \
+    -e HF_TOKEN \
+    vllm/vllm-openai:qwen4 \
+    --model Qwen/Qwen4-35B-A3B \
+    --trust-remote-code \
+    --max-model-len auto \
+    --kv-cache-dtype nvfp4 \
+    --attention-config.indexer_kv_dtype fp8 \
+    --enable-auto-tool-choice \
+    --tool-call-parser qwen4 \
+    --reasoning-parser qwen4 \
+    --speculative-config '{"method": "mtp", "num_speculative_tokens": 2, "index_share_for_mtp_iteration": true}'
+```
+
+In our benchmarks with this setup, a single request generates ~330 tokens per second (~90 ms to first token), and the server sustains ~2,660 output tokens per second across 64 concurrent requests.
+
+#### [](https://huggingface.co/blog/qwen4#sglang) SGLang
+
+```sh
+docker run --gpus all --shm-size 16g -p 30000:30000 \
+    -v ~/.cache/huggingface:/root/.cache/huggingface \
+    -e HF_TOKEN \
+    lmsysorg/sglang:qwen4 \
+    python3 -m sglang.launch_server \
+    --model-path Qwen/Qwen4-35B-A3B \
+    --host 0.0.0.0 \
+    --port 30000 \
+    --trust-remote-code \
+    --qsa-indexer-dtype fp8_e4m3 \
+    --linear-attn-prefill-backend flashinfer \
+    --linear-attn-decode-backend flashinfer \
+    --linear-attn-verify-backend triton \
+    --mamba-ssm-dtype bfloat16 \
+    --tool-call-parser qwen4 \
+    --reasoning-parser qwen4 \
+    --speculative-algorithm NEXTN \
+    --speculative-num-steps 2 \
+    --speculative-eagle-topk 1 \
+    --speculative-num-draft-tokens 3
+```
+
+In our benchmarks with this setup, a single request generates ~260 tokens per second (~80 ms to first token), and the server sustains ~2,180 output tokens per second across 64 concurrent requests.
+
+Both servers expose an OpenAI-compatible API, so you can send Chat Completions requests with text, image, or video inputs, and adjust the reasoning effort (`xhigh`, `high`, `low`, or `off`) via `chat_template_kwargs` (use port 30000 for SGLang):
+
+```sh
+curl http://localhost:8000/v1/chat/completions \
+    -H "Content-Type: application/json" \
+    -d '{
+        "model": "Qwen/Qwen4-35B-A3B",
+        "messages": [
+            {
+                "role": "user",
+                "content": [
+                    {"type": "text", "text": "What do you see in this image?"},
+                    {"type": "image_url", "image_url": {"url": "https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/transformers/rabbit.png"}}
+                ]
+            }
+        ],
+        "max_tokens": 1024,
+        "chat_template_kwargs": {"reasoning_effort": "low"}
+    }'
+```
+
+## [](https://huggingface.co/blog/qwen4#reinforcement-learning-of-qwen-4-for-cyber-defense-with-trl)**Reinforcement Learning of Qwen 4 for cyber defense with TRL**
+
+Use the [Qwen4 harness-adapter recipe](https://huggingface.co/spaces/trl-lib/trl-recipes-qwen4#/harness-adapters/Qwen4-35B-A3B) to train a model that triages security alerts and cites the evidence behind each decision.
+
+### [](https://huggingface.co/blog/qwen4#the-pipeline) The pipeline
+
+We will use [`AsyncGRPOTrainer`](https://huggingface.co/docs/trl/en/async_grpo_trainer) in TRL to train Qwen4-35B-A3B to label vulnerabilities and cite evidence from the code base.
+
+[![Image 20: "Alert triage training loop in which Qwen4 with LoRA samples replies, a verifier checks labels and evidence, and GRPO updates the adapter.](https://huggingface.co/buckets/huggingface-projects/qwen-release-assets/resolve/qwen4-alert-triage-training-pipeline.png)](https://huggingface.co/buckets/huggingface-projects/qwen-release-assets/resolve/qwen4-alert-triage-training-pipeline.png)
+
+First, we **send a case to Qwen4**. Give it a sanitized alert and its evidence records. For example, in a case with repeated sign-in failures and incomplete device data, the analyst’s expected reply might be to escalate and cite events like “A17”.
+
+Next, we **sample and score replies**. vLLM samples several replies for the same alert. Each reply earns a reward of 1 when its triage label and citations match the analyst’s criteria, and 0 otherwise.
+
+Then **we update the adapter.** TRL’s asynchronous GRPO trainer uses the relative rewards within each group of replies to update the LoRA adapter.
+
+Finally, we **evaluate held-out incidents.** Give the base model and saved adapters the same cases and decoding settings. Compare triage label accuracy, citation accuracy, and missed escalations.
+
+### [](https://huggingface.co/blog/qwen4#run-the-pipeline-on-hugging-face-jobs) Run the pipeline on Hugging Face Jobs
+
+Use a two-GPU Job and a CUDA image with the trainer, vLLM, and the triage verifier. The bucket has a script that runs vLLM on one GPU and training on the other.
+
+Sign in with hf auth login, then replace `<your-org>` with the namespace of your writable triage-runs bucket. Jobs mounts the model and triage dataset as inputs and the bucket for rewards and checkpoints.
+
+```sh
+hf jobs run --name qwen4-alert-triage \
+  --flavor h200x2 --timeout 3h \
+  --secrets HF_TOKEN \
+  --volume hf://Qwen/qwen4-35b-a3b:/model \
+  --volume hf://datasets/burtenshaw/alert-triage:/triage \
+  --volume 'hf://buckets/<your-org>/triage-runs:/outputs' \
+  ghcr.io/openenv/qwen4-triage:latest \
+  /opt/qwen4/train-triage /model /triage /outputs
+```
+
+Use hf jobs logs `JOB_ID` to follow training and retrieve the saved checkpoints from the bucket.
+
+### [](https://huggingface.co/blog/qwen4#training-reward-and-cyber-evaluation) Training reward and cyber evaluation
+
+Each point shows the mean reward of the training rollouts scored at that logging step. The verifier rewards successful outcomes and adds a small bonus for using fewer tool calls. Use the held-out CyberDefense Bench results to help choose which checkpoint to keep.
+
+[![Image 21: "Qwen4-35B-A3B Pi v3 mean rollout reward by optimizer update, with a slightly rising trend through update 122."](https://huggingface.co/buckets/huggingface-projects/qwen-release-assets/resolve/qwen4-pi-v3-rollout-reward.png)](https://huggingface.co/buckets/huggingface-projects/qwen-release-assets/resolve/qwen4-pi-v3-rollout-reward.png)
+
+On the same 12 held-out CyberDefense Bench tasks, the base model passed **4/12**, the update-50 adapter passed **6/12**, and the update-100 adapter passed **3/12**. The earlier checkpoint performed best on this sample, even as the overall training reward trended upward.
+
+If you train your own adapter, share it on the hub!
+
+## [](https://huggingface.co/blog/qwen4#demos) Demos
+
+We used Qwen4-35B-A3B with the Pi coding agent and paired it with some skills to see what it can do zero-shot.
+
+All the html files and videos can be found [here](https://huggingface.co/buckets/huggingface-projects/qwen-release-assets).
+
+**Animation videos**
+
+We asked Qwen to make an introduction video to [a speculative decoding benchmarking tool](https://github.com/merveenoyan/specbench/blob/main/README.md) we developed. It picked up frontend design skills from Google and web animation skills from Vercel and built an introductory video you can find below.
+
+[Video 1](https://huggingface.co/buckets/huggingface-projects/qwen-release-assets/resolve/specbench-vid.mp4)
+
+**Slide Deck**
+
+We asked Qwen4-35B-A3B make a presentation with just this prompt “make an educational slide deck on how llama app and llama.cpp relates to each other, [here's the docs](https://llama.app/docs/introduction) use the similar branding on the website for the slide deck”
+
+Qwen picked up the frontend-slides skill and asked us follow-up questions about density and audience, we asked it to build a slide deck for developers with high information density and it built the below slide deck.
+
+[Video 2](https://huggingface.co/buckets/huggingface-projects/qwen-release-assets/resolve/llama-cpp-app.mp4)
+
+**Real-time scene generation**
+
+We asked Qwen4-35B-A3B to generate a scenery of a cinematic flight over mountains and clouds with no skills. You can find the prompt in the traces.
+
+[Video 3](https://huggingface.co/buckets/huggingface-projects/qwen-release-assets/resolve/flight.mp4)
+
+## [](https://huggingface.co/blog/qwen4#cloud-deployments) Cloud Deployments
+
+### [](https://huggingface.co/blog/qwen4#aws-sagemaker-ai) AWS SageMaker AI
+
+Qwen4-35B-A3B can be deployed on Amazon SageMaker AI with the Hugging Face vLLM container for SageMaker (`public.ecr.aws/huggingface/huggingface/hubcap:vllm-qwen4`), which reads the vLLM arguments from `SM_VLLM_*` environment variables. As SageMaker AI only pulls images from a private Amazon ECR repository, create a pull through cache rule for Amazon ECR Public (once per region), and cache the image in your account:
+
+```shell
+aws ecr create-pull-through-cache-rule \
+    --ecr-repository-prefix ecr-public \
+    --upstream-registry-url public.ecr.aws \
+    --region us-east-1
+
+aws ecr batch-get-image \
+    --repository-name ecr-public/huggingface/huggingface/hubcap \
+    --image-ids imageTag=vllm-qwen4 \
+    --region us-east-1
+```
+
+Caching the image takes a few minutes, and requires permissions to create Amazon ECR repositories and pull through cache rules.
+
+The recipe below serves the FP8 checkpoint on an `ml.p5.4xlarge` instance (1 x NVIDIA H100 80GB), with LMCache disabled as the hybrid attention layers of Qwen4-35B-A3B aren't supported by it:
+
+```python
+import json
+import os
+
+import boto3
+
+region = "us-east-1"
+name = "qwen4-35b-a3b"
+
+sagemaker = boto3.client("sagemaker", region_name=region)
+account_id = boto3.client("sts").get_caller_identity()["Account"]
+
+sagemaker.create_model(
+    ModelName=name,
+    ExecutionRoleArn=os.getenv("SAGEMAKER_ROLE_ARN"),
+    PrimaryContainer={
+        "Image": f"{account_id}.dkr.ecr.{region}.amazonaws.com/ecr-public/huggingface/huggingface/hubcap:vllm-qwen4",
+        "Environment": {
+            "HF_ENABLE_LMCACHE": "0",
+            "SM_VLLM_MODEL": "Qwen/Qwen4-35B-A3B-FP8",
+            "SM_VLLM_TRUST_REMOTE_CODE": "true",
+            "SM_VLLM_MAX_MODEL_LEN": "auto",
+            "SM_VLLM_KV_CACHE_DTYPE": "nvfp4",
+            "SM_VLLM_ENABLE_AUTO_TOOL_CHOICE": "true",
+            "SM_VLLM_TOOL_CALL_PARSER": "qwen4",
+            "SM_VLLM_REASONING_PARSER": "qwen4",
+            "SM_VLLM_SPECULATIVE_CONFIG": json.dumps({"method": "mtp", "num_speculative_tokens": 2, "index_share_for_mtp_iteration": True}),
+        },
+    },
+)
+
+sagemaker.create_endpoint_config(
+    EndpointConfigName=name,
+    ProductionVariants=[
+        {
+            "VariantName": "AllTraffic",
+            "ModelName": name,
+            "InstanceType": "ml.p5.4xlarge",
+            "InitialInstanceCount": 1,
+            "ContainerStartupHealthCheckTimeoutInSeconds": 1800,
+        }
+    ],
+)
+
+sagemaker.create_endpoint(EndpointName=name, EndpointConfigName=name)
+sagemaker.get_waiter("endpoint_in_service").wait(EndpointName=name)
+```
+
+### [](https://huggingface.co/blog/qwen4#google-cloud) Google Cloud
+
+You can deploy Qwen4-35B-A3B on [Gemini Enterprise Agent Platform](https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/open-models/vllm/use-vllm) (formerly Vertex AI) with the [Hugging Face vLLM container for Google Cloud](https://github.com/huggingface/gcloud-containers). The recipe below runs the vLLM setup above on an `a3-highgpu-2g` instance (2 x NVIDIA H100 80GB).
+
+```shell
+pip install google-cloud-aiplatform openai --upgrade
+```
+
+```python
+import os
+
+from google.cloud import aiplatform
+
+aiplatform.init(project=os.getenv("PROJECT_ID"), location="us-central1")
+
+model = aiplatform.Model.upload(
+    display_name="qwen4-35b-a3b",
+    serving_container_image_uri="us-docker.pkg.dev/huggingface-public/containers/vllm:qwen4",
+    serving_container_args=[
+        "--model=Qwen/Qwen4-35B-A3B",
+        "--trust-remote-code",
+        "--max-model-len=auto",
+        "--kv-cache-dtype=nvfp4",
+        "--attention-config.indexer_kv_dtype=fp8",
+        "--enable-auto-tool-choice",
+        "--tool-call-parser=qwen4",
+        "--reasoning-parser=qwen4",
+        '--speculative-config={"method": "mtp", "num_speculative_tokens": 2, "index_share_for_mtp_iteration": true}',
+        "--tensor-parallel-size=2",
+    ],
+    serving_container_invoke_route_prefix="/*",
+    serving_container_shared_memory_size_mb=192 * 1024,  # weights are downloaded to /dev/shm
+    serving_container_deployment_timeout=3600,
+)
+
+endpoint = aiplatform.Endpoint.create(display_name="qwen4-35b-a3b", dedicated_endpoint_enabled=True)
+
+model.deploy(
+    endpoint=endpoint,
+    machine_type="a3-highgpu-2g",
+    accelerator_type="NVIDIA_H100_80GB",
+    accelerator_count=2,
+    deploy_request_timeout=3600,
+)
+```
+
+Once deployed, send OpenAI-compatible requests to the dedicated endpoint:
+
+```python
+import google.auth
+from google.auth.transport.requests import Request
+from openai import OpenAI
+
+credentials, _ = google.auth.default(scopes=["https://www.googleapis.com/auth/cloud-platform"])
+credentials.refresh(Request())
+
+client = OpenAI(
+    base_url=f"https://{endpoint.dedicated_endpoint_dns}/v1/{endpoint.resource_name}/invoke/v1",
+    api_key=credentials.token,
+)
+
+response = client.chat.completions.create(
+    model="Qwen/Qwen4-35B-A3B",
+    messages=[
+        {
+            "role": "user",
+            "content": [
+                {"type": "text", "text": "What do you see in this image?"},
+                {"type": "image_url", "image_url": {"url": "https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/transformers/rabbit.png"}},
+            ],
+        }
+    ],
+    max_tokens=1024,
+    extra_body={"chat_template_kwargs": {"reasoning_effort": "low"}},
+)
+print(response.choices[0].message.content)
+```
+
+When you're done, delete the resources with `endpoint.delete(force=True)` and `model.delete()` to stop paying for the instance.
+
+### [](https://huggingface.co/blog/qwen4#inference-endpoints) Inference Endpoints
+
+Both Qwen4-35B-A3B and Qwen4-35B-A3B-FP8 are available in the [Inference Endpoints Catalog](https://endpoints.huggingface.co/catalog), so you can deploy either with a tested vLLM recipe on 1 x NVIDIA H200 141GB with the `hf` CLI:
+
+```shell
+pip install huggingface_hub openai --upgrade
+hf endpoints catalog deploy --repo Qwen/Qwen4-35B-A3B --name qwen4-35b-a3b
+```
+
+To deploy the FP8 checkpoint instead, use `--repo Qwen/Qwen4-35B-A3B-FP8`. Run `hf endpoints catalog ls` to list the other recipes, such as 2 x NVIDIA H200 141GB, and deploy one with `--recipe`. Once the endpoint is running, send OpenAI-compatible requests to it:
+
+```python
+from huggingface_hub import get_inference_endpoint, get_token
+from openai import OpenAI
+
+endpoint = get_inference_endpoint("qwen4-35b-a3b").wait()
+client = OpenAI(base_url=f"{endpoint.url}/v1", api_key=get_token())
+
+response = client.chat.completions.create(
+    model="Qwen/Qwen4-35B-A3B",
+    messages=[{"role": "user", "content": "Explain sparse attention like I am 5"}],
+    max_tokens=1024,
+    extra_body={"chat_template_kwargs": {"reasoning_effort": "low"}},
+)
+print(response.choices[0].message.content)
+```
+
+When you're done, delete the endpoint with `hf endpoints delete qwen4-35b-a3b`.
+
+### [](https://huggingface.co/blog/qwen4#dell-enterprise-hub) Dell Enterprise Hub
+
+Qwen4-35B-A3B is available on the [Dell Enterprise Hub](https://dell.huggingface.co/authenticated/models/Qwen/Qwen4-35B-A3B), with optimized recipes for Dell AI Servers. Note that unlike the options above, this is an on-premises deployment rather than a managed cloud offering, so you need to own or have access to a Dell AI Server. To deploy it, install the `dell-ai` CLI:
+
+```sh
+pip install dell-ai && dell-ai login
+```
+
+And use it to deploy Qwen4-35B-A3B on e.g., a Dell PowerEdge XE9680 with NVIDIA H200:
+
+```sh
+dell-ai models deploy --model-id Qwen/Qwen4-35B-A3B \
+    --engine docker \
+    --platform-id xe9680-nvidia-h200 \
+    --gpus 1
+```
+
+## [](https://huggingface.co/blog/qwen4#wrapping-up)**Wrapping Up**
+
+We are very glad to partner with the Qwen team to ship Qwen4-35B-A3B, a high-quality mid-sized model for local setups. We are excited to see what you can do with it, give it a try and let us know what you think in the comments!
+
+## Models mentioned in this article 2
+
+[![Image 22](https://cdn-avatars.huggingface.co/v1/production/uploads/6215ca5692c0ecfba9186921/hrRM50-6XcdWgg2AKpENG.jpeg) #### Qwen/Qwen4-35B-A3B Image-Text-to-Text• 57B•Updated 2 days ago• 186k• 7.52k](https://huggingface.co/Qwen/Qwen4-35B-A3B)[![Image 23](https://cdn-avatars.huggingface.co/v1/production/uploads/63148d3b996c52bf0142cdbe/HXyNkyB0_nHI5WDNdiKHZ.png) #### ggml-org/Qwen4-35B-A3B-GGUF Image-Text-to-Text• 56B•Updated 2 days ago• 1.31M• 119](https://huggingface.co/ggml-org/Qwen4-35B-A3B-GGUF)
+
+More Articles from our Blog
+
+[![Image 24](https://huggingface.co/blog/assets/train-sentence-transformers/st-hf-thumbnail.png) multimodal nlp community ## Training and Finetuning Multimodal Embedding & Reranker Models with Sentence Transformers * ![Image 25](https://cdn-avatars.huggingface.co/v1/production/uploads/6317233cc92fd6fee317e030/cJHSvvimr1kqgQfHOjO5n.png) tomaarsen 84 April 15, 2026 tomaarsen](https://huggingface.co/blog/train-multimodal-sentence-transformers)
+
+[![Image 26](https://huggingface.co/blog/assets/train-sentence-transformers/st-hf-thumbnail.png) multimodal nlp community ## Multimodal Embedding & Reranker Models with Sentence Transformers * ![Image 27](https://cdn-avatars.huggingface.co/v1/production/uploads/6317233cc92fd6fee317e030/cJHSvvimr1kqgQfHOjO5n.png) tomaarsen 76 April 8, 2026 tomaarsen](https://huggingface.co/blog/multimodal-sentence-transformers)
+
+### Community
+
+![Image 28](https://huggingface.co/avatars/b3072381d4d1166bb3f4a45b5ae545e5.svg)
+
+[JMS1717](https://huggingface.co/JMS1717)
+
+[6 days ago](https://huggingface.co/blog/qwen4#6b122df41460f4a0550addd3)
+
+Comment actions
+
+Great job Qwen team! Really excited to start using this
+
+🚀
+
+9
+
+9
+
++
+
+Reply
+
+![Image 29](https://cdn-avatars.huggingface.co/v1/production/uploads/69dc19b73114e93a4dc92091/b_GQXkVXbc46fHA6ofSUN.png)
+
+[red0xx](https://huggingface.co/red0xx)
+
+[6 days ago](https://huggingface.co/blog/qwen4#6b12389b5fc3ed63b9ed536f)
+
+Comment actions
+
+Qwen team goated for good open weight models 🔥  
+[![Image 30: df6207c0a57faf0768f55441abb77546-765569543](https://cdn-uploads.huggingface.co/production/uploads/69dc19b73114e93a4dc92091/Q9LUcw58WZLTJcv_GTHWc.jpeg)](https://cdn-uploads.huggingface.co/production/uploads/69dc19b73114e93a4dc92091/Q9LUcw58WZLTJcv_GTHWc.jpeg)
+
+[![Image 31: tuff-phonk-2657383648](https://cdn-uploads.huggingface.co/production/uploads/69dc19b73114e93a4dc92091/hOQhuYnJwmZx2i9dN_ki6.gif)](https://cdn-uploads.huggingface.co/production/uploads/69dc19b73114e93a4dc92091/hOQhuYnJwmZx2i9dN_ki6.gif)
+
+🤗
+
+1
+
+1
+
+🤯
+
+1
+
+1
+
+🧠
+
+1
+
+1
+
+➕
+
+1
+
+1
+
++
+
+Reply
+
+![Image 32](https://huggingface.co/avatars/8a191b61d12bb1d30234b95a4831b997.svg)
+
+[noodlepop](https://huggingface.co/noodlepop)
+
+[6 days ago](https://huggingface.co/blog/qwen4#6b1240c68dc51da52efdbc81)
+
+Comment actions
+
+I really appreciate the comparison with 27B and inkling as well. Great work a lot of people including myself have been very excited about this.
+
+Reply
+
+![Image 33](https://huggingface.co/avatars/14c8421a666b5a6d152c5ef9586c377c.svg)
+
+[gamooly](https://huggingface.co/gamooly)
+
+[6 days ago](https://huggingface.co/blog/qwen4#6b1249138dc51da52efdbc93)
+
+Comment actions
+
+Great model for its size!
+
+Reply
+
+![Image 34](https://huggingface.co/avatars/de81f6e786a521e7a6c9ef82c456c757.svg)
+
+[jekkej](https://huggingface.co/jekkej)
+
+[6 days ago](https://huggingface.co/blog/qwen4#6b127d568dc51da52efdbcd2)
+
+Comment actions
+
+Great how about Qwen 4 27b?
+
+Reply
+
+![Image 35](https://cdn-avatars.huggingface.co/v1/production/uploads/noauth/DrS3T7eQNp2K-s2_qpr2D.jpeg)
+
+[YtBeater](https://huggingface.co/YtBeater)
+
+[5 days ago](https://huggingface.co/blog/qwen4#6b12cf30d808b01ca7d2db3c)
+
+Comment actions
+
+Good job! didn't tested it yet. But thanks Qwen and all of you for making local AI with frequent update affordable. 35B A3B was missing.
+
+Reply
+
+![Image 36](https://huggingface.co/avatars/2c092044f22706e56f09309307b10965.svg)
+
+[rezanikzadch](https://huggingface.co/rezanikzadch)
+
+[5 days ago](https://huggingface.co/blog/qwen4#6b13f007449fcdcaafea5b7c)
+
+Comment actions
+
+its the best local ai 'ive ever seen
+
+BIG THANKS
+
+im running it on 3x rx580!!!  
+even on that old hardware it gives me 15~25 tok/s (25 on html code + mtp) and 180pp tok/s!
+
+not tuned mtp settings yet!
+
+*   [![Image 37](https://huggingface.co/avatars/2c092044f22706e56f09309307b10965.svg)](https://huggingface.co/rezanikzadch "rezanikzadch")
+*   1 reply
+
+·
+
+![Image 38](https://huggingface.co/avatars/2c092044f22706e56f09309307b10965.svg)
+
+[rezanikzadch](https://huggingface.co/rezanikzadch)
+
+[5 days ago](https://huggingface.co/blog/qwen4#6b13f02d449fcdcaafea5b8e)
+
+Comment actions
+
+more than 160k context easily and with 4th card it can go much higher!
+
+![Image 39](https://huggingface.co/avatars/56fcd8b97418722a083cc3693dc3a057.svg)
+
+[gold-ship](https://huggingface.co/gold-ship)
+
+[4 days ago](https://huggingface.co/blog/qwen4#6b142606ba9beb2124ae9324)
+
+•
+
+This comment has been hidden (marked as Spam)
+
+![Image 40](https://cdn-avatars.huggingface.co/v1/production/uploads/noauth/IYcKfrcmfB6LT4UMmdFsl.png)
+
+[LabMike3D](https://huggingface.co/LabMike3D)
+
+[1 day ago](https://huggingface.co/blog/qwen4#6b17f7e0d36b35f5c58f6572)
+
+Comment actions
+
+Hey there!
+
+Right after Qwen 4 was released on Friday, I started testing it and was surprised by how great it works. The new Qwen 4 UD-IQ3_S GGUF from Unsloth can push up to 60 t/s with RTX 3060 12GB/32GB DDR4, even with vision/image recognition enabled.
+
+Because of this, I can easily take my previous landing pages, take a screenshot, and Qwen 4 generates a working version of the website within a few minutes. And the best part? When I ask it for a specific tweak, it modifies only what I asked for and leaves the rest of the code untouched. This is something most YouTube reviewers don't mention, as they usually aren't coders who truly understand how web design works under the hood.
+
+Those who know web design terminology, understand HTML, JS, and CSS structure, and have an eye for design have a massive advantage here. For them, Qwen 4 is an amazing creative assistant. It's now my main workhorse for a wide range of tasks—not just web design, but also copywriting and tweaking prompts for ComfyUI.
+
+So if you're into this kind of experimenting, I'll be gradually posting more videos with practical demos on my YouTube channels.
+
+[https://www.youtube.com/@ComfyUIPlayground](https://www.youtube.com/@ComfyUIPlayground)
+
+Cheers!
+
+[Video 4](https://cdn-uploads.huggingface.co/production/uploads/660d0bfec44603aa91e85aa1/y52jnBbnnpcYwVgGcWXLA.mp4)
+
+Reply
+
+Edit Preview
+
+Upload images, audio, and videos by dragging in the text input, pasting, or clicking here.
+
+Tap or paste here to upload images
+
+ 
+
+ Comment
+·[Sign up](https://huggingface.co/join?next=%2Fblog%2Fqwen4) or [log in](https://huggingface.co/login?next=%2Fblog%2Fqwen4) to comment
+
+[- [x] Upvote 366](https://huggingface.co/login?next=%2Fblog%2Fqwen4)
+*   [![Image 41](https://cdn-avatars.huggingface.co/v1/production/uploads/1617264212503-603d25b75f9d390ab190b777.jpeg)](https://huggingface.co/pcuenq "pcuenq")
+*   [![Image 42](https://cdn-avatars.huggingface.co/v1/production/uploads/61b253b7ac5ecaae3d1efe0c/hwiQ0uvz3t-L5a-NtBIO6.png)](https://huggingface.co/Xenova "Xenova")
+*   [![Image 43](https://cdn-avatars.huggingface.co/v1/production/uploads/1675286031561-noauth.jpeg)](https://huggingface.co/vladkoch "vladkoch")
+*   [![Image 44](https://cdn-avatars.huggingface.co/v1/production/uploads/63a369d98c0c89dcae3b8329/YjjgueSHGmBLtEb7k2PYF.png)](https://huggingface.co/AdinaY "AdinaY")
+*   [![Image 45](https://cdn-avatars.huggingface.co/v1/production/uploads/608aabf24955d2bfc3cd99c6/-YxmtpzEmf3NKOTktODRP.jpeg)](https://huggingface.co/ariG23498 "ariG23498")
+*   [![Image 46](https://huggingface.co/avatars/2d7118c07f8f3b3a458712c6a54bdbaa.svg)](https://huggingface.co/rhdchase "rhdchase")
+*   [![Image 47](https://cdn-avatars.huggingface.co/v1/production/uploads/6a07a5195e8a080fe641cd9f/Bngl_1E8DWDjSnG6ifiFO.jpeg)](https://huggingface.co/ridloabelian "ridloabelian")
+*   [![Image 48](https://cdn-avatars.huggingface.co/v1/production/uploads/1642182289584-5e863990b6845d56ef3d4fb9.jpeg)](https://huggingface.co/dayanruben "dayanruben")
+*   [![Image 49](https://cdn-avatars.huggingface.co/v1/production/uploads/6168218a4ed0b975c18f82a8/9aDjdQSjrpETWi7JDsjoE.png)](https://huggingface.co/Svngoku "Svngoku")
+*   [![Image 50](https://huggingface.co/avatars/eef0c73133c1c06bb34c5790dda165dc.svg)](https://huggingface.co/Fadedlimes "Fadedlimes")
+*   [![Image 51](https://huggingface.co/avatars/3dc2d8429174936dd197812fd468dc68.svg)](https://huggingface.co/cloudnathan5 "cloudnathan5")
+*   [![Image 52](https://cdn-avatars.huggingface.co/v1/production/uploads/6ade6fa1057137e837a1e1cc/ePCpe7NHSQz6_qfq-brS6.png)](https://huggingface.co/xbtmania "xbtmania")
+*   +354
+
+## Models mentioned in this article 2
+
+[![Image 53](https://cdn-avatars.huggingface.co/v1/production/uploads/6215ca5692c0ecfba9186921/hrRM50-6XcdWgg2AKpENG.jpeg) #### Qwen/Qwen4-35B-A3B Image-Text-to-Text• 57B•Updated 2 days ago• 186k• 7.52k](https://huggingface.co/Qwen/Qwen4-35B-A3B)[![Image 54](https://cdn-avatars.huggingface.co/v1/production/uploads/63148d3b996c52bf0142cdbe/HXyNkyB0_nHI5WDNdiKHZ.png) #### ggml-org/Qwen4-35B-A3B-GGUF Image-Text-to-Text• 56B•Updated 2 days ago• 1.31M• 119](https://huggingface.co/ggml-org/Qwen4-35B-A3B-GGUF)
+
+ System theme
+
+Company
+
+[TOS](https://huggingface.co/terms-of-service)[Privacy](https://huggingface.co/privacy)[About](https://huggingface.co/huggingface)[Careers](https://apply.workable.com/huggingface/)[](https://huggingface.co/)
+
+Website
+
+[Models](https://huggingface.co/models)[Datasets](https://huggingface.co/datasets)[Spaces](https://huggingface.co/spaces)[Pricing](https://huggingface.co/pricing)[Docs](https://huggingface.co/docs)

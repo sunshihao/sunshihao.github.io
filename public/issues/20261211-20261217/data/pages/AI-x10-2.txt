@@ -1,0 +1,32 @@
+# Anthropic is in talks to borrow about $17 billion for Nvidia chips
+URL: https://qz.com/anthropic-nvidia-chips-17-billion-debt-talks-121626
+Published: 2026-12-16
+Author: Cris Tolomia
+
+Anthropic is in talks to borrow about $17 billion for Nvidia chips
+
+© 2026 Quartz Media, Inc. All rights reserved.
+
+# Anthropic is in talks to borrow about $17 billion to buy Nvidia AI chips
+
+Goldman Sachs, Apollo and Blackstone are in talks to arrange the early-stage deal, which would be the first under Nvidia's $500 billion plan
+
+By Cris Tolomia· 2 min read· Updated December 16, 2026
+
+Samuel Boivin / NurPhoto via Getty Images
+
+Anthropic is negotiating with lenders on a financing of roughly $17 billion that would fund Nvidia $NVDA chip purchases, according to Bloomberg. Goldman Sachs $GS Group, Apollo Global Management and Blackstone are discussing how to set up the financing.
+
+The financing is at an early stage, and its size and structure could change, according to Bloomberg. Anthropic, Apollo, Goldman Sachs and Blackstone declined to comment, and Nvidia did not respond to requests for comment, according to Bloomberg.
+
+The transaction would kick off a $500 billion partnership that Nvidia announced this year with six major asset managers, among them Apollo and Blackstone, according to Bloomberg. The Next Web reported that Nvidia signed memorandums of understanding in August with Apollo, BlackRock $BLK, Blackstone, Brookfield, Goldman Sachs and KKR. None of the firms was required to commit to a fixed amount.
+
+Nvidia said it would stand behind as much as 25% of deals through a residual value support agreement, according to Bloomberg. The backstop is intended to give lenders more confidence in borrowers whose credit ratings are weaker. Broadcom $AVGO backs a bigger portion under a comparable program, so Nvidia's smaller backstop makes such transactions harder to structure.
+
+Anthropic previously arranged comparable chip funding through Apollo and Blackstone, with Broadcom providing the guarantees, according to Bloomberg.
+
+The talks arrive only weeks following Anthropic's record-setting stock market debut, according to Bloomberg. The company intends to invest heavily in computing capacity and infrastructure through the next several years.
+
+Anthropic's IPO filing disclosed purchase commitments totaling $895.4 billion, nearly all tied to computing power, according to The Next Web. The company took in $107.3 billion during November from a private placement along with its public offering.
+
+Nvidia is also an Anthropic investor. It pledged as much as $10 billion to the company in November 2025, as part of an arrangement under which Anthropic agreed to adopt Nvidia's Grace Blackwell and Vera Rubin systems, according to The Next Web.

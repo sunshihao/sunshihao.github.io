@@ -1,0 +1,42 @@
+# Nscale’s Anthropic data center on hold as Nvidia’s austerity bites | TechCrunch
+URL: https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/
+Published: 2026-12-10
+Author: Tim De Chant
+
+Nscale’s Anthropic data center on hold as Nvidia’s austerity bites | TechCrunch
+
+Image Credits: Jim WATSON / AFP / Getty Images
+
+# Nscale’s Anthropic data center on hold as Nvidia’s austerity bites
+
+ Tim De Chant 
+
+6:58 AM PST · December 10, 2026
+
+Nscale is putting its 8-gigawatt data center in West Virginia on ice as it struggles to secure financing for the facility.
+
+“We are beginning a managed ramp-down of work at the Monarch Compute Campus, with work expected to temporarily pause as we address project financing,” Nscale wrote on the project’s Facebook page.
+
+The halt comes as Nvidia rethinks its data center financing strategy. The chip company has frequently served as a backstop for deals, using its financial might to help data center developers secure more favorable terms and earning it the “Bank of Nvidia” nickname.
+
+Nvidia’s financing spree has extended beyond data centers, too. 
+
+This year, the company has reportedly committed over $40 billion in equity investments in other AI companies, and it has offered to prop up prices for its GPUs on the resale market if a data center owner goes belly-up.
+
+Such circular financing has fed fears that if the AI bubble bursts, it could do so in spectacular fashion.
+
+Work on Monarch was due to pause for the holidays, though the pause now looks likely to extend into 2027. Nscale said that it hopes to close on new financing in the first quarter, though “current market conditions are causing it to take more time.” (West Virginia MetroNews was first to report on the pause.)
+
+The U.K.-based developer had reportedly intended to go public in November but has delayed its IPO until next year.
+
+Nscale may not be alone in facing headwinds as challenges at Nvidia mount. 
+
+In its delayed quarterly report, Nvidia on Wednesday said that neocloud partners “have experienced, and may continue to experience, delays or changes in planned capital raising and challenges securing land and power or completing data center infrastructure on schedule.” It also told investors that its internal financial controls “should no longer be relied upon” and that it was having trouble matching supply with demand. 
+
+Nscale had been slated to provide about a third of Monarch’s initial 1.38-gigawatt capacity to Anthropic. Anthropic has said it would spend up to $45 billion to use Nvidia chips hosted at Monarch, which is located in West Virginia. 
+
+De Chant is also a lecturer in MIT’s Graduate Program in Science Writing, and he was awarded a Knight Science Journalism Fellowship at MIT in 2018, during which time he studied climate technologies and explored new business models for journalism. He received his PhD in environmental science, policy, and management from the University of California, Berkeley, and his BA degree in environmental studies, English, and biology from St. Olaf College.
+
+You can contact or verify outreach from Tim by emailing tim.dechant@techcrunch.com.
+
+© 2026 TechCrunch Media LLC.

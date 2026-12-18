@@ -1,0 +1,2 @@
+# ChatGPT’s desktop voice control is a wild glimpse of the future
+Not for the faint of heart, although OpenAI says it [doesn’t save images or video](https://openai.com/index/meet-skydive/#:~:text=To%20protect%20your%20privacy) of what’s on your screen. Once it’s enabled, a persistent text bar will appear at the top of your screen that says “Control computer.” You can type your prompts, but right off the bat Skydive encourages you to tap the microphone icon and use voice control.

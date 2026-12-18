@@ -1,0 +1,230 @@
+Skip Navigation
+Markets
+Pre-Markets
+U.S. Markets
+Europe Markets
+China Markets
+Asia Markets
+World Markets
+Currencies
+Prediction Markets
+Cryptocurrency
+Futures & Commodities
+Bonds
+Funds & ETFs
+Business
+Economy
+Finance
+Health & Science
+Media
+Real Estate
+Energy
+Climate
+Transportation
+Investigations
+Industrials
+Retail
+Wealth
+Sports
+Life
+Small Business
+Investing
+Personal Finance
+Fintech
+Financial Advisors
+Options Action
+ETF Street
+Buffett Archive
+Earnings
+Trader Talk
+Tech
+Cybersecurity
+AI
+Enterprise
+Internet
+Media
+Mobile
+Social Media
+CNBC Disruptor 50
+Tech Guide
+Politics & Policy
+White House
+Policy
+Defense
+Congress
+Expanding Opportunity
+Europe Politics
+China Politics
+Asia Politics
+World Politics
+Video
+Latest Video
+Full Episodes
+Livestream
+Top Video
+Live Audio
+Europe TV
+Asia TV
+CNBC Podcasts
+CEO Interviews
+Digital Originals
+Watchlist
+Investing Club
+Trust Portfolio
+Analysis
+Trade Alerts
+Meeting Videos
+Homestretch
+Jim's Columns
+Education
+Subscribe
+PRO
+Pro News
+Josh Brown
+Mike Santoli
+Calls of the Day
+My Portfolio
+Livestream
+Full Episodes
+Stock Screener
+Market Forecast
+Options Investing
+Chart Investing
+Subscribe
+Livestream
+Menu
+Make It
+select
+USA
+INTL
+Livestream
+Search quotes, news & videos
+Livestream
+Watchlist
+SIGN IN
+Create free account
+Markets
+Business
+Investing
+Tech
+Politics & Policy
+Video
+Watchlist
+Investing Club
+PRO
+Livestream
+Menu
+Tech
+TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech
+Published Fri, Dec 4 2026
+2:08 PM EST
+Updated Fri, Dec 4 2026
+5:03 PM EST
+Katie Tarasov
+@KatieTarasov
+WATCH LIVE
+Key Points
+TSMC broke ground Friday on the fifth factory at its chip campus in Phoenix, Arizona, announcing an increased spend bringing the total investment to $265 billion.
+President Donald Trump spoke at the event, calling it the "single largest industrial investment in American history."
+Apple's Tim Cook, AMD CEO Lisa Su, Broadcom CEO Hock Tan and Qualcomm CEO Cristiano Amon were among the prominent tech execs at the groundbreaking.
+In this article
+TSM
+Follow your favorite stocks
+CREATE FREE ACCOUNT
+Taiwan Semiconductor Manufacturing Company
+announced an additional $100 billion investment at the groundbreaking ceremony on Friday for the fifth factory at its massive campus in Phoenix, Arizona, where it began producing the country's most advanced chips for artificial intelligence in 2024.
+"The American workers who are building this engineering marvel will change the entire world," President
+Donald Trump
+said from the stage Friday.
+The Arizona campus is expected to create 18,000 direct jobs, with another 20,000 jobs supported indirectly in the region, TSMC CEO C.C. Wei said Friday.
+Wei kicked off the celebration with a joke about his company's limited wafer capacity that has created a
+competitive battlefield
+among the world's biggest tech companies, all scrambling for enough chips to run their AI workloads.
+"I want to tell my customers: I don't have any more wafers to share with you," Wei said from the podium at TSMC's Arizona campus.
+When AMD CEO Lisa Su joined the stage a few minutes later, she said, "I can't leave this stage without asking you for more wafers."
+Su also announced that AMD has "now shipped millions" of its highest-end EPYC data center processors, "made right here in Arizona."
+TSMC CEO C.C. Wei (2nd-R) and U.S. President Donald Trump participate in the groundbreaking ceremony for a Taiwan Semiconductor Manufacturing Company (TSMC) plant on Dec. 4, 2026 in Phoenix, Arizona.
+Alex Wong | Getty Images
+Apple
+'s
+Tim Cook
+marked a similar milestone when he took the stage, noting that in 2026, the TSMC facility "will produce over 100 million cutting-edge chips for Apple products delivered to customers all over the world."
+"We told TSMC that we would be this fab's very first customer, and they embraced that vision wholeheartedly," Cook said. "And since then, TSMC has grown and expanded in Arizona and at a truly incredible speed."
+Broadcom
+CEO Hock Tan and
+Qualcomm
+CEO Cristiano Amon also made remarks.
+Nvidia
+CEO
+Jensen Huang
+was notably absent from the festivities, but the company said in a statement that other senior leaders were in attendance. MS NOW
+reported on
+Wednesday that Trump and Huang, who was yet to sit before the
+Senate Banking Committee
+, were considering a joint appearance at the groundbreaking.
+TSMC is the world's leading manufacturer of the most advanced chips that power AI and all the world's electronics. Only two other companies in the world,
+Samsung
+and
+Intel
+, make chips at the leading edge, but TSMC makes more than 90% of them. It currently makes nearly all of its most advanced 2nm chips in Taiwan, but that is poised to change with the third fab in Arizona that broke ground last year.
+"Less than 2% of chips that we use in America, those cutting-edge chips, were made in America," said U.S. Commerce Secretary Howard Lutnick. "And now we are building, going to 40, and then 50% of our demand will be built right here in America, protecting us."
+Read more CNBC tech news
+Nvidia's China problem: A map through the indictments
+Amazon taps Eric Schmidt’s Relativity Space to launch next-gen internet satellites
+The AI industry’s era of ‘tremendous self-policing’ is over
+Nvidia’s late quarterly filing removes ‘worst-case outcomes.’ But Huang’s troubles remain
+Affirm wins FDIC approval to establish its own bank as Fed raises interest rates
+The Taiwanese chip giant first announced the Arizona project in 2020, and broke ground the next year on the first of four fabrication plants now on the site. The site has grown from an initial $12 billion investment to more than $265 billion over the past six years, and the fourth fab broke ground in March.
+The site will also include at least two fabs for advanced packaging, the next step after the chips are manufactured, in which they are connected together so they can communicate to each other and the broader system where they're deployed. TSMC currently does all of its advanced packaging in Asia, forcing chips to make a trip to Taiwan even when they're manufactured in Arizona.
+Packaging has become another bottleneck in the chip manufacturing process, creating a window for top packaging rival Intel to gain customers.
+Intel foundry head Naga Chandrasekaran made a
+post
+on the company's site calling out the importance of American-based intellectual property, one day ahead of its Taiwanese rival's splashy groundbreaking event.
+"To lead for the future, America must also invent the transistors, interconnects, and packaging that run in its factories," Chandrasekaran wrote Thursday.
+Intel is the only American-based company capable of manufacturing chips at the leading edge, but so far it has not announced a flagship external customer for the foundry side of its business, and its own massive
+new chip plants in Arizona
+that began production in 2025.
+watch now
+VIDEO
+16:25
+Inside TSMC's new chip fab where Apple will make chips in the U.S.
+Tech
+CORRECTION: The key points of this story have been updated to reflect that the total investment is now $265 billion with the additional $100 billion announced Friday. A previous version of this story incorrectly stated the total.
+Choose CNBC as your preferred source on Google and never miss a moment from the most trusted name in business news.
+Subscribe to CNBC PRO
+Subscribe to Investing Club
+Licensing & Reprints
+CNBC Councils
+Join the CNBC Panel
+Digital Products
+News Releases
+Closed Captioning
+Corrections
+About CNBC
+Internships
+Site Map
+Careers
+Help
+Contact
+News Tips
+Got a confidential news tip? We want to hear from you.
+Get In Touch
+CNBC Newsletters
+Sign up for free newsletters and get more CNBC delivered to your inbox
+Sign Up Now
+Get this delivered to your inbox, and more info about our products and services.
+Advertise With Us
+Please Contact Us
+Ad Choices
+Privacy Policy
+Your Privacy Choices
+CA Notice
+Terms of Service
+©
+2026
+Versant Media, LLC. All Rights Reserved. A Versant Media Company.
+Data is a real-time snapshot *Data is delayed at least 15 minutes.
+Global Business and Financial News, Stock Quotes, and Market Data
+and Analysis.
+Market Data Terms of Use and Disclaimers
+Data also provided by

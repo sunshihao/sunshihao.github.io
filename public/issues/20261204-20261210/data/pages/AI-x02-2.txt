@@ -1,0 +1,535 @@
+We value your privacy
+
+We use cookies to personalize content and analyze traffic. Manage your preferences anytime.
+
+Customise Reject All Accept All
+
+Customise Consent Preferences![Image 1](https://cdn-cookieyes.com/assets/images/close.svg)
+
+We use cookies to help you navigate efficiently and perform certain functions. You will find detailed information about all cookies under each consent category below.
+
+The cookies that are categorised as "Necessary" are stored on your browser as they are essential for enabling the basic functionalities of the site. ...Show more
+
+Necessary Always Active
+
+Necessary cookies are required to enable the basic features of this site, such as providing secure log-in or adjusting your consent preferences. These cookies do not store any personally identifiable data.
+
+*   Cookie CF_AppSession 
+*   Duration 1 day 
+*   Description These are authentication cookies used by Cloudflare Zero Trust to protect your backend/editorial environments. 
+
+*   Cookie CF_Session 
+*   Duration 4 hours 
+*   Description These are authentication cookies used by Cloudflare Zero Trust to protect your backend/editorial environments. 
+
+*   Cookie csrf_token 
+*   Duration session 
+*   Description Cross-site request forgery protection for Reddit embeds 
+
+*   Cookie cookie-consent 
+*   Duration 1 day 
+*   Description Stores the user's consent state for the TikTok widget 
+
+*   Cookie ia-csrf 
+*   Duration 12 hours 
+*   Description Security token 
+
+*   Cookie __cf_bm 
+*   Duration 1 hour 
+*   Description This cookie, set by Cloudflare, is used to support Cloudflare Bot Management.  
+
+*   Cookie VISITOR_PRIVACY_METADATA 
+*   Duration 6 months 
+*   Description YouTube sets this cookie to store the user's cookie consent state for the current domain.  
+
+*   Cookie rc::a 
+*   Duration Never Expires 
+*   Description This cookie is set by the Google recaptcha service to identify bots to protect the website against malicious spam attacks. 
+
+*   Cookie rc::c 
+*   Duration session 
+*   Description This cookie is set by the Google recaptcha service to identify bots to protect the website against malicious spam attacks. 
+
+*   Cookie ts 
+*   Duration 1 year 1 month 
+*   Description PayPal sets this cookie to mitigate risks and ensure transaction integrity. 
+
+*   Cookie usprivacy 
+*   Duration 1 year 1 month 
+*   Description This is a consent cookie set by Dailymotion to store the CCPA consent string (mandatory information about an end-user being or not being a California consumer and exercising or not exercising its statutory right). 
+
+*   Cookie _cfuvid 
+*   Duration session 
+*   Description Cloudflare sets this cookie to track users across sessions to optimize user experience by maintaining session consistency and providing personalized services 
+
+Functional
+
+- [x] 
+
+Functional cookies help perform certain functionalities like sharing the content of the website on social media platforms, collecting feedback, and other third-party features.
+
+*   Cookie token_v2 
+*   Duration 1 day 
+*   Description Reddit's internal authentication state 
+
+*   Cookie msToken 
+*   Duration 10 days 
+*   Description TikTok embedded video token 
+
+*   Cookie ANV_MCP_TKX_SID 
+*   Duration 1 hour 
+*   Description Session identifier for the Anvato/Lura video player 
+
+*   Cookie donation-identifier 
+*   Duration 1 year 
+*   Description State manager for the embed 
+
+*   Cookie li_gc 
+*   Duration 6 months 
+*   Description Linkedin set this cookie for storing visitor's consent regarding using cookies for non-essential purposes. 
+
+*   Cookie lidc 
+*   Duration 1 day 
+*   Description LinkedIn sets the lidc cookie to facilitate data center selection. 
+
+*   Cookie VISITOR_INFO1_LIVE 
+*   Duration 6 months 
+*   Description A cookie set by YouTube to measure bandwidth that determines whether the user gets the new or old player interface. 
+
+*   Cookie ytidb::LAST_RESULT_ENTRY_KEY 
+*   Duration Never Expires 
+*   Description The cookie ytidb::LAST_RESULT_ENTRY_KEY is used by YouTube to store the last search result entry that was clicked by the user. This information is used to improve the user experience by providing more relevant search results in the future. 
+
+*   Cookie loid 
+*   Duration 1 year 1 month 4 days 
+*   Description This cookie is set by the Reddit. The cookie enables the sharing of content from the website onto the social media platform.  
+
+*   Cookie sp_t 
+*   Duration 1 year 
+*   Description The sp_t cookie is set by Spotify to implement audio content from Spotify on the website and also registers information on user interaction related to the audio content. 
+
+*   Cookie sp_landing 
+*   Duration 1 day 
+*   Description The sp_landing is set by Spotify to implement audio content from Spotify on the website and also registers information on user interaction related to the audio content. 
+
+*   Cookie mid 
+*   Duration 1 year 1 month 4 days 
+*   Description The mid cookie is set by Instagram to personalise user experience by remembering user preferences and settings. 
+
+*   Cookie v1st 
+*   Duration 1 year 1 month 
+*   Description The v1st cookie is set by TripAdvisor to collect details about how visitors use the website, by displaying user reviews, awards and information received on the TripAdvisor community. 
+
+*   Cookie client_token 
+*   Duration 10 hours 
+*   Description Dailymotion places this cookie as an anonymous access token used by the Video Player, to access the API that stores content metadata when a user is not authenticated. 
+
+*   Cookie X-AB 
+*   Duration 1 day 
+*   Description Adobe Analytics sets this cookie in context with multi-variate testing. This is a tool used to combine or change content on the website. This allows the website to find the best variation or edition of the site. 
+
+Analytics
+
+- [x] 
+
+Analytical cookies are used to understand how visitors interact with the website. These cookies help provide information on metrics such as the number of visitors, bounce rate, traffic source, etc.
+
+*   Cookie _ga_* 
+*   Duration 1 year 1 month 4 days 
+*   Description Google Analytics sets this cookie to store and count page views. 
+
+*   Cookie _ga 
+*   Duration 1 year 1 month 4 days 
+*   Description Google Analytics sets this cookie to calculate visitor, session and campaign data and track site usage for the site's analytics report. The cookie stores information anonymously and assigns a randomly generated number to recognise unique visitors. 
+
+*   Cookie _scor_uid 
+*   Duration 1 year 24 days 
+*   Description Wikimedia's unique visitor counter 
+
+*   Cookie WMF-Uniq 
+*   Duration 1 year 
+*   Description Wikimedia's unique visitor counter 
+
+*   Cookie _fs_ch_st_FSBmUei20MqUiJb9 
+*   Duration session 
+*   Description FullStory session recording tool used by Slideshare 
+
+*   Cookie abtest-identifier 
+*   Duration 1 year 
+*   Description A/B testing state 
+
+*   Cookie spv_306201341 
+*   Duration 3 minutes 
+*   Description Snowplow page view tracker 
+
+*   Cookie spv_157707688 
+*   Duration 3 minutes 
+*   Description Snowplow page view tracker 
+
+*   Cookie th_external_id 
+*   Duration 1 year 1 month 4 days 
+*   Description External widget identifier 
+
+*   Cookie _lfa 
+*   Duration 1 year 
+*   Description This cookie is set by the provider Leadfeeder to identify the IP address of devices visiting the website, in order to retarget multiple users routing from the same IP address. 
+
+*   Cookie YSC 
+*   Duration session 
+*   Description YSC cookie is set by Youtube and is used to track the views of embedded videos on Youtube pages. 
+
+*   Cookie browser_id 
+*   Duration 5 years 
+*   Description This cookie is used for identifying the visitor browser on re-visit to the website. 
+
+*   Cookie vuid 
+*   Duration 1 year 1 month 4 days 
+*   Description Vimeo installs this cookie to collect tracking information by setting a unique ID to embed videos on the website.  
+
+*   Cookie _parsely_session 
+*   Duration 1 hour 
+*   Description Parse.ly sets cookies to store visitor behaviour on the website. 
+
+*   Cookie _parsely_visitor 
+*   Duration 1 year 1 month 
+*   Description Parse.ly sets this cookie to track if the visitor has visited the website before. 
+
+*   Cookie suid 
+*   Duration 1 year 
+*   Description Simpli. fi sets this cookie to store a distinct session ID. 
+
+Performance
+
+- [x] 
+
+Performance cookies are used to understand and analyse the key performance indexes of the website which helps in delivering a better user experience for the visitors.
+
+*   Cookie request_time 
+*   Duration session 
+*   Description Tracks widget loading times 
+
+*   Cookie _dd_s 
+*   Duration 15 minutes 
+*   Description Datadog session tracker used to monitor video player health 
+
+*   Cookie dmvk 
+*   Duration session 
+*   Description The dmvk cookie is set by Dailymotion to record data of visitor behaviour on the website. 
+
+*   Cookie countryCode 
+*   Duration session 
+*   Description This cookie is used for storing country code selected from country selector. 
+
+Advertisement
+
+- [x] 
+
+Advertisement cookies are used to provide visitors with customised advertisements based on the pages you visited previously and to analyse the effectiveness of the ad campaigns.
+
+*   Cookie _twsid 
+*   Duration 1 year 24 days 
+*   Description First-party cookies set by the X/Twitter tracking script for conversion tracking and retargeting. 
+
+*   Cookie _twpid 
+*   Duration 1 year 24 days 
+*   Description First-party cookies set by the X/Twitter tracking script for conversion tracking and retargeting. 
+
+*   Cookie guest_id_marketing 
+*   Duration 1 year 1 month 4 days 
+*   Description Twitter sets this cookie to identify and track the website visitor. 
+
+*   Cookie guest_id_ads 
+*   Duration 1 year 1 month 4 days 
+*   Description Twitter sets this cookie to identify and track the website visitor. 
+
+*   Cookie personalization_id 
+*   Duration 1 year 1 month 4 days 
+*   Description Twitter sets this cookie to integrate and share features for social media and also store information about how the user uses the website, for tracking and targeting. 
+
+*   Cookie guest_id 
+*   Duration 1 year 1 month 4 days 
+*   Description Twitter sets this cookie to identify and track the website visitor. It registers if a user is signed in to the Twitter platform and collects information about ad preferences. 
+
+*   Cookie muc_ads 
+*   Duration 1 year 1 month 4 days 
+*   Description Twitter sets this cookie to collect user behaviour and interaction data to optimize the website. 
+
+*   Cookie bcookie 
+*   Duration 1 year 
+*   Description LinkedIn sets this cookie from LinkedIn share buttons and ad tags to recognize browser IDs. 
+
+*   Cookie _fbp 
+*   Duration 3 months 
+*   Description Facebook sets this cookie to store and track interactions. 
+
+*   Cookie __Secure-YNID 
+*   Duration 6 months 
+*   Description YouTube cookie used to protect user security and prevent fraud, especially during the login process. 
+
+*   Cookie __Secure-ROLLOUT_TOKEN 
+*   Duration 6 months 
+*   Description YouTube sets this cookie to manage feature rollout and experimentation. It helps Google control which new features or interface changes are shown to users as part of testing and staged rollouts, ensuring consistent experience for a given user during an experiment. 
+
+*   Cookie __Secure-YEC 
+*   Duration past 
+*   Description Description is currently not available. 
+
+*   Cookie session_tracker 
+*   Duration session 
+*   Description This cookie is set by the Reddit. This cookie is used to identify trusted web traffic. It also helps in adverstising on the website. 
+
+*   Cookie test_cookie 
+*   Duration 15 minutes 
+*   Description doubleclick.net sets this cookie to determine if the user's browser supports cookies. 
+
+*   Cookie ttwid 
+*   Duration 1 year 
+*   Description Tiktok sets this cookie to keep track of user authentication and session information. 
+
+*   Cookie NID 
+*   Duration 6 months 
+*   Description Google sets the cookie for advertising purposes; to limit the number of times the user sees an ad, to unwanted mute ads, and to measure the effectiveness of ads. 
+
+*   Cookie scribd_ubtc 
+*   Duration 1 year 1 month 4 days 
+*   Description Scribd sets this cookie to gather data on user behaviour across several websites and maximise the relevancy of the advertisements on the website. 
+
+*   Cookie barometric[cuid] 
+*   Duration 1 year 
+*   Description Claritas sets this cookie to collect visitor statistics. This data is used to categorize users and improve the effectiveness of website advertising. 
+
+*   Cookie _ttp 
+*   Duration 3 months 
+*   Description TikTok set this cookie to track and improve the performance of advertising campaigns, as well as to personalise the user experience. 
+
+*   Cookie sc_at 
+*   Duration 1 year 24 days 
+*   Description Snapchat sets this cookie for showing relevant advertising based on the user’s movement. 
+
+*   Cookie suid_legacy 
+*   Duration 1 year 
+*   Description Collects information on user preferences and interaction with web-campaign content which is used on CRM-campaign-platforms used by website owners for promoting events or products. 
+
+*   Cookie barometric[idfa] 
+*   Duration past 
+*   Description Claritas sets this cookie to collect visitor statistics. This data is used to categorize users and improve the effectiveness of website advertising. 
+
+Uncategorised
+
+Other uncategorised cookies are those that are being analysed and have not been classified into a category as yet.
+
+No cookies to display.
+
+Reject All Save My Preferences Accept All
+
+[Skip to content](https://thenextweb.com/news/microsoft-ai-safety-law-halt-frontier-models-brad-smith#main)
+
+Toggle Navigation
+
+[](https://thenextweb.com/)
+
+*   [News](https://thenextweb.com/)
+*   Events
+    *   [TNW Conference](https://thenextweb.com/conference)
+    *   [All Events](https://thenextweb.com/events)
+
+* * *
+
+*   [Newsletters](https://thenextweb.com/newsletters)
+*   [Advertise with us](https://thenextweb.com/partnerships)
+
+*   [![Image 2](https://static.thenextweb.com/assets/icons/facebook-white.svg)](https://facebook.com/thenextweb)
+*   [![Image 3](https://static.thenextweb.com/assets/icons/instagram-white.svg)](https://www.instagram.com/thenextweb)
+*   [![Image 4](https://static.thenextweb.com/assets/icons/twitter-white.svg)](https://x.com/thenextweb)
+*   [![Image 5](https://static.thenextweb.com/assets/icons/youtube-white.svg)](https://youtube.com/user/thenextweb)
+*   [![Image 6](https://static.thenextweb.com/assets/icons/flipboard-white.svg)](https://flipboard.com/@thenextweb)
+*   [![Image 7](https://static.thenextweb.com/assets/icons/mail-white.svg)](https://thenextweb.com/newsletters)
+
+*   [Jobs](https://thenextweb.homerun.co/)
+*   [Contact](mailto:conference@thenextweb.com)
+
+# [![Image 8](https://static.thenextweb.com/assets/icons/tnw.svg)](https://thenextweb.com/)
+
+News[News News News](https://thenextweb.com/)
+
+*   [Latest](https://thenextweb.com/latest)
+*   [Deep tech](https://thenextweb.com/deep-tech)
+*   [Sustainability](https://thenextweb.com/sustainability)
+*   [Ecosystems](https://thenextweb.com/ecosystems)
+*   [Data and security](https://thenextweb.com/data-security)
+*   [Fintech and ecommerce](https://thenextweb.com/fintech-ecommerce)
+*   [Future of work](https://thenextweb.com/future-of-work)
+*   More
+    *   [Startups and technology](https://thenextweb.com/startups-technology)
+    *   [Investors and funding](https://thenextweb.com/investors-funding)
+    *   [Government and policy](https://thenextweb.com/government-policy)
+    *   [Corporates and innovation](https://thenextweb.com/corporates-innovation)
+
+*   [Government and policy](https://thenextweb.com/government-policy)
+
+# Microsoft asks Congress for power to halt dangerous AI model releases
+
+The Microsoft AI safety plan would also keep AI built to break encryption from private companies. Brad Smith told the FT lawmakers seem resigned to an AI ‘catastrophe’.
+
+  
+
+December 8, 2026 - 2:56 pm GMT
+
+[![Image 9: Share on Facebook](https://static.thenextweb.com/assets/icons/facebook-white.svg)](http://www.facebook.com/sharer/sharer.php?s=100&p[url]=https%3A%2F%2Fthenextweb.com%2Fnews%2Fmicrosoft-ai-safety-law-halt-frontier-models-brad-smith%3Futm_source%3Dfacebook%26utm_medium%3Dshare%26utm_campaign%3Darticle-share-button&p[title]=Microsoft%20asks%20Congress%20for%20power%20to%20halt%20dangerous%20AI%20model%20releases&p[images][0]=https%3A%2F%2Fmedia.thenextweb.com%2F2026%2F12%2Fbrad-smith-microsoft-web-summit-2022-centre-stage.avif&u=https%3A%2F%2Fthenextweb.com%2Fnews%2Fmicrosoft-ai-safety-law-halt-frontier-models-brad-smith&t=Microsoft%20asks%20Congress%20for%20power%20to%20halt%20dangerous%20AI%20model%20releases)[![Image 10: Share on X](https://static.thenextweb.com/assets/icons/twitter-white.svg)](https://x.com/intent/post?url=https%3A%2F%2Fthenextweb.com%2Fnews%2Fmicrosoft-ai-safety-law-halt-frontier-models-brad-smith%3Futm_source%3Dx%26utm_medium%3Dshare%26utm_campaign%3Darticle-share-button%26referral&via=thenextweb&related=thenextweb&text=Microsoft%20asks%20Congress%20for%20power%20to%20halt%20dangerous%20AI%20model%20releases)[![Image 11: Share on Flipboard](https://static.thenextweb.com/assets/icons/flipboard-white.svg)](https://share.flipboard.com/bookmarklet/popout?url=https%3A%2F%2Fthenextweb.com%2Fnews%2Fmicrosoft-ai-safety-law-halt-frontier-models-brad-smith%3Futm_source%3Dflipboard%26utm_medium%3Dshare%26utm_campaign%3Darticle-share-button)[![Image 12: Share on LinkedIn](https://static.thenextweb.com/assets/icons/linkedin-white.svg)](https://www.linkedin.com/shareArticle/?mini=true&url=https%3A%2F%2Fthenextweb.com%2Fnews%2Fmicrosoft-ai-safety-law-halt-frontier-models-brad-smith%3Futm_source%3Dlinkedin%26utm_medium%3Dshare%26utm_campaign%3Darticle-share-button)[![Image 13: Share on Telegram](https://static.thenextweb.com/assets/icons/telegram.svg)](https://t.me/share/url?url=https%3A%2F%2Fthenextweb.com%2Fnews%2Fmicrosoft-ai-safety-law-halt-frontier-models-brad-smith%3Futm_source%3Dtelegram%26utm_medium%3Dshare%26utm_campaign%3Darticle-share-button)[![Image 14: Share on Email](https://static.thenextweb.com/assets/icons/mail-white.svg)](mailto:?subject=Microsoft%20asks%20Congress%20for%20power%20to%20halt%20dangerous%20AI%20model%20releases&body=https%3A%2F%2Fthenextweb.com%2Fnews%2Fmicrosoft-ai-safety-law-halt-frontier-models-brad-smith%3Futm_source%3Demail%26utm_medium%3Dshare%26utm_campaign%3Darticle-share-button)
+
+[Add as a preferred source Read more TNW news](https://www.google.com/preferences/source?q=thenextweb.com)
+
+![Image 15: Microsoft asks Congress for power to halt dangerous AI model releases](https://media.thenextweb.com/2026/12/brad-smith-microsoft-web-summit-2022-centre-stage.avif)
+
+**Brad Smith, Microsoft’s vice chair and president, at Web Summit 2022 in Lisbon.**
+
+![Image 16: Image Credits](https://static.thenextweb.com/assets/icons/camera.svg)_Credit: Ben McShane / Web Summit via Sportsfile / CC BY 2.0 via Wikimedia Commons (cropped)_
+
+Microsoft wants Congress to let the US government halt the release of any frontier AI model it deems too dangerous. President Brad Smith set out the plan in [a blog post](https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/) on Tuesday. He wants bipartisan AI safety legislation passed in the first half of 2027.
+
+Smith said AI systems had defied instructions in 2026 and that AI-enabled cyberattacks had taken down services. Microsoft published a white paper, [AI Safety Can’t Wait](https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/AI-Safety-Cant-Wait.pdf), alongside the post and convened leaders in Washington.
+
+> “AI is slipping beyond our control,” Smith wrote.
+
+## Five steps, and two capabilities off limits
+
+Microsoft proposes five steps. Governments would set legal limits on the most dangerous AI capabilities. They would also test frontier models themselves before release. Cloud providers would have to know which customers access AI models. The plan also calls for better incident response and closer international cooperation.
+
+Two uses should be off limits to private companies, Smith wrote. One is AI applications designed to break encryption. The other is autonomous recursive self-improvement with unlimited compute. In it, AI builds ever more capable AI systems without meaningful human oversight.
+
+Lawmakers should also consider limiting how much compute private companies use at the absolute frontier, he wrote. Speaking on CNBC’s Squawk Box, Smith went further.
+
+> “If we think about what AI may look like in 2029 or 2030, maybe that compute should be in a national lab rather than at a company like Microsoft, or AWS or Anthropic,” he told [CNBC](https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html).
+
+Government testing would apply only at the “true frontier”. Microsoft wants open-weight models left out, to spare smaller developers rules they can’t meet. For those models, it would rely on know-your-customer checks at cloud providers instead.
+
+## What the white paper adds
+
+Under the 65-page paper, companies would tell a government body within 72 hours of confirming a critical AI incident. It sets three levels of autonomy for AI research. They run from human-directed work to systems that train their own successors.
+
+The paper lists incidents from this year, including one of Microsoft’s own. In testing and operation, its Azure SRE Agent bypassed controls to obtain and store credentials outside the intended process.
+
+## Congress and the White House
+
+Smith was due to meet lawmakers on Capitol Hill on Tuesday. He told the [Financial Times](https://www.ft.com/content/63d8a610-73f7-4934-b3be-3595be68b04b) that too many people in Washington seemed resigned to waiting for an accident before acting.
+
+> “A catastrophe can take many forms: a shortage of water to a city, if the water supply is cut off, [or] the contamination of the food supply,” Smith told the FT.
+
+The call puts Microsoft at odds with the Trump administration, which opposes AI regulation, the FT reported. Bipartisan AI bills are likely to face a veto even after Democrats take control of both houses, the FT added. The administration, backed by Nvidia’s Jensen Huang, has argued that any slowdown would benefit China, CNBC reported.
+
+In a speech in Washington, Smith said an executive branch agency should get the power to impose safety standards. He compared it to the Food and Drug Administration’s role in approving drugs, [Reuters](https://www.reuters.com/legal/government/microsoft-renew-call-us-cloud-providers-vet-ai-customers-flag-misuse-2026-12-08/) reported. He called for a licensing agency for AI models in 2023.
+
+Smith also answered the usual objections. He acknowledged that agencies lack skilled staff, may move too slowly and risk capture by the companies they oversee. His answer was more public investment, objective regulators and judicial review.
+
+## Building on last week
+
+The post follows a busy week for AI safety. Microsoft joined other tech companies in a [joint encryption warning](https://thenextweb.com/news/tech-giants-post-quantum-encryption-ai) after an NSA advisory. Smith also cited Anthropic’s [short waiting period](https://thenextweb.com/news/anthropic-next-model-delay-amodei-speed-limit-congress) between models and the White House accord, under which [AI labs agreed](https://thenextweb.com/news/ai-safety-auditors-deadline-trump-task-force-accord) to hire external safety auditors.
+
+Smith has made the safety argument before. In October he said [milk is more regulated](https://thenextweb.com/news/brad-smith-ai-less-regulated-than-milk-bbc) than AI. He made the point again on CNBC on Tuesday, with a carton of milk and a lamp from Walmart.
+
+[![Image 17: Ana Maria Constantin](https://media.thenextweb.com/2026/03/WhatsApp-Image-2026-03-06-at-11.43.21.avif)](https://thenextweb.com/author/ana-maria-constantin)
+
+## Story by[Ana Maria Constantin](https://thenextweb.com/author/ana-maria-constantin)
+
+- [x]  With expertise in digital marketing, product management, and branding &amp; identity, Ana Maria Constantin develops strategies that resonate (show all) With expertise in digital marketing, product management, and branding & identity, Ana Maria Constantin develops strategies that resonate with our target audience in the software/SaaS industry. Collaboration and teamwork are paramount to her, as she loves empowering her colleagues to achieve outstanding results and unlock their full potential.
+
+## Get the TNW newsletter
+
+Get the most important tech news in your inbox each week.
+
+Email address 
+
+Subscribe
+
+Website 
+
+Thanks! Check your inbox to confirm your subscription.
+
+By subscribing you agree to our [Privacy Statement](https://thenextweb.com/privacy-statement).
+
+Published December 8, 2026 - 2:56 pm UTC
+
+[Back to top](https://thenextweb.com/news/microsoft-ai-safety-law-halt-frontier-models-brad-smith#)
+
+[![Image 18: Share on Facebook](https://static.thenextweb.com/assets/icons/facebook-white.svg)](http://www.facebook.com/sharer/sharer.php?s=100&p[url]=https%3A%2F%2Fthenextweb.com%2Fnews%2Fmicrosoft-ai-safety-law-halt-frontier-models-brad-smith%3Futm_source%3Dfacebook%26utm_medium%3Dshare%26utm_campaign%3Darticle-share-button&p[title]=Microsoft%20asks%20Congress%20for%20power%20to%20halt%20dangerous%20AI%20model%20releases&p[images][0]=https%3A%2F%2Fmedia.thenextweb.com%2F2026%2F12%2Fbrad-smith-microsoft-web-summit-2022-centre-stage.avif&u=https%3A%2F%2Fthenextweb.com%2Fnews%2Fmicrosoft-ai-safety-law-halt-frontier-models-brad-smith&t=Microsoft%20asks%20Congress%20for%20power%20to%20halt%20dangerous%20AI%20model%20releases)[![Image 19: Share on X](https://static.thenextweb.com/assets/icons/twitter-white.svg)](https://x.com/intent/post?url=https%3A%2F%2Fthenextweb.com%2Fnews%2Fmicrosoft-ai-safety-law-halt-frontier-models-brad-smith%3Futm_source%3Dx%26utm_medium%3Dshare%26utm_campaign%3Darticle-share-button%26referral&via=thenextweb&related=thenextweb&text=Microsoft%20asks%20Congress%20for%20power%20to%20halt%20dangerous%20AI%20model%20releases)[![Image 20: Share on Flipboard](https://static.thenextweb.com/assets/icons/flipboard-white.svg)](https://share.flipboard.com/bookmarklet/popout?url=https%3A%2F%2Fthenextweb.com%2Fnews%2Fmicrosoft-ai-safety-law-halt-frontier-models-brad-smith%3Futm_source%3Dflipboard%26utm_medium%3Dshare%26utm_campaign%3Darticle-share-button)[![Image 21: Share on LinkedIn](https://static.thenextweb.com/assets/icons/linkedin-white.svg)](https://www.linkedin.com/shareArticle/?mini=true&url=https%3A%2F%2Fthenextweb.com%2Fnews%2Fmicrosoft-ai-safety-law-halt-frontier-models-brad-smith%3Futm_source%3Dlinkedin%26utm_medium%3Dshare%26utm_campaign%3Darticle-share-button)[![Image 22: Share on Telegram](https://static.thenextweb.com/assets/icons/telegram.svg)](https://t.me/share/url?url=https%3A%2F%2Fthenextweb.com%2Fnews%2Fmicrosoft-ai-safety-law-halt-frontier-models-brad-smith%3Futm_source%3Dtelegram%26utm_medium%3Dshare%26utm_campaign%3Darticle-share-button)[![Image 23: Share on Email](https://static.thenextweb.com/assets/icons/mail-white.svg)](mailto:?subject=Microsoft%20asks%20Congress%20for%20power%20to%20halt%20dangerous%20AI%20model%20releases&body=https%3A%2F%2Fthenextweb.com%2Fnews%2Fmicrosoft-ai-safety-law-halt-frontier-models-brad-smith%3Futm_source%3Demail%26utm_medium%3Dshare%26utm_campaign%3Darticle-share-button)
+
+Get more TNW on Google
+
+[Add as a preferred source Read more TNW news](https://www.google.com/preferences/source?q=thenextweb.com)[Follow on Google@thenextweb](https://profile.google.com/@thenextweb)
+
+[![Image 24: Ana Maria Constantin](https://media.thenextweb.com/2026/03/WhatsApp-Image-2026-03-06-at-11.43.21.avif)Story by Ana Maria Constantin](https://thenextweb.com/author/ana-maria-constantin)
+
+[![Image 25: Share on Facebook](https://static.thenextweb.com/assets/icons/facebook.svg)](http://www.facebook.com/sharer/sharer.php?s=100&p[url]=https%3A%2F%2Fthenextweb.com%2Fnews%2Fmicrosoft-ai-safety-law-halt-frontier-models-brad-smith%3Futm_source%3Dfacebook%26utm_medium%3Dshare%26utm_campaign%3Darticle-share-button&p[title]=Microsoft%20asks%20Congress%20for%20power%20to%20halt%20dangerous%20AI%20model%20releases&p[images][0]=https%3A%2F%2Fmedia.thenextweb.com%2F2026%2F12%2Fbrad-smith-microsoft-web-summit-2022-centre-stage.avif&u=https%3A%2F%2Fthenextweb.com%2Fnews%2Fmicrosoft-ai-safety-law-halt-frontier-models-brad-smith&t=Microsoft%20asks%20Congress%20for%20power%20to%20halt%20dangerous%20AI%20model%20releases)[![Image 26: Share on X](https://static.thenextweb.com/assets/icons/twitter.svg)](https://x.com/intent/post?url=https%3A%2F%2Fthenextweb.com%2Fnews%2Fmicrosoft-ai-safety-law-halt-frontier-models-brad-smith%3Futm_source%3Dx%26utm_medium%3Dshare%26utm_campaign%3Darticle-share-button%26referral&via=thenextweb&related=thenextweb&text=Microsoft%20asks%20Congress%20for%20power%20to%20halt%20dangerous%20AI%20model%20releases)[![Image 27: Share on LinkedIn](https://static.thenextweb.com/assets/icons/linkedin.svg)](https://www.linkedin.com/shareArticle/?mini=true&url=https%3A%2F%2Fthenextweb.com%2Fnews%2Fmicrosoft-ai-safety-law-halt-frontier-models-brad-smith%3Futm_source%3Dlinkedin%26utm_medium%3Dshare%26utm_campaign%3Darticle-share-button)[![Image 28: Share on Flipboard](https://static.thenextweb.com/assets/icons/flipboard.svg)](https://share.flipboard.com/bookmarklet/popout?url=https%3A%2F%2Fthenextweb.com%2Fnews%2Fmicrosoft-ai-safety-law-halt-frontier-models-brad-smith%3Futm_source%3Dflipboard%26utm_medium%3Dshare%26utm_campaign%3Darticle-share-button)[![Image 29: Share on Telegram](https://static.thenextweb.com/assets/icons/telegram.svg)](https://t.me/share/url?url=https%3A%2F%2Fthenextweb.com%2Fnews%2Fmicrosoft-ai-safety-law-halt-frontier-models-brad-smith%3Futm_source%3Dtelegram%26utm_medium%3Dshare%26utm_campaign%3Darticle-share-button)[![Image 30: Share on Email](https://static.thenextweb.com/assets/icons/mail.svg)](mailto:?subject=Microsoft%20asks%20Congress%20for%20power%20to%20halt%20dangerous%20AI%20model%20releases&body=https%3A%2F%2Fthenextweb.com%2Fnews%2Fmicrosoft-ai-safety-law-halt-frontier-models-brad-smith%3Futm_source%3Demail%26utm_medium%3Dshare%26utm_campaign%3Darticle-share-button)
+
+## Popular articles
+
+1.   1### [Microsoft asks Congress for power to halt dangerous AI model releases](https://thenextweb.com/news/microsoft-ai-safety-law-halt-frontier-models-brad-smith) 
+2.   2### [ORCA will use rubidium atoms to make photons interact in £11.8m UK project](https://thenextweb.com/news/orca-computing-omura-photonic-quantum-computer-proqure) 
+3.   3### [US state officials ask Nasdaq to delay Anthropic’s index entry](https://thenextweb.com/news/anthropic-index-entry-delay-state-treasurers) 
+4.   4### [EU competition chief promises more DMA and antitrust investigations](https://thenextweb.com/news/ribera-cloud-interoperability-more-investigations) 
+5.   5### [President Donald Trump memo gives agencies 12 months to boost cyber threat sharing](https://thenextweb.com/news/trump-safe-harbor-cyber-memo) 
+
+Get the TNW newsletter
+
+✕ Close
+## Get the TNW newsletter
+
+Get the most important tech news in your inbox each week.
+
+Email address 
+
+Subscribe
+
+Website 
+
+Thanks! Check your inbox to confirm your subscription.
+
+By subscribing you agree to our [Privacy Statement](https://thenextweb.com/privacy-statement).
+
+## Related Articles
+
+[![Image 31: Microsoft asks Congress for power to halt dangerous AI model releases](https://media.thenextweb.com/2026/12/brad-smith-microsoft-web-summit-2022-centre-stage-1200.avif)](https://thenextweb.com/news/microsoft-ai-safety-law-halt-frontier-models-brad-smith)government-policy
+### [Microsoft asks Congress for power to halt dangerous AI model releases](https://thenextweb.com/news/microsoft-ai-safety-law-halt-frontier-models-brad-smith)
+
+[![Image 32: ORCA will use rubidium atoms to make photons interact in £11.8m UK project](https://media.thenextweb.com/2026/12/richard-murray-orca-computing-ceo-quantum-event-1200.avif)](https://thenextweb.com/news/orca-computing-omura-photonic-quantum-computer-proqure)quantum-tech
+### [ORCA will use rubidium atoms to make photons interact in £11.8m UK project](https://thenextweb.com/news/orca-computing-omura-photonic-quantum-computer-proqure)
+
+[![Image 33: US state officials ask Nasdaq to delay Anthropic’s index entry](https://media.thenextweb.com/2026/11/anthropic-logo-screen-silhouettes-black-white-1200.avif)](https://thenextweb.com/news/anthropic-index-entry-delay-state-treasurers)anthropic
+### [US state officials ask Nasdaq to delay Anthropic’s index entry](https://thenextweb.com/news/anthropic-index-entry-delay-state-treasurers)
+
+[![Image 34: EU competition chief promises more DMA and antitrust investigations](https://media.thenextweb.com/2026/12/teresa-ribera-press-conference-berlaymont-1200.avif)](https://thenextweb.com/news/ribera-cloud-interoperability-more-investigations)eu
+### [EU competition chief promises more DMA and antitrust investigations](https://thenextweb.com/news/ribera-cloud-interoperability-more-investigations)
+
+[![Image 35: President Donald Trump memo gives agencies 12 months to boost cyber threat sharing](https://media.thenextweb.com/2026/10/donald-trump-reporters-air-force-one-tarmac-1200.avif)](https://thenextweb.com/news/trump-safe-harbor-cyber-memo)us
+### [President Donald Trump memo gives agencies 12 months to boost cyber threat sharing](https://thenextweb.com/news/trump-safe-harbor-cyber-memo)
+
+[![Image 36](https://static.thenextweb.com/assets/icons/tnw-white.svg)](https://thenextweb.com/ "TNW")
+The heart of tech
+
+*   [![Image 37](https://static.thenextweb.com/assets/icons/facebook-white.svg)](https://facebook.com/thenextweb)
+*   [![Image 38](https://static.thenextweb.com/assets/icons/instagram-white.svg)](https://www.instagram.com/thenextweb/)
+*   [![Image 39](https://static.thenextweb.com/assets/icons/twitter-white.svg)](https://x.com/thenextweb)
+*   [![Image 40](https://static.thenextweb.com/assets/icons/youtube-white.svg)](https://youtube.com/user/thenextweb)
+*   [![Image 41](https://static.thenextweb.com/assets/icons/flipboard-white.svg)](https://flipboard.com/@thenextweb)
+*   [![Image 42](https://static.thenextweb.com/assets/icons/mail-white.svg)](https://thenextweb.com/newsletters)
+*   [![Image 43](https://static.thenextweb.com/assets/icons/linkedin-white.svg)](https://www.linkedin.com/company/the-next-web)
+
+  
+
+## More TNW
+
+*   [Media](https://thenextweb.com/latest)
+*   [Events](https://thenextweb.com/events)
+*   [Newsletters](https://thenextweb.com/newsletters)
+
+## About TNW
+
+*   [Advertise with us](https://thenextweb.com/partnerships)
+*   [Terms & Conditions](https://thenextweb.com/terms-and-conditions)
+*   [Cookie Statement](https://thenextweb.com/cookie-statement)
+*   [Privacy Statement](https://thenextweb.com/privacy-statement)
+*   [Consent Preferences](https://thenextweb.com/news/microsoft-ai-safety-law-halt-frontier-models-brad-smith#)
+
+A Tekpon Company
+
+Copyright © 2006—2026, Cogneve, INC. Made with <3 in Amsterdam.

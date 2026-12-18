@@ -1,0 +1,50 @@
+# Renesas and Sharp Enter into Agreement for Renesas to Acquire Sharp’s Kameyama Plant No. 2 and Begin Exploring Collaboration | Renesas
+URL: https://www.renesas.com/en/about/newsroom/renesas-and-sharp-enter-agreement-renesas-acquire-sharp-s-kameyama-plant-no-2-and-begin-exploring
+Published: 2026-12-11
+
+Renesas and Sharp Enter into Agreement for Renesas to Acquire Sharp’s Kameyama Plant No. 2 and Begin Exploring Collaboration | Renesas
+
+# Renesas and Sharp Enter into Agreement for Renesas to Acquire Sharp’s Kameyama Plant No. 2 and Begin Exploring Collaboration
+
+## Renesas to Utilize Facility as Integrated Manufacturing Site Focused on Power Semiconductors to Meet Growing AI Data Center Demand
+
+December 15, 2026
+
+TOKYO, Japan ― Renesas Electronics Corporation (TSE:6723, “Renesas”), a premier supplier of advanced semiconductor solutions, and Sharp Corporation (TSE:6753, “Sharp”), a worldwide developer of innovative products and core technologies, today announced that they have entered into a real estate purchase and sale agreement in which Renesas will acquire the land, buildings and associated facilities of Sharp’s Kameyama Plant No. 2 (Kameyama City, Mie Prefecture, Japan) for 85 billion yen. In conjunction with the acquisition, the two companies will begin exploring collaboration on the development of next-generation technologies to further enhance the benefits of the acquisition.
+
+In recent years, demand for AI processing has grown rapidly, driving a steep increase in power consumption at data centers. As a result, power semiconductors, which are essential for power conversion and control, are expected to see significant growth over the medium to long term. As efforts to secure semiconductor production capacity worldwide are also accelerating and the competitive landscape continues to evolve, ensuring secure and resilient supply chains has become increasingly important. To address these business challenges, Renesas will utilize Kameyama Plant No. 2 as a new manufacturing site for power semiconductors, strengthening its manufacturing capabilities to support a stable, long-term supply to customers.
+
+Kameyama Plant No. 2 was established in 2006 as Sharp’s manufacturing site for LCD panels. Renesas will utilize the plant’s existing buildings and infrastructure to start production sooner than by constructing a new plant. The site’s large area and floor space will allow Renesas to accommodate 300mm wafers, which have a wide supply of compatible equipment and materials, and to build an integrated production line spanning front-end to back-end semiconductor manufacturing. This will enable Renesas to secure production capacity that can scale with future demand growth. 
+
+The transfer of the plant is scheduled for April 9, 2027. Renesas plans to renovate the cleanrooms, install manufacturing equipment and complete quality certifications before beginning mass production of power semiconductors. Renesas will subsequently consider expanding its product lineup, beginning with analog semiconductors for AI data centers and potentially expanding to a broad range of applications, including automotive and industrial equipment.
+
+In addition, Renesas is considering a phased investment approach to expanding its in-house manufacturing capacity in Japan, including at Kameyama Plant No. 2, with a view to applying for government support going forward. Renesas will expand its supply capacity for a broad range of semiconductors, not only advanced semiconductors but also mature process semiconductors that support essential infrastructure. Through this effort, Renesas aims to help strengthen Japan’s semiconductor manufacturing base, which is also critical to economic security.
+
+For Sharp, the sale is part of ongoing efforts to pursue an asset-light strategy in its device business through the disposal of idle and other assets. The transaction will help strengthen Sharp’s financial position and enable more efficient use of its resources. In addition, Renesas and Sharp will begin exploring potential collaborations on the development of next-generation technologies, leveraging their respective technologies and expertise. The details will be discussed at a later stage. 
+
+“Renesas is transitioning to a hybrid manufacturing model that combines strengthened in-house manufacturing capabilities with the strategic use of external manufacturing partnerships. The acquisition of the Kameyama Plant No. 2 marks an important step in advancing this strategy. We intend to leverage this facility as a key manufacturing site to capture growing demand for power semiconductors and other products, particularly for AI data centers, and to support our medium- to long-term growth,” said Hidetoshi Shibata, CEO of Renesas. “While maintaining high standards of quality and reliability, we aim to build a stable and flexible supply system that can respond to evolving market demand and contribute to strengthening Japan’s semiconductor supply chain resilience. Furthermore, through exploring potential collaboration with Sharp, we hope to jointly contribute to enhancing Japan’s competitiveness.”
+
+“We are pleased that Kameyama Plant No. 2 will take on a new role as a manufacturing site for power semiconductors under Renesas,” said Tetsuji Kawamura, President and CEO of Sharp. “The transaction and the decision to begin exploring potential collaborations will further advance our efforts to transform our business structure and return to growth. We hope this process will create opportunities to combine the technologies and expertise of both companies and generate new value.”
+
+Overview of Kameyama Plant No. 2
+
+- Location: 464 Kohgawa, Shiraki-cho, Kameyama City, Mie Prefecture, Japan
+- Site Area: Approximately 120,000 m²
+- Total Floor Space: Approximately 310,000 m²
+- Planned Products: Power semiconductors, including power MOSFETs, and analog semiconductors, including memory interfaces
+
+Image
+
+ 
+
+Aerial View of Sharp’s Kameyama Plant (Kameyama Plant No. 2 outlined in red)
+
+About Renesas Electronics Corporation
+
+Renesas Electronics Corporation (TSE: 6723) empowers a safer, smarter and more sustainable future where technology helps make our lives easier. A leading global provider of microcontrollers, Renesas combines our expertise in embedded processing, analog, power and connectivity to deliver complete semiconductor solutions. These Winning Combinations accelerate time to market for automotive, industrial, infrastructure and IoT applications, enabling billions of connected, intelligent devices that enhance the way people work and live. Learn more at renesas.com. Follow us on LinkedIn, Facebook, X, YouTube, and Instagram. 
+
+About Sharp
+
+For more than 110 years, Sharp Corporation has been developing pioneering, world-first and industry-first products and technologies primarily in electronics. Based on its business creed, "Sincerity and Creativity," the company has established its corporate slogan "In step with your future." and aims to create New Cultures through innovative products and services in every aspect of how people live and work. For more information, please visit: https://global.sharp/
+
+©2026 Renesas Electronics Corporation.

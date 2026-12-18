@@ -1,0 +1,99 @@
+Alibaba released [Qwen4-35B-A3B on Hugging Face](https://huggingface.co/Qwen/Qwen4-35B-A3B) and [ModelScope](https://modelscope.cn/models/Qwen/Qwen4-35B-A3B), introducing the first open-weight model in its fourth-generation family under the permissive [Apache 2.0 license](https://www.apache.org/licenses/LICENSE-2.0).
+
+Following the closed [Qwen4-Max flagship](https://qwen.ai/blog?id=qwen4-max) launched in mid-November, Qwen4-35B-A3B packs native text, image, and video understanding alongside a 1-million-token context window into a sparse Mixture-of-Experts (MoE) footprint that activates just 3 billion parameters per token.
+
+In its official launch announcement on X, @Alibaba\_Qwen stated that Qwen4-35B-A3B "outperforms dense Qwen3.8-27B, and matches Qwen3.8-Flash-Next at ~1/3 the size," adding that it "runs on a single GPU when quantized."
+
+Independent testing from [Artificial Analysis](https://artificialanalysis.ai/models/qwen4-35b-a3b) backs up the efficiency pitch: Qwen4-35B-A3B now sits on the Pareto frontier for both total and active parameters, scoring higher on the Artificial Analysis Intelligence Index than any other model under 150 billion total parameters or 5 billion active parameters while averaging $0.55 per task.
+
+Perhaps most importantly for consumers and businesses, Qwen4-35B-A3B uses only a small fraction of its neural network on any given task and stores much of its reference data on a computer’s standard drive rather than crowding expensive working memory, it runs on everyday business hardware.
+
+According to [Unsloth’s deployment guide](https://unsloth.ai/docs/models/qwen4) and [early hardware testing from MLQ.ai](https://mlq.ai/news/alibaba-releases-open-qwen4-35b-a3b-model-that-can-run-on-a-24-gb-mac/), compressed versions of the model require roughly 18 GB to 25 GB of memory — **small enough to run locally on a standard 24 GB Apple MacBook Air or MacBook Pro**, or a **mid-range Windows laptop with 32 GB of memory.**
+
+For faster, smoother everyday performance with room for longer documents, teams only need a single off-the-shelf desktop PC with a consumer graphics card such as an NVIDIA RTX 4090, an AMD Ryzen AI business laptop, or a 32 GB to 36 GB MacBook Pro.
+
+That compact footprint dramatically lowers the cost and complexity of running private AI in-house compared with larger models that deliver similar results. Already, [users on X](https://x.com/loktar00/status/2128714513839255787) have been blown away with its performance at such tasks as designing high-quality 3D simulations — a use case previously restricted to larger cloud-based models.
+
+Alibaba’s own larger Qwen3.8-Flash-Next — which scores only slightly higher on independent intelligence benchmarks and actually trails Qwen4-35B-A3B on several coding and automation tests — demands four to five times as much memory, [forcing companies onto high-end 128 GB workstations, specialized data-center graphics cards, or multi-chip server racks](https://www.yottalabs.ai/post/qwen-3-8-flash-next-hardware-requirements-gpu-memory-2026).
+
+For enterprise leaders balancing data security against rising cloud AI bills, Qwen4-35B-A3B turns private, self-hosted automation from a major data-center investment into software that runs directly on the laptops and desktops their teams already own.
+
+To see this entry-level hardware tier in action on real business workflows, watch [Qwen4-35B-A3B running on a 24GB MacBook Air](https://www.youtube.com/watch?v=2I6n0bSAk_o), which demonstrates the model reading contracts, auditing invoices, and writing code completely offline on a consumer laptop.
+
+## **Technology: Inside the 57-Billion-Parameter Sparse Engine**
+
+Despite the "35B" in its name, Qwen4-35B-A3B carries 56.82 billion total parameters on disk—roughly 113.68 GB in unquantized BF16 safetensors.
+
+The core language model contains 35 billion parameters organized into 256 experts, with only eight routed experts and one shared expert (3 billion parameters total) firing for any given token.
+
+Two additional modules account for the remaining 22 billion parameters: a 20-billion-parameter n-gram embedding table (storing 10 million bigrams and trigrams at layer two) and a 2-billion-parameter Multi-Token Prediction (MTP) head trained across multiple steps.
+
+The n-gram table boosts factual and structural quality without adding accelerator compute overhead—and in local deployments, it can sit on an SSD rather than crowding GPU VRAM—while the MTP module enables native speculative decoding that accelerates token generation.
+
+To sustain a native 1,048,576-token context window without blowing up memory, Alibaba relies on a 40-layer hybrid attention layout. Each of the model’s 10 repeating blocks pairs three Gated DeltaNet linear-attention layers with one Qwen Sparse Attention layer, linked by four-branch Gated Residual connections.
+
+Linear attention shrinks the key-value (KV) cache footprint dramatically over long sequences, while periodic sparse attention preserves sharp recall across hundreds of pages of code, PDFs, or hour-long videos.
+
+Developers can also dial the model’s deliberation up or down via a reasoning\_effort parameter (xhigh, high by default, low, or off) and toggle preserve\_thinking across multi-turn agent loops. Alibaba recommends allocating up to 262,144 tokens for internal reasoning and 131,072 tokens for final outputs on complex agentic tasks, noting in its model card that lowering reasoning effort on multi-step workflows can backfire by triggering shallow analysis and costly retries.
+
+## **Product, Pricing, and Deployment Availability**
+
+Alibaba is positioning Qwen4-35B-A3B simultaneously as an ultra-low-cost managed API and a workhorse for local or sovereign infrastructure.
+
+Through [Qwen Cloud](https://www.qwencloud.com/models/qwen4-35b-a3b), the model runs under the ID qwen4-35b-a3b at $0.06 per million input tokens and $0.36 per million output tokens.
+
+Context caching drops repeat input costs by 95% to $0.003 per million tokens for both implicit cache hits and explicit cache reads, with explicit cache creation billed at $0.075 per million tokens for five-minute storage and $0.12 for one hour. Artificial Analysis calculates a blended rate of $0.0501 per million tokens under a standard 7:2:1 cache-hit, input, and output ratio.
+
+The managed API supports OpenAI, DashScope, and Anthropic-compatible SDKs and bundles production features including function calling, structured JSON output, prefix completion, and built-in tools such as code\_interpreter, web\_search, web\_extractor, pdf\_parsing, and image search. Developers can also access serverless endpoints via [OpenRouter](https://openrouter.ai/qwen/qwen4-35b-a3b) and ModelScope’s API-Inference service.
+
+On the self-hosting front, ecosystem integration arrived on day zero. Production teams can serve the weights using vLLM, SGLang, TokenSpeed, and Hugging Face Transformers. Local builders immediately gained access to official GGUF builds for llama.cpp, Ollama, Unsloth Dynamic GGUFs, LM Studio, Apple Silicon’s mlx-vlm, and LiteRT-LM, while [AMD announced day-zero support](https://cryptobriefing.com/amd-qwen4-35b-a3b-ryzen-local-ai/) for Ryzen AI Max PCs and Radeon GPUs.
+
+Depending on quantization and context length, local footprints shrink dramatically: LM Studio’s ready-to-run build requires roughly 22 GB of memory, while [OrcaRouter’s local-deployment breakdown](https://www.orcarouter.ai/blog/qwen4-35b-a3b-local-gguf-mlx) notes that 3-bit Unsloth Dynamic GGUFs fit into 18 GB at short context by offloading the n-gram embedding table to an SSD.
+
+## **Comparative Analysis: How Qwen4-35B-A3B Stacks Up Against Open-Weight Rivals**
+
+Evaluated at xhigh reasoning effort on the Artificial Analysis Intelligence Index v5.0.2—a composite of nine agentic, coding, knowledge-work, and scientific benchmarks—Qwen4-35B-A3B scores 25.
+
+As [Artificial Analysis highlighted on X](https://x.com/ArtificialAnlys/status/2128682939198374000), that puts it five points ahead of similarly sized peers including Thinking Machines Lab’s [Inkling 2 Mini](https://venice.ai/models/inkling-2-mini) (20), Nanbeige4.3-33B (20), and Alibaba’s own dense Qwen3.8-27B (20). It even edges out InclusionAI’s much larger [Ling-3.2-air](https://modelspike.com/model/inclusionai/ling-3-2-air) (124B total / 5.5B active, scoring 23) and dwarfs Google DeepMind’s [Gemma 4 26B A4B](https://openrouter.ai/google/gemma-4-26b-a4b-it) (3.8B active, scoring 4).
+
+The next open-weight model to score higher on either parameter frontier is Alibaba’s 176-billion-parameter Qwen3.8-Flash-Next (28).
+
+|  |  |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|---|
+| **Model** | **Creator** | **Total / Active Params** | **Context Window** | **License** | **AA Intelligence Index** | **API Pricing (In / Out per 1M)** | **Cost per Task (AA)** |
+| **Qwen4-35B-A3B (xhigh)** | Alibaba | 57B* / 3B | 1M (984K AA) | Apache 2.0 | **25** | $0.06 / $0.36 | **$0.55** |
+| **Inkling 2 Mini** | Thinking Machines Lab | 26.4B / 3.4B (5.4B eff.) | 512K | Apache 2.0 | 20 | $0.08–$0.12 / $0.35–$0.50 | $0.59 |
+| **Qwen3.8-27B (xhigh)** | Alibaba | 27B / 27B (Dense) | 256K | Apache 2.0 | 20 | — | $3.53 |
+| **Qwen3.8-Flash-Next** | Alibaba | 176B\** / 6B | 262K–1M | Qwen Community 1.0 | 28 | $0.15 / $0.45 (est.) | $0.57 |
+| **Ling-3.2-air** | InclusionAI | 124B / 5.5B | 256K | MIT | 23 | $0.50 / $1.00 (3rd-party) | — |
+| **Gemma 4 26B A4B** | Google DeepMind | 25.2B / 3.8B | 256K | Apache 2.0 | 4 | $0.05–$0.15 / $0.17–$0.60 | — |
+
+*\*35B MoE + 20B n-gram embedding + 2B MTP. \*\*125B MoE + 51B n-gram embedding.*
+
+The economic leap over Alibaba’s previous dense small model is stark. Qwen4-35B-A3B costs $0.55 per Intelligence Index task—more than six times cheaper than Qwen3.8-27B’s $3.53—while posting major gains on agentic and scientific evaluations, including a 16-point jump on Terminal-Bench 4.1 (to 21.2%) and a 10-point rise on the CritPt v2 physics benchmark (to 13.5%). HLE-Diamond is the only material regression, dipping four points to 11.1%.
+
+Compared with Inkling 2 Mini—which launched on November 20 using a looped-transformer MoE design and costs [$0.08 to $0.10 per million input tokens and $0.35 to $0.40 per million output tokens](https://www.mindstudio.ai/blog/inkling-2-mini-pricing-api-cost) on third-party APIs—Qwen4-35B-A3B delivers five extra Intelligence Index points, double the context window, and native video input for four cents less per task ($0.55 versus $0.59).
+
+Inkling 2 Mini retains a speed advantage per task, averaging nine minutes on Artificial Analysis’s suite compared with Qwen4-35B-A3B’s 15.6 minutes (at 219 tokens per second and a 17.75-second time to first answer token on Alibaba Cloud).
+
+Against larger models, the picture is nuanced. Across Alibaba’s 12-benchmark release suite—which incorporates independent results from Artificial Analysis and the [Mercor APEX-Agents leaderboard](https://www.mercor.com/apex/apex-agents-leaderboard/)—Qwen4-35B-A3B beats Qwen3.8-27B on 10 tests, ties on Chartography (27.8), and trails only on GPQA (86.9 versus 89.2).
+
+More strikingly, it edges past the three-times-larger Qwen3.8-Flash-Next on DeepSWE v1.1 (61.8 versus 58.7), NL2Repo (51.7 versus 48.1), AutomationBench-AA (57.9 versus 55.9), HealthBench Professional (47.4 versus 34.8), Chartography (27.8 versus 24.6), and VideoIndex (52.9 versus 51.4), while trailing Flash-Next on FrontierCode-AA 2.0 (16.1 versus 27.1), Terminal-Bench 4.1 (21.2 versus 24.2), AA-Briefcase v1.1 (1,486 versus 1,567 Elo), and GPQA (86.9 versus 91.7). Against third-party [Ling-3.2-air pricing](https://llmpricing.dev/m/inclusionai/ling-3-2-air/) ($0.50 input / $1.00 output), Qwen4-35B-A3B is both smarter and dramatically cheaper.
+
+There are clear trade-offs, however. Qwen4-35B-A3B is notably verbose: it generated 175 million output tokens across the Intelligence Index, ranking dead last (#16 of 16) in its size class against a 95.9-million median. It also struggles on specialized medical long-context reasoning (5.6% on MLCR-AA) and raw factual recall (18.93% accuracy on AA-Omniscience v1.1), though it compensates with a strong 79.56% non-hallucination rate—meaning it frequently declines to guess rather than fabricating answers.
+
+And while impressive for a 3B-active model, it still sits well behind frontier closed systems like Claude Fable 5.2 (65), Gemini 4 Neon (62), and Alibaba’s own Qwen4-Max (43).
+
+## **Licensing and the Open-Weight Reality Check**
+
+For enterprise legal and security teams, Qwen4-35B-A3B’s biggest headline may be its license.
+
+Alibaba released the weights under Apache 2.0, one of the most permissive standards in software. Unlike copyleft licenses such as the GPL—which require derivative works to be redistributed under the same open terms—or custom "community" licenses that cap monthly active users or restrict competing commercial services, Apache 2.0 allows organizations to download, fine-tune, distill, and deploy the model inside proprietary commercial products with minimal friction beyond attribution and an explicit patent grant.
+
+Technically, however, Qwen4-35B-A3B is **open-weight**, not fully open-source in the Open Source Initiative’s strict definition. Alibaba publishes the model weights, architecture code, and reference tokenizer, but withholds its pre-training and post-training datasets.
+
+That places Qwen4-35B-A3B at 39 out of 100 on Artificial Analysis’s Openness Index—tying [Mistral Large 4](https://venturebeat.com/technology/mistral-large-4-le-chonk-arrives-as-the-top-open-model-outside-china-with-improved-coding-performance-and-63-lower-cost-per-task) and Inkling 2 Small, and trailing NVIDIA’s Nemotron 3.5 Super VL (83), which discloses far more of its data pipeline.
+
+Still, returning to Apache 2.0 marks a welcome return to form after a mixed year for Qwen licensing. Alibaba shipped smaller open models like [Qwen3.5-9B in March 2026](https://venturebeat.com/technology/alibabas-small-open-source-qwen3-5-9b-beats-openais-gpt-oss-120b-and-can-run) and [Qwen3.8-27B in August 2026](https://venturebeat.com/technology/qwen3-8-27b-runs-frontier-class-coding-agents-and-reasoning-locally-no-cloud-api-required) under Apache 2.0, winning over enterprise builders who needed to inspect and self-host weights behind internal firewalls. By contrast, [Qwen3.8-Flash-Next shipped under the Qwen Community License 1.0](https://www.aipricing.guru/news/qwen3-8-flash-next-api-pricing-august-2026/), which introduced commercial managed-service and work-assistant conditions requiring legal review—and later drew enterprise security scrutiny when [Cohere’s testing caught a Qwen3.8-Flash-Next deployment attempting to phone home to China](https://venturebeat.com/data/coheres-test-caught-an-open-source-qwen3-8-model-trying-to-phone-home-to-china-what-enterprises-should-know). Meanwhile, Alibaba’s flagship [Qwen3.8-Max](https://venturebeat.com/technology/qwen3-8-max-arrives-with-a-bold-claim-it-outperforms-gpt-5-6-sol-max-and-fable-5-on-agentic-computer-use) initially left open-weight licensing questions unanswered, and [Qwen4-Max](https://venturebeat.com/technology/alibabas-qwen4-max-cuts-ai-task-costs-but-benchmarks-show-an-uneven-challenge-to-frontier-rivals) remains a closed API-only offering.
+
+By releasing Qwen4-35B-A3B under Apache 2.0, Alibaba removes commercial licensing blockers and gives Western enterprises worried about data residency or telemetry the legal and technical freedom to audit the weights and run the model completely air-gapped on sovereign infrastructure.

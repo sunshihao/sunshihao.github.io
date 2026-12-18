@@ -1,0 +1,44 @@
+# FDA Approves New Fixed-Dose Combination Therapy for Weight Reduction and Long-Term Maintenance | FDA
+URL: https://www.fda.gov/drugs/news-events-human-drugs/fda-approves-new-fixed-dose-combination-therapy-weight-reduction-and-long-term-maintenance
+Author: Center
+
+FDA Approves New Fixed-Dose Combination Therapy for Weight Reduction and Long-Term Maintenance | FDA
+
+# FDA Approves New Fixed-Dose Combination Therapy for Weight Reduction and Long-Term Maintenance
+
+The U.S. Food and Drug Administration (FDA) has approved Glemway (semaglutide and cagrilintide) subcutaneous injection for weight reduction and long-term maintenance in adults with obesity or adults with overweight with at least one weight-related comorbid condition. Glemway should be used in conjunction with a reduced-calorie diet and increased physical activity.
+
+Glemway is a fixed-dose combination of semaglutide, a glucagon-like peptide-1 receptor agonist (GLP-1 RA), and cagrilintide, a long-acting amylin analog that has not been previously FDA-approved. Cagrilintide activates certain receptors in the brain involved in appetite regulation. 
+
+## Condition
+
+Obesity and overweight can be chronic conditions associated with serious health complications, including cardiovascular disease, type 2 diabetes, hypertension, and reduced quality of life. Effective long-term medications that complement lifestyle interventions remain an important public health need. Among U.S. adults aged 20 and older, approximately 40% have obesity and approximately 32% have overweight, according to the U.S. Centers for Disease Control and Prevention. 
+
+## Data Supporting Glemway
+
+The efficacy and safety of Glemway for weight reduction and long-term maintenance of body weight in combination with a reduced-calorie diet and increased physical activity were studied in two 68-week, randomized, double-blind, placebo-controlled trials. The first trial (NCT05567796, REDFINE-1) enrolled 3,417 adults with obesity or overweight and at least one weight-related comorbid condition, excluding type 2 diabetes. Patients were randomly assigned to once-weekly Glemway, semaglutide, cagrilintide, or placebo. After 68 weeks, patients receiving Glemway had a 20% body weight reduction compared to a 3% reduction in patients receiving placebo, and Glemway was more effective than either semaglutide or cagrilintide alone. 
+
+The second trial (NCT05394519, REDEFINE-2) enrolled 1,206 adults with overweight or obesity and type 2 diabetes. Patients were randomly assigned to receive either once-weekly Glemway or placebo. At 68 weeks, patients receiving Glemway had a 14% body weight reduction compared to a 3% reduction in patients receiving placebo. 
+
+These trials also evaluated patient-reported physical function improvement at Week 68. Significant improvements were observed in the Glemway-treated patients compared to placebo. This is the first time for a weight reduction medication that the trials adequately studied physical functioning to support inclusion of this information in the drug label.
+
+Because cardiovascular risk reduction was shown for semaglutide in the SELECT cardiovascular outcomes trial (NCT NCT03574597), the prescribing information for Glemway includes that information. However, cardiovascular outcomes have not been prospectively evaluated for Glemway.
+
+## Safety Information
+
+Glemway’s safety findings were generally consistent with the known safety profiles of other GLP-1 receptor agonists. The most commonly reported side effects were nausea, diarrhea, vomiting, headache, fatigue, hair loss, and dizziness. 
+
+Glemway also has warnings and precautions for inflammation of the pancreas (pancreatitis), stomach problems, dehydration that can lead to kidney problems, hypoglycemia (low blood glucose) when combined with insulin or sulfonylureas, serious allergic reactions, diabetic retinopathy (damage to the eye’s retina), acute gallbladder disease, and pulmonary aspiration (breathing stomach contents into the lungs) during general anesthesia or deep sedation. The warnings and precautions include a new warning for non-arteritic anterior ischemic optic neuropathy (NAION, described in the November 9, 2026 Drug Safety Communication). 
+
+Glemway has a boxed warning for the risk of thyroid C-cell tumors. Glemway should not be used in patients with a personal or family history of medullary thyroid cancer or patients with Multiple Endocrine Neoplasia syndrome 2.
+
+See the full prescribing information for all risks associated with Glemway.
+
+- ## Content current as of:
+
+12/17/2026 
+- ## Regulated Product(s)
+
+- Drugs
+
+ Contact Number 1-888-INFO-FDA (1-888-463-6332)

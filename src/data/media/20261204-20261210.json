@@ -1,0 +1,84 @@
+{
+ "issue": "20261204-20261210",
+ "issue_no": 7,
+ "date": "2026-12-11",
+ "stats": "精选 19 条",
+ "audit_stats": "60 条 · 6 类 · T1/T2 85% · 54 家媒体 · 96 个来源链接",
+ "summary": "美联储宣布加息 25 个基点，点阵图同时把 2027 年中位数利率推到 4.6%。",
+ "storage": "assets/img/20261204-20261210/；封面固定 hero.jpg，其余 card-<类目>.svg；每张图在此登记 credit / link / caption；HTML 内一律相对路径，禁止热链。",
+ "hero": {
+  "src": "assets/img/20261204-20261210/hero.jpg",
+  "credit": "Getty Images / CNBC",
+  "link": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html",
+  "caption": "12 月 9 日，美联储理事会在议息决议后举行记者会"
+ },
+ "gallery": [],
+ "sections": {
+  "政治": {
+   "type": "numcard",
+   "big": "58",
+   "unit": "票",
+   "label": "以色列议会通过埃森科特政府的赞成票",
+   "note": "以色列议会以 58 比 50 通过埃森科特政府，内塔尼亚胡结束近 17 年连续执政。",
+   "src": "assets/img/20261204-20261210/card-politics.svg",
+   "credit": "见闻周刊自产 SVG",
+   "link": "https://apnews.com/live/israel-parliament-netanyahu-eisenkot-government-news-updates-12-10-2026",
+   "caption": "58 票赞成、50 票反对，埃森科特政府过关"
+  },
+  "财经": {
+   "type": "numcard",
+   "big": "4.00–4.25",
+   "unit": "%",
+   "label": "美联储联邦基金利率目标区间",
+   "note": "美联储 12 月 9 日以 12 比 0 加息 25 个基点，点阵图把 2027 年中位数利率提到 4.6%。",
+   "src": "assets/img/20261204-20261210/card-fm.svg",
+   "credit": "见闻周刊自产 SVG",
+   "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+   "caption": "加息 25 个基点，全票通过"
+  },
+  "科技": {
+   "type": "numcard",
+   "big": "63.5",
+   "unit": "%",
+   "label": "台积电 11 月营收同比增幅",
+   "note": "台积电 11 月营收 5619.1 亿新台币，同比增长 63.5%，累计同比增 45.3%。",
+   "src": "assets/img/20261204-20261210/card-tech.svg",
+   "credit": "见闻周刊自产 SVG",
+   "link": "https://pr.tsmc.com/system/files/newspdf/attachment/cb363a5a49f87b4a8f2c40fc1f2848b6c2271651/November%202026%20%28E%29_final_wmn.pdf",
+   "caption": "11 月营收同比增 63.5%"
+  },
+  "AI": {
+   "type": "numcard",
+   "big": "8",
+   "unit": "吉瓦",
+   "label": "Nscale 暂停的西弗吉尼亚园区规模",
+   "note": "Nscale 因融资停滞暂停西弗吉尼亚的 8 吉瓦数据中心，该项目为 Anthropic 提供算力。",
+   "src": "assets/img/20261204-20261210/card-ai.svg",
+   "credit": "见闻周刊自产 SVG",
+   "link": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+   "caption": "8 吉瓦项目施工暂停"
+  },
+  "国内股市": {
+   "type": "numcard",
+   "big": "3652.71",
+   "unit": "点",
+   "label": "沪指收盘 · 12-10",
+   "note": "12 月 10 日沪指收涨 0.49%，沪深两市合计成交 16673 亿元。",
+   "src": "assets/img/20261204-20261210/card-cn.svg",
+   "credit": "见闻周刊自产 SVG",
+   "link": "https://www.cs.com.cn/gppd/gsyj/2026/12/10/detail_2026121010058151.html",
+   "caption": "沪指收 3652.71 点"
+  },
+  "期货与商品": {
+   "type": "numcard",
+   "big": "10847",
+   "unit": "元/千克",
+   "label": "沪银 ag2702 收盘 · 12-10",
+   "note": "沪银 ag2702 合约 12 月 10 日收涨 0.83%，持仓 290200 手。",
+   "src": "assets/img/20261204-20261210/card-futures.svg",
+   "credit": "见闻周刊自产 SVG",
+   "link": "https://www.shfe.com.cn/reports/tradedata/dailyandweeklydata/transactionsummary_f/202612/t20261210_834408.html",
+   "caption": "沪银收 10847 元/千克"
+  }
+ }
+}

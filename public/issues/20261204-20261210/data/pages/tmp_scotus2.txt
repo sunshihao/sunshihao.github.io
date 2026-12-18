@@ -1,0 +1,100 @@
+# Supreme Court appears split over Trump administration’s policy for deportation of immigrants to third-party countries
+URL: https://www.scotusblog.com/2026/12/supreme-court-appears-split-over-trump-administrations-policy-for-deportation-of-immigrants-to-t
+Published: 2026-12-09
+Author: Amy Howe
+
+Supreme Court appears split over Trump administration’s policy for deportation of immigrants to third-party countries
+
+# Supreme Court appears split over Trump administration’s policy for deportation of immigrants to third-party countries
+
+By Amy Howe / Dec 9, 2026
+
+(Kevin Carter/Getty Images)
+
+The Supreme Court on Wednesday wrestled with a challenge to the Trump administration’s policy of deporting immigrants to countries that are not identified in their removal orders – a procedure known as “third-country removals.” A group of noncitizens contend that the practice violates federal immigration law, but after nearly two hours of oral argument in Department of Homeland Security v. D.V.D., it was difficult to predict exactly how the justices would resolve what Justice Neil Gorsuch characterized as “a big sprawling case with lots of different moving parts.”
+
+The dispute has its roots in an executive order that President Donald Trump signed shortly after taking office for a second term. Trump directed the Department of Homeland Security to take “all appropriate actions” to remove noncitizens who were in the United States despite being subject to deportation orders.
+
+The case centers on two sets of guidance that DHS issued to implement Trump’s order. First, DHS instructed U.S. Immigration and Customs Enforcement to determine whether noncitizens who had received deportation orders but had not yet been removed because of the possibility that they would be tortured if they were returned to their home countries could instead be sent somewhere else. DHS then issued additional guidance outlining the procedures that must be followed before immigrants can be sent to a country that is not specifically identified in their removal orders and that has not provided the United States with assurances that the immigrants will not face torture: DHS must notify the immigrants of the planned removal, give them 24 hours to voice any fears that they will face torture, and – if they raise such a concern – have U.S. Citizenship and Immigration Services screen them to determine the likelihood that they will indeed be tortured.
+
+In March 2025, four immigrants with removal orders went to federal court in Massachusetts, where they argued that they feared that they would be deported to a country that was not identified in their orders.
+
+U.S. District Judge Brian Murphy temporarily barred the government from deporting the plaintiffs and others like them to third countries without first giving them written notice of the third country to which they might be removed, as well as a “meaningful opportunity” to challenge that removal. Moreover, Murphy added, DHS should also determine whether the immigrants’ fears of torture were “reasonable,” rather than whether it is “more likely than not” that they will be tortured. If immigrants cannot make that showing, Murphy added, DHS must give them at least 15 days to seek to reopen their immigration proceedings.
+
+The Trump administration went to the Supreme Court on its interim docket, seeking to pause Murphy’s order while litigation continued. Over the objections of the court’s three Democratic appointees – Justices Sonia Sotomayor, Elena Kagan, and Ketanji Brown Jackson – the court granted that request on June 23, 2025.
+
+U.S. Solicitor General D. John Sauer returned to the court just one day later, asking the justices to “clarify[]” that the government could deport eight men it was holding on a U.S. military base in Djibouti after Murphy had ruled that efforts to remove them to South Sudan violated his order. On July 3, the court issued a brief opinion in which it indicated that its June 23 order paused Murphy’s order “in full” – and also applied to his later order regarding the South Sudan deportations.
+
+The case continued in the lower court, and in February, Murphy issued a final judgment striking down the third-country removal policy. On September 18, the U.S. Court of Appeals for the 1st Circuit largely upheld that decision.
+
+Sauer then returned to the Supreme Court, once again asking the justices to freeze Murphy’s order. In a brief order on September 29, the court granted that request, clearing the way for the government to continue third-country removals for now, and set the case for oral argument.
+
+The court’s three Democratic appointees again indicated that they would have denied the government’s request to pause Murphy’s order.
+
+Representing the Trump administration, Sauer told the justices on Wednesday morning that the case centered on “the third-country removal of illegal aliens who cannot be removed to their countries of origin, a group that includes some of the worst criminal aliens for whom third countries are the last realistic option for removal.” The lower federal courts, Sauer said, have imposed restrictions on the federal government’s ability to remove these noncitizens to third countries “that clearly do not appear” in federal law. And in doing so, he continued, they have infringed “on the executive’s sovereign prerogatives.”
+
+Matthew Adams, who argued on behalf of the challengers, stressed in his opening remarks that the Trump administration’s current policy for sending immigrants to third countries is a reversal of the federal government’s practice for more than a half-century. DHS, he said, “now declares that it has unfettered procedural discretion if it selects a third country after proceedings have concluded. Thus, its new policy provides no notice and no hearing when relying on blanket country assurances to conclude that there’s not a likelihood that any person will be persecuted or tortured in that country.”
+
+Several justices expressed concerns about the adequacy of the process that the DHS guidance establishes. Chief among them was Sotomayor. She told Sauer that the immigrants in this case “are only asking for the right to notice, to know what country you’re removing them to, and the opportunity to raise a fear based on either [persecution] or torture.” How can someone in immigration custody, she asked, “find a lawyer, find the information necessary to know whether … the place they’re being sent to will treat them fairly or not, or not torture them, and then file a lawsuit” in 24 hours or less?
+
+Sauer pushed back, countering that “they don’t have to file a lawsuit” but instead simply have to “come forward and express a fear-based concern.”
+
+Justice Brett Kavanaugh also questioned the brevity of the window that the DHS guidance provides immigrants to challenge their third-country removals. Assuming, he said to Sauer, that the constitutional right to fair procedures requires the government to provide immigrants with notice and an opportunity to be heard, “why not 72 hours?”
+
+Sauer responded that “the delay is a huge problem from the executive’s perspective.” But Kavanaugh seemed unconvinced, asking Sauer to explain why “the delay between 24 and 72 hours is a huge problem” “because I’m not really seeing that.”
+
+Kavanaugh later asked Adams, however, how much time would be sufficient to allow noncitizens faced with the prospect of deportation to a third country that has not provided assurances to raise a claim that they fear torture or persecution in that country.
+
+Adams responded that in his “personal opinion, you need two weeks to be able to talk with your family, to gather evidence.”
+
+Justice Samuel Alito was more sympathetic to the government. He conceded that 24 hours is a “short period of time,” but he also expressed concern that, if the court were to uphold Murphy’s decision, “judicial review can go on forever.” And he appeared receptive to the government’s argument that, as he put it, “negotiations to find a country that is willing to accept the most difficult people are very delicate and that the agreements that are worked out can dissolve if they are not executed quickly.”
+
+Sotomayor and Kagan also expressed concerns about, as some news reports have indicated, the prospect that immigrants could be sent to a third country, only to have that country turn around and send them to a country where they had already shown they were likely to be tortured or killed – a practice known under international law as “chain refoulement.”
+
+Sauer repeatedly pointed to the Supreme Court’s 2008 decision in Munaf v. Geren, involving the detention in Iraq of U.S. citizens who had voluntarily traveled to that country and committed crimes there. They had contended that if they were transferred to Iraqi custody, they were likely to be tortured. In an opinion by Chief Justice John Roberts, the court acknowledged that “[s]uch allegations are of course a matter of serious concern,” but it concluded that “in the present context that concern is to be addressed by the political branches, not the judiciary.” “The district courts,” Sauer said, “should not be in the position of engaging in factual finding about whether or not the Secretary of State has adequately … fulfilled our humanitarian obligations as to chain refoulement.”
+
+Adams outlined several reasons why, in his view, the court’s decision in Munaf should not apply to his clients’ case. Among other things, he noted, that case did not involve deportations but instead “was addressing sensitive foreign relations on the criminal prosecution in a foreign country in which there were no constraints or standards for the judiciary to insert themselves in that manner.”
+
+Roberts suggested that, even if the case now before the court “was certainly a different context” from Munaf, “the basic concern about second-guessing the executive decisions in an area like this involving diplomatic relations” was still present.
+
+And Kavanaugh voiced skepticism about how exactly federal judges would review challenges to a country’s assurances that immigrants deported to that country would not be tortured. First, he asked Adams, “what if the government comes back” with a renewed assurance from the country that provided the assurance? Kavanaugh then appeared to express concern about the burden that such proceedings could impose on administrative and federal courts if each immigrant whom the government seeks to deport to a country that has provided assurances invokes such a process.
+
+Even if the challengers’ complaints about the adequacy of the DHS process gained some traction, however, some of the court’s conservative justices expressed doubt about whether the Supreme Court could even reach the merits of the immigrants’ challenge in the first place. Justice Amy Coney Barrett acknowledged that the questions regarding the adequacy of the DHS procedures “may well be very difficult,” but she emphasized that the immigrants still had to “get through an obstacle course” relating to the court’s power to consider the challenge.
+
+Sauer agreed that the courts lacked such power. He pointed in particular to 8 U.S.C. § 1252(g), a provision of federal immigration law indicating that “no court shall have jurisdiction to hear any cause or claim by or on behalf of any alien arising from the decision or action by” the government “to commence proceedings, adjudicate cases, or execute removal orders against any alien.”
+
+Alito appeared to voice support for the government’s position. He told Sauer that “the threshold question here, and perhaps it’s not even necessary to go beyond the threshold, is whether the district court had jurisdiction. … [T]he language of 1252(g) on … the jurisdiction of the district court is very strong,” Alito posited.
+
+A few minutes later, Alito elaborated on this issue. He read aloud from the text of Section 1252(g), barring courts from hearing claims “‘arising from the decision or action by the government to, among other things, execute removal orders.’ That’s exactly what’s involved here,” Alito emphasized, “the execution of a removal order or of removal orders.”
+
+Adams countered that Section 1252(g) did not bar his clients’ challenge. “What is involved here,” he said, “is the policy on what procedures must be provided before the government executes the removal order.” “We do not contest,” he added, “their ability to be removed to a third country. Our plaintiffs … are not contesting their removal orders.”
+
+Jackson cited “the Court’s prior precedents that actually interpret that same provision narrowly.” The immigrants’ challenge, she said, “is a challenge to a policy. It’s not the decision to execute a removal order.”
+
+Gorsuch suggested that the court could resolve the case based on another section of the same statute, 8 U.S.C. § 1252(f), which generally bars courts other than the Supreme Court from issuing orders that “enjoin or restrain the operation of” some immigration laws, including the law governing removal, except on an individual basis. “[W]e have a variety of … litigants before us,” Gorsuch noted, with different kinds of claims and in different positions with respect to whether the countries to which the government seeks to send them have provided assurances about how immigrants will be treated. What if, Gorsuch queried, the court were simply to say in this case that Section 1252(f)(1) “requires people to bring these [claims] individually?”
+
+Sauer countered that “the case shouldn’t go past” Section 1252(g) – that is, he urged the justices to rule that the federal courts lacked the power to consider the immigrants’ claims in any event.
+
+Alito was also unenthusiastic. If the court ruled that Murphy was wrong to issue an order that provided a remedy for the entire class of immigrants, he suggested, the net result of such a decision would simply be that the individual plaintiffs in this case or similar ones would come back to the court “very quickly” – possibly as an “emergency application.”
+
+However the court rules, a decision in the case is expected by late June or early July.
+
+Amy Howe Founder & Reporter
+
+Amy Howe is the co-founder of SCOTUSblog and its primary reporter.
+
+Recommended Citation: Amy Howe, Supreme Court appears split over Trump administration’s policy for deportation of immigrants to third-party countries, SCOTUSblog (Dec. 9, 2026, 6:05 PM), https://www.scotusblog.com/2026/12/supreme-court-appears-split-over-trump-administrations-policy-for-deportation-of-immigrants-to-t/
+
+By Kelsey Dallas/ Oct 15, 2026
+
+Supreme Court to hear argument on Trump administration’s deportation of immigrants to third-party countries
+
+By Amy Howe/ Sep 29, 2026
+
+Justices allow suit over data sharing based on decades-old video privacy law to proceed
+
+By Amy Howe/ Dec 9, 2026
+
+Justices spar over Arizona voting requirements
+
+By Ronald Mann/ Dec 9, 2026

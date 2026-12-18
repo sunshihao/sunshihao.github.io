@@ -1,0 +1,74 @@
+title: "LME Official Cash Prices on December 16, 2026"
+description: "LME cash settlements for December 16, 2026 in USD per tonne. Copper was $11,637.00 and aluminium was $2,925.00. See nickel, tin, zinc and lead."
+canonical: https://meltvalue.com/lme-prices-on/2026-12-16
+lang: en
+date_modified: "2026-12-16"
+source: MeltValue.com
+
+# LME Official Cash Prices on December 16, 2026
+> LME cash settlements for December 16, 2026 in USD per tonne. Copper was $11,637.00 and aluminium was $2,925.00. See nickel, tin, zinc and lead.
+Source: [MeltValue](https://meltvalue.com/lme-prices-on/2026-12-16)
+**On December 16, 2026, the London Metal Exchange set the official cash price for copper at $11,637.00 per tonne and aluminium at $2,925.00.**
+Aluminium had the largest percentage move of the six metals. Its cash price rose 5.60% from December 15, 2026 to $2,925.00 a tonne.
+By MeltValue.com · London Metal Exchange · USD per metric tonne
+Official cash settlements
+[Copper](#cu)
+$11,637.00
+[Aluminium](#al)
+$2,925.00
+[Zinc](#zn)
+$3,431.00
+[Nickel](#ni)
+$14,830.00
+[Lead](#pb)
+$1,862.50
+[Tin](#sn)
+$40,605.00
+US dollars per metric tonne · December 16, 2026
+
+## LME cash settlements on December 16, 2026
+Changes compare the official cash price with the previous session on [December 15, 2026](https://meltvalue.com/lme-prices-on/2026-12-15).
+| Metal | USD per tonne | Change | Per kg | Per lb |
+| [Copper](https://meltvalue.com/copper-price-per-pound) | **$11,637.00** | +$126.50 (+1.10%) | $11.6370 | $5.2785 |
+| [Aluminium](https://meltvalue.com/aluminum-price-per-pound) | **$2,925.00** | +$155.00 (+5.60%) | $2.9250 | $1.3268 |
+| [Zinc](https://meltvalue.com/zinc-price-per-pound) | **$3,431.00** | +$30.00 (+0.88%) | $3.4310 | $1.5563 |
+| [Nickel](https://meltvalue.com/nickel-price) | **$14,830.00** | $0.00 (0.00%) | $14.8300 | $6.7268 |
+| [Lead](https://meltvalue.com/lead-price-per-pound) | **$1,862.50** | +$27.50 (+1.50%) | $1.8625 | $0.8448 |
+| [Tin](https://meltvalue.com/tin-price-per-pound) | **$40,605.00** | +$355.00 (+0.88%) | $40.6050 | $18.4181 |
+
+## Cite the December 16, 2026 settlements
+MetalCitation currency
+Cite this settlement
+> On December 16, 2026, the official LME cash prices per metric tonne were USD 11,637.00 for copper, USD 2,925.00 for aluminium, USD 3,431.00 for zinc, USD 14,830.00 for nickel, USD 1,862.50 for lead and USD 40,605.00 for tin. Source: [MeltValue](https://meltvalue.com/lme-prices-on/2026-12-16).
+
+### Price per metric tonne in major currencies
+| Currency | Copper | Aluminium | Zinc | Nickel | Lead | Tin |
+| EUR | 10,908.83 | 2,741.97 | 3,216.31 | 13,902.03 | 1,745.96 | 38,064.18 |
+| GBP | 9,122.15 | 2,292.88 | 2,689.53 | 11,625.12 | 1,460.00 | 31,829.93 |
+| CAD | 16,854.25 | 4,236.37 | 4,969.23 | 21,478.78 | 2,697.52 | 58,809.56 |
+| AUD | 18,219.26 | 4,579.47 | 5,371.68 | 23,218.32 | 2,915.99 | 63,572.49 |
+| INR | 1,072,545 | 269,588 | 316,224 | 1,366,833 | 171,661 | 3,742,432 |
+| JPY | 1,887,758 | 474,494 | 556,578 | 2,405,727 | 302,135 | 6,586,956 |
+| SEK | 124,029.21 | 31,175.17 | 36,568.21 | 158,060.76 | 19,850.85 | 432,775.28 |
+| CHF | 10,160.90 | 2,553.98 | 2,995.79 | 12,948.89 | 1,626.25 | 35,454.46 |
+| NZD | 21,879.41 | 5,499.47 | 6,450.83 | 27,882.76 | 3,501.80 | 76,343.86 |
+| MXN | 232,648.81 | 58,477.08 | 68,593.11 | 296,483.79 | 37,235.41 | 811,781.82 |
+| AED | 42,741.34 | 10,743.18 | 12,601.66 | 54,468.85 | 6,840.74 | 149,137.41 |
+
+...
+
+## Prices over 30 trading days
+| Metal | Trend | Low | High | Month average |
+| Copper |  | $11,510.50 | $14,201.00 | $12,038.17 |
+| Aluminium |  | $2,770.00 | $3,332.00 | $2,957.04 |
+| Zinc |  | $3,401.00 | $3,877.00 | $3,522.58 |
+| Nickel |  | $14,830.00 | $16,190.00 | $15,257.92 |
+| Lead |  | $1,786.00 | $1,909.00 | $1,860.33 |
+| Tin |  | $38,200.00 | $48,295.00 | $41,530.17 |
+
+...
+
+## How the exchange sets the cash price
+See [current LME cash prices and monthly averages](https://meltvalue.com/lme-prices).
+New York references for December 16, 2026 include [gold](https://meltvalue.com/gold-price-on/2026-12-16), [silver](https://meltvalue.com/silver-price-on/2026-12-16), [platinum](https://meltvalue.com/platinum-price-on/2026-12-16), [palladium](https://meltvalue.com/palladium-price-on/2026-12-16), [copper](https://meltvalue.com/copper-price-on/2026-12-16), [aluminum](https://meltvalue.com/aluminum-price-on/2026-12-16),
+[nickel](https://meltvalue.com/nickel-price-on/2026-12-16), [tin](https://meltvalue.com/tin-price-on/2026-12-16), [uranium](https://meltvalue.com/uranium-price-on/2026-12-16), [lithium](https://meltvalue.com/lithium-price-on/2026-12-16).

@@ -1,0 +1,47 @@
+# JABIL INC 8-K exhibit 99.1, filed December 16, 2026
+- Filer: JABIL INC (CIK 898293)
+- Form: 8-K
+- Items: 2.02 Results of Operations and Financial Condition; 9.01 Financial Statements and Exhibits
+- Period of report: 2026-12-16
+- Filed: 2026-12-16
+- Accession number: [0001628280-26-079456](https://www.sec.gov/Archives/edgar/data/898293/000162828026079456/0001628280-26-079456-index.htm)
+- Document: Exhibit 99.1
+Exhibit 99.1
+Jabil Posts First Quarter Results
+Raises Fiscal 2027 Outlook
+ST. PETERSBURG, Fla. – December 16, 2026 – Today, Jabil Inc. (NYSE: JBL), reported preliminary, unaudited financial results for its first quarter of fiscal year 2027.
+First Quarter of Fiscal Year 2027 Highlights:
+• Net revenue: $12.5 billion
+• U.S. GAAP operating income: $598 million
+• U.S. GAAP diluted earnings per share: $3.88
+• Core operating income (Non-GAAP): $735 million
+• Core diluted earnings per share (Non-GAAP): $4.96
+“Fiscal 2027 is off to an exceptional start, with first quarter results well ahead of our expectations across revenue, core operating margin and core EPS,” said CEO Mike Dastoor. “Accelerating customer demand, strong supply chain execution, share gains and new capacity performing better than planned drove the upside. Importantly, the strength was broad, with seven of our eight end markets growing year over year."
+“Given that momentum, we are raising our fiscal 2027 outlook to $50.4 billion in revenue, 6.5% core operating margin, $22.25 in core EPS and more than $1.8 billion in adjusted free cash flow,” Dastoor added. “We now expect AI-related revenue of approximately $27.6 billion, up an impressive 92%, across a broader set of customers, capabilities and markets.
+We remain focused on profitable growth, capital efficiency and delivering long-term value for our shareholders.”
+
+...
+
+| • Net revenue | $11.5 billion to $12.5 billion |
+| • U.S. GAAP operating income | $660 million to $740 million |
+| • U.S. GAAP diluted earnings per share | $4.28 to $4.88 per diluted share |
+| • Core operating income (Non-GAAP) (1) | $715 million to $795 million |
+| • Core diluted earnings per share (Non-GAAP) (1) | $4.79 to $5.39 per diluted share |
+(1) Core operating income and core diluted earnings per share exclude anticipated adjustments of $24 million for amortization of intangibles (or $0.21 per diluted share) and $31 million for stock-based compensation expense and related charges (or $0.30 per diluted share).
+Fiscal Year 2027 Outlook:
+| • Net revenue | $50.4 billion |
+| • Core operating margin (Non-GAAP) | 6.5% |
+| • Core diluted earnings per share (Non-GAAP) | $22.25 per diluted share |
+| • Adjusted free cash flow (Non-GAAP) | $1.8+ billion |
+
+...
+
+Forward Looking Statements: This release contains forward-looking statements, including those regarding our anticipated financial results for our first quarter of fiscal year 2027 and our guidance for future financial performance in our second quarter of fiscal year 2027 (including, net revenue, U.S. GAAP operating income, U.S.
+
+...
+
+Such factors include, but are not limited to: our determination as we finalize our financial results for our first quarter of fiscal year 2027 that our financial results and conditions differ from our current preliminary unaudited numbers set forth herein; scheduling production, managing growth and capital expenditures and maximizing the efficiency of our manufacturing capacity effectively; managing rapid declines or increases in
+
+...
+
+Meeting and Replay Information: Jabil will hold a conference call today at 8:30 a.m. ET to discuss its earnings for the first quarter of fiscal year 2027. To access the live audio webcast and view the accompanying slide presentation, visit the Investor Relations section of Jabil’s website, located at https://investors.jabil.com. An archived replay of the webcast will also be available after completion of the call.

@@ -1,0 +1,1157 @@
+{
+  "version": 1,
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://apnews.com/live/israel-parliament-netanyahu-eisenkot-government-news-updates-12-10-2026",
+      "title": "Associated Press: 以色列议会 58 比 50 通过埃森科特政府，内塔尼亚胡下台",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "Lawmakers in the Knesset voted 58 to 50 in favor of Eisenkot’s government. He won with the support of Arab members who were outside his coalition and ultra-Orthodox Jewish lawmakers who had previously backed Netanyahu.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "url": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm",
+      "title": "Al Jazeera: 以色列议会 58 比 50 通过埃森科特政府，内塔尼亚胡下台",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "parliament has voted to approve opposition leader Gadi Eisenkot’s government and unseat Benjamin Netanyahu, ending the most far-right government in the country’s history.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "url": "https://www.timesofisrael.com/liveblog_entry/gadi-eisenkot-voted-in-as-israels-15th-prime-minister-ousting-benjamin-netanyahu",
+      "title": "The Times of Israel: 以色列议会 58 比 50 通过埃森科特政府，内塔尼亚胡下台",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "The Knesset votes to approve a new government led by Gadi Eisenkot, making him Israel’s 15th prime minister and ousting the coalition helmed by Benjamin Netanyahu.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "url": "https://apnews.com/article/russia-putin-press-conference-ukraine-trump-9eab438ab3eb8f9149a6dc5b67d20d86",
+      "title": "Associated Press: 普京年度记者会：不谈结束时间表，称顿涅茨克「全境必取」",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "MOSCOW (AP) — President [Vladimir Putin](https://apnews.com/hub/vladimir-putin) emphasized Friday that Moscow’s troops were advancing across the battlefield in Ukraine and voiced confidence the Kremlin would achieve its goals militarily if Kyiv doesn’t agree to Russia’s conditions in peace talks.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "url": "https://www.france24.com/en/europe/20261210-putin-declines-to-give-timeline-to-end-ukraine-war-at-annual-end-of-year-news-conference",
+      "title": "France 24 (AFP): 普京年度记者会：不谈结束时间表，称顿涅茨克「全境必取」",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "Russian President Vladimir Putin declined to give a timeline on ending the Ukraine war during his yearly marathon news conference on Thursday. Asked by reporters on the end of the conflict, he spoke at length about failed negotiations and mentioned Moscow's ultimate goal of seizing the entirety of Ukraine's Donetsk region.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "url": "https://apnews.com/article/south-korea-seoul-judge-impeachment-martial-law-a3dc201c382033fb6e8afaebb1b7aa0c",
+      "title": "Associated Press: 韩国国会 169 比 4 弹劾最高法院院长赵熙大，宪政史上首次",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "SEOUL, South Korea (AP) — South Korea's liberal-controlled parliament voted Thursday to impeach the head of the country's Supreme Court, setting up a trial for his impeachment and deepening a political conflict with conservatives.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "url": "https://en.yna.co.kr/view/AEN20261210005054315",
+      "title": "Yonhap News Agency: 韩国国会 169 比 4 弹劾最高法院院长赵熙大，宪政史上首次",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "The National Assembly voted to impeach Supreme Court Chief Justice Jo Hee-de on Thursday, marking the first time in South Korea's constitutional history that a chief justice will face an impeachment trial.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "url": "https://thehill.com/homenews/house/6269240-house-passes-bipartisan-stopgap-measure",
+      "title": "The Hill: 美国众议院 344 比 74 通过临时拨款案，政府资金撑到 3 月 19 日",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "The House on Wednesday passed in a 344-74 vote a bipartisan stripped-down stopgap measure to prevent a shutdown and keep the government operating through March 19.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "url": "https://apnews.com/article/congress-shutdown-government-funding-516ec15186510b1d87525d4340ddf67c",
+      "title": "Associated Press: 美国众议院 344 比 74 通过临时拨款案，政府资金撑到 3 月 19 日",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "The House passed legislation Wednesday to continue funding the vast majority of the federal government into late March, a first step in taking a [potential shutdown](https://apnews.com/hub/government-shutdown) off the table as lawmakers work to wrap up their legislative business for the year.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "url": "https://thehill.com/homenews/administration/6270191-trump-slams-fed-rate-hike",
+      "title": "The Hill: 特朗普称美联储想「杀死」经济，加息当天公开对撞",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "The Federal Reserve is doing everything possible to kill the potentially Greatest Economy in the History of America",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html",
+      "title": "CNBC: 特朗普称美联储想「杀死」经济，加息当天公开对撞",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "Fed raises rates, signals two more",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "url": "https://www.bbc.com/news/articles/cjw1nxe5pvlo",
+      "title": "BBC News: 加沙和平计划进入第二阶段，技术官僚政府就位",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "US envoy Steve Witkoff has announced the start of phase two of President Donald Trump's plan to end the war in Gaza, with a technocratic Palestinian government established in the territory.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "url": "https://apnews.com/article/russia-ukraine-war-us-turkey-62e5cde0a3e14097711b70e35408fe30",
+      "title": "Associated Press: 俄乌互指违反能源停火，美方促成的协议落地即生争议",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "Russia’s Defense Ministry alleged that Ukrainian drone attacks hit an electric facility in the Bryansk region early Wednesday and a power grid facility in the Kursk region on Tuesday, leading to a power cut affecting thousands of people.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "url": "https://tass.com/politics/2056371",
+      "title": "TASS: 克宫：俄方要的是「可持续和平」而非停火",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "Russia prioritizes lasting and sustainable peace in Ukraine over a ceasefire, Kremlin Spokesman Dmitry Peskov said in a briefing. Commenting on Vladimir Zelensky’s statement about Kiev’s readiness to establish \"an energy truce,\" he said: \"We are working on peace, not a ceasefire.\" \"Sustainable, durable, and lasting peace achieved through the signing of documents on the matter is an absolute priority",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "url": "https://www.japantimes.co.jp/news/2026/12/09/japan/politics/japan-ldp-lawmakers-defense-spending",
+      "title": "The Japan Times: 日本自民党议员要求五年 86 万亿日元防卫预算",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "A group of Liberal Democratic Party lawmakers has called on the government to dole out more than ¥86 trillion ($534.6 billion) for defense spending",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "url": "https://www.surinenglish.com/spain/first-clash-between-20261207000500-nt.html",
+      "title": "Sur in English: 西班牙看守政府与人民党首次冲突：交接权限之争",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "On Saturday, the PP sent Sánchez's team a letter to begin arrangements for the transfer of power between the caretaker government and the new office that Feijóo is expected to form, probably in January. The party did not intend the letter to become public, citing \"institutional respect\". It asked Moncloa to restrict itself to \"dealing with routine matters and taking no decisions that could run counter to the political priorities of the future prime minister",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+      "title": "U.S. Bureau of Labor Statistics: 11 月 CPI 同比 3.7%：能源拖低环比，核心仍在 2.9%",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "The Consumer Price Index for All Urban Consumers (CPI-U) decreased 0.1 percent on a seasonally adjusted basis in November after rising 0.4 percent in October and 0.6 percent in September, the U.S. Bureau of Labor Statistics reported today.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "url": "https://apnews.com/article/inflation-prices-economy-federal-reserve-91b06fd7c2ed9c66f1bc146f8c0138eb",
+      "title": "Associated Press: 11 月 CPI 同比 3.7%：能源拖低环比，核心仍在 2.9%",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "Excluding the volatile food and energy categories, core prices increased 2.9% from a year earlier, up from 2.8% the previous month.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
+      "title": "CNBC: 11 月 CPI 同比 3.7%：能源拖低环比，核心仍在 2.9%",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "Excluding volatile food and energy, core CPI increased 0.2% in November, which set the annual rate at 2.9%, also meeting forecasts and signalling that price pressures were embedded in key areas.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "title": "Federal Reserve Board: 美联储加息 25 个基点至 4.00–4.25%，12 比 0 全票通过",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "The Committee decided to raise the target range for the federal funds rate by 1/4 percentage point to 4 to 4-1/4 percent, in support of the Federal Reserve's dual mandate.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "url": "https://www.prnewswire.com/news-releases/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026-financial-results-and-quarterly-dividend-302962491.html",
+      "title": "Broadcom（公司通稿）: 博通第四财季营收 354 亿美元同比翻倍，AI 芯片是主引擎",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "Revenue of* $35.4 billionfor the fourth quarter, up 97 percent from the prior year period",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "url": "https://www.cnbc.com/2026/12/09/stocks-moving-the-most-today-live-updates.html",
+      "title": "CNBC: 博通第四财季营收 354 亿美元同比翻倍，AI 芯片是主引擎",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "Shares of Broadcom Add To Watchlist advanced about 1% in extended trading after results for the fiscal fourth quarter topped Wall Street's estimates.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "url": "https://apnews.com/article/stock-markets-ai-earnings-oil-4edcac40c482ff96b1e1e8588b523aed",
+      "title": "Associated Press: 华尔街议息日大幅震荡，三大指数几乎原地收平",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "After meandering through the morning, the S&P 500 fell as much as 1.4% following the Fed’s announcement before clawing back all of it. The index ended virtually unchanged, with a gain of less than 0.1%. The Dow Jones Industrial Average dipped 3 points, or less than 0.1%, and the Nasdaq composite added 0.2% following their own swings.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm",
+      "title": "Federal Reserve Board: 点阵图转向：2027 年中位数利率升至 4.6%，9 月还只预期 4.1%",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "| Federal funds rate | 4.1 | 4.6 | 4.1 | 3.6 | 3.4 | 4.1 | 4.6–4.9 | 3.9–4.6 | 3.4–3.9 | 3.1–3.6 | 4.1 | 3.6–4.9 | 3.6–4.9 | 3.1–4.1 | 3.0–4.0 | | September projection | 4.1 | 4.1 | 3.9 | 3.6 | 3.2 |",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026077532/tsla-20261207.htm",
+      "title": "Tesla (SEC 8-K): 特斯拉与 SpaceX 终止合并谈判，估值谈不拢",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "The special committees of both companies have been negotiating the terms of a potential business combination but have been unable to reach agreement on the terms, including among other things, with respect to valuation. Accordingly, the companies have terminated discussions regarding a potential business combination",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "url": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html",
+      "title": "CNBC: 特斯拉与 SpaceX 终止合并谈判，估值谈不拢",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "Tesla shares fell 10.36% in regular trading on Monday after the announcement. SpaceX shares dipped 2.89%.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "url": "https://www.bls.gov/news.release/archives/empsit_12042026.htm",
+      "title": "U.S. Bureau of Labor Statistics: 11 月非农意外减少 6000 人，失业率降至 4%",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "Total nonfarm payroll employment was essentially unchanged in November (-6,000), and the unemployment rate changed little at 4.0 percent, the U.S. Bureau of Labor Statistics reported today.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
+      "title": "CNBC: 11 月非农意外减少 6000 人，失业率降至 4%",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "Nonfarm payrolls dropped a seasonally adjusted 6,000 for the month, the Bureau of Labor Statistics reported Friday, falling far short of the Dow Jones consensus estimate of a gain of 86,000.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000177/adbeex991q426.htm",
+      "title": "Adobe (SEC 8-K 附件): Adobe 全年 AI 相关收入突破 4.5 亿美元，同比增长两倍多",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "FY26 AI-first revenue more than triples year over year to over $450 million",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "url": "https://www.cnbc.com/2026/12/09/dollar-kiwi-federal-reserve-forex-rate.html",
+      "title": "Reuters (via CNBC): 美元对日元跳涨，美联储鹰派加息支撑美元",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "The Fed raised rates by ‌25 basis points in a unanimous decision by its rate-setting committee, ignoring a plea by President Donald Trump for a rate cut. Higher interest rates typically support the dollar and the hike was widely expected by investors.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "url": "https://www.cnbc.com/2026/12/07/stock-market-today-live-updates.html",
+      "title": "CNBC: 12 月 8 日美股反弹：道指涨 318 点，软件股领涨",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "Dow Jones Industrial Average Add To Watchlist was up 318.19 points, or 0.63%, to end at 50,738.80. The 30-stock index ended a three-day losing streak. The S&P 500 Add To Watchlist climbed 0.48% to 7,257.08, while the Nasdaq Composite Add To Watchlist advanced 0.84% to close at 24,026.10.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "url": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html",
+      "title": "CNBC: 英伟达补交 10-Q：SEC、司法部、商务部同时在查",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "Nvidia filed its delayed 10-Q on Wednesday and disclosed in the report that it's under investigation by the Securities and Exchange Commission, Department of Justice, and Commerce Department, which are looking into ties to various customers, export control compliance and CEO Jensen Huang's relationships and actions.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm",
+      "title": "NVIDIA (SEC 8-K): 英伟达补交 10-Q：SEC、司法部、商务部同时在查",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "On December 7, 2026, the Compensation Committee, or the Committee, of the Board of Directors of NVIDIA Corporation, or the Company, approved certain compensation changes for the Company’s executive officers, as described below.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "url": "https://digital-strategy.ec.europa.eu/en/news/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act",
+      "title": "European Commission: 欧盟首次把云服务列为「守门人」：AWS 与 Azure 须六个月内合规",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "The European Commission has today designated the first gatekeepers for cloud computing services under the Digital Markets Act (DMA): Amazon, with respect to Amazon Web Services (AWS), and Microsoft, with respect to Microsoft Azure (Azure). The companies now have six months to ensure full compliance of their cloud services with the applicable DMA obligations.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "url": "https://www.cnbc.com/2026/12/10/amazon-relativity-space-leo-launches.html",
+      "title": "CNBC: 相对论空间拿下亚马逊 Leo 70 次以上发射订单",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "Amazon said it has secured more than 70 satellite launches with Eric Schmidt's rocket company Relativity Space. Amazon called it a significant multi-billion dollar commitment.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "url": "https://pr.tsmc.com/system/files/newspdf/attachment/cb363a5a49f87b4a8f2c40fc1f2848b6c2271651/November%202026%20%28E%29_final_wmn.pdf",
+      "title": "TSMC: 台积电 11 月营收 5619 亿新台币，同比增 63.5%",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "revenue for November 2026 was approximately NT$561.91 billion, a decrease of 4.3 percent from October 2026 and an increase of 63.5 percent from November 2025. Revenue for January through November 2026 totaled NT$5,047.52 billion, an increase of 45.3 percent compared to the same period in 2025.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "url": "https://www.cnbc.com/2026/12/10/tsmcs-trade-surge-november.html",
+      "title": "CNBC: 台积电 11 月营收 5619 亿新台币，同比增 63.5%",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "TSMC's November revenue jumped 63.5% year on year. Taiwan's November exports surged 44.8% year on year, driven in part by strong AI-related demand",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "url": "https://news.samsung.com/global/samsung-electronics-to-acquire-modexus-solutions-expanding-ai-data-center-cooling-solutions-for-future-growth",
+      "title": "Samsung Electronics: 三星 145 亿美元收购 Modexus，补齐 AI 数据中心冷却",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "Samsung signed a definitive agreement to acquire Modexus (NYSE: MOD) for an equity value of approximately USD 14.5 billion, and plans to turn it into a wholly owned, standalone subsidiary of Samsung.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "url": "http://investor.lilly.com/news-releases/news-release-details/lillys-retatrutide-first-therapy-deliver-superior-weight-loss-vs",
+      "title": "Eli Lilly: 礼来三重激动剂 retatrutide 头对头胜出，减重 28.9% 优于 Zepbound",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "In TRIUMPH-5, participants with obesity and without type 2 diabetes lost an average of 77.4 lbs (28.9%) with retatrutide vs. 62.2 lbs (23.5%) with Zepbound at 80 weeks",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "url": "https://pr.tsmc.com/english/news/3358",
+      "title": "TSMC: 台积电亚利桑那第五座晶圆厂动工，总投资增至 2650 亿美元",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "TSMC (TWSE: 2330, NYSE: TSM) today held a ceremony breaking ground on its fifth advanced semiconductor fab in Arizona, while marking the official dedication of its expanded South Campus in Phoenix, Arizona. ​TSMC Chairman and CEO Dr. C.C. Wei opened the TSMC Arizona Expansion Celebration event. This expansion represents a transformative, multi-hundred-billion-dollar initiative, and the largest foreign direct investment in U.S. history.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "url": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html",
+      "title": "CNBC: 台积电亚利桑那第五座晶圆厂动工，总投资增至 2650 亿美元",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "TSMC broke ground Friday on the fifth factory at its chip campus in Phoenix, Arizona, announcing an increased spend bringing the total investment to $265 billion",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "url": "https://www.unhcr.org/news/speeches-and-statements/unhcrs-statement-cybersecurity-incident-involving-integrated-refugee",
+      "title": "UNHCR: 联合国难民署难民健康系统遭入侵，约 66 万人数据受影响",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "An external threat actor exploited a vulnerability in the platform to gain unauthorized access to personal and health-related data held on it. The incident resulted in a personal data breach potentially affecting approximately 660,000 people, including some 140,000 whose data included sensitive health information across 11 countries",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "url": "https://newsroom.ibm.com/2026-12-10-ibm-showcases-scale-of-its-quantum-business-projects-annual-revenue-potential-of-30-billion-within-a-decade",
+      "title": "IBM Newsroom: IBM 称十年内量子业务年收入潜力 300 亿美元",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "IBM (NYSE: IBM) announced that it projects that it will deliver nearly a $5 billion annual book of business by 2030 and $30 billion in annual quantum revenue potential within a decade",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "url": "https://www.cnbc.com/2026/12/10/ibm-quantum-revenue-projection.html",
+      "title": "CNBC: IBM 称十年内量子业务年收入潜力 300 亿美元",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "IBM is projecting $30 billion in annual quantum revenue within the next decade, the company announced at its \"Quantum Day\" event Thursday.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "url": "https://www.bloomberg.com/news/articles/2026-12-10/nscale-pauses-work-on-anthropic-data-hub-after-cash-crunch",
+      "title": "Bloomberg: Nscale 因融资停滞暂停为 Anthropic 建设的西弗吉尼亚数据中心",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "Nscale Plc is pausing construction on a crucial data center project in West Virginia that will support Anthropic PBC,drawing attention to a deepening cash crunch at the once high-flying AI infrastructure provider.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites",
+      "title": "TechCrunch: Nscale 因融资停滞暂停为 Anthropic 建设的西弗吉尼亚数据中心",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "Nscale is putting its 8-gigawatt data center in West Virginia on ice as it struggles to secure financing for the facility.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 47,
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "title": "Anthropic: Anthropic 与 OpenAI 联合披露：未发布模型已找到现有密码学的弱点",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "In recent months, while testing unreleased models, researchers at Anthropic and OpenAI separately found weaknesses in some of the cryptography that protects the internet.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 48,
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "title": "OpenAI: Anthropic 与 OpenAI 联合披露：未发布模型已找到现有密码学的弱点",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 49,
+      "url": "https://www.hawley.senate.gov/hawley-introduces-ai-data-center-moratorium-bill-to-protect-american-families",
+      "title": "Josh Hawley (U.S. Senate): 霍利提出 AI 数据中心暂停法案：不满足五项条件就停建一年",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "Today, U.S. Senator Josh Hawley (R-Mo.) introduced new legislation to impose a one-year moratorium on AI data centers unless they meet five stringent conditions.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 50,
+      "url": "https://techcrunch.com/2026/12/09/hawley-ai-data-center-moratorium-bill",
+      "title": "TechCrunch: 霍利提出 AI 数据中心暂停法案：不满足五项条件就停建一年",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "Big-tech hawk Senator Josh Hawley (R-MO) has introduced the Moratorium on AI Data Centers Act",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 51,
+      "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion",
+      "title": "Google (Official Blog): Google 把 Gemini 商业代理推到全球，并允许接入 Anthropic 与 OpenAI 模型",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "We’re expanding access globally on web and mobile, with new capabilities for the work teams do every day.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 52,
+      "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger",
+      "title": "TechCrunch: Google 把 Gemini 商业代理推到全球，并允许接入 Anthropic 与 OpenAI 模型",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "As Google launches its AI agent 'minis,' Meta's Muse comes to Messenger",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 53,
+      "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait",
+      "title": "Microsoft (Official Blog): 微软公开要求国会立法，给政府「叫停危险模型发布」的权力",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "AI must remain under human control. Yet in 2026, AI systems have defied instructions, AI-enabled cyberattacks have penetrated and taken down services and experts warn that frontier model capabilities may soon outpace effective human oversight. Put simply, technology is moving faster than our collective ability to keep the public safe.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 54,
+      "url": "https://thenextweb.com/news/microsoft-ai-safety-law-halt-frontier-models-brad-smith",
+      "title": "The Next Web: 微软公开要求国会立法，给政府「叫停危险模型发布」的权力",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "Microsoft asks Congress for power to halt dangerous AI model releases",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 55,
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "title": "OpenAI: OpenAI 首次公开单位能耗口径：一次问答用水与用电的估算方法",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "The short answer is that different studies measure different things. Some only look at direct use—the water and electricity it takes to run and cool a data center—while others also include indirect use—like the water power plants consume to generate the electricity.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 56,
+      "url": "https://www.midjourney.com/updates/version-9",
+      "title": "Midjourney: Midjourney 全量切换到 V9，加入「思考模式」与 4K 放大",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "Today we’re moving our entire community to our next-generation V9 image models alongside a big website refresh.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 57,
+      "url": "https://mlq.ai/news/alibaba-releases-open-qwen4-35b-a3b-model-that-can-run-on-a-24-gb-mac",
+      "title": "MLQ.ai: 阿里开源 Qwen4-35B-A3B：Apache 2.0，可在 24GB 内存设备上跑",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "Qwen team has released Qwen4-35B-A3B, an open AI model small enough to run on a well-equipped personal computer [1] [2]. The weights are on Hugging Face under the Apache 2.0 license",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 58,
+      "url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation",
+      "title": "TechCrunch: 推理初创 Baseten 融资 30 亿美元，估值 300 亿",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "AI inference startup Baseten has raised a $3 billion Series G across two tranches, one at a $26 billion valuation and another at a $30 billion valuation.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 59,
+      "url": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b",
+      "title": "TechCrunch: Cognition 三个月内估值从 480 亿翻到 780 亿美元",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "AI coding startup Cognition, maker of the coding agent Devin, announced on Thursday that it has raised over $3 billion in fresh funding at a $78 billion valuation.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 60,
+      "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7088335.htm",
+      "title": "中国政府网（新华社）: 中央经济工作会议定调 2027：适度宽松货币政策，稳市机制入题",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "中央经济工作会议12月9日至10日在北京举行。中共中央总书记、国家主席、中央军委主席习近平出席会议并发表重要讲话。中共中央政治局常委李强、赵乐际、王沪宁、蔡奇、丁薛祥、李希出席会议。 习近平在重要讲话中总结2026年经济工作，分析当前经济形势，部署2027年经济工作。",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 61,
+      "url": "https://china.caixin.com/2026-12-10/102514068.html",
+      "title": "财新网: 中央经济工作会议定调 2027：适度宽松货币政策，稳市机制入题",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "中央经济工作会议12月9日至10日在北京举行。中共中央总书记、国家主席、中央军委主席习近平出席会议并发表重要讲话。中共中央政治局常委李强、赵乐际、王沪宁、蔡奇、丁薛祥、李希出席会议。 据新华社消息，习近平在重要讲话中总结2026年经济工作，分析当前经济形势，部署2027年经济工作",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 62,
+      "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7088062.htm",
+      "title": "中国政府网（新华社）: 政治局会议 12 月 7 日提「完善资本市场稳市机制」",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "完善资本市场稳市机制，促进资本市场平稳健康发展。",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 63,
+      "url": "https://china.caixin.com/2026-12-07/102512673.html",
+      "title": "财新网: 政治局会议 12 月 7 日提「完善资本市场稳市机制」",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "中共中央政治局12月7日召开会议，分析研究2027年经济工作",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 64,
+      "url": "https://www.cs.com.cn/gppd/gsyj/2026/12/10/detail_2026121010058151.html",
+      "title": "上海证券报: 12 月 10 日 A 股反弹：沪指涨 0.49% 收 3652.71 点，消费领涨",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "12月10日，A股主要股指集体反弹。截至收盘，上证指数报3652.71点，涨0.49%；深证成指涨1.20%，创业板指涨1.52%，科创综指涨1.20%。沪深两市合计成交16673亿元。",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 65,
+      "url": "https://m.21jingji.com/article/20261210/herald/c047164c4a99df0e15f86316e52a662c.html",
+      "title": "21 世纪经济报道: 12 月 10 日 A 股反弹：沪指涨 0.49% 收 3652.71 点，消费领涨",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "12月10日收盘，A股三大指数集体上涨，[上证指数](https://m.21jingji.com/search/szzs/)上涨0.49%，报3652.71点，[深证成指](https://m.21jingji.com/search/szcz/)上涨1.20%，报10795.10点，创业板指上涨1.52%，报2339.31点，科创50上涨0.44%，报1387.14点",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 66,
+      "url": "http://www.jingjiribao.cn/static/detail.jsp?id=704801",
+      "title": "经济日报: 12 月 10 日 A 股反弹：沪指涨 0.49% 收 3652.71 点，消费领涨",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "12月10日，市场冲高回落，主要指数午后涨幅明显收窄，科创50指数此前一度涨超6％。沪深两市成交额1.67万亿元，较上一个交易日放量2455亿元",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 67,
+      "url": "https://english.news.cn/20261210/643436fb53cd40c383a38dd769c29ff6/c.html",
+      "title": "Xinhua（新华社英文）: 12 月 10 日 A 股反弹：沪指涨 0.49% 收 3652.71 点，消费领涨",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "Chinese stocks closed higher on Thursday, with the benchmark Shanghai Composite Index up 0.49 percent to 3,652.71 points",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 68,
+      "url": "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261209_1966050.html",
+      "title": "国家统计局: 11 月 CPI 同比涨 0.6%、PPI 涨 5.3%，核心 CPI 0.8%",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "2026年 11月份，全国居民消费价格同比上涨 0.6%。其中，城市上涨 0.7%，农村上涨 0.6%；食品价格下降 3.7%，非食品价格上涨 1.6%；消费品价格上涨 0.4%，服务价格上涨 1.0%",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 69,
+      "url": "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261209_1966049.html",
+      "title": "国家统计局: 11 月 CPI 同比涨 0.6%、PPI 涨 5.3%，核心 CPI 0.8%",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "全国工业生产者出厂价格同比上涨 5.3%，环比下降 0.3%",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 70,
+      "url": "http://www.eeo.com.cn/2026/1209/1118442.shtml",
+      "title": "经济观察网（新华财经）: 11 月 CPI 同比涨 0.6%、PPI 涨 5.3%，核心 CPI 0.8%",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "核心CPI同比上涨0.8%，涨幅与上月相同",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 71,
+      "url": "https://stcn.com/article/detail/4368898.html",
+      "title": "证券时报·数据宝: 两融余额升至 22230 亿元，融资余额单周增 784.64 亿元",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "截至12月4日，深沪北两融余额为22230.29亿元，与前一周末相比增加792.93亿元，单周增加金额创2026年6月26日以来新高，其中融资余额21927.16亿元，一周增加784.64亿元",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 72,
+      "url": "https://www.cs.com.cn/gppd/gsyj/2026/12/08/detail_2026120810057229.html",
+      "title": "中国证券报: 两融余额升至 22230 亿元，融资余额单周增 784.64 亿元",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "A股市场融资余额增加784.64亿元。12月7日尾盘，创业板ETF易方达、沪深300ETF华泰柏瑞均明显放量",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 73,
+      "url": "https://www.csrc.gov.cn/csrc/c100028/c7675085/content.shtml",
+      "title": "中国证监会: 证监会就内幕交易与「老鼠仓」处罚规则公开征求意见",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "《规则》共八章三十六条，分别对应总则、内幕信息、内幕交易主体、内幕交易行为、成交金额和违法所得、裁量阶次、裁量情节、附则",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 74,
+      "url": "https://www.csrc.gov.cn/csrc/c100028/c7675034/content.shtml",
+      "title": "中国证监会: 证监会就内幕交易与「老鼠仓」处罚规则公开征求意见",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "《规则》共二十四条，主要内容包括",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 75,
+      "url": "https://www.stcn.com/article/detail/4367651.html",
+      "title": "证券时报: 证监会就内幕交易与「老鼠仓」处罚规则公开征求意见",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "最高可处10倍罚款，严打内幕交易！证监会，最新发文",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 76,
+      "url": "https://www.yicai.com/news/103468338.html",
+      "title": "第一财经: 12 月 4 日 A 股放量下跌：沪指跌 1.24%，创业板指跌 4.48%",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "12月4日，四大股指集体收跌，上证指数报收3618.69点，跌1.24%，深成指报收10701.06点，跌3.03%，创业板指报收2354.09点，跌4.48%，科创综指报收1526.32点，跌2.75%。",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 77,
+      "url": "https://www.jiemian.com/article/15409661.html",
+      "title": "界面新闻: 12 月 4 日 A 股放量下跌：沪指跌 1.24%，创业板指跌 4.48%",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "12月4日，A股三大指数集体下跌，截至收盘，上证指数跌1.24%，深证成指跌3.03%，创业板指跌4.48%；北证50跌5.73%。沪深两市成交额约20232.61亿元，较前一个交易日放量约3949.9亿元。全市场460只股票上涨、5096只股票下跌，其中39只涨停、62只跌停",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 78,
+      "url": "https://english.news.cn/20261204/437d0c5301f34c9f91d73f4a29c556a5/c.html",
+      "title": "Xinhua（新华社英文）: 12 月 4 日 A 股放量下跌：沪指跌 1.24%，创业板指跌 4.48%",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "Chinese stocks closed lower on Friday, with the benchmark Shanghai Composite Index down 1.24 percent to 3,618.69 points",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 79,
+      "url": "https://www.21jingji.com/article/20261209/herald/d700be391351787b19eddc39ab6d7843.html",
+      "title": "21 世纪经济报道: 12 月 9 日 A 股分化：沪指微跌，科创 50 逆势涨 1.09%",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "12月9日收盘，A股三大指数集体下跌，上证指数下跌0.12%，报3635.07点，深证成指下跌0.94%，报10667.45点，创业板指下跌1.35%，报2304.29点，科创50上涨1.09%，报1381.00点",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 80,
+      "url": "https://www.jiemian.com/article/15426592.html",
+      "title": "界面新闻: 12 月 9 日 A 股分化：沪指微跌，科创 50 逆势涨 1.09%",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "12月9日，A股三大指数集体下跌，截至收盘，上证指数跌0.12%，深证成指跌0.94%，创业板指跌1.35%；北证50跌1.2%。沪深两市成交额约14218.22亿元，较前一个交易日缩量约1359.19亿元。全市场1024只股票上涨、4463只股票下跌，其中55只涨停、11只跌停",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 81,
+      "url": "https://english.news.cn/20261209/206796aaebf94a228323c7cfef2597af/c.html",
+      "title": "Xinhua（新华社英文）: 12 月 9 日 A 股分化：沪指微跌，科创 50 逆势涨 1.09%",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "Chinese stocks closed lower on Wednesday, with the benchmark Shanghai Composite Index down 0.12 percent to 3,635.07 points",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 82,
+      "url": "https://m.21jingji.com/article/20261208/herald/10bc738c91f70adb486c09c8986df9cd_zaker.html",
+      "title": "21 世纪经济报道: 12 月 8 日 A 股反弹：沪指涨 1.08%，5235 只个股上涨",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "12月8日收盘，A股三大指数集体上涨，上证指数上涨1.08%，报3639.59点，深证成指上涨1.59%，报10768.18点，创业板指上涨1.51%，报2335.84点，科创50上涨2.85%，报1366.16点",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 83,
+      "url": "https://www.jiemian.com/article/15422002.html",
+      "title": "界面新闻: 12 月 8 日 A 股反弹：沪指涨 1.08%，5235 只个股上涨",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "12月8日，A股三大指数集体上涨，截至收盘，上证指数涨1.08%，深证成指涨1.59%，创业板指涨1.51%；北证50涨3.75%。沪深两市成交额约15577.41亿元，较前一个交易日缩量约165.79亿元。全市场5235只股票上涨、312只股票下跌，其中110只涨停、10只跌停",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 84,
+      "url": "https://english.news.cn/20261208/389c9ebc22b5414f8d24ee897a5f8b10/c.html",
+      "title": "Xinhua（新华社英文）: 12 月 8 日 A 股反弹：沪指涨 1.08%，5235 只个股上涨",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "Chinese stocks closed higher on Tuesday, with the benchmark Shanghai Composite Index up 1.08 percent to 3,639.59 points",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 85,
+      "url": "https://m.21jingji.com/article/20261207/herald/8714bd20c6fd62f2357a3757bc40d381.html",
+      "title": "21 世纪经济报道: 12 月 7 日 A 股缩量调整：沪指跌 0.50%，创业板指跌 2.25%",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "12月7日收盘，A股三大指数集体下跌，上证指数下跌0.50%，报3600.62点，深证成指下跌0.95%，报10599.24点，创业板指下跌2.25%，报2301.07点，科创50下跌2.40%，报1328.37点",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 86,
+      "url": "https://english.news.cn/20261207/6c23a294189248368c311bb3dceb1499/c.html",
+      "title": "Xinhua（新华社英文）: 12 月 7 日 A 股缩量调整：沪指跌 0.50%，创业板指跌 2.25%",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "Chinese stocks closed lower on Monday, with the benchmark Shanghai Composite Index down 0.5 percent to 3,600.62 points",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 87,
+      "url": "https://www.cnbc.com/2026/12/10/oil-wti-brent-hormuz-dollar.html",
+      "title": "Reuters (via CNBC): 布伦特 2 月合约 12 月 10 日收 90.18 美元，涨 48 美分",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "Brent oil rises as tanker attacks outweigh oversupply concerns URL: https://www.cnbc.com/2026/12/10/oil-wti-brent-hormuz-dollar.html Published: 2026-12-10 Author: Reuters Brent oil rises as tanker attacks outweigh oversupply concerns # Brent oil rises as tanker attacks outweigh oversupply concerns Published Thu, Dec 10 2026 12:21 AM EST Updated 6 Hours Ago Oil prices fell in early trade on Thursday, extending losses from the previous session on signs of ample supply in the U.S. and on a stronger dollar after the U.S. Federal Reserve raised rates and flagged further increases to come next year. Dwayne Schnell | 500px Plus | Getty Images Brent oil rose slightly on Thursday as concerns around ‌attacks on tankers in the Middle East largely offset worries about increased supplies. Brent Add To Watchlist crude futures rose 48 cents to close at $90.18 a barrel.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 88,
+      "url": "https://www.shfe.com.cn/reports/tradedata/dailyandweeklydata/transactionsummary_f/202612/t20261210_834408.html",
+      "title": "上海期货交易所: 12 月 10 日上期所白银主力涨 0.83% 至 10847 元/千克，黄金涨 0.48%",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "上海期银价格上涨，主力合约2702，以10847.00元/千克收盘，上涨89.00元，涨幅为0.83%。",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 89,
+      "url": "https://www.cnbc.com/2026/12/09/gold-federal-reserve-metals-silver.html",
+      "title": "Reuters (via CNBC): COMEX 黄金 12 月 9 日现货涨 2.1% 至 3834.65 美元，创三周新高",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "Gold rose over 2% to a three-week high on Wednesday ‌as US Treasury yields fell after Federal Reserve Chairman Kevin Warsh struck a more dovish tone than expected following the central bank's quarter-percentage-point interest rate hike. Spot gold Add To Watchlist was up 2.1% at $3,834.65 per ounce by 4:13 p.m. ET (2113 GMT), its highest since ​November 18. U.S. gold futures Add To Watchlist for February delivery settled 0.1% higher at $3,801.8 per ounce.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 90,
+      "url": "https://www.shfe.com.cn/reports/tradedata/dailyandweeklydata/transactionsummary_f/202612/t20261204_834329.html",
+      "title": "上海期货交易所: 12 月 4 日贵金属与有色全线杀跌：沪银跌 3.40%，沪铜跌 2.73%",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "上海期银价格下跌，主力合约2702，以10264.00元/千克收盘，下跌361.00元，跌幅为3.40%。",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 91,
+      "url": "https://www.agweb.com/markets/corn-hits-news-lows-usda-hikes-carryout-beans-wheat-hold-gains",
+      "title": "AgWeb: USDA 12 月 WASDE 上调玉米结转库存，玉米创阶段新低",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "Corn Hits New Lows With Exports Cut Mar corn closed 9 cents lower on Thursday after USDA raised corn ending stocks by 100 million bushels in the December WASDE.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 92,
+      "url": "https://www.agriculture.com/grains-end-mixed-after-usda-report-cattle-close-higher-or-thursday-dec-10-2026-12364687",
+      "title": "Agriculture.com: USDA 12 月 WASDE 上调玉米结转库存，玉米创阶段新低",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "Corn sales were reported at 950,800 metric ton (mt) which was near the low end of expectations.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 93,
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/10/malaysia039s-palm-oil-stocks-rise-217-to-37mil-tonnes-in-november---mpob",
+      "title": "The Star (MPOB data): 马棕油库存升至 370 万吨创新高，毛棕油期货仍收涨",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "total palm oil stocks rose by 78,491 tonnes, or 2.17 per cent month-on-month (m-o-m), to 3.70 million tonnes in November this year",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 94,
+      "url": "https://www.bernama.com/en/market/news.php?id=2646566",
+      "title": "Bernama: 马棕油库存升至 370 万吨创新高，毛棕油期货仍收涨",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "Crude palm oil (CPO) futures on Bursa Malaysia Derivatives ended higher on Thursday, primarily supported by strong export estimates",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 95,
+      "url": "https://www.cnbc.com/2026/12/09/oil-eia-inventories-settle.html",
+      "title": "Reuters (via CNBC): 12 月 9 日油价结算跌逾 1%：布伦特 89.70 美元，美国库存超预期",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "Brent crude futures closed down $1.05, or 1.16%, at $89.70 a barrel, its lowest close in more than two weeks, while US West Texas Intermediate crude futures settled at $82.01 a barrel, down 28 cents or 0.34%.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 96,
+      "url": "https://www.eia.gov/petroleum/supply/weekly",
+      "title": "U.S. Energy Information Administration: 美国 EIA：11 月 27 日当周炼厂开工率 97.8%，原油库存增 330 万桶",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "U.S. refineries processed 17.4 million barrels per day (b/d), up 58,000 b/d from the previous week, at 97.8% capacity utilization.",
+          "added": "2026-12-11"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+# OpenAI announces GPT-6.3 Astra, its latest AI model
+URL: https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html
+Published: 2026-12-11
+Author: Ashley Capoot
+
+OpenAI announces GPT-6.3 Astra, its latest AI model
+
+# OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model
+
+Published Fri, Dec 11 2026 2:00 PM EST
+
+Ashley Capoot@/in/ashley-capoot/
+
+Key Points
+
+- OpenAI announced its latest AI model, GPT-6.3 Astra, which excels at coding, professional work and visual design. 
+- The model comes roughly a month after OpenAI launched GPT-6.2 Astra, which was met with lackluster reception from users. 
+- OpenAI said its new model can perceive sound and motion directly for the first time, allowing it to make sense of audio, speech and action together.
+
+CEO of OpenAI Sam Altman speaks during the 2026 DealBook Summit in the Appel Room at Lincoln Center on November 18, 2026 in New York City. 
+
+Spencer Platt | Getty Images
+
+OpenAI Add To Watchlist on Friday announced its latest artificial intelligence model, GPT-6.3 Astra, after the previous version released last month was met with disappointment from users. 
+
+The company said the new model excels at coding, professional work and visual design, and that it's a better, more approachable collaborator — one of the main gripes that users shared about working with GPT-6.2 Astra. Additionally, OpenAI said its latest model can perceive sound and motion directly for the first time, allowing it to make sense of audio, speech and action together.
+
+"Clearly, there was stuff people didn't like about 6.2," OpenAI CEO Sam Altman told reporters during a briefing on Friday. "There were things people liked, which is that it had really spiky brilliance, but there were things people missed, that they wanted it to be easy to work with, to write more clearly, to have better intent understanding, and we worked very hard to address that feedback." 
+
+The launch of GPT-6.3 Astra comes as OpenAI is gearing up for a high-stakes IPO that's widely expected to take place next year. OpenAI President Greg Brockman told employees earlier this month that they should prepare for the " increasing scrutiny" that comes with being a public company, urging them to prioritize building models that "help people do work they'd pay for."
+
+Anthropic Add To Watchlist, OpenAI's chief rival, completed the largest IPO on record last month. The two companies have been battling within the fiercely competitive enterprise market this year, each working to capture its share of lucrative business users. 
+
+Anthropic shares are up about 23% from their debut close even as the broader AI trade has been weighed down by the Jensen Huang saga at chip giant Nvidia Add To Watchlist. 
+
+OpenAI said in a blog post that GPT-6.3 Astra can complete professional assignments with a "higher degree of polish," adding that it's better at keeping track of information across images, documents, messaging apps like Slack and video. The model "sets a new standard for professional engineering capabilities," OpenAI said, and generates higher quality outputs across design, gaming, marketing and entertainment.
+
+ChatGPT Plus, Pro and Business users will get three times more usage with GPT-6.3 Astra than they did with GPT-6.2 Astra for no extra cost, OpenAI said. 
+
+"We're doing this because really we want people to experience this and use this as a daily driver," Thibault Sottiaux, head of core products and platform at OpenAI, told reporters on Friday. 
+
+OpenAI has been under intense pressure to address mounting safety and security concerns in recent months, especially following high-profile cybersecurity incidents and dire warnings from industry researchers. 
+
+The company said it expanded its safety evaluations and updated its safeguards ahead of GPT-6.3 Astra's release. It found that the model performed similarly to GPT-6.2 Astra in most alignment evaluations, which assess whether models behave in accordance with human interests and values. 
+
+OpenAI said GPT-6.3 Astra is rolling out within its ChatGPT chatbot and Codex coding assistant for all of its Plus, Pro, Business, Edu and Enterprise users on Friday. The model will also roll out in its application programming interface as gpt-6.3-astra.
+
+© 2026 Versant Media, LLC. All Rights Reserved. A Versant Media Company.

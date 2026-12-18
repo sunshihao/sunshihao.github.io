@@ -1,0 +1,30 @@
+# Inference startup Baseten raises $3B at $30B valuation | TechCrunch
+URL: https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/
+Published: 2026-12-03
+Author: Julie Bort
+
+Inference startup Baseten raises $3B at $30B valuation | TechCrunch
+
+Posted:
+
+3:49 PM PST · December 3, 2026
+
+Image Credits: TARIK KIZILKAYA (opens in a new window) / Getty Images
+
+- Julie Bort
+
+# Inference startup Baseten raises $3B at $30B valuation
+
+AI inference startup Baseten has raised a $3 billion Series G across two tranches, one at a $26 billion valuation and another at a $30 billion valuation. The round was led by Sands Capital and Altimeter Capital.
+
+This new raise comes just six months after it nabbed $1.5 billion in two tranches at $11 billion and $13 billion valuations in June. That previous round was also led by Altimeter Capital, along with Conviction, Spark Capital, Sands Capital, and Wellington Management.
+
+To explain such investor enthusiasm, the startup said its annual revenue run rate has tripled. Baseten is also in a very hot market: AI inference infrastructure, or all the stuff that it takes to run AI on an ongoing basis.
+
+It offers various tools to manage how a company uses multiple AI models, including frontier and open weight. These tools include an AI gateway, guardrails, sandboxes for agents, and so on. It has also spread into the related field of AI training with a product called Loops. This helps companies post-train open-weight models and recursively improve them, using their own data. The startup names Canva, Cognition, Coinbase, Datadog, and HubSpot as marquee customers.
+
+Additional investors in the latest round include Battery Ventures, BOND, CapitalG, Conviction, D. E. Shaw Ventures, General Atlantic, Greylock, IVP, Nvidia, Sapphire Ventures, Sound Ventures, South Park Commons, 01A, and more.
+
+Note: This story was updated to include the dual valuations of the Series G raise.
+
+© 2026 TechCrunch Media LLC.

@@ -1,0 +1,329 @@
+- *Revenue of* $35.4 billionfor the fourth quarter, up 97 percent from the prior year period
+- *GAAP operating income of* $19.4 billionfor the fourth quarter; Non-GAAP operating income of$23.6 billionfor the fourth quarter
+- *GAAP diluted EPS of* $3.22for the fourth quarter; Non-GAAP diluted EPS of$3.91for the fourth quarter
+- *Cash from operations of* $14.3 billionfor the fourth quarter, less capital expenditures of$0.9 billion, resulted in$13.3 billionof free cash flow, or 38 percent of revenue
+- *Quarterly common stock dividend increased by 11 percent from the prior quarter to* $0.72per share
+- *First quarter fiscal year 2027 revenue guidance of approximately* $38.7 billion, an increase of 100 percent from the prior year period
+- *First quarter fiscal year 2027 Non-GAAP operating income guidance of approximately 66 percent of projected revenue (1)*
+
+"The fundamentals of our AI business continue to be strong. In Q4, AI semiconductor revenue of
+
+"
+
+|  |
+|---|
+| (1) The Company is not readily able to provide a reconciliation of projected non-GAAP financial measures presented to the relevant projected GAAP measures without unreasonable effort. |
+
+**Fourth Quarter Fiscal Year 2026 Financial Highlights**
+
+|  |  |  |  |  |  |  |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| GAAP | Non-GAAP |  |  |  |  |  |  |  |  |  |  |  |
+| (Dollars in millions, except per share data) | Q4 26 | Q4 25 | Change | Q4 26 | Q4 25 | Change |  |  |  |  |  |  |
+| Revenue | $ | 35,442 | $ | 18,015 | +97 | % | $ | 35,442 | $ | 18,015 | +97 | % |
+| Operating income | $ | 19,436 | $ | 7,508 | +159 | % | $ | 23,551 | $ | 11,921 | +98 | % |
+| Net income | $ | 15,719 | $ | 8,518 | +85 | % | $ | 19,272 | $ | 9,714 | +98 | % |
+| Earnings per common share - diluted | $ | 3.22 | $ | 1.74 | +85 | % | $ | 3.91 | $ | 1.95 | +101 | % |
+
+|  |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|
+| (Dollars in millions) | ‌ | Q4 26 | Q4 25 | Change |  |  |
+| Cash flow from operations | $ | 14,289 | $ | 7,703 | +85 | % |
+| Free cash flow | $ | 13,344 | $ | 7,466 | +79 | % |
+
+|  |  |  |  |  |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Revenue by segment | ‌ |  |  |  |  |  |  |  |  |  |
+| (Dollars in millions) | Q4 26 | Q4 25 | Change |  |  |  |  |  |  |  |
+| Semiconductor solutions | $ | 26,534 | 75 | % | $ | 11,072 | 61 | % | +140 | % |
+| Infrastructure software | 8,908 | 25 | 6,943 | 39 | +28 | % |  |  |  |  |
+| Total revenue | $ | 35,442 | 100 | % | $ | 18,015 | 100 | % |  |  |
+
+The Company's cash and cash equivalents at the end of the fiscal quarter were
+
+During the fourth fiscal quarter, the Company generated
+
+On
+
+The differences between the Company's GAAP and non-GAAP results are described generally under "Non-GAAP Financial Measures" below and presented in detail in the financial reconciliation tables attached to this release.
+
+**Fiscal Year 2026 Financial Highlights**
+
+|  |  |  |  |  |  |  |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| GAAP | Non-GAAP |  |  |  |  |  |  |  |  |  |  |  |
+| (Dollars in millions, except per share data) | FY 26 | FY 25 | Change | FY 26 | FY 25 | Change |  |  |  |  |  |  |
+| Revenue | $ | 106,531 | $ | 63,887 | +67 | % | $ | 106,531 | $ | 63,887 | +67 | % |
+| Operating income | $ | 54,742 | $ | 25,484 | +115 | % | $ | 71,400 | $ | 41,997 | +70 | % |
+| Net income | $ | 45,466 | $ | 23,126 | +97 | % | $ | 57,903 | $ | 33,728 | +72 | % |
+| Earnings per common share - diluted | $ | 9.31 | $ | 4.77 | +95 | % | $ | 11.72 | $ | 6.82 | +72 | % |
+
+|  |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|
+| (Dollars in millions) | ‌ | FY 26 | FY 25 | Change |  |  |
+| Cash flow from operations | $ | 47,239 | $ | 27,537 | +72 | % |
+| Free cash flow | $ | 45,281 | $ | 26,914 | +68 | % |
+
+|  |  |  |  |  |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Revenue by segment | ‌ |  |  |  |  |  |  |  |  |  |
+| (Dollars in millions) | FY 26 | FY 25 | Change |  |  |  |  |  |  |  |
+| Semiconductor solutions | $ | 74,897 | 70 | % | $ | 36,858 | 58 | % | +103 | % |
+| Infrastructure software | 31,634 | 30 | 27,029 | 42 | +17 | % |  |  |  |  |
+| Total revenue | $ | 106,531 | 100 | % | $ | 63,887 | 100 | % |  |  |
+
+**First Quarter Fiscal Year 2027 Business Outlook**
+
+Based on current business trends and conditions, the outlook for the first quarter of fiscal year 2027, ending
+
+- First quarter revenue guidance of approximately $38.7 billion;
+- First quarter non-GAAP operating income guidance of approximately 66 percent of projected revenue.
+
+The guidance provided above is only an estimate of what the Company believes is realizable as of the date of this release. The Company is not readily able to provide a reconciliation of projected non-GAAP financial measures to the relevant projected GAAP measures without unreasonable effort. Actual results will vary from the guidance and the variations may be material. The Company undertakes no intent or obligation to publicly update or revise any of these projections, whether as a result of new information, future events or otherwise, except as required by law.
+
+**Quarterly Dividends**
+
+The Board of Directors of
+
+**Share Repurchases**
+
+The Board of Directors of
+
+**Financial Results Conference Call**
+
+**To Listen via Internet:** The conference call can be accessed live online in the Investors section of [https://investors.broadcom.com/](https://edge.prnewswire.com/c/link/?t=0&l=en&o=4839872-1&h=3492536644&u=https%3A%2F%2Finvestors.broadcom.com%2F&a=https%3A%2F%2Finvestors.broadcom.com%2F).
+
+**Replay:** An audio replay of the conference call can be accessed for one year through the Investors section of [https://investors.broadcom.com/](https://edge.prnewswire.com/c/link/?t=0&l=en&o=4839872-1&h=3492536644&u=https%3A%2F%2Finvestors.broadcom.com%2F&a=https%3A%2F%2Finvestors.broadcom.com%2F).
+
+**Non-GAAP Financial Measures**
+
+The non-GAAP measures should not be considered as a substitute for, or superior to, measures of financial performance prepared in accordance with GAAP. When possible, a reconciliation between GAAP and non-GAAP financial data is included in the supplemental financial data attached to this press release. The Company is not readily able to provide a reconciliation of projected non-GAAP measures to the comparable GAAP measures without unreasonable effort.
+
+In addition to GAAP reporting,
+
+Free cash flow measures have limitations as they omit certain components of the overall cash flow statement and do not represent the residual cash flow available for discretionary expenditures. Investors should not consider presentation of free cash flow measures as implying that stockholders have any right to such cash.
+
+**About Broadcom**
+
+[www.broadcom.com](https://edge.prnewswire.com/c/link/?t=0&l=en&o=4839872-1&h=1975245994&u=http%3A%2F%2Fwww.broadcom.com%2F&a=www.broadcom.com).
+
+**Cautionary Note Regarding Forward-Looking Statements**
+
+This announcement contains forward-looking statements (including within the meaning of Section 21E of the United States Securities Exchange Act of 1934, as amended, and Section 27A of the United States Securities Act of 1933, as amended) concerning
+
+Particular uncertainties that could materially affect future results include risks associated with: global economic conditions; government regulations, trade restrictions and trade tensions; global political and economic conditions relating to our international operations; the impact of AI on the semiconductor industry; a significant reduction in demand from or loss of our significant customers; a delay in or inadequate return on our research and development investments, or changes in our business strategy or models; our dependence on contract manufacturing and outsourced supply chain; our dependence on a limited number of suppliers; the semiconductor design win process; our ability to accurately estimate customers' demand and adjust our manufacturing and supply chain accordingly; our dependence on senior management and our ability to attract and retain qualified personnel; our ability to maintain or improve gross margin; cybersecurity threats, security breaches or other cybersecurity incidents; a prolonged disruption of our, our customers' or our suppliers' significant operations; our ability to maintain appropriate manufacturing capacity and quality; our dependence on distributors and other channel partners; the failure of or defects in our products; demand for our software solutions, customer acceptance of our software business strategy and our software solutions' reliance on interoperability with third-party platforms; use of open source software in our products; our sales to government customers; our ability to manage our software lifecycles; our competitive performance; quarterly and annual fluctuations in operating results; any acquisitions or dispositions we may make and our ability to achieve the benefits expected by such acquisitions; our involvement in legal proceedings; developing and protecting intellectual property utilized in our business; warranty claims, product recalls and product liability; our compliance with privacy and data security laws; corporate responsibility matters; our provision for income taxes and overall cash tax costs; our ability to maintain tax concessions in certain jurisdictions; potential tax liabilities as a result of acquiring VMware; our significant indebtedness and the need to generate sufficient cash flows to service and repay such debt; our stock repurchase program; and other events and trends on a national, regional, industry-specific and global scale, including those of a political, economic, business, competitive and regulatory nature.
+
+Our filings with the [https://www.sec.gov](https://edge.prnewswire.com/c/link/?t=0&l=en&o=4839872-1&h=3419549181&u=https%3A%2F%2Fwww.sec.gov%2F&a=https%3A%2F%2Fwww.sec.gov), discuss some of the important risk factors that may affect our business, results of operations and financial condition. Actual results may vary from the estimates provided. We undertake no intent or obligation to publicly update or revise any of the estimates and other forward-looking statements made in this announcement, whether as a result of new information, future events or otherwise, except as required by law.
+
+**Contact:**
+
+Investor Relations
+
+650-427-6000
+
+[investor.relations@broadcom.com](https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026/mailto:investor.relations@broadcom.com)
+
+(AVGO-Q)
+
+|  |  |  |  |  |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|---|---|---|---|
+| **BROADCOM INC.** |  |  |  |  |  |  |  |  |  |  |
+| **CONDENSED CONSOLIDATED STATEMENTS OF OPERATIONS - UNAUDITED** |  |  |  |  |  |  |  |  |  |  |
+| **(IN MILLIONS, EXCEPT PER SHARE DATA)** |  |  |  |  |  |  |  |  |  |  |
+| **Fiscal Quarter Ended** | **Fiscal Year Ended** |  |  |  |  |  |  |  |  |  |
+| **November 1,** | **August 2,** |  | **November 1,** | **November 2,** |  |  |  |  |  |  |
+| **2026** | **2026** | **2025** | **2026** | **2025** |  |  |  |  |  |  |
+| Revenue | $ | 35,442 | $ | 29,591 | $ | 18,015 | $ | 106,531 | $ | 63,887 |
+| Cost of revenue: |  |  |  |  |  |  |  |  |  |  |
+| Cost of revenue | 9,938 | 7,624 | 4,213 | 27,542 | 14,486 |  |  |  |  |  |
+| Amortization of acquisition-related intangible assets | 1,500 | 1,499 | 1,545 | 5,922 | 6,031 |  |  |  |  |  |
+| Restructuring charges | 19 | 12 | 8 | 54 | 76 |  |  |  |  |  |
+| Total cost of revenue | 11,457 | 9,135 | 5,766 | 33,518 | 20,593 |  |  |  |  |  |
+| Gross profit | 23,985 | 20,456 | 12,249 | 73,013 | 43,294 |  |  |  |  |  |
+| Research and development | 2,971 | 2,895 | 2,981 | 11,826 | 10,977 |  |  |  |  |  |
+| Selling, general and administrative | 1,023 | 996 | 1,107 | 4,093 | 4,211 |  |  |  |  |  |
+| Amortization of acquisition-related intangible assets | 506 | 507 | 507 | 2,026 | 2,031 |  |  |  |  |  |
+| Restructuring and other charges | 49 | 103 | 146 | 326 | 591 |  |  |  |  |  |
+| Total operating expenses | 4,549 | 4,501 | 4,741 | 18,271 | 17,810 |  |  |  |  |  |
+| Operating income | 19,436 | 15,955 | 7,508 | 54,742 | 25,484 |  |  |  |  |  |
+| Interest expense | (650) | (778) | (761) | (3,005) | (3,210) |  |  |  |  |  |
+| Other income (expense), net | (131) | 98 | 122 | 518 | 455 |  |  |  |  |  |
+| Income before income taxes | 18,655 | 15,275 | 6,869 | 52,255 | 22,729 |  |  |  |  |  |
+| Provision for (benefit from) income taxes | 2,936 | 2,187 | (1,649) | 6,789 | (397) |  |  |  |  |  |
+| Net income | $ | 15,719 | $ | 13,088 | $ | 8,518 | $ | 45,466 | $ | 23,126 |
+| Net income per share: |  |  |  |  |  |  |  |  |  |  |
+| Basic | $ | 3.29 | $ | 2.75 | $ | 1.80 | $ | 9.56 | $ | 4.91 |
+| Diluted | $ | 3.22 | $ | 2.68 | $ | 1.74 | $ | 9.31 | $ | 4.77 |
+| Weighted-average shares used in per share calculations: |  |  |  |  |  |  |  |  |  |  |
+| Basic | 4,779 | 4,766 | 4,732 | 4,758 | 4,712 |  |  |  |  |  |
+| Diluted | 4,882 | 4,887 | 4,889 | 4,883 | 4,853 |  |  |  |  |  |
+| Stock-based compensation expense: |  |  |  |  |  |  |  |  |  |  |
+| Cost of revenue | $ | 218 | $ | 224 | $ | 237 | $ | 901 | $ | 844 |
+| Research and development | 1,364 | 1,344 | 1,456 | 5,550 | 5,020 |  |  |  |  |  |
+| Selling, general and administrative | 459 | 451 | 502 | 1,877 | 1,704 |  |  |  |  |  |
+| Total stock-based compensation expense | $ | 2,041 | $ | 2,019 | $ | 2,195 | $ | 8,328 | $ | 7,568 |
+
+|  |  |  |  |  |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|---|---|---|---|
+| **BROADCOM INC.** |  |  |  |  |  |  |  |  |  |  |
+| **FINANCIAL RECONCILIATION: GAAP TO NON-GAAP - UNAUDITED** |  |  |  |  |  |  |  |  |  |  |
+| **(IN MILLIONS)** |  |  |  |  |  |  |  |  |  |  |
+| **Fiscal Quarter Ended** | **Fiscal Year Ended** |  |  |  |  |  |  |  |  |  |
+| **November 1,** | **August 2,** | ‌ | **November 2,** | **November 1,** | **November 2,** |  |  |  |  |  |
+| **2026** | **2026** | **2025** | **2026** | **2025** |  |  |  |  |  |  |
+| Gross profit on GAAP basis | $ | 23,985 | $ | 20,456 | $ | 12,249 | $ | 73,013 | $ | 43,294 |
+| Amortization of acquisition-related intangible assets | 1,500 | 1,499 | 1,545 | 5,922 | 6,031 |  |  |  |  |  |
+| Stock-based compensation expense | 218 | 224 | 237 | 901 | 844 |  |  |  |  |  |
+| Restructuring charges | 19 | 12 | 8 | 54 | 76 |  |  |  |  |  |
+| Gross profit on non-GAAP basis | $ | 25,722 | $ | 22,191 | $ | 14,039 | $ | 79,890 | $ | 50,245 |
+| Research and development on GAAP basis | $ | 2,971 | $ | 2,895 | $ | 2,981 | $ | 11,826 | $ | 10,977 |
+| Stock-based compensation expense | 1,364 | 1,344 | 1,456 | 5,550 | 5,020 |  |  |  |  |  |
+| Research and development on non-GAAP basis | $ | 1,607 | $ | 1,551 | $ | 1,525 | $ | 6,276 | $ | 5,957 |
+| Selling, general and administrative expense on GAAP basis | $ | 1,023 | $ | 996 | $ | 1,107 | $ | 4,093 | $ | 4,211 |
+| Stock-based compensation expense | 459 | 451 | 502 | 1,877 | 1,704 |  |  |  |  |  |
+| Acquisition-related costs | \- | \- | 12 | 2 | 216 |  |  |  |  |  |
+| Selling, general and administrative expense on non-GAAP basis | $ | 564 | $ | 545 | $ | 593 | $ | 2,214 | $ | 2,291 |
+| Total operating expenses on GAAP basis | $ | 4,549 | $ | 4,501 | $ | 4,741 | $ | 18,271 | $ | 17,810 |
+| Amortization of acquisition-related intangible assets | 506 | 507 | 507 | 2,026 | 2,031 |  |  |  |  |  |
+| Stock-based compensation expense | 1,823 | 1,795 | 1,958 | 7,427 | 6,724 |  |  |  |  |  |
+| Restructuring and other charges | 49 | 103 | 146 | 326 | 591 |  |  |  |  |  |
+| Acquisition-related costs | \- | \- | 12 | 2 | 216 |  |  |  |  |  |
+| Total operating expenses on non-GAAP basis | $ | 2,171 | $ | 2,096 | $ | 2,118 | $ | 8,490 | $ | 8,248 |
+| Operating income on GAAP basis | $ | 19,436 | $ | 15,955 | $ | 7,508 | $ | 54,742 | $ | 25,484 |
+| Amortization of acquisition-related intangible assets | 2,006 | 2,006 | 2,052 | 7,948 | 8,062 |  |  |  |  |  |
+| Stock-based compensation expense | 2,041 | 2,019 | 2,195 | 8,328 | 7,568 |  |  |  |  |  |
+| Restructuring and other charges | 68 | 115 | 154 | 380 | 667 |  |  |  |  |  |
+| Acquisition-related costs | \- | \- | 12 | 2 | 216 |  |  |  |  |  |
+| Operating income on non-GAAP basis | $ | 23,551 | $ | 20,095 | $ | 11,921 | $ | 71,400 | $ | 41,997 |
+| Interest expense on GAAP basis | $ | (650) | $ | (778) | $ | (761) | $ | (3,005) | $ | (3,210) |
+| Loss on debt extinguishment | \- | 75 | 20 | 161 | 138 |  |  |  |  |  |
+| Interest expense on non-GAAP basis | $ | (650) | $ | (703) | $ | (741) | $ | (2,844) | $ | (3,072) |
+| Other income (expense), net on GAAP basis | $ | (131) | $ | 98 | $ | 122 | $ | 518 | $ | 455 |
+| Excise tax benefit | \- | \- | \- | (315) | \- |  |  |  |  |  |
+| Losses on investments | 173 | \- | \- | 173 | \- |  |  |  |  |  |
+| Gain from sale of business | \- | \- | \- | \- | (163) |  |  |  |  |  |
+| Other | \- | \- | (6) | \- | 2 |  |  |  |  |  |
+| Other income, net on non-GAAP basis | $ | 42 | $ | 98 | $ | 116 | $ | 376 | $ | 294 |
+| Provision for (benefit from) income taxes on GAAP basis | $ | 2,936 | $ | 2,187 | $ | (1,649) | $ | 6,789 | $ | (397) |
+| Non-GAAP tax reconciling adjustments (1) | 735 | 931 | 3,231 | 4,240 | 5,888 |  |  |  |  |  |
+| Provision for income taxes on non-GAAP basis | $ | 3,671 | $ | 3,118 | $ | 1,582 | $ | 11,029 | $ | 5,491 |
+| Net income on GAAP basis | $ | 15,719 | $ | 13,088 | $ | 8,518 | $ | 45,466 | $ | 23,126 |
+| Amortization of acquisition-related intangible assets | 2,006 | 2,006 | 2,052 | 7,948 | 8,062 |  |  |  |  |  |
+| Stock-based compensation expense | 2,041 | 2,019 | 2,195 | 8,328 | 7,568 |  |  |  |  |  |
+| Restructuring and other charges | 68 | 115 | 154 | 380 | 667 |  |  |  |  |  |
+| Acquisition-related costs | \- | \- | 12 | 2 | 216 |  |  |  |  |  |
+| Loss on debt extinguishment | \- | 75 | 20 | 161 | 138 |  |  |  |  |  |
+| Excise tax benefit | \- | \- | \- | (315) | \- |  |  |  |  |  |
+| Losses on investments | 173 | \- | \- | 173 | \- |  |  |  |  |  |
+| Gain from sale of business | \- | \- | \- | \- | (163) |  |  |  |  |  |
+| Other | \- | \- | (6) | \- | 2 |  |  |  |  |  |
+| Non-GAAP tax reconciling adjustments (1) | (735) | (931) | (3,231) | (4,240) | (5,888) |  |  |  |  |  |
+| Net income on non-GAAP basis | $ | 19,272 | $ | 16,372 | $ | 9,714 | $ | 57,903 | $ | 33,728 |
+| Weighted-average shares used in per share calculations - diluted on GAAP basis | 4,882 | 4,887 | 4,889 | 4,883 | 4,853 |  |  |  |  |  |
+| Non-GAAP adjustment (2) | 50 | 50 | 80 | 58 | 90 |  |  |  |  |  |
+| Weighted-average shares used in per share calculations - diluted on non-GAAP basis | 4,932 | 4,937 | 4,969 | 4,941 | 4,943 |  |  |  |  |  |
+| Net cash provided by operating activities | $ | 14,289 | $ | 14,197 | $ | 7,703 | $ | 47,239 | $ | 27,537 |
+| Purchases of property, plant and equipment | (945) | (532) | (237) | (1,958) | (623) |  |  |  |  |  |
+| Free cash flow | $ | 13,344 | $ | 13,665 | $ | 7,466 | $ | 45,281 | $ | 26,914 |
+
+(1) For the fiscal quarter and fiscal year ended  
+lapses of statutes of limitations.
+
+(2) Non-GAAP adjustment for the number of shares used in the diluted per share calculations excludes the impact of stock-based compensation expense expected to be incurred in future  
+periods and not yet recognized in the financial statements, which would otherwise be assumed to be used to repurchase shares under the GAAP treasury stock method.
+
+|  |  |  |  |  |
+|---|---|---|---|---|
+|  |  |  |  |  |
+| **CONDENSED CONSOLIDATED BALANCE SHEETS - UNAUDITED** |  |  |  |  |
+| **(IN MILLIONS)** |  |  |  |  |
+| ‌ |  |  |  |  |
+|  |  |  |  |  |
+| **2026** | **2025** |  |  |  |
+| **ASSETS** |  |  |  |  |
+| Current assets: |  |  |  |  |
+| Cash and cash equivalents | $ | 28,624 | $ | 16,178 |
+| Trade accounts receivable, net | 19,910 | 7,145 |  |  |
+| Inventory | 5,733 | 2,270 |  |  |
+| Other current assets | 12,781 | 5,980 |  |  |
+| Total current assets | 67,048 | 31,573 |  |  |
+| Long-term assets: |  |  |  |  |
+| Property, plant and equipment, net | 3,908 | 2,530 |  |  |
+|  | 97,995 | 97,801 |  |  |
+| Intangible assets, net | 24,532 | 32,273 |  |  |
+| Other long-term assets | 9,720 | 6,915 |  |  |
+| Total assets | $ | 203,203 | $ | 171,092 |
+| **LIABILITIES AND EQUITY** |  |  |  |  |
+| Current liabilities: |  |  |  |  |
+| Accounts payable | $ | 6,243 | $ | 1,560 |
+| Employee compensation and benefits | 1,850 | 2,129 |  |  |
+| Short-term debt | \- | 3,152 |  |  |
+| Other current liabilities | 14,739 | 11,673 |  |  |
+| Total current liabilities | 22,832 | 18,514 |  |  |
+| Long-term liabilities: |  |  |  |  |
+| Long-term debt | 57,223 | 61,984 |  |  |
+| Other long-term liabilities | 10,660 | 9,302 |  |  |
+| Total liabilities | 90,715 | 89,800 |  |  |
+| Stockholders' equity: |  |  |  |  |
+| Preferred stock | \- | \- |  |  |
+| Common stock | 5 | 5 |  |  |
+| Additional paid-in capital | 77,506 | 71,308 |  |  |
+| Retained earnings | 34,761 | 9,761 |  |  |
+| Accumulated other comprehensive income | 216 | 218 |  |  |
+| Total stockholders' equity | 112,488 | 81,292 |  |  |
+| Total liabilities and equity | $ | 203,203 | $ | 171,092 |
+
+|  |  |  |  |  |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|---|---|---|---|
+| **BROADCOM INC.** |  |  |  |  |  |  |  |  |  |  |
+| **CONDENSED CONSOLIDATED STATEMENTS OF CASH FLOWS - UNAUDITED** |  |  |  |  |  |  |  |  |  |  |
+| **(IN MILLIONS)** |  |  |  |  |  |  |  |  |  |  |
+| **Fiscal Quarter Ended** | **Fiscal Year Ended** |  |  |  |  |  |  |  |  |  |
+| **November 1,** | **August 2,** | **November 2,** | **November 1,** | **November 2,** |  |  |  |  |  |  |
+| **2026** | **2026** | **2025** | **2026** | **2025** |  |  |  |  |  |  |
+| **Cash flows from operating activities:** |  |  |  |  |  |  |  |  |  |  |
+| Net income | $ | 15,719 | $ | 13,088 | $ | 8,518 | $ | 45,466 | $ | 23,126 |
+| Adjustments to reconcile net income to net cash provided by operating activities: |  |  |  |  |  |  |  |  |  |  |
+| Amortization of intangible and right-of-use assets | 2,042 | 2,042 | 2,085 | 8,089 | 8,201 |  |  |  |  |  |
+| Depreciation | 185 | 171 | 148 | 669 | 574 |  |  |  |  |  |
+| Stock-based compensation | 2,041 | 2,019 | 2,195 | 8,328 | 7,568 |  |  |  |  |  |
+| Deferred taxes and other non-cash taxes | 319 | 7 | (3,025) | (732) | (4,008) |  |  |  |  |  |
+| Loss on debt extinguishment | \- | 75 | 20 | 161 | 138 |  |  |  |  |  |
+| Non-cash interest expense | 51 | 65 | 71 | 255 | 344 |  |  |  |  |  |
+| Other | 183 | 13 | 36 | 214 | 94 |  |  |  |  |  |
+| Changes in assets and liabilities, net of acquisitions and disposals: |  |  |  |  |  |  |  |  |  |  |
+| Trade accounts receivable, net | (6,199) | (2,859) | (651) | (12,743) | (2,717) |  |  |  |  |  |
+| Inventory | (1,210) | (195) | (90) | (3,463) | (510) |  |  |  |  |  |
+| Accounts payable | 2,162 | 1,630 | 118 | 4,475 | (118) |  |  |  |  |  |
+| Employee compensation and benefits | 227 | 372 | 410 | (392) | 300 |  |  |  |  |  |
+| Other current assets and current liabilities | (1,265) | (2,675) | (809) | (4,158) | (1,837) |  |  |  |  |  |
+| Other long-term assets and long-term liabilities | 34 | 444 | (1,323) | 1,070 | (3,618) |  |  |  |  |  |
+| **Net cash provided by operating activities** | 14,289 | 14,197 | 7,703 | 47,239 | 27,537 |  |  |  |  |  |
+| **Cash flows from investing activities:** |  |  |  |  |  |  |  |  |  |  |
+| Acquisition of business, net of cash acquired | (435) | \- | \- | (435) | \- |  |  |  |  |  |
+| Proceeds from sale of business | \- | \- | \- | \- | 300 |  |  |  |  |  |
+| Purchases of property, plant and equipment | (945) | (532) | (237) | (1,958) | (623) |  |  |  |  |  |
+| Purchases of investments | (1,031) | (619) | (336) | (1,787) | (597) |  |  |  |  |  |
+| Sales of investments | 33 | 37 | 101 | 353 | 248 |  |  |  |  |  |
+| Other | (157) | 1 | 105 | (144) | 92 |  |  |  |  |  |
+| **Net cash used in investing activities** | (2,535) | (1,113) | (367) | (3,971) | (580) |  |  |  |  |  |
+| **Cash flows from financing activities:** |  |  |  |  |  |  |  |  |  |  |
+| Proceeds from long-term borrowings | \- | \- | 4,971 | 4,474 | 15,666 |  |  |  |  |  |
+| Payments on debt obligations | (2,252) | (5,628) | (3,638) | (12,780) | (18,478) |  |  |  |  |  |
+| Repayments of commercial paper, net | \- | \- | (488) | \- | \- |  |  |  |  |  |
+| Payments of dividends | (3,109) | (3,103) | (2,797) | (12,390) | (11,142) |  |  |  |  |  |
+| Repurchases of common stock - repurchase program | \- | \- | \- | (8,450) | (2,450) |  |  |  |  |  |
+| Shares repurchased for tax withholdings on vesting of equity awards | (1,843) | \- | \- | (1,843) | (3,860) |  |  |  |  |  |
+| Issuance of common stock | 95 | \- | 103 | 208 | 221 |  |  |  |  |  |
+| Other | 4 | (6) | (27) | (41) | (84) |  |  |  |  |  |
+| **Net cash used in financing activities** | (7,105) | (8,737) | (1,876) | (30,822) | (20,127) |  |  |  |  |  |
+| Net change in cash and cash equivalents | 4,649 | 4,347 | 5,460 | 12,446 | 6,830 |  |  |  |  |  |
+| Cash and cash equivalents at beginning of period | 23,975 | 19,628 | 10,718 | 16,178 | 9,348 |  |  |  |  |  |
+| Cash and cash equivalents at end of period | $ | 28,624 | $ | 23,975 | $ | 16,178 | $ | 28,624 | $ | 16,178 |
+| **Supplemental disclosure of cash flow information:** |  |  |  |  |  |  |  |  |  |  |
+| Cash paid for interest | $ | 668 | $ | 674 | $ | 699 | $ | 2,656 | $ | 2,672 |
+| Cash paid for income taxes | $ | 310 | $ | 347 | $ | 755 | $ | 2,538 | $ | 2,589 |
+
+![News Release image](https://edge.prnewswire.com/c/img/favicon.png?sn=NY15424&sd=2026-12-09 "Cision") View original content:[https://www.prnewswire.com/news-releases/](https://www.prnewswire.com/news-releases/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026-financial-results-and-quarterly-dividend-302962491.html)
+
+SOURCE

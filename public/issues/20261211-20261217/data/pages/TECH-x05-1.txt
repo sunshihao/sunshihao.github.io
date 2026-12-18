@@ -1,0 +1,49 @@
+# SpaceX - USSF-491 Mission
+URL: https://www.spacex.com/launches/ussf491
+
+SpaceX - USSF-491 Mission
+
+December 16, 2026
+
+# USSF-491 Mission
+
+WATCH
+
+On Wednesday, December 16 at 10:19 p.m. PT, Falcon 9 launched the USSF-491 mission from Space Launch Complex 4E (SLC-4E) at Vandenberg Space Force Base in California. 
+
+This was the 19th flight for the first stage booster supporting this mission, which previously launched SDA-T1TL-B, SDA-T1TL-C, Transporter-16, and 15 Starlink missions. Following stage separation, the first stage landed on the Of Course I Still Love You droneship, which was stationed in the Pacific Ocean.
+
+There was the possibility that residents of Santa Barbara, San Luis Obispo, and Ventura counties may have heard one or more sonic booms during the launch, but what residents experienced depended on weather and other conditions.
+
+# Countdown
+
+| Hr/Min/Sec | Event |
+| --- | --- |
+| 00:38:00 | SpaceX Launch Director verifies go for propellant load |
+| 00:35:00 | RP-1 (rocket grade kerosene) loading begins |
+| 00:35:00 | 1st stage LOX (liquid oxygen) loading begins |
+| 00:16:00 | 2nd stage LOX loading begins |
+| 00:07:00 | Falcon 9 begins engine chill prior to launch |
+| 00:01:00 | Command flight computer to begin final prelaunch checks |
+| 00:01:00 | Propellant tank pressurization to flight pressure begins |
+| 00:00:45 | SpaceX Launch Director verifies go for launch |
+| 00:00:03 | Engine controller commands engine ignition sequence to start |
+| 00:00:00 | Falcon 9 liftoff |
+
+# Launch, Landing, and Deployment
+
+All Times Approximate
+
+| Hr/Min/Sec | Event |
+| --- | --- |
+| 00:01:07 | Max Q (moment of peak mechanical stress on the rocket) |
+| 00:02:26 | 1st stage main engine cutoff (MECO) |
+| 00:02:29 | 1st and 2nd stages separate |
+| 00:02:36 | 2nd stage engine starts (SES-1) |
+| 00:02:57 | Fairing separation |
+| 00:06:03 | 1st stage entry burn begins |
+| 00:06:27 | 1st stage entry burn ends |
+| 00:08:00 | 1st stage landing burn begins |
+| 00:08:22 | 1st stage landing |
+
+© 2026 SpaceX

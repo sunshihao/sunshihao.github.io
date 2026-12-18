@@ -1,0 +1,52 @@
+# SpaceX Falcon launches data satellites for the U.S. Space Force — Spaceflight Now
+URL: https://spaceflightnow.com/2026/12/16/live-coverage-spacex-falcon-to-launch-data-satellites-for-the-u-s-space-force/
+Published: 2026-12-16
+Author: Will Robinson-Smith
+
+SpaceX Falcon launches data satellites for the U.S. Space Force — Spaceflight Now
+
+# SpaceX Falcon launches data satellites for the U.S. Space Force
+
+ Will Robinson-Smith December 16, 2026 12:39 a.m. Share this article 
+
+A SpaceX Falcon 9 rocket ignites its engines in support of the USSF-491 mission launching from Space Launch Complex 4 East (SLC-4E) at Vandenberg Space Force Base, California, Dec. 16, 2026. Guardians and Airmen assigned to Space Launch Delta 30 supported the launch by providing range capabilities that help ensure space access from the U.S. Space Force’s West Coast Spaceport and Test Range. Image: U.S. Space Force / Airman 1st Class Enso Valle
+
+Update Dec. 17, 2:23 a.m. EST (0723 UTC): SpaceX pushed back the launch time.
+
+SpaceX launched a batch of satellites in support of the U.S. Space Force’s Space Data Network (SDN) Backbone constellation on Wednesday night.
+
+Liftoff of the Falcon 9 rocket from Space Launch Complex 4 East took place at 10:19 p.m. PST (1:19 p.m. EST / 0619 UTC). The rocket flew on a southeasterly trajectory upon leaving the pad.
+
+Plays from YouTube
+
+Falcon 9 first stage booster B1093 was making its 19th flight on this mission, designated as USSF-491 and also referred to as R-8 in public notices. The first in this “R-“ series of missions launched in mid-August.
+
+A little more than eight minutes after liftoff, B1093 landed on the droneship, Of Course I Still Love You, positioned in the Pacific Ocean. This was the 240th landing on this vessel and the 689th Falcon booster landing to date.
+
+The SDN Backbone is described by the Space Force as a proliferated low Earth orbit satellite constellation designed to move data through laser links to help support both tactical and broadband communications across the U.S. military.
+
+On May 26, the Portfolio Acquisition Executive (PAE) for Space-Based Sensing and Targeting (SBST) awarded SpaceX a $2.29 billion contract to build these satellites with prototype capability being established by the end of 2027.
+
+With the exception of the first mission, USSF-366, that carried nine satellites to orbit, the other previous six missions all had 23 satellites catalogued by the Space Force following the conclusion of those flights.
+
+So far, these include the following missions, which all launched from Vandenberg Space Force Base:
+
+- Aug. 16 – USSF-366
+- Sep. 10 – USSF-153
+- Sep. 26 – USSF-385
+- Nov. 7 – USSF-432
+- Nov. 12 – USSF-627
+- Nov. 21 – USSF-317
+- Nov. 30 – USSF-380
+
+During a keynote address at the Space Force Association’s SpacePower Conference in Orlando, Florida, last week, Air Force Secretary Troy Meink lauded the progress made with this satellite constellation so far.
+
+“The space force is expanding the Space Data Network really at a blistering pace. We recently had three launches in two weeks. Three launches in two weeks,” Meink said on Dec. 9. “We are quickly achieving regional coverage. Matter of fact, based on the testing data I saw last night, I actually think we have regional coverage. Right, the the data looks really really good, and we expect global coverage by mid 2027. So that’s how fast we’re building it out.
+
+“It’s allowing us to tie together the Joint Force. For example, the Air Force’s advocates now enable mission-critical battlefield awareness, and we are connecting new aircraft to the network every two days. So this is a fantastic effort by the Space Force and the Air Force to enable significant capability both in the Air Force and the Joint Force. And because of this, and because and because of this success, we have a lot more data coming down than ever before, and it’s going to continue to grow.”
+
+Eventually more companies will be building satellites in support of the SDN Backbone, but these first satellites are built on the Starshield satellite bus, according to Dr. Erich Hernandez-Baquero, the Assistant Secretary of the Air Force for Space Acquisition, during a discussion with reporters sat the SpacePower Conference.
+
+“There’s the Starlink, commercial, and then there’s our own Space Data Network, that’s made of Starshield. That is what we have as the U.S. to use for ourselves and for our allies and partners around the world,” Hernandez-Baquero said.
+
+© 1999–2026 Spaceflight Now Inc Site by Space Coast Chronicles

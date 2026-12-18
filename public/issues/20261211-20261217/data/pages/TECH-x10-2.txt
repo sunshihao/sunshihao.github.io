@@ -1,0 +1,98 @@
+# Europe gets second chance to head off US chip curbs
+Europe has won a reprieve on the MATCH Act — but may still lack the political clout in Washington to stop it.
+Listen
+AI generated Text-to-speech
+
+...
+
+* [Share on X](https://x.com/intent/post/?url=https://www.politico.eu/article/europe-gets-second-chance-to-head-off-us-chip-curbs/&text=Europe%20gets%20second%20chance%20to%20head%20off%20US%20chip%20curbs "X")
+* [Share on WhatsApp](https://api.whatsapp.com/send?text=Europe%20gets%20second%20chance%20to%20head%20off%20US%20chip%20curbs%20https://www.politico.eu/article/europe-gets-second-chance-to-head-off-us-chip-curbs/ "WhatsApp")
+
+...
+
+U.S. President Donald Trump Visits Scotland For Golfing Getaway President of the European Commission Ursula von der Leyen meets with U.S. President Donald Trump in Turnberry, Scotland. | Andrew Harnik/Getty Images
+December 16, 2026 9:56 pm CET
+By [Stefanie Bolzen](https://www.politico.eu/author/stefanie-bolzen/) and [Camille Gijs](https://www.politico.eu/author/camille-gijs/)
+The EU was caught flat-footed by a push in the U.S. Congress to tighten restrictions on chip equipment exports to China, threatening some of the continent’s most valuable technology companies.
+The bloc, however, has won a reprieve as congressional divisions threaten to derail end-of-year legislation that includes the chip measures.
+European leaders are scrambling to make up for lost time. Dutch Trade Minister Sjoerd Sjoerdsma dashed to Washington last week, and Prime Minister Rob Jetten [said at this week’s G20 summit](https://www.politico.eu/article/dutch-pm-to-ask-trump-for-help-blocking-the-match-act/) in Miami that he would enlist President Donald Trump’s help in blocking the bill.
+EU trade chief Maroš Šefčovič is [planning a mission](https://www.politico.eu/article/eu-trade-chief-plans-us-trip-to-lobby-against-chip-export-curbs/) early next year.
+
+...
+
+But there are doubts in Brussels about whether Europe can still sway Congress, given the strong bipartisan support for tighter controls on exports of advanced semiconductor technology. While Democrats set to take over Congress next year are more receptive to Europe’s concerns, they have joined Republicans in pushing to restrict China’s AI capabilities, including its ability to manufacture advanced chips.
+“For me, this is just a parade,” Željana Zovko, the European People’s Party’s lead lawmaker on EU-U.S. relations, told POLITICO, characterizing Šefčovič’s planned trip as more show than substance.
+U.S. lawmakers have rallied around new limits on advanced chip technology sold to China in the wake of the [scandal that has enveloped American chipmaker Nvidia](https://www.politico.com/news/2026/12/08/something-doesnt-add-up-congress-isnt-even-close-to-done-with-jensen-huang-01200328) .
+One of those bills, the MATCH Act, threatens to impose export curbs on foreign manufacturers of chipmaking equipment, with potentially devastating consequences for Dutch lithography giant ASML and its German suppliers, Zeiss and Trumpf.
+Yet, even as the legislation gained momentum on Capitol Hill, its lead Republican sponsors in the House and Senate said they had had [little or no contact with officials](https://www.politico.eu/article/trade-attack-eu-usa-trump-congress/) from the Netherlands and Germany, the European countries most directly affected.
+“Nobody’s reached out to me,” Sen. Pete Ricketts (R-Neb.) said last week.
+Rep. Michael Baumgartner (R-Wash.), who introduced the MATCH Act in the House in April, also said he had received “very little” outreach from the Dutch and Germans.
+
+...
+
+“I’m on the House Foreign Affairs Committee, I am a former State Department officer, I spent a lot of time on international issues, and I would say, I don’t remember anybody from the [European Union] beating down my door on this issue,” he told POLITICO.
+
+## **Rescue mission**
+The MATCH Act went from being a long shot in Congress to a realistic prospect after Nvidia CEO Jensen Huang [acknowledged an affair with a suspected Chinese intelligence asset](https://www.politico.com/news/2026/12/03/i-think-hes-lying-inside-jensen-huangs-bruising-testimony-01192028) who worked for a Singapore-based company under investigation for smuggling Nvidia chips.
+For Europe, the stakes are enormous. ASML, which dominates the global market for lithography machines used to make advanced semiconductors, derives roughly 30% of its revenue from China.
+
+...
+
+Under the version of the MATCH Act attached to Congress’ annual defense policy bill, the National Defense Authorization Act, Washington would give its allies 150 days to match U.S. controls on advanced chipmaking equipment before applying its own restrictions to their companies. Servicing equipment at existing Chinese chip factories would also be subject to licensing requirements.
+
+...
+
+[European frustrations boiled over](https://www.politico.eu/article/eu-lawmakers-condemn-double-standards-us-match-act/) in an emergency debate in the European Parliament on Tuesday evening.
+
+...
+
+Fellow Dutch MEP Dirk Gotink of the EPP accused Washington of double standards, pointing out that advanced Nvidia chips had been sold to China with the consent of the U.S. government. “Now we get the MATCH Act, which is extraterritoriality on steroids,” he said.
+
+## **A second chance**
+Europe’s reprieve owes more to political divisions in Washington than to its own diplomacy.
+Advertisement
+Advertisement
+
+...
+
+“We will be reaching out to the Europeans. We have to be much more collaborative. That has obviously not been the style of the current administration. We have a very different view,” said Sen. Mark Warner (D-Va.), who will chair the Senate Intelligence Committee in the next Congress.
+
+...
+
+Other Democrats, including members of the Senate Banking Committee, which oversees export control policy, have said they want to address Europe’s concerns about the MATCH Act.
+Sen. Andy Kim (D-N.J.), a co-sponsor of the bill, emphasized in an interview earlier this month that his party is “trying to push for diplomacy.” The U.S. and Europe should start negotiating “what level of chip manufacturing equipment China should have access to,” Kim said.
+Another committee member, Sen. Ruben Gallego (D-Ariz.), told reporters in early December that [the MATCH Act was too broad](https://www.politico.com/news/2026/12/06/bill-to-clamp-down-on-chipmaking-equipment-to-china-could-slip-to-next-year-01195097) and that lawmakers should “look for certain fixes” because the bill could “really affect [Europe’s] economy.”
+
+...
+
+Ricketts, however, said he plans to revive the bill in the new Congress. “We’ll be working on additional opportunities to pass the [National Defense Authorization Act], and we’ll also be looking for additional opportunities to pass the MATCH Act,” he said in an interview this week.
+In Brussels, there is skepticism about how much influence Europe can wield on Capitol Hill — among Republicans or Democrats.
+“I’m not even sure that earlier and more intense lobbying would have worked,” said one EU diplomat, who was granted anonymity to speak candidly.
+“The Americans don’t care about their allies’ opinions anymore.”
+
+...
+
+## **Making up for lost time**
+Šefčovič’s priority on his trip will be to discuss how Europe and the U.S. can align their export controls and to seek exemptions or fair treatment for allies and companies that have abided by existing restrictions. He will also seek to advance the implementation of last year’s transatlantic trade deal and press Washington to lower tariffs on goods containing steel, he told POLITICO.
+
+...
+
+The transatlantic dispute comes just as Brussels is moving closer to the hawkish position of U.S. lawmakers on China. Last week, the EU unveiled [a sweeping economic security and trade package](https://www.politico.eu/article/eu-trade-diversify-supply-chains-loosen-china-grip/) aimed at reducing its dependence on foreign suppliers, with China firmly in its sights.
+“We demonstrated very, very clearly that we know how to protect sensitive technologies,” Šefčovič said. “We have a very stringent regime for dual use, and we are simply not leaking sensitive technology.”
+“What we would expect is that allies like the United States would discuss this issue with us and not impose these measures on us.”
+_Stefanie Bolzen reported from Washington, D.C., and Camille Gijs reported from Brussels. Additional reporting by Tom Nicholson._
+
+...
+
+## [Bill clamping down on chipmaking equipment could slip to next year, senator says](https://www.politico.eu/article/bill-clamping-down-on-chipmaking-equipment-could-slip-to-next-year-senator-says/)
+Europe prepared for Trump’s next trade attack. It actually came from Congress.
+
+## [Europe prepared for Trump’s next trade attack. It actually came from Congress.](https://www.politico.eu/article/trade-attack-eu-usa-trump-congress/)
+A bipartisan U.S. push to tighten chip export controls threatens Europe’s top semiconductor firms. Brussels is getting little help from the White House.
+Dec 3 8 mins read
+US officials head to Berlin for drug pricing talks 
+EXCLUSIVE
+
+## [US officials head to Berlin for drug pricing talks](https://www.politico.eu/article/us-germany-talks-drug-pricing/)
+Talks come as Germany scrambles to avoid U.S. tariffs over the way it prices new drugs.
+Nov 6 3 mins read

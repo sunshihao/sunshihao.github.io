@@ -1,0 +1,4 @@
+# ASML, a company crucial to Nvidia's AI chips, is caught in an export controls dispute heading to Trump’s G20
+* Dutch Prime Minister Rob Jetten plans to raise proposed U.S. chipmaking equipment curbs with President Donald Trump at the G20 summit in Florida.
+* The proposal could limit what chipmaking tools ASML can sell and service in China. Its machines help TSMC make chips designed by Nvidia.
+* The U.S. House rejected a rule to advance the defense bill carrying the curbs.

@@ -1,0 +1,43 @@
+# Version 9
+URL: https://www.midjourney.com/updates/version-9
+Published: 2026-12-09
+
+# Latest updates
+
+December 09, 2026
+
+### Version 9
+
+Hi everyone! Today we’re moving our entire community to our next-generation V9 image models alongside a big website refresh.
+
+About V9
+
+V9 is a more nuanced and thoughtful model than anything we’ve made before. You should notice rich intricate detail where previous models turned to mush. 
+
+The new model is smarter. It understands much longer and more complex prompts. It supports beautiful typography and paragraph length text and even simple diagrams.
+
+We’ve added a thinking mode for especially challenging work, and we’re sure many of you will appreciate it!
+
+We’re also releasing a new, smarter, higher quality edit model that does better keeping details between scenes (such as faces and characters).
+
+V9 replaces our longstanding 2K upscaler with a new and improved 4K upscaler which is both noticeably more detailed and more faithful to your low resolution images.
+
+We’ve tried to support as many V8.2 features as possible like image prompts, tile and remix and native `--hd`. We’ve even added a new tiny (long requested) feature called `--tile x` and `--tile y` (if you want to make repeating patterns in only one direction). Of course you can still make repeating patterns in both directions with `--tile` too.
+
+All your previous personalization and sref codes and moodboards should be fully compatible with V9. We plan on refreshing and updating these further in the new year.
+
+About our new Website
+
+V9 is our first model where we can provide a ‘live preview’ feature that renders inside the website prompt bar as you type. We hope this lets you be more creative and whimsical in the process of making images and hope that it’ll also help you be more thoughtful and informed as you change more obscure image settings.
+
+We’ve refreshed the top bar to make it easier to manage your uploaded images, your favorite styles, moodboards, and settings. We’ve also unified create and organize into one view with controls in the upper right corner. 
+
+We’ve added a new folder management system on the left nav which includes the ability to share folders and even work together with friends inside shared workspaces.
+
+We know these changes (like any) may be disorienting for some; if you want, you can switch back to V8.2 at any time or even our old web interface at legacy.midjourney.com
+
+We hope you all enjoy this new release! There are so many wonderful people who use Midjourney for so many different things. Our goal was to make an update that has something for everyone and we hope it has something for you <3
+
+If you find any issues please let us know in the ideas-and-features channel and we’ll do our best to do rolling updates until the holidays. 
+
+Have fun and thanks for being part of our community!

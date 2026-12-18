@@ -1,0 +1,56 @@
+# Mistral previews Mistral 5, two open-weight models built with Nvidia
+URL: http://thenextweb.com/news/mistral-5-nano-flash-open-weight-nvidia
+Published: 2026-12-17
+Author: Ana-Maria Stanciuc
+
+Mistral previews Mistral 5, two open-weight models built with Nvidia
+
+# Mistral previews Mistral 5, two open-weight models built with Nvidia
+
+The Nano model runs on a single Nvidia GPU, while Flash matches far larger Chinese models, the company said.
+
+December 17, 2026 - 6:52 pm GMT
+
+ 
+
+ Credit: Mistral AI 
+
+French AI company Mistral released two new models today, Mistral 5 Nano and Mistral 5 Flash, as open-weight previews developed with Nvidia.
+
+The pair opens the company’s fifth model generation and is built to match far larger rivals at a fraction of the running cost.
+
+Nano carries 95 billion parameters, of which 7 billion are active on any given request, and runs on a single Nvidia H100 GPU.
+
+While Flash is the larger of the two at 422 billion parameters (24 billion active), while both accept text and images and handle a context window of one million tokens.
+
+Mistral said Flash matches the latest open models from China’s DeepSeek, Qwen, and GLM at a much smaller size, scoring 40.4 on the Artificial Analysis Intelligence Index against 40.6 for DeepSeek’s newest release.
+
+The launch comes three months after the company raised €3bn to push sovereign, open-weight AI to the technological frontier.
+
+Both models were pretrained jointly by Mistral and Nvidia’s Nemotron team on the chipmaker’s DSX AI Factory platform, with Mistral handling the post-training alone.
+
+The company calls Nano the heir to Mistral 7B, the free model that first put the Paris company on the map in 2023.
+
+Beyond general benchmarks, Mistral is pitching the pair at cyber defence teams that want to run protective models on their own hardware, since hosted APIs can be restricted or switched off at short notice.
+
+On the defensive tasks in the Artificial Analysis Cyber Index, Nano ties the highest open-model score with a system 28 times its size, the company said.
+
+That pitch lands in the middle of an AI security arms race, as attackers start using the same technology to find and exploit software flaws.
+
+Mistral called the previews its safest models so far, refusing between 97.7% and 100% of malicious cyber requests across several benchmarks, and said external red teaming will bring further safety results in early January.
+
+The weights can be downloaded from Hugging Face under the Mistral Ecosystem Open-Weight licence, a modified MIT licence that keeps the models free for everyone except hosting services and large companies.
+
+On Mistral’s API, Flash costs $0.21 per million input tokens and $0.60 per million output tokens, with Nano priced at half those rates.
+
+ 
+
+## Story by Ana-Maria Stanciuc 
+
+Editor-in-Chief
+
+ I am the Editor in Chief for TNW, covering technology not as a parade of launches and valuations, but as a system of influence, persuasion, (show all) I am the Editor in Chief for TNW, covering technology not as a parade of launches and valuations, but as a system of influence, persuasion, and change. I write about startups, venture capital, digital policy, and Europe ecosystem, with an eye on the larger story beneath them: who gets to build the future, who profits from it, and how Europe is learning to speak in a louder voice of its own. Before moving into senior editorial leadership, I've built my career for over +10 years across journalism, storytelling, content strategy, SEO, and digital publishing, with experience in SaaS, hospitality, art, and culture. 
+
+ Story by Ana-Maria Stanciuc 
+
+Copyright © 2006—2026, Cogneve, INC. Made with <3 in Amsterdam.

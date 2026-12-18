@@ -1,0 +1,365 @@
+# Federal Register
+       :: 
+      Implementation of Certain Controls on Critical Quantum and Semiconductor Technologies
+URL: https://www.federalregister.gov/documents/2026/12/15/2026-25447/implementation-of-certain-controls-on-critical-quantum-and-semiconductor-technologies
+Published: 2026-12-15
+Author: Authority: 50 U.S.C. 4601 et seq., 50 U.S.C. 1701 et seq.
+
+Federal Register :: Implementation of Certain Controls on Critical Quantum and Semiconductor Technologies 
+
+# Implementation of Certain Controls on Critical Quantum and Semiconductor Technologies 
+
+ A Rule by the Industry and Security Bureau on 12/15/2026 
+
+ This document has a comment period that ends in 61 days. (02/16/2027) Submit a public comment 
+
+ Once you have filled in the required fields below you can preview and/or submit your comment to the Commerce Department for review. All comments are considered public and will be posted online once the Commerce Department has reviewed them. 
+
+- Document Details Document Details
+
+Published Content - Document Details
+
+Agencies
+: Department of Commerce
+: Bureau of Industry and Security
+
+Agency/Docket Number
+: Docket No. 260918-0010 
+
+CFR
+: 15 CFR 736
+: 15 CFR 740
+: 15 CFR 742
+: 15 CFR 772
+: 15 CFR 774
+
+Document Citation
+: 91 FR 82664 
+
+Document Number
+: 2026-25447 
+
+Document Type
+: Rule
+
+Pages
+: 82664-82675 (12 pages) 
+
+Publication Date
+: 12/15/2026
+
+RIN
+: 0694-AK17
+
+Published Content - Document Details
+
+- PDF PDF
+
+Official Content
+
+- View printed version (PDF)
+
+Official Content
+- Document Details Document Details
+
+Published Content - Document Details
+
+Agencies
+: Department of Commerce
+: Bureau of Industry and Security
+
+Agency/Docket Number
+: Docket No. 260918-0010 
+
+CFR
+: 15 CFR 736
+: 15 CFR 740
+: 15 CFR 742
+: 15 CFR 772
+: 15 CFR 774
+
+Document Citation
+: 91 FR 82664 
+
+Document Number
+: 2026-25447 
+
+Document Type
+: Rule
+
+Pages
+: 82664-82675 (12 pages) 
+
+Publication Date
+: 12/15/2026
+
+RIN
+: 0694-AK17
+
+Published Content - Document Details
+- Document Dates Document Dates
+
+Published Content - Document Dates
+
+Comments Close
+: 02/16/2027
+
+Effective Date
+: 2026-12-15
+
+Dates Text
+: This rule is effective December 15, 2026. Comments must be received by BIS no later than February 16, 2027.
+
+Published Content - Document Dates
+- Table of Contents Table of Contents
+
+Enhanced Content - Table of Contents
+
+ This table of contents is a navigational tool, processed from the headings within the legal text of Federal Register documents. This repetition of headings to form internal navigation links has no substantive legal effect. 
+
+- AGENCY:
+- ACTION:
+- SUMMARY:
+- DATES:
+- ADDRESSES:
+- FOR FURTHER INFORMATION CONTACT:
+- SUPPLEMENTARY INFORMATION:
+- I. Background
+- II. License Requirements, Reasons for Control, and Authorizations
+- III. Revisions to the CCL—Supplement No. 1 to Part 774
+- A. Large-Scale Helium Refrigeration Systems
+- B. Cryo-ECAD Software
+- C. Ultra Stable Resonator Cavities
+- D. Backside Power Delivery Software and Technology
+- Savings Clause
+- Export Control Reform Act of 2018
+- Rulemaking Requirements
+- List of Subjects in 15 CFR Parts 736, 740, 742, 772, and 774
+- 15 CFR Part 736
+- 15 CFR Part 740
+- 15 CFR Part 742
+- 15 CFR Part 772
+- 15 CFR Part 774
+- PART 736—GENERAL PROHIBITIONS
+- Supplement No. 1 to Part 736—General Orders
+- PART 740—LICENSE EXCEPTIONS
+- PART 742—CONTROL POLICY—CCL BASED CONTROLS
+- PART 772—DEFINITIONS OF TERMS
+- PART 774—THE COMMERCE CONTROL LIST
+- Supplement No. 1 to Part 774—the Commerce Control List
+- License Requirements
+- List Based License Exceptions (See Part 740 for a Description of All License Exceptions)
+- List of Items Controlled
+- License Requirements
+- List Based License Exceptions (See Part 740 for Description of All License Exceptions)
+- List of Items Controlled
+- License Requirements
+- List Based License Exceptions (See Part 740 for a Description of All License Exceptions)
+- List of Items Controlled
+- License Requirements
+- List Based License Exceptions (See Part 740 for Description of All License Exceptions)
+- List of Items Controlled
+- License Requirements
+- Reporting Requirements
+- List Based License Exceptions (See Part 740 for a Description of All License Exceptions)
+- Special Conditions for STA
+- List of Items Controlled
+- License Requirements
+- List Based License Exceptions (See Part 740 for a Description of All License Exceptions)
+- List of Items Controlled
+- License Requirements
+- Reporting Requirements
+- List Based License Exceptions (See Part 740 for a Description of All License Exceptions)
+- Special Conditions for STA
+- List of Items Controlled
+- License Requirements
+- List Based License Exceptions (See Part 740 for a Description of All License Exceptions)
+- List of Items Controlled
+- License Requirements
+- List Based License Exceptions (See Part 740 for a description of all license exceptions)
+- Special Conditions for STA
+- List of Items Controlled
+- License Requirements
+- Reporting Requirements
+- List Based License Exceptions (See Part 740 for a Description of All License Exceptions)
+- Special Conditions for STA
+- List of Items Controlled
+
+Enhanced Content - Table of Contents
+- Public Comments Public Comments
+
+Enhanced Content - Public Comments
+
+ Comments are being accepted - Submit a public comment. 
+
+ 1 comment has been received at Regulations.gov. 
+
+ Agencies review all submissions and may choose to redact, or withhold, certain submissions (or portions thereof). Submitted comments may not be available to be read until the agency has approved them. 
+
+| Docket Title | Document ID | Comments |
+| --- | --- | --- |
+| Implementation of Certain Controls on Critical Quantum and Semiconductor Technologies | BIS-2026-0265-0001 | 1 |
+
+Enhanced Content - Public Comments
+- Regulations.gov Data Regulations.gov Data
+
+Enhanced Content - Regulations.gov Data
+
+ FederalRegister.gov retrieves relevant information about this document from Regulations.gov to provide users with additional context. This information is not part of the official Federal Register document. 
+
+---
+
+##### Implementation of Certain Controls on Critical Quantum and Semiconductor Technologies
+
+Comment Due Date
+: 02/16/2027
+
+Docket ID
+: BIS-2026-0265
+
+Supporting Documents
+: No supporting documents available
+
+Enhanced Content - Regulations.gov Data
+- Sharing Sharing
+
+Enhanced Content - Sharing
+
+Shorter Document URL
+: https://www.federalregister.gov/d/2026-25447
+
+Email
+: Email this document to a friend 
+
+Enhanced Content - Sharing
+- Print Print
+
+Enhanced Content - Print
+
+- Print this document
+
+Enhanced Content - Print
+- Document Statistics Document Statistics
+
+Enhanced Content - Document Statistics
+
+ Document page views are updated periodically throughout the day and are cumulative counts for this document. Counts are subject to sampling, reprocessing and revision (up or down) throughout the day. 
+
+Page views
+: 3,249 as of 12/17/2026 at 6:15 pm EST 
+
+Enhanced Content - Document Statistics
+- Other Formats Other Formats
+
+Enhanced Content - Other Formats
+
+ This document is also available in the following formats: 
+
+JSON
+: Normalized attributes and metadata
+
+XML
+: Original full text XML
+
+MODS
+: Government Publishing Office metadata
+
+ More information and documentation can be found in our developer tools pages. 
+
+Enhanced Content - Other Formats
+- Public Inspection Public Inspection
+
+Public Inspection
+
+ This PDF is FR Doc. 2026-25447 as it appeared on Public Inspection on 12/11/2026 at 2:00 pm. 
+
+ It was viewed 3213 times while on Public Inspection. 
+
+ If you are using public inspection listings for legal research, you should verify the contents of the documents against a final, official edition of the Federal Register. Only official editions of the Federal Register provide legal notice of publication to the public and judicial notice to the courts under 44 U.S.C. 1503 & 1507. Learn more here. 
+
+Public Inspection
+
+1. the agency or agencies that issued and signed a document 
+2. the number of the CFR title and the number of each part the document amends, proposes to amend, or is directly related to 
+3. the agency docket number / agency internal file number 
+4. the RIN which identifies each regulatory action listed in the Unified Agenda of Federal Regulatory and Deregulatory Actions 
+
+ See the Document Drafting Handbook for more details. 
+
+###### Department of Commerce
+
+###### Bureau of Industry and Security
+
+1. 15 CFR Parts 736, 740, 742, 772, and 774
+2. [Docket No. 260918-0010]
+3. RIN 0694-AK17
+
+# AGENCY:
+
+Bureau of Industry and Security, Department of Commerce.
+
+# ACTION:
+
+Interim final rule.
+
+# SUMMARY:
+
+The Bureau of Industry and Security (BIS) is implementing a worldwide licensing requirement on certain critical quantum and semiconductor commodities, software, and technologies that are essential to U.S. national security—namely, large-scale helium refrigeration systems, cryogenic electronic computer design automation (Cryo-ECAD) software, ultra stable resonator cavities, and backside power delivery (BSPD) software and technology. To establish these controls, this interim final rule (IFR) adds four new Export Control Classification Numbers (ECCNs) to the Commerce Control List (CCL) and revises four existing ECCNs. This IFR amends the Export Administration Regulations (EAR) to ensure that the licensing requirements and policies are consistent with U.S. national security concerns related to these critical quantum and semiconductor technologies. BIS solicits public comments on these actions.
+
+# DATES:
+
+This rule is effective December 15, 2026. Comments must be received by BIS no later than February 16, 2027.
+
+# ADDRESSES:
+
+ Comments on this IFR may be submitted to the Federal rulemaking portal ( www.regulations.gov). The regulations.gov ID for this rule is: BIS-2026-0265. Please refer to RIN 0694-AK17 in all comments. 
+
+ All filers using the portal should use the name of the person or entity submitting the comments as the name of their files in accordance with the instructions below. Anyone submitting business confidential information should clearly identify the business confidential portion at the time of submission, file a statement justifying nondisclosure and referring to the specific legal authority claimed, and provide a non-confidential version of the submission. For comments submitted electronically containing business confidential information, the file name of the business confidential version should begin with the characters “BC.” Any page containing business confidential information must be clearly marked “BUSINESS CONFIDENTIAL” on the top of that page. The corresponding non-confidential version of those comments must be clearly marked “PUBLIC.” The file name of the non-confidential version should begin with the character “P.” Any submissions with file names that do not begin with either a “BC” or a “P” will be assumed to be public and will be made publicly available through https://www.regulations.gov. Commenters submitting business confidential information are encouraged to scan a hard copy of the non-confidential version to create an image of the file, rather than submitting a digital copy with redactions applied, to avoid inadvertent redaction errors which could enable the public to read business confidential information. 
+
+# FOR FURTHER INFORMATION CONTACT:
+
+ For technical information, contact Irina Plaks, Acting Director, Emerging Technology Division, Office of Technology Evaluation, Bureau of Industry and Security, U.S. Department of Commerce at 202-482-4933 or by email at ET@bis.doc.gov.
+
+ For general questions, contact Adam Stein, Regulatory Policy Division, Office of Exporter Services, Bureau of Industry and Security, U.S. Department of Commerce at 202-482-2440 or by email: RPD2@bis.doc.gov.
+
+# SUPPLEMENTARY INFORMATION:
+
+## I. Background
+
+It is critical for the United States to appropriately control quantum and advanced semiconductor technologies to prevent their use in destabilizing military modernization activities and other applications of national security concern while maintaining U.S. technology leadership. The March 2026 Annual Threat Assessment of the U.S. Intelligence Community highlighted quantum as an emerging technology that is expected to have a significant impact on U.S. national security. The report flagged national security concerns related to quantum technology, including that “[e]arly developers in quantum computers will give their countries an extraordinary technological advantage over others in terms of the ability to both quickly process national security information and break current encryption methodology.” Additionally, advanced semiconductors are the physical foundation of quantum computing. As stated in a January 2026 White House Proclamation on adjusting imports of semiconductors, “semiconductors are essential to the United States' economic, industrial, and military strength. Modern defense systems depend on high-performance semiconductors for radar and communication systems, electronic warfare and cybersecurity systems, and guidance and control systems for missiles and drones.”
+
+In light of these concerns, BIS has identified the following technologies that require immediate control to protect U.S. national security:
+
+(1) Large-scale helium refrigeration systems, which are uniquely capable of meeting the massive cooling requirements of cryptographically relevant quantum computers.
+
+(2) Cryo-ECAD software that models unique physics at ultra-low (cryogenic) temperatures and is used in the development and production of integrated circuits (ICs) necessary for quantum computing applications.
+
+(3) Ultra stable resonator cavities, which are high-precision mirror optics and lasers stable under vacuum and at ultra-low temperatures and are needed for certain quantum applications of national security concern.
+
+ (4) The software and technology to develop and produce semiconductors with backside power delivery (BSPD), a revolutionary new chip architecture that offers disruptive advantages for military/defense applications through a reduction of power loss, increases in logic density, and improvement in transistor performance for advanced computing capabilities. ( printed page 82665) 
+
+BIS is implementing these controls immediately through this IFR with a worldwide license requirement pursuant to a new Regional Stability (RS) reason for control. This RS reason for control will ensure these items are considered critical technologies for the purposes of Committee on Foreign Investment in the United States (CFIUS) pursuant to 50 U.S.C. 4565(a)(6)(A)(ii). License exception eligibility for these items is limited to (1) License Exception Governments, international organizations, international inspections under the Chemical Weapons Convention, and the International Space Station (GOV) under § 740.11 (limited to the provision of § 740.11(b) (United States Government) authorization) and (2) License Exception Strategic Trade Authorization (STA) under § 740.20(c)(1) for destinations in Country Group A:5 (see supplement no. 1 to part 740) of the EAR.
+
+BIS invites public comments on this IFR, including input on the scope and clarity of the newly established ECCNs and on the foreign availability of the items they cover. BIS also seeks comments on the impact of a worldwide license requirement for these items and whether STA eligibility mitigates this impact while ensuring these sensitive technologies are exported and reexported consistent with U.S. national security interests. BIS also welcomes comments on steps that have been taken globally to ensure access to these critical technologies will be appropriately controlled.
+
+## II. License Requirements, Reasons for Control, and Authorizations
+
+ In this IFR, BIS is implementing a worldwide license requirement for the new items in ECCNs 3A004, 3D007, 3D008, 3E001 (for commodities controlled by 3A004), 3E005, 6A004.a.5, 6A005.d.7 and .e.4, 6C004.g, and 6E001 (for commodities controlled by 6A004.a.5, 6A005.d.7 and .e.4, and 6C004.g). This license requirement is implemented through a new RS reason for control under paragraph § 742.6(a)(15). Applications for the export, reexport, or transfer (in-country) of these items will be reviewed on a case-by-case basis under new paragraph § 742.6(b)(16). An exclusion for deemed exports and deemed reexports (unless to persons whose most recent citizenship or permanent residency is a destination specified in Country Group D:1 or D:5) of “technology” classified under ECCNs 3E001 (for commodities controlled by 3A004), 3E005, and 6E001 (for commodities controlled by 6A004.a.5, 6A005.d.7 and .e.4, and 6C004.g) and “software” classified under ECCN 3D008 is added under paragraph § 742.6(a)(15). As a conforming change, ECCNs 3D008, 3E001 (for commodities controlled by 3A004), 3E005, and 6E001 (for commodities controlled by 6A004.a.5, 6A005.d.7 and .e.4, and 6C004.g) are added to paragraph (3) of General Order No. 6 to extend General License eligibility for certain deemed exports and deemed reexports of these items, subject to certain reporting requirements. This approach is consistent with the limited deemed export and deemed reexport exclusion for other quantum-related software and technology in § 742.4(a)(5)(ii)(B)( 1) and § 742.6(a)(10)(ii)(B)( 1). 
+
+New items in ECCNs 3A004, 3D007, 3D008, 3E005, 6A004.a.5, 6A005.d.7 and .e.4, and 6C004.g will also be controlled for anti-terrorism (AT) reasons as identified by AT Column 1 of the Country Chart column designation in the ECCN license requirement table. AT reasons for control are described in part 742 (Control Policy—CCL Based Controls) of the EAR.
+
+New paragraph (a)(27) is added to § 740.2 (Restrictions on all License Exceptions) indicating that no license exception under part 740 (License Exceptions) of the EAR, other than License Exception GOV (limited to the provisions of § 740.11(b) (United States Government) authorization) or License Exception STA (§ 740.20(c)(1)), is available to authorize the export, reexport, or transfer (in-country) of any of the items added or revised in this IFR (ECCNs 3A004, 3D007, 3D008, 3E001 (for commodities controlled by 3A004), 3E005, 6A004.a.5, 6A005.d.7 and .e.4, 6C004.g, and 6E001 (for commodities controlled by 6A004.a.5, 6A005.d.7 and .e.4, and 6C004.g)).
+
+## III. Revisions to the CCL—Supplement No. 1 to Part 774
+
+This section describes the addition of four new ECCNs and revisions to four existing ECCNs on the CCL (supplement no. 1 to part 774 of the EAR) that are necessary for effective export control for the four advanced AI and quantum technologies. Specifically, large-scale helium refrigeration systems are controlled under new ECCN 3A004. Cryo-ECAD software is added as new ECCN 3D008. Controls on ultra stable resonator cavities and their components are added to the CCL as new item paragraphs .a.5 in existing ECCN 6A004, .d.7 and .e.4 in existing ECCN 6A005, and .g in existing ECCN 6C004. Backside power delivery (BSPD) software and technology controls are added as new ECCNs 3D007 and 3E005. Additionally, the definition for “electronic computer-aided design” (“ECAD”) is moved from ECCN 3D006 and placed in § 772.1 of the EAR as a new global definition.
+
+### A. Large-Scale Helium Refrigeration Systems
+
+ ECCN 3A004: Closed-loop helium refrigeration systems designed to provide cooling power greater than or equal to 1,500 W at a temperature of 4.5 K (−268.65 °C), and “specially designed” “components” therefor.
+
+The fundamental building blocks of quantum computers are quantum bits, or qubits, which are two-level quantum systems that can be placed in any one of a continuum of superposition states of the two levels. To break military-grade encryption, a quantum computer would require a very large number of qubits (millions, or even several tens of millions). A quantum computer of that scale will most likely have significant cooling requirements, which can only be met by large-scale helium refrigeration technology.
+
+Given that helium refrigeration technology is used to cool superconducting electromagnets in a variety of industrial applications unrelated to quantum, BIS is setting the control threshold on cooling power at 1,500 Watts and 4.5 Kelvin to target controls on those cooling systems most suited for use in quantum applications of concern. These controls are implemented under new ECCN 3A004. 
+
+[Showing characters 0 to 19999. Call web_fetch_exa with this URL and offset=19999 to read more.]

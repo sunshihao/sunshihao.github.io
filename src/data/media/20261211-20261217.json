@@ -1,0 +1,84 @@
+{
+ "issue": "20261211-20261217",
+ "issue_no": 8,
+ "date": "2026-12-18",
+ "stats": "精选 20 条",
+ "audit_stats": "60 条 · 6 类 · T1/T2 88% · 78 家媒体 · 110 个来源链接",
+ "summary": "欧洲央行加息 25 个基点，英国央行以 5 比 4 维持利率不变。",
+ "storage": "assets/img/20261211-20261217/；封面固定 hero.jpg，其余 card-<类目>.svg；每张图在此登记 credit / link / caption；HTML 内一律相对路径，禁止热链。",
+ "hero": {
+  "src": "assets/img/20261211-20261217/hero.jpg",
+  "credit": "Getty Images / CNBC",
+  "link": "https://www.cnbc.com/2026/12/16/apple-micron-memory-deal.html",
+  "caption": "美光科技园区入口的标识牌（资料照片）"
+ },
+ "gallery": [],
+ "sections": {
+  "政治": {
+   "type": "numcard",
+   "big": "163",
+   "unit": "个",
+   "label": "欧盟第 22 轮对俄制裁新增列名对象",
+   "note": "欧盟理事会 12 月 17 日通过第 22 轮对俄制裁，新增 163 个列名对象，制裁期延长 36 个月。",
+   "src": "assets/img/20261211-20261217/card-politics.svg",
+   "credit": "见闻周刊自产 SVG",
+   "link": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/17/22nd-package-of-sanctions-eu-extends-sanctions-for-three-more-years-and-cuts-off-russia-s-financial-networks-revenue-streams-and-access-to-the-eu/",
+   "caption": "新增 163 个列名对象，制裁期延至 2029 年底"
+  },
+  "财经": {
+   "type": "numcard",
+   "big": "2.75",
+   "unit": "%",
+   "label": "欧洲央行存款便利利率",
+   "note": "欧洲央行 12 月 17 日加息 25 个基点，存款便利利率升至 2.75%；同日英国央行维持 4%。",
+   "src": "assets/img/20261211-20261217/card-fm.svg",
+   "credit": "见闻周刊自产 SVG",
+   "link": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+   "caption": "存款便利利率升至 2.75%"
+  },
+  "科技": {
+   "type": "numcard",
+   "big": "85",
+   "unit": "亿美元",
+   "label": "苹果与美光的存储采购承诺",
+   "note": "Apple 与 Micron 宣布扩大合作，包含约 85 亿美元直接财务承诺，用于采购存储产品。",
+   "src": "assets/img/20261211-20261217/card-tech.svg",
+   "credit": "见闻周刊自产 SVG",
+   "link": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+   "caption": "85 亿美元锁定美国产存储"
+  },
+  "AI": {
+   "type": "numcard",
+   "big": "170",
+   "unit": "亿美元",
+   "label": "Anthropic 洽谈的购芯贷款规模",
+   "note": "据报道 Anthropic 正洽谈约 170 亿美元贷款，用于购买 Nvidia 芯片。",
+   "src": "assets/img/20261211-20261217/card-ai.svg",
+   "credit": "见闻周刊自产 SVG",
+   "link": "https://www.businesstimes.com.sg/companies-markets/anthropic-seeks-us17-billion-debt-deal-buy-nvidia-chips",
+   "caption": "约 170 亿美元贷款买芯片"
+  },
+  "国内股市": {
+   "type": "numcard",
+   "big": "1–40",
+   "unit": "%",
+   "label": "乘用车消费税税率区间",
+   "note": "财政部等三部门公告，小汽车消费税改在零售环节征收，乘用车按气缸容量设 1% 至 40% 税率。",
+   "src": "assets/img/20261211-20261217/card-cn.svg",
+   "credit": "见闻周刊自产 SVG",
+   "link": "https://szs.mof.gov.cn/zhengcefabu/202612/t20261214_4006479.htm",
+   "caption": "乘用车税率 1% 至 40%"
+  },
+  "期货与商品": {
+   "type": "numcard",
+   "big": "579.3",
+   "unit": "元/桶",
+   "label": "INE sc2702 收盘 · 12-17",
+   "note": "上海国际能源交易中心 sc2702 合约 12 月 17 日收盘 579.3 元/桶。",
+   "src": "assets/img/20261211-20261217/card-futures.svg",
+   "credit": "见闻周刊自产 SVG",
+   "link": "https://www.ine.cn/data/tradedata/future/dailydata/kx20261217.dat",
+   "caption": "SC 原油收 579.3 元/桶"
+  }
+ }
+}

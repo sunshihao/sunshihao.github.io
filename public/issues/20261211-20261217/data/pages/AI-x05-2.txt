@@ -1,0 +1,50 @@
+# Microsoft 365 Copilot’s Grok Access Changes Jan. 21
+URL: https://www.techrepublic.com/article/news-microsoft-365-copilot-grok-access-setting/
+Published: 2026-12-17
+Author: Michelle Lojo
+
+Microsoft 365 Copilot’s Grok Access Changes Jan. 21
+
+# Microsoft 365 Copilot’s Grok Setting: What IT Should Check by Jan. 21
+
+Microsoft will change Grok’s default setting in eligible Copilot tenants Jan. 21. See how IT can set access, verify pilot accounts, and check billing. 
+
+Written By
+
+ Michelle Lojo 
+
+ Dec 17, 2026 
+
+Microsoft 365 admins can limit Grok access to specific users or groups before the Jan. 21 default changes. Image: Salvador Rios/Unsplash
+
+Leaving a Copilot setting untouched is about to become a decision about who can use Grok at work.
+
+Microsoft began expanding access to Grok models from SpaceXSI beyond its Frontier early-access program on Dec. 15. On Jan. 21, 2027, Microsoft will set the SpaceXSI provider to All users for eligible Microsoft 365 Copilot customers that leave the setting unconfigured. Eligible customers covered by the EU Data Boundary will stay off by default.
+
+The change affects who can use Grok in supported Copilot experiences. Actual use requires usage-based billing, and IT teams can save and verify their own access choice before Jan. 21.
+
+## What the Grok setting controls
+
+In its SpaceXSI guidance, Microsoft lists Grok support in Copilot Studio, Copilot Cowork, Copilot Chat, and Copilot in Excel, PowerPoint, and Word. The setting controls access to Grok across those experiences, including Copilot in Office apps. Copilot’s default model stays the same under this change.
+
+Microsoft says its enterprise data protections and contractual safeguards apply, subject to the exclusions it lists. Grok models in Copilot are currently excluded from EU Data Boundary and in-country processing commitments where those apply. If your Copilot rollout relies on sensitivity labels, check the provider’s processing terms as well as your document-access rules.
+
+The new subprocessor setting is separate from the existing independent-processor setting. Microsoft says previous selections don’t carry over. If the security team approved a small group under the old setting and wants to move that pilot to the new one, an admin needs to assign the intended users or groups again.
+
+Microsoft’s rollout notice says organizations must configure usage-based billing before eligible users can use Grok. If billing is already configured for a supported experience such as Copilot Cowork, admins can use that setup. Microsoft charges for Grok usage separately from the Copilot subscription.
+
+## Choose who gets access, then test the setting
+
+An AI Administrator or Global Administrator can open the Microsoft 365 admin center and go to Copilot > Settings > View all. Select AI providers operating as Microsoft subprocessors, open SpaceXSI, choose who can access its models, and save the selection.
+
+Choose No users if the provider hasn’t been approved. To run a pilot, assign an existing Microsoft Entra ID security group or specify individual users. Choose All users if the organization wants broad access. As with other AI governance controls, record who approved the choice and what would prompt a review.
+
+For a pilot, compare two accounts with the same Copilot licensing and billing eligibility in the same supported experience. Put one in the approved group and leave the other out. Check that the approved account can select Grok and run a test prompt using sample data. The account outside the group may still see Grok grayed out in the model picker. If neither account can use Grok, check billing and group membership before widening access.
+
+If you choose No users, save the selection and test an account that previously had access. If it can still use Grok, check whether the separate independent-processor setting is granting access. Review any pilot features or agents that rely on the provider before removing that access. For Jan. 21, record the setting you saved and what each test account could actually do.
+
+### Michelle Lojo
+
+Michelle Lojo is the News Editor for TechRepublic, with eight years of experience in journalism. She oversees timely, accurate, and accessible coverage that helps readers understand the technologies, companies, and developments shaping the industry. Michelle is committed to turning complex topics into clear, relevant stories for technology professionals and business leaders.
+
+© 2026 TechnologyAdvice. All rights reserved.

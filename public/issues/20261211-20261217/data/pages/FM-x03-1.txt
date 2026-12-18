@@ -1,0 +1,61 @@
+# Oracle (ORCL) Q2 earnings report 2027
+URL: https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html
+Published: 2026-12-14
+Author: Jordan Novet
+
+Oracle (ORCL) Q2 earnings report 2027
+
+# Oracle beats on earnings and guidance as cloud revenue jumps 80%
+
+Published Mon, Dec 14 2026 12:00 PM EST Updated Mon, Dec 14 2026 6:51 PM EST
+
+Jordan Novet@in/jordannovet/
+
+Key Points
+
+- Oracle reported better-than-expected earnings and revenue for the fiscal second quarter and issued strong guidance for the current period. 
+- Cloud revenue jumped 80% to $14.3 billion. 
+- The company's stock closed last week near its low for the year ahead of the quarterly results. 
+
+Oracle CEO Clay Magouryk speaks at Oracle AI World in Las Vegas on Oct. 27, 2026.
+
+CNBC
+
+Oracle Add To Watchlist reported better-than-expected quarterly results on Monday and issued strong guidance for the current period. The stock rose in extended trading. 
+
+Here's how the company performed relative to LSEG's consensus of estimates:
+
+- Earnings per share: $2.04 adjusted vs. $1.89 expected
+- Revenue: $22.1 billion vs. $21.32 billion
+
+Revenue increased 38% in the fiscal second quarter from $16.06 billion a year earlier, according to a statement. Net income slid to $4.96 billion, or $1.58 per share, from $6.14 billion, or $2.10 per share a year ago. Adjusted earnings per share in the quarter benefited from a $2.7 billion pre-tax gain on the sale of Oracle's stake in chip company Ampere to SoftBank Group Add To Watchlist.
+
+For the current period, Oracle called for annual revenue growth of 36% to 40%, which would equal sales of about $23.72 billion at the midpoint of the range, topping the $23.35 billion average analyst estimate, according to LSEG. The company is calling for adjusted earnings of $2.03 to $2.11 per share, while analysts on average expected earnings per share of $2.03. 
+
+The software vendor's growth has accelerated in the past couple years due to an aggressive push into artificial intelligence infrastructure. Oracle has been acquiring costly chips and systems from Nvidia Add To Watchlist and renting out capacity to model builders such as OpenAI and SpaceX Add To Watchlist. That buildout has eaten into Oracle's cash pile while forcing it to borrow money as interest rates rise. Debt now approaches $135 billion.
+
+"I think it's a good time to be fully funded as a company in this space," Oracle finance chief Hilary Maxson said during a media briefing. With the exception of refinancing existing debt, the company does not intend to raise additional capital through fiscal 2030, she said.
+
+Oracle said it had $24.4 in negative free cash flow in the quarter, but it sees an improvement soon, with negative $5 billion for the second half of fiscal 2027 In October, the company said its free cash flow will turn positive again in the second half of the 2028 fiscal year. 
+
+Cloud revenue in the quarter soared 80% from a year ago to $14.3 billion, driven by a jump of 146% in cloud infrastructure. Analysts expected cloud sales of $13.39 billion, according to StreetAccount.
+
+Oracle is forecasting cloud revenue of between 75% and 81%, equaling revenue of about $15.8 billion. Analysts were expecting guidance of $15.21 billion, based on StreetAccount estimates. Oracle said that new cloud infrastructure contracts from Google Add To Watchlist, Meta Add To Watchlist and other customers totaled $42 billion in the quarter. 
+
+Management reported $638 billion in remaining performance obligations (RPO), or revenue that hasn't yet been recognized. That was down about 4% from $664 billion in the previous quarter, and was below the $691.83 billion consensus among analysts polled by StreetAccount.
+
+The company said early delivery of data center capacity pulled related capital spending forward. Oracle has completed a data center campus in Abilene, Texas, which contributed to cloud revenue. 
+
+"We have RPO converting to revenues, and we had a strong revenue quarter," Maxson told reporters. "And lastly, the Q2 reflects the removal of some certain contracts tied with regulatory changes." She cited an interim U.S. government rule restricting access to AI computing power.
+
+Oracle will offer Google's tensor processing units (TPUs) through its cloud, and Google will use graphics processing units (GPUs) in the Oracle cloud, Oracle CEO Clay Magouyrk said on a conference call with analysts. Meanwhile, Oracle has provided over 100,000 GPUs to Meta, he said.
+
+"Sometimes someone will have capacity coming online that helps you out at a time that your current capacity plans don't," Magouyrk said.
+
+Months ago, Microsoft Add To Watchlist, another client that operates its own data centers, opted not to renew a GPU deal with Oracle, he said.
+
+"We resold the cluster at a 12% premium to what Microsoft was paying us," Magouyrk said. "The cluster was returned, securely re-provisioned and in a new customer's hands in 6.5 hours."
+
+The stock is down 28% in the fourth quarter as of Monday's close, while the Nasdaq is down about 13% over that stretch.
+
+© 2026 Versant Media, LLC. All Rights Reserved. A Versant Media Company.
