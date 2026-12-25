@@ -1,8 +1,8 @@
 {
  "slug": "ukraine-ceasefire",
- "title": "俄乌关于假期停火的三次 48 小时安排",
+ "title": "欧洲领导人呼吁把俄乌圣诞停火延长至两周",
  "first_issue": "20261204-20261210",
- "last_issue": "20261211-20261217",
+ "last_issue": "20261218-20261224",
  "updates": [
   {
    "issue": "20261204-20261210",
@@ -67,6 +67,38 @@
    ],
    "issue_url": "/issues/20261211-20261217/dashboard.html#FP-06",
    "item_url": "/items/20261211-20261217-fp-06/"
+  },
+  {
+   "issue": "20261218-20261224",
+   "uid": "20261218-20261224-fp-01",
+   "entry_id": "FP-01",
+   "also_ids": [],
+   "headline": "泽连斯基与欧洲领导人呼吁将圣诞停火延长至两周",
+   "event_at": "2026-12-24T09:18:00Z",
+   "category": "foreign_politics",
+   "delta": "推进",
+   "delta_note": "欧洲领导人呼吁延长停火至 1-8，克宫称未讨论",
+   "summary": "12-24 法德意波英领导人及欧洲理事会、欧盟委员会主席发表联合声明，欢迎 12-24 至 26、12-31 至 1-2、1-6 至 8 三档停火，呼吁建立覆盖陆海空、从 12-24 到 1-8 的持续停火；克宫称未就延长讨论。",
+   "next_watch": "1 月 8 日后是否续期；停火违约核查机制",
+   "sources": [
+    {
+     "outlet": "GOV.UK",
+     "url": "https://www.gov.uk/government/news/joint-statement-on-the-holiday-ceasefires-in-ukraine-24-december-2026",
+     "tier": 1
+    },
+    {
+     "outlet": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia",
+     "tier": 2
+    },
+    {
+     "outlet": "Anadolu Agency",
+     "url": "https://www.aa.com.tr/en/russia-ukraine-war/kremlin-says-no-discussions-have-taken-place-about-extending-christmas-ceasefire-in-ukraine/4169928",
+     "tier": 3
+    }
+   ],
+   "issue_url": "/issues/20261218-20261224/dashboard.html#FP-01",
+   "item_url": "/items/20261218-20261224-fp-01/"
   }
  ]
 }

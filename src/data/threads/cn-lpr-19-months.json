@@ -1,0 +1,35 @@
+{
+ "slug": "cn-lpr-19-months",
+ "title": "12 月 LPR 报价：1 年期 3.00%，连续 19 个月未调整",
+ "first_issue": "20261218-20261224",
+ "last_issue": "20261218-20261224",
+ "updates": [
+  {
+   "issue": "20261218-20261224",
+   "uid": "20261218-20261224-cn-07",
+   "entry_id": "CN-07",
+   "also_ids": [],
+   "headline": "12月LPR报价出炉：1年期3.00% 连续19个月未调整",
+   "event_at": "2026-12-21T01:00:00Z",
+   "category": "cn_markets",
+   "delta": "首次",
+   "delta_note": "12 月 LPR 连续 19 个月不变",
+   "summary": "12 月 LPR 公告：1 年期 3.0%、5 年期以上 3.5%，自 2025 年 5 月下调 10 个基点以来连续 19 个月未动。",
+   "next_watch": "2027 年是否降息",
+   "sources": [
+    {
+     "outlet": "新华财经·经济参考报",
+     "url": "https://www.cnfin.com/hb-lb/detail/20261222/4512072_1.html",
+     "tier": 2
+    },
+    {
+     "outlet": "中国外汇交易中心（中国货币网）",
+     "url": "https://www.chinamoney.org.cn/chinese/rdgz/20261221/3469364.html",
+     "tier": 1
+    }
+   ],
+   "issue_url": "/issues/20261218-20261224/dashboard.html#CN-07",
+   "item_url": "/items/20261218-20261224-cn-07/"
+  }
+ ]
+}

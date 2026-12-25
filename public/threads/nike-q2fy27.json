@@ -1,0 +1,35 @@
+{
+ "slug": "nike-q2fy27",
+ "title": "耐克二季度营收降 11%，大中华区降 29%",
+ "first_issue": "20261218-20261224",
+ "last_issue": "20261218-20261224",
+ "updates": [
+  {
+   "issue": "20261218-20261224",
+   "uid": "20261218-20261224-fm-10",
+   "entry_id": "FM-10",
+   "also_ids": [],
+   "headline": "耐克二季度营收降11%至110亿美元，中国区降29%",
+   "event_at": "2026-12-17T21:15:00Z",
+   "category": "foreign_markets",
+   "delta": "首次",
+   "delta_note": "耐克 Q2 营收降 11%",
+   "summary": "耐克 12-17 盘后公布 2027 财年二季度营收 110 亿美元、同比降 11%，大中华区 10.14 亿美元、降 29%，每股收益 37 美分。",
+   "next_watch": "全财年指引能否兑现",
+   "sources": [
+    {
+     "outlet": "NIKE, Inc.",
+     "url": "https://investors.nike.com/news-events/press-releases/detail/581/nike-inc-reports-fiscal-2027-second-quarter-results",
+     "tier": 1
+    },
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html",
+     "tier": 2
+    }
+   ],
+   "issue_url": "/issues/20261218-20261224/dashboard.html#FM-10",
+   "item_url": "/items/20261218-20261224-fm-10/"
+  }
+ ]
+}

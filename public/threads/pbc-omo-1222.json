@@ -1,0 +1,40 @@
+{
+ "slug": "pbc-omo-1222",
+ "title": "央行 2470 亿元隔夜逆回购，净回笼 1490 亿元",
+ "first_issue": "20261218-20261224",
+ "last_issue": "20261218-20261224",
+ "updates": [
+  {
+   "issue": "20261218-20261224",
+   "uid": "20261218-20261224-cn-05",
+   "entry_id": "CN-05",
+   "also_ids": [],
+   "headline": "央行开展2470亿元隔夜逆回购 净回笼1490亿元",
+   "event_at": "2026-12-22T01:20:00Z",
+   "category": "cn_markets",
+   "delta": "延续",
+   "delta_note": "央行隔夜逆回购净回笼 1490 亿元",
+   "summary": "央行 12-22 开展 2470 亿元隔夜逆回购，操作利率 1.25%，当日 3960 亿元到期，净回笼 1490 亿元。",
+   "next_watch": "跨年资金面",
+   "sources": [
+    {
+     "outlet": "上海证券报·中国证券网",
+     "url": "https://www.cnstock.com/commonDetail/845846",
+     "tier": 3
+    },
+    {
+     "outlet": "中国人民银行",
+     "url": "https://www.pbc.gov.cn/zhengcehuobisi/125207/125213/125431/125475/2026122208503927958/index.html",
+     "tier": 1
+    },
+    {
+     "outlet": "第一财经",
+     "url": "https://www.yicai.com/brief/103500593.html",
+     "tier": 3
+    }
+   ],
+   "issue_url": "/issues/20261218-20261224/dashboard.html#CN-05",
+   "item_url": "/items/20261218-20261224-cn-05/"
+  }
+ ]
+}

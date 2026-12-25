@@ -1,0 +1,371 @@
+URL: https://clerk.house.gov/Votes/2026382
+TITLE: Office of the Clerk, U.S. House of Representatives
+
+# Office of the Clerk, U.S. House of Representatives
+URL: https://clerk.house.gov/Votes/2026382
+Published: 2026-12-21
+
+Office of the Clerk, U.S. House of Representatives
+
+# Roll Call 382 | Bill Number: S. 6088 
+
+ Dec 21, 2026, 04:33 PM | 119th Congress, 2nd Session 
+
+Vote Question: On Motion to Suspend the Rules and Pass
+
+ Export Controls Modernization Act 
+
+Vote Type: 2/3 Yea-And-Nay
+
+Status: Passed
+
+ VOTES 
+
+ yea: 331 
+
+nay: 0
+
+present: 0
+
+not voting: 101
+
+## Votes by party
+
+votes by party
+
+| Party | Yeas | Nays | Present | Not Voting |
+| --- | --- | --- | --- | --- |
+| Republican | 166 | 0 | 0 | 52 |
+| Democratic | 165 | 0 | 0 | 48 |
+| Independent | 0 | 0 | 0 | 1 |
+| Total | 331 | 0 | 0 | 101 |
+
+## All votes
+
+All votes
+
+| Representative | Party | State | Vote | | |
+| --- | --- | --- | --- | --- | --- |
+| Adams | Adams | Democratic | North Carolina | NC | Yea |
+| Aderholt | Aderholt | Republican | Alabama | AL | Yea |
+| Aguilar | Aguilar | Democratic | California | CA | Yea |
+| Alford | Alford | Republican | Missouri | MO | Not Voting |
+| Allen | Allen | Republican | Georgia | GA | Yea |
+| Amo | Amo | Democratic | Rhode Island | RI | Yea |
+| Amodei (NV) | Amodei (NV) | Republican | Nevada | NV | Not Voting |
+| Ansari | Ansari | Democratic | Arizona | AZ | Yea |
+| Arrington | Arrington | Republican | Texas | TX | Yea |
+| Auchincloss | Auchincloss | Democratic | Massachusetts | MA | Yea |
+| Babin | Babin | Republican | Texas | TX | Yea |
+| Bacon | Bacon | Republican | Nebraska | NE | Yea |
+| Baird | Baird | Republican | Indiana | IN | Yea |
+| Balderson | Balderson | Republican | Ohio | OH | Yea |
+| Balint | Balint | Democratic | Vermont | VT | Yea |
+| Barr | Barr | Republican | Kentucky | KY | Not Voting |
+| Barragán | Barragan | Democratic | California | CA | Yea |
+| Barrett | Barrett | Republican | Michigan | MI | Yea |
+| Baumgartner | Baumgartner | Republican | Washington | WA | Yea |
+| Bean (FL) | Bean (FL) | Republican | Florida | FL | Yea |
+| Beatty | Beatty | Democratic | Ohio | OH | Yea |
+| Begich | Begich | Republican | Alaska | AK | Yea |
+| Bell | Bell | Democratic | Missouri | MO | Yea |
+| Bentz | Bentz | Republican | Oregon | OR | Yea |
+| Bera | Bera | Democratic | California | CA | Yea |
+| Bergman | Bergman | Republican | Michigan | MI | Not Voting |
+| Beyer | Beyer | Democratic | Virginia | VA | Yea |
+| Bice | Bice | Republican | Oklahoma | OK | Not Voting |
+| Biggs (AZ) | Biggs (AZ) | Republican | Arizona | AZ | Yea |
+| Biggs (SC) | Biggs (SC) | Republican | South Carolina | SC | Yea |
+| Bilirakis | Bilirakis | Republican | Florida | FL | Yea |
+| Bishop | Bishop | Democratic | Georgia | GA | Yea |
+| Blair | Blair | Democratic | Georgia | GA | Yea |
+| Boebert | Boebert | Republican | Colorado | CO | Yea |
+| Bonamici | Bonamici | Democratic | Oregon | OR | Yea |
+| Bost | Bost | Republican | Illinois | IL | Yea |
+| Boyle (PA) | Boyle (PA) | Democratic | Pennsylvania | PA | Yea |
+| Brecheen | Brecheen | Republican | Oklahoma | OK | Yea |
+| Bresnahan | Bresnahan | Republican | Pennsylvania | PA | Yea |
+| Brown | Brown | Democratic | Ohio | OH | Yea |
+| Brownley | Brownley | Democratic | California | CA | Not Voting |
+| Buchanan | Buchanan | Republican | Florida | FL | Not Voting |
+| Budzinski | Budzinski | Democratic | Illinois | IL | Yea |
+| Burchett | Burchett | Republican | Tennessee | TN | Yea |
+| Burlison | Burlison | Republican | Missouri | MO | Yea |
+| Bynum | Bynum | Democratic | Oregon | OR | Yea |
+| Calvert | Calvert | Republican | California | CA | Not Voting |
+| Cammack | Cammack | Republican | Florida | FL | Not Voting |
+| Carbajal | Carbajal | Democratic | California | CA | Yea |
+| Carey | Carey | Republican | Ohio | OH | Yea |
+| Carson | Carson | Democratic | Indiana | IN | Yea |
+| Carter (GA) | Carter (GA) | Republican | Georgia | GA | Yea |
+| Carter (LA) | Carter (LA) | Democratic | Louisiana | LA | Yea |
+| Carter (TX) | Carter (TX) | Republican | Texas | TX | Yea |
+| Casar | Casar | Democratic | Texas | TX | Yea |
+| Case | Case | Democratic | Hawaii | HI | Yea |
+| Casten | Casten | Democratic | Illinois | IL | Yea |
+| Castor (FL) | Castor (FL) | Democratic | Florida | FL | Yea |
+| Castro (TX) | Castro (TX) | Democratic | Texas | TX | Yea |
+| Chu | Chu | Democratic | California | CA | Yea |
+| Ciscomani | Ciscomani | Republican | Arizona | AZ | Yea |
+| Cisneros | Cisneros | Democratic | California | CA | Yea |
+| Clark (MA) | Clark (MA) | Democratic | Massachusetts | MA | Yea |
+| Clarke (NY) | Clarke (NY) | Democratic | New York | NY | Yea |
+| Cleaver | Cleaver | Democratic | Missouri | MO | Yea |
+| Cline | Cline | Republican | Virginia | VA | Yea |
+| Cloud | Cloud | Republican | Texas | TX | Yea |
+| Clyburn | Clyburn | Democratic | South Carolina | SC | Yea |
+| Clyde | Clyde | Republican | Georgia | GA | Yea |
+| Cohen | Cohen | Democratic | Tennessee | TN | Not Voting |
+| Cole | Cole | Republican | Oklahoma | OK | Yea |
+| Collins | Collins | Republican | Georgia | GA | Yea |
+| Comer | Comer | Republican | Kentucky | KY | Not Voting |
+| Conaway | Conaway | Democratic | New Jersey | NJ | Yea |
+| Correa | Correa | Democratic | California | CA | Not Voting |
+| Costa | Costa | Democratic | California | CA | Not Voting |
+| Courtney | Courtney | Democratic | Connecticut | CT | Yea |
+| Craig | Craig | Democratic | Minnesota | MN | Not Voting |
+| Crane | Crane | Republican | Arizona | AZ | Yea |
+| Crank | Crank | Republican | Colorado | CO | Yea |
+| Crawford | Crawford | Republican | Arkansas | AR | Yea |
+| Crenshaw | Crenshaw | Republican | Texas | TX | Not Voting |
+| Crockett | Crockett | Democratic | Texas | TX | Yea |
+| Crow | Crow | Democratic | Colorado | CO | Yea |
+| Cuellar | Cuellar | Democratic | Texas | TX | Yea |
+| Davids (KS) | Davids (KS) | Democratic | Kansas | KS | Yea |
+| Davidson | Davidson | Republican | Ohio | OH | Yea |
+| Davis (IL) | Davis (IL) | Democratic | Illinois | IL | Yea |
+| Davis (NC) | Davis (NC) | Democratic | North Carolina | NC | Yea |
+| De La Cruz | De La Cruz | Republican | Texas | TX | Yea |
+| Dean (PA) | Dean (PA) | Democratic | Pennsylvania | PA | Yea |
+| DeGette | DeGette | Democratic | Colorado | CO | Not Voting |
+| DeLauro | DeLauro | Democratic | Connecticut | CT | Yea |
+| DelBene | DelBene | Democratic | Washington | WA | Not Voting |
+| Deluzio | Deluzio | Democratic | Pennsylvania | PA | Yea |
+| DeSaulnier | DeSaulnier | Democratic | California | CA | Not Voting |
+| DesJarlais | DesJarlais | Republican | Tennessee | TN | Not Voting |
+| Dexter | Dexter | Democratic | Oregon | OR | Yea |
+| Diaz-Balart | Diaz-Balart | Republican | Florida | FL | Yea |
+| Dingell | Dingell | Democratic | Michigan | MI | Not Voting |
+| Doggett | Doggett | Democratic | Texas | TX | Not Voting |
+| Donalds | Donalds | Republican | Florida | FL | Not Voting |
+| Downing | Downing | Republican | Montana | MT | Not Voting |
+| Dunn (FL) | Dunn (FL) | Republican | Florida | FL | Not Voting |
+| Edwards | Edwards | Republican | North Carolina | NC | Not Voting |
+| Elfreth | Elfreth | Democratic | Maryland | MD | Yea |
+| Ellzey | Ellzey | Republican | Texas | TX | Yea |
+| Emmer | Emmer | Republican | Minnesota | MN | Yea |
+| Escobar | Escobar | Democratic | Texas | TX | Not Voting |
+| Espaillat | Espaillat | Democratic | New York | NY | Yea |
+| Estes | Estes | Republican | Kansas | KS | Yea |
+| Evans (CO) | Evans (CO) | Republican | Colorado | CO | Yea |
+| Evans (PA) | Evans (PA) | Democratic | Pennsylvania | PA | Yea |
+| Ezell | Ezell | Republican | Mississippi | MS | Not Voting |
+| Fallon | Fallon | Republican | Texas | TX | Yea |
+| Fedorchak | Fedorchak | Republican | North Dakota | ND | Yea |
+| Feenstra | Feenstra | Republican | Iowa | IA | Yea |
+| Fields | Fields | Democratic | Louisiana | LA | Not Voting |
+| Figures | Figures | Democratic | Alabama | AL | Yea |
+| Fine | Fine | Republican | Florida | FL | Yea |
+| Finstad | Finstad | Republican | Minnesota | MN | Yea |
+| Fischbach | Fischbach | Republican | Minnesota | MN | Yea |
+| Fitzgerald | Fitzgerald | Republican | Wisconsin | WI | Yea |
+| Fitzpatrick | Fitzpatrick | Republican | Pennsylvania | PA | Yea |
+| Fleischmann | Fleischmann | Republican | Tennessee | TN | Yea |
+| Fletcher | Fletcher | Democratic | Texas | TX | Yea |
+| Flood | Flood | Republican | Nebraska | NE | Yea |
+| Fong | Fong | Republican | California | CA | Yea |
+| Foster | Foster | Democratic | Illinois | IL | Yea |
+| Foushee | Foushee | Democratic | North Carolina | NC | Yea |
+| Foxx | Foxx | Republican | North Carolina | NC | Yea |
+| Frankel, Lois | Frankel, Lois | Democratic | Florida | FL | Not Voting |
+| Franklin, Scott | Franklin, Scott | Republican | Florida | FL | Yea |
+| Friedman | Friedman | Democratic | California | CA | Yea |
+| Frost | Frost | Democratic | Florida | FL | Yea |
+| Fry | Fry | Republican | South Carolina | SC | Not Voting |
+| Fulcher | Fulcher | Republican | Idaho | ID | Yea |
+| Fuller | Fuller | Republican | Georgia | GA | Yea |
+| Gallagher | Gallagher | Republican | California | CA | Not Voting |
+| Garamendi | Garamendi | Democratic | California | CA | Not Voting |
+| Garbarino | Garbarino | Republican | New York | NY | Yea |
+| Garcia (CA) | Garcia (CA) | Democratic | California | CA | Not Voting |
+| García (IL) | Garcia (IL) | Democratic | Illinois | IL | Yea |
+| Garcia (TX) | Garcia (TX) | Democratic | Texas | TX | Yea |
+| Gill (TX) | Gill (TX) | Republican | Texas | TX | Yea |
+| Gillen | Gillen | Democratic | New York | NY | Yea |
+| Gimenez | Gimenez | Republican | Florida | FL | Yea |
+| Golden (ME) | Golden (ME) | Democratic | Maine | ME | Yea |
+| Goldman (NY) | Goldman (NY) | Democratic | New York | NY | Not Voting |
+| Goldman (TX) | Goldman (TX) | Republican | Texas | TX | Not Voting |
+| Gonzalez, V. | Gonzalez, V. | Democratic | Texas | TX | Yea |
+| Gooden | Gooden | Republican | Texas | TX | Yea |
+| Goodlander | Goodlander | Democratic | New Hampshire | NH | Yea |
+| Gosar | Gosar | Republican | Arizona | AZ | Yea |
+| Gottheimer | Gottheimer | Democratic | New Jersey | NJ | Yea |
+| Graves | Graves | Republican | Missouri | MO | Yea |
+| Gray | Gray | Democratic | California | CA | Not Voting |
+| Green, Al (TX) | Green, Al (TX) | Democratic | Texas | TX | Yea |
+| Griffith | Griffith | Republican | Virginia | VA | Yea |
+| Grijalva | Grijalva | Democratic | Arizona | AZ | Yea |
+| Grothman | Grothman | Republican | Wisconsin | WI | Yea |
+| Guest | Guest | Republican | Mississippi | MS | Yea |
+| Guthrie | Guthrie | Republican | Kentucky | KY | Yea |
+| Hageman | Hageman | Republican | Wyoming | WY | Yea |
+| Hamadeh (AZ) | Hamadeh (AZ) | Republican | Arizona | AZ | Yea |
+| Harder (CA) | Harder (CA) | Democratic | California | CA | Yea |
+| Haridopolos | Haridopolos | Republican | Florida | FL | Yea |
+| Harrigan | Harrigan | Republican | North Carolina | NC | Yea |
+| Harris (MD) | Harris (MD) | Republican | Maryland | MD | Yea |
+| Harris (NC) | Harris (NC) | Republican | North Carolina | NC | Yea |
+| Harshbarger | Harshbarger | Republican | Tennessee | TN | Yea |
+| Hayes | Hayes | Democratic | Connecticut | CT | Not Voting |
+| Higgins (LA) | Higgins (LA) | Republican | Louisiana | LA | Not Voting |
+| Hill (AR) | Hill (AR) | Republican | Arkansas | AR | Yea |
+| Himes | Himes | Democratic | Connecticut | CT | Yea |
+| Hinson | Hinson | Republican | Iowa | IA | Yea |
+| Horsford | Horsford | Democratic | Nevada | NV | Yea |
+| Houchin | Houchin | Republican | Indiana | IN | Yea |
+| Houlahan | Houlahan | Democratic | Pennsylvania | PA | Yea |
+| Hoyer | Hoyer | Democratic | Maryland | MD | Yea |
+| Hoyle (OR) | Hoyle (OR) | Democratic | Oregon | OR | Yea |
+| Hudson | Hudson | Republican | North Carolina | NC | Yea |
+| Huffman | Huffman | Democratic | California | CA | Not Voting |
+| Huizenga | Huizenga | Republican | Michigan | MI | Yea |
+| Hunt | Hunt | Republican | Texas | TX | Yea |
+| Hurd (CO) | Hurd (CO) | Republican | Colorado | CO | Yea |
+| Issa | Issa | Republican | California | CA | Not Voting |
+| Ivey | Ivey | Democratic | Maryland | MD | Yea |
+| Jack | Jack | Republican | Georgia | GA | Yea |
+| Jackson (IL) | Jackson (IL) | Democratic | Illinois | IL | Yea |
+| Jackson (TX) | Jackson (TX) | Republican | Texas | TX | Yea |
+| Jacobs | Jacobs | Democratic | California | CA | Not Voting |
+| James | James | Republican | Michigan | MI | Not Voting |
+| Jayapal | Jayapal | Democratic | Washington | WA | Not Voting |
+| Jeffries | Jeffries | Democratic | New York | NY | Yea |
+| Johnson (GA) | Johnson (GA) | Democratic | Georgia | GA | Not Voting |
+| Johnson (LA) | Johnson (LA) | Republican | Louisiana | LA | Yea |
+| Johnson (SD) | Johnson (SD) | Republican | South Dakota | SD | Yea |
+| Johnson (TX) | Johnson (TX) | Democratic | Texas | TX | Not Voting |
+| Jordan | Jordan | Republican | Ohio | OH | Yea |
+| Joyce (OH) | Joyce (OH) | Republican | Ohio | OH | Yea |
+| Joyce (PA) | Joyce (PA) | Republican | Pennsylvania | PA | Yea |
+| Kamlager-Dove | Kamlager-Dove | Democratic | California | CA | Yea |
+| Kaptur | Kaptur | Democratic | Ohio | OH | Yea |
+| Kean | Kean | Republican | New Jersey | NJ | Yea |
+| Keating | Keating | Democratic | Massachusetts | MA | Yea |
+| Kelly (IL) | Kelly (IL) | Democratic | Illinois | IL | Yea |
+| Kelly (MS) | Kelly (MS) | Republican | Mississippi | MS | Yea |
+| Kelly (PA) | Kelly (PA) | Republican | Pennsylvania | PA | Yea |
+| Kennedy (NY) | Kennedy (NY) | Democratic | New York | NY | Yea |
+| Kennedy (UT) | Kennedy (UT) | Republican | Utah | UT | Yea |
+| Khanna | Khanna | Democratic | California | CA | Not Voting |
+| Kiggans (VA) | Kiggans (VA) | Republican | Virginia | VA | Yea |
+| Kiley (CA) | Kiley (CA) | Independent | California | CA | Not Voting |
+| Kim | Kim | Republican | California | CA | Yea |
+| Knott | Knott | Republican | North Carolina | NC | Not Voting |
+| Krishnamoorthi | Krishnamoorthi | Democratic | Illinois | IL | Yea |
+| Kustoff | Kustoff | Republican | Tennessee | TN | Yea |
+| LaHood | LaHood | Republican | Illinois | IL | Yea |
+| LaLota | LaLota | Republican | New York | NY | Yea |
+| Landsman | Landsman | Democratic | Ohio | OH | Not Voting |
+| Langworthy | Langworthy | Republican | New York | NY | Not Voting |
+| Larsen (WA) | Larsen (WA) | Democratic | Washington | WA | Yea |
+| Larson (CT) | Larson (CT) | Democratic | Connecticut | CT | Yea |
+| Latimer | Latimer | Democratic | New York | NY | Yea |
+| Latta | Latta | Republican | Ohio | OH | Yea |
+| Lawler | Lawler | Republican | New York | NY | Yea |
+| Lee (FL) | Lee (FL) | Republican | Florida | FL | Yea |
+| Lee (NV) | Lee (NV) | Democratic | Nevada | NV | Yea |
+| Lee (PA) | Lee (PA) | Democratic | Pennsylvania | PA | Yea |
+| Leger Fernandez | Leger Fernandez | Democratic | New Mexico | NM | Yea |
+| Letlow | Letlow | Republican | Louisiana | LA | Yea |
+| Levin | Levin | Democratic | California | CA | Yea |
+| Liccardo | Liccardo | Democratic | California | CA | Yea |
+| Lieu | Lieu | Democratic | California | CA | Yea |
+| Lofgren | Lofgren | Democratic | California | CA | Not Voting |
+| Loudermilk | Loudermilk | Republican | Georgia | GA | Yea |
+| Lucas | Lucas | Republican | Oklahoma | OK | Yea |
+| Luna | Luna | Republican | Florida | FL | Not Voting |
+| Luttrell | Luttrell | Republican | Texas | TX | Yea |
+| Lynch | Lynch | Democratic | Massachusetts | MA | Yea |
+| Mace | Mace | Republican | South Carolina | SC | Not Voting |
+| Mackenzie | Mackenzie | Republican | Pennsylvania | PA | Yea |
+| Magaziner | Magaziner | Democratic | Rhode Island | RI | Yea |
+| Malliotakis | Malliotakis | Republican | New York | NY | Yea |
+| Maloy | Maloy | Republican | Utah | UT | Yea |
+| Mann | Mann | Republican | Kansas | KS | Yea |
+| Mannion | Mannion | Democratic | New York | NY | Yea |
+| Massie | Massie | Republican | Kentucky | KY | Not Voting |
+| Mast | Mast | Republican | Florida | FL | Yea |
+| Matsui | Matsui | Democratic | California | CA | Not Voting |
+| McBath | McBath | Democratic | Georgia | GA | Yea |
+| McBride | McBride | Democratic | Delaware | DE | Yea |
+| McCaul | McCaul | Republican | Texas | TX | Yea |
+| McClain | McClain | Republican | Michigan | MI | Not Voting |
+| McClain Delaney | McClain Delaney | Democratic | Maryland | MD | Yea |
+| McClellan | McClellan | Democratic | Virginia | VA | Yea |
+| McClintock | McClintock | Republican | California | CA | Not Voting |
+| McCollum | McCollum | Democratic | Minnesota | MN | Yea |
+| McCormick | McCormick | Republican | Georgia | GA | Not Voting |
+| McDonald Rivet | McDonald Rivet | Democratic | Michigan | MI | Yea |
+| McDowell | McDowell | Republican | North Carolina | NC | Yea |
+| McGarvey | McGarvey | Democratic | Kentucky | KY | Yea |
+| McGovern | McGovern | Democratic | Massachusetts | MA | Yea |
+| McGuire | McGuire | Republican | Virginia | VA | Yea |
+| McIver | McIver | Democratic | New Jersey | NJ | Yea |
+| Meeks | Meeks | Democratic | New York | NY | Yea |
+| Mejia | Mejia | Democratic | New Jersey | NJ | Yea |
+| Menefee | Menefee | Democratic | Texas | TX | Yea |
+| Menendez | Menendez | Democratic | New Jersey | NJ | Yea |
+| Meng | Meng | Democratic | New York | NY | Yea |
+| Messmer | Messmer | Republican | Indiana | IN | Yea |
+| Meuser | Meuser | Republican | Pennsylvania | PA | Yea |
+| Mfume | Mfume | Democratic | Maryland | MD | Not Voting |
+| Miller (IL) | Miller (IL) | Republican | Illinois | IL | Yea |
+| Miller (OH) | Miller (OH) | Republican | Ohio | OH | Not Voting |
+| Miller (WV) | Miller (WV) | Republican | West Virginia | WV | Not Voting |
+| Miller-Meeks | Miller-Meeks | Republican | Iowa | IA | Yea |
+| Mills | Mills | Republican | Florida | FL | Yea |
+| Min | Min | Democratic | California | CA | Yea |
+| Moolenaar | Moolenaar | Republican | Michigan | MI | Yea |
+| Moore (AL) | Moore (AL) | Republican | Alabama | AL | Yea |
+| Moore (NC) | Moore (NC) | Republican | North Carolina | NC | Not Voting |
+| Moore (UT) | Moore (UT) | Republican | Utah | UT | Yea |
+| Moore (WI) | Moore (WI) | Democratic | Wisconsin | WI | Yea |
+| Moore (WV) | Moore (WV) | Republican | West Virginia | WV | Yea |
+| Moran | Moran | Republican | Texas | TX | Yea |
+| Morelle | Morelle | Democratic | New York | NY | Yea |
+| Morrison | Morrison | Democratic | Minnesota | MN | Yea |
+| Moskowitz | Moskowitz | Democratic | Florida | FL | Yea |
+| Moulton | Moulton | Democratic | Massachusetts | MA | Yea |
+| Mrvan | Mrvan | Democratic | Indiana | IN | Yea |
+| Mullin | Mullin | Democratic | California | CA | Not Voting |
+| Murphy | Murphy | Republican | North Carolina | NC | Not Voting |
+| Nadler | Nadler | Democratic | New York | NY | Yea |
+| Neal | Neal | Democratic | Massachusetts | MA | Yea |
+| Neguse | Neguse | Democratic | Colorado | CO | Yea |
+| Nehls | Nehls | Republican | Texas | TX | Yea |
+| Newhouse | Newhouse | Republican | Washington | WA | Not Voting |
+| Norcross | Norcross | Democratic | New Jersey | NJ | Not Voting |
+| Norman | Norman | Republican | South Carolina | SC | Not Voting |
+| Nunn (IA) | Nunn (IA) | Republican | Iowa | IA | Yea |
+| Obernolte | Obernolte | Republican | California | CA | Not Voting |
+| Ocasio-Cortez | Ocasio-Cortez | Democratic | New York | NY | Yea |
+| Ogles | Ogles | Republican | Tennessee | TN | Yea |
+| Olszewski | Olszewski | Democratic | Maryland | MD | Yea |
+| Omar | Omar | Democratic | Minnesota | MN | Yea |
+| Onder | Onder | Republican | Missouri | MO | Not Voting |
+| Owens | Owens | Republican | Utah | UT | Yea |
+| Pallone | Pallone | Democratic | New Jersey | NJ | Yea |
+| Palmer | Palmer | Republican | Alabama | AL | Yea |
+| Panetta | Panetta | Democratic | California | CA | Yea |
+| Pappas | Pappas | Democratic | New Hampshire | NH | Yea |
+| Patronis | Patronis | Republican | Florida | FL | Yea |
+| Pelosi | Pelosi | Democratic | California | CA | Not Voting |
+| Perez | Perez | Democratic | Washington | WA | Yea |
+| Perry | Perry | Republican | Pennsylvania | PA | Not Voting |
+| Peters | Peters | Democratic | California | CA | Yea |
+| Pettersen | Pettersen | Democratic | Colorado | CO | Yea |
+| Pfluger | Pfluger | Republican | Texas | TX | Not Voting |
+| Pingree | Pingree | Democratic | 
+
+[Showing characters 0 to 19996. Call web_fetch_exa with this URL and offset=19996 to read more.]

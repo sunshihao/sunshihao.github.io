@@ -1,0 +1,35 @@
+{
+ "slug": "fda-zenddmya",
+ "title": "FDA 加速批准 Kite 的 BCMA CAR-T Zenddmya",
+ "first_issue": "20261218-20261224",
+ "last_issue": "20261218-20261224",
+ "updates": [
+  {
+   "issue": "20261218-20261224",
+   "uid": "20261218-20261224-tech-07",
+   "entry_id": "TECH-07",
+   "also_ids": [],
+   "headline": "FDA加速批准Kite的BCMA CAR-T Zenddmya治多发性骨髓瘤",
+   "event_at": "2026-12-21T18:42:00Z",
+   "category": "foreign_tech",
+   "delta": "首次",
+   "delta_note": "FDA 加速批准 BCMA CAR-T Zenddmya",
+   "summary": "FDA 12-21 授予吉利德旗下 Kite 的 anitocabtagene autoleucel（Zenddmya）加速批准，用于三线后复发难治多发性骨髓瘤，为首个用 D-Domain 结合子的获批细胞疗法。",
+   "next_watch": "确认性试验与定价",
+   "sources": [
+    {
+     "outlet": "Gilead Sciences newsroom",
+     "url": "https://www.gilead.com/news/news-details/2026/fda-approves-zenddmya-anitocabtagene-autoleucel-or-anito-cel-a-single-infusion-car-t-cell-therapy-for-relapsed-or-refractory-multiple-myeloma",
+     "tier": 1
+    },
+    {
+     "outlet": "U.S. FDA",
+     "url": "https://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-anitocabtagene-autoleucel-relapsed-or-refractory-multiple-myeloma",
+     "tier": 1
+    }
+   ],
+   "issue_url": "/issues/20261218-20261224/dashboard.html#TECH-07",
+   "item_url": "/items/20261218-20261224-tech-07/"
+  }
+ ]
+}

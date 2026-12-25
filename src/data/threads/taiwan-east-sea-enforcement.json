@@ -1,0 +1,40 @@
+{
+ "slug": "taiwan-east-sea-enforcement",
+ "title": "台湾海巡署驳斥中国在台东部海域执法行动",
+ "first_issue": "20261218-20261224",
+ "last_issue": "20261218-20261224",
+ "updates": [
+  {
+   "issue": "20261218-20261224",
+   "uid": "20261218-20261224-fp-05",
+   "entry_id": "FP-05",
+   "also_ids": [],
+   "headline": "台湾海巡署驳斥中国在台东部海域执法行动",
+   "event_at": "2026-12-22T23:00:00Z",
+   "category": "foreign_politics",
+   "delta": "首次",
+   "delta_note": "台湾海巡署驳斥台东海域执法行动",
+   "summary": "台湾海巡署 12-24 驳斥中国交通运输部 12-23 在台湾岛以东海域的“海上交通执法”行动，称中国在该海域无主权权利与管辖权。",
+   "next_watch": "后续是否常态化",
+   "sources": [
+    {
+     "outlet": "Focus Taiwan (CNA)",
+     "url": "https://focustaiwan.tw/politics/202612240009",
+     "tier": 3
+    },
+    {
+     "outlet": "Taiwan News",
+     "url": "https://www.taiwannews.com.tw/news/6492575",
+     "tier": 3
+    },
+    {
+     "outlet": "VOA Chinese",
+     "url": "https://www.voachinese.com/a/china-again-conducts-law-enforcement-operations-east-of-taiwan-taipei-pushes-back-20261224/8239591.html",
+     "tier": 2
+    }
+   ],
+   "issue_url": "/issues/20261218-20261224/dashboard.html#FP-05",
+   "item_url": "/items/20261218-20261224-fp-05/"
+  }
+ ]
+}

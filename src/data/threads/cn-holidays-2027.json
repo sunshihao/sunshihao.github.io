@@ -1,0 +1,40 @@
+{
+ "slug": "cn-holidays-2027",
+ "title": "沪深北交易所发布 2027 年休市安排",
+ "first_issue": "20261218-20261224",
+ "last_issue": "20261218-20261224",
+ "updates": [
+  {
+   "issue": "20261218-20261224",
+   "uid": "20261218-20261224-cn-10",
+   "entry_id": "CN-10",
+   "also_ids": [],
+   "headline": "沪深北交易所发布2027年部分节假日休市安排",
+   "event_at": "2026-12-23T09:03:00Z",
+   "category": "cn_markets",
+   "delta": "延续",
+   "delta_note": "2027 年休市安排发布（年度例行）",
+   "summary": "上交所 12-23 发布 2027 年部分节假日休市安排，春节 2 月 5 日至 13 日休市，2 月 15 日起照常开市。",
+   "next_watch": "节前交易日安排",
+   "sources": [
+    {
+     "outlet": "上海证券交易所",
+     "url": "https://www.sse.com.cn/disclosure/announcement/general/c/c_20261223_10841920.shtml",
+     "tier": 1
+    },
+    {
+     "outlet": "中国证券报",
+     "url": "https://www.cs.com.cn/xwzx/01/2026/12/24/detail_2026122410061705.html",
+     "tier": 3
+    },
+    {
+     "outlet": "财联社",
+     "url": "https://www.cls.cn/detail/2570482",
+     "tier": 3
+    }
+   ],
+   "issue_url": "/issues/20261218-20261224/dashboard.html#CN-10",
+   "item_url": "/items/20261218-20261224-cn-10/"
+  }
+ ]
+}

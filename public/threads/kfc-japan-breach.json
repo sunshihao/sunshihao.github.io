@@ -1,0 +1,35 @@
+{
+ "slug": "kfc-japan-breach",
+ "title": "日本肯德基外部云分析服务被入侵，最多 1745 万会员信息或泄露",
+ "first_issue": "20261218-20261224",
+ "last_issue": "20261218-20261224",
+ "updates": [
+  {
+   "issue": "20261218-20261224",
+   "uid": "20261218-20261224-tech-04",
+   "entry_id": "TECH-04",
+   "also_ids": [],
+   "headline": "日本肯德基外部云分析服务被入侵，最多1745万会员信息或泄露",
+   "event_at": "2026-12-23T03:00:00Z",
+   "category": "foreign_tech",
+   "delta": "首次",
+   "delta_note": "日本肯德基最多 1745 万会员信息或泄露",
+   "summary": "日本肯德基 12-23 公告，第三方云型数据分析服务 12-18 遭未授权访问，最多约 1745 万会员信息可能外泄，已阻断访问并报告日本个人信息保护委员会。",
+   "next_watch": "泄露范围与是否被利用",
+   "sources": [
+    {
+     "outlet": "日本ケンタッキーフライドチキン（KFC Japan）",
+     "url": "https://japan.kfc.co.jp/news_release/8208",
+     "tier": 1
+    },
+    {
+     "outlet": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers",
+     "tier": 3
+    }
+   ],
+   "issue_url": "/issues/20261218-20261224/dashboard.html#TECH-04",
+   "item_url": "/items/20261218-20261224-tech-04/"
+  }
+ ]
+}

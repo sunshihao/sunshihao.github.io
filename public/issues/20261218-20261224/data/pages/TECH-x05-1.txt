@@ -1,0 +1,18 @@
+# SpaceX launches Starship to orbit and back in latest test of world's most powerful rocket
+Restarting three engines, the 171-foot-tall Starship flipped upright and angled toward the launch gantry tail first, appearing to almost hover as it dropped the few final feet into the grasp of the tower's mechanical arms. The Starship's engines finally shut down at 2:45 p.m. ET, prompting cheers and applause from a throng of SpaceX workers near the launch complex.
+The Starship's booster — the Super Heavy first stage — successfully flew itself back to the pad minutes after liftoff Monday. With the Starship's successful return 22 1/2 hours later, SpaceX chalked up the first full recovery of an orbit-class vehicle, a major milestone in company founder Elon Musk's drive to perfect a fully reusable heavy lift launcher.
+"Today marks the first time in history that an orbital rocket has been recovered in its entirety!!" Musk said in a post on the social media platform X. "Both ship and booster are in good shape and will be reflown. Reusability is the fundamental breakthrough needed to make life multiplanetary, as it is, for practical purposes, impossible to do so with expendable rockets.
+
+...
+
+Going into Monday's flight, SpaceX had successfully captured three Super Heavies, one in 2024 and two in 2025.
+At the end of its most recent flight last month, [a Starship upper stage was captured for the first time](https://www.cbsnews.com/news/spacex-catch-starship-rocket/) after flying back from orbit, but its Super Heavy booster fell into the Gulf after the rocket suffered propulsion issues and ran out of propellant.
+
+...
+
+The primary goals of the latest flight test were to recover both the first and second stages, demonstrating full reusability for the first time. Between launch and landing, the Starship also deployed 24 upgraded Starlink internet satellites.
+
+...
+
+The first Super Heavy booster was [delivered to the Florida spaceport](https://www.cbsnews.com/news/spacex-gears-up-for-first-florida-launch-of-giant-starship-super-heavy-rocket/) Dec. 14 and mounted atop its seaside launch stand Thursday for a fueling test. The company plans to launch the booster and a Starship upper stage in late January or February to kick off Florida operations.
+NASA is counting on a variant of the Starship upper stage to carry Artemis astronauts to a landing near the moon's south pole in 2028. To do so, SpaceX will have to autonomously refuel the Starship lander in Earth orbit using a series of Starships, acting as tankers, before the lander can head for the moon.

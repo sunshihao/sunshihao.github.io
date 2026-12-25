@@ -1,0 +1,39 @@
+# FTC, States Sue Roblox for Putting Children at Risk of Online Sexual Predation, Deceiving Users about Safety and Control Features and Violating Children’s Privacy
+URL: https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-sue-roblox-putting-children-risk-online-sexual-predation-deceiving-users-about-safety
+Published: 2026-12-22
+
+The Federal Trade Commission, along with Pennsylvania and Utah, sued the popular gaming service Roblox and its CEO for failing to protect children and teens from predators on the service, deceiving parents and users about Roblox’s safety protections—including parents’ ability to block children from connecting with adults and sexual predators—and violating the Children’s Online Privacy Protection Rule and state laws.
+
+“Roblox has known for years that its failure to provide a meaningful opportunity for parental oversight exposed children to sexual predators, yet it consistently failed to take basic steps to address this grievous problem,” said FTC Chairman Andrew N. Ferguson. “Protecting children online is, and will remain, a top priority for the FTC under President Trump, and we will hold accountable companies that make the Internet a dangerous place for kids.”
+
+In a complaint filed partially under seal, the FTC, the Pennsylvania attorney general and Utah Division of Consumer Protection allege that Roblox and its co-founder and CEO David Baszucki promoted the gaming site as a safe place for children while repeatedly taking steps to protect Roblox’s profits at the expense of child safety. For years, Roblox has hindered parents’ ability to protect their children and young teens from harms by failing to provide notice to parents about their children’s use of the service or requiring parental involvement to set up or approve a child’s account or communication features. Roblox has also made parental controls and account deletion settings difficult to find and use, while misrepresenting the adequacy of its content filters and other safety systems, the complaint alleges.
+
+Roblox is a free online social gaming service, which the company describes as a “virtual playground” for children of all ages, with millions of games designed to appeal to children as young as 5 years old. Roblox generates revenue from sales of its virtual currency Robux, advertising and optional monthly subscriptions. As a social gaming service, Roblox has an incentive to increase user engagement—including user-to-user communications—to help drive sales and advertising, according to the complaint.
+
+To sign up for an account, Roblox requires users to provide only a birth date, username and password. Roblox fails to provide notice or obtain parental consent, including for children under 13, before a user creates an account and instead relies on users to check a box to affirm their parents have consented—cutting parents out of the process to generate more sign-ups, the complaint alleges.
+
+Roblox has repeatedly touted in blog posts, press releases and public remarks from Baszucki and other company leaders its commitment to offering a safe online gaming space, saying that “[s]afety is core to everything we do” and that it has “zero tolerance” for child endangerment.
+
+Roblox has claimed, for example, that it “filter[s] all text chat on the platform to block inappropriate content, attempts to bring a player off our platform or questions related to personal information like age, phone number or address.” It also has claimed it offers controls that allow parents to restrict who their child interacts with on Roblox or to turn off chat completely.
+
+The FTC alleges, however, that such claims are false or misleading. Text chat, for example, is not filtered in numerous places on Roblox, and Roblox has designed its service to prioritize user engagement over safety by maximizing communication between children, teens and other users. Until November 2024, the complaint alleges, users of any age could chat with any other user—including adults—by default.
+
+Roblox and its CEO have been aware for years that their design choices posed significant safety risks to children and teens and that predators have taken advantage of the open nature of the service, the complaint alleges.
+
+Predators first try to build trust through playing Roblox games with potential victims and use Roblox’s chat features to engage victims in personal conversations, then solicit the victim’s personal information so that the predator can contact them offline or via another online service, according to the complaint. For example, in February 2026, a 39-year-old man was charged with kidnapping resulting in death of a minor and sexual exploitation of a minor that he communicated with on Roblox.
+
+The FTC alleges that Roblox also deceives users about its safety measures, including that it has filtered all text communication. Roblox claims it uses comprehensive text filters. In reality, the complaint alleges, the company has not filtered all text communication, and children and teens can share personal information with, or receive personal information from, other Roblox users.
+
+The FTC alleges the company does not filter voice chat. In addition, the company does not notify, much less seek consent from, parents before allowing younger teens to use the feature and fails to offer parents a way to turn off the feature for their teenage children, according to the complaint.
+
+In addition, the complaint alleges that Roblox has made it difficult for parents to find and utilize the controls it provides parents to try to prevent their children from communicating with other users on the service. Roblox requires parents to navigate multi-step processes to access parental controls or to try to delete their child’s Roblox account, according to the complaint. Even when parents manage to navigate its confusing settings to turn off chat for their children, Roblox fails to clearly disclose that these controls do not apply to all of Roblox’s chat features.
+
+In addition to alleging that defendants engaged in unfair acts or deceptive acts or practices under the FTC Act, the Commission’s state partners allege that Roblox has violated Pennsylvania and Utah consumer protection laws.
+
+The COPPA Rule requires operators of websites, apps and other online services that are directed to children or that have actual knowledge they are collecting personal information from children under 13 to notify parents about what personal information the sites or apps collect and obtain verifiable parental consent before collecting such information.
+
+The FTC alleges, however, that Roblox has violated the COPPA Rule and the kidSAFE COPPA safe harbor program’s guidelines by, among other things, failing to notify parents about the personal information it collects and failing to obtain parents’ verifiable consent to the collection and disclosure of personal information.
+
+The Commission vote authorizing the staff to file the complaint was 2-0. The complaint was filed in the U.S. District Court for the District of Utah.
+
+NOTE: The Commission files a complaint when it has “reason to believe” that the named defendants are violating or are about to violate the law and it appears to the Commission that a proceeding is in the public interest. The case will be decided by the court.

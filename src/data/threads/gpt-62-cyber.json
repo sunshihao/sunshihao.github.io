@@ -1,0 +1,35 @@
+{
+ "slug": "gpt-62-cyber",
+ "title": "OpenAI 推出网络安全模型 GPT-6.2 Cyber",
+ "first_issue": "20261218-20261224",
+ "last_issue": "20261218-20261224",
+ "updates": [
+  {
+   "issue": "20261218-20261224",
+   "uid": "20261218-20261224-ai-02",
+   "entry_id": "AI-02",
+   "also_ids": [],
+   "headline": "OpenAI推出网络安全模型GPT-6.2 Cyber",
+   "event_at": "2026-12-21T19:30:00Z",
+   "category": "foreign_ai",
+   "delta": "首次",
+   "delta_note": "OpenAI 推出 GPT-6.2 Cyber",
+   "summary": "OpenAI 12-21 推出 GPT-6.2 Cyber，先向 Daybreak Red 精选客户开放，ExploitBench Plus 上 82.7% 案例实现任意代码执行，并放宽三款通用模型在网安任务上的拒答限制。",
+   "next_watch": "滥用监测与客户范围",
+   "sources": [
+    {
+     "outlet": "OpenAI",
+     "url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+     "tier": 1
+    },
+    {
+     "outlet": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+     "tier": 3
+    }
+   ],
+   "issue_url": "/issues/20261218-20261224/dashboard.html#AI-02",
+   "item_url": "/items/20261218-20261224-ai-02/"
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "slug": "sap-pigment",
+ "title": "SAP 进入独家谈判收购 AI 规划平台 Pigment",
+ "first_issue": "20261218-20261224",
+ "last_issue": "20261218-20261224",
+ "updates": [
+  {
+   "issue": "20261218-20261224",
+   "uid": "20261218-20261224-fm-07",
+   "entry_id": "FM-07",
+   "also_ids": [],
+   "headline": "SAP进入独家谈判收购AI规划平台Pigment",
+   "event_at": "2026-12-22T07:30:00Z",
+   "category": "foreign_markets",
+   "delta": "首次",
+   "delta_note": "SAP 洽购 Pigment，作价 30 亿美元",
+   "summary": "SAP 与 Pigment 12-22 宣布进入独家收购谈判，CNBC 称价格 30 亿美元，为 SAP 自 2019 年收购 Qualtrics 以来最大交易。",
+   "next_watch": "劳资委员会协商与监管批准",
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html",
+     "tier": 2
+    },
+    {
+     "outlet": "SAP News",
+     "url": "https://news.sap.com/2026/12/sap-to-acquire-pigment-deliver-autonomous-enterprise-planning",
+     "tier": 1
+    }
+   ],
+   "issue_url": "/issues/20261218-20261224/dashboard.html#FM-07",
+   "item_url": "/items/20261218-20261224-fm-07/"
+  }
+ ]
+}

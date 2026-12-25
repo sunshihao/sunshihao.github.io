@@ -1,0 +1,35 @@
+{
+ "slug": "fda-lohypto",
+ "title": "FDA 批准 Mineralys 的 lorundrostat 治未控高血压",
+ "first_issue": "20261218-20261224",
+ "last_issue": "20261218-20261224",
+ "updates": [
+  {
+   "issue": "20261218-20261224",
+   "uid": "20261218-20261224-tech-09",
+   "entry_id": "TECH-09",
+   "also_ids": [],
+   "headline": "FDA批准Mineralys醛固酮合成酶抑制剂Lohypto治未控高血压",
+   "event_at": "2026-12-21T12:00:00Z",
+   "category": "foreign_tech",
+   "delta": "首次",
+   "delta_note": "FDA 批准 lorundrostat",
+   "summary": "FDA 12-21 批准 Mineralys 的 Lohypto（lorundrostat）25 与 50 毫克片剂，用于血压未充分控制的成人，公司计划 2027 年 1 月初在美上市。",
+   "next_watch": "上市定价与准入",
+   "sources": [
+    {
+     "outlet": "Mineralys Therapeutics investor relations",
+     "url": "https://ir.mineralystx.com/news-events/press-releases/detail/132/fda-approves-mineralys-therapeutics-lohypto",
+     "tier": 1
+    },
+    {
+     "outlet": "MedCity News",
+     "url": "https://medcitynews.com/2026/12/uncontrolled-hypertension-fda-approval-mineralys-aldosterone-synthase-inhibitor-lorundrostat-lohypto-mlys",
+     "tier": 3
+    }
+   ],
+   "issue_url": "/issues/20261218-20261224/dashboard.html#TECH-09",
+   "item_url": "/items/20261218-20261224-tech-09/"
+  }
+ ]
+}

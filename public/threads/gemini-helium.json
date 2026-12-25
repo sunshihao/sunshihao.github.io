@@ -1,0 +1,30 @@
+{
+ "slug": "gemini-helium",
+ "title": "谷歌发布高效模型 Gemini Helium",
+ "first_issue": "20261218-20261224",
+ "last_issue": "20261218-20261224",
+ "updates": [
+  {
+   "issue": "20261218-20261224",
+   "uid": "20261218-20261224-ai-10",
+   "entry_id": "AI-10",
+   "also_ids": [],
+   "headline": "谷歌发布高效模型Gemini Helium",
+   "event_at": "2026-12-18T17:00:00Z",
+   "category": "foreign_ai",
+   "delta": "首次",
+   "delta_note": "谷歌发布 Gemini Helium",
+   "summary": "谷歌 12-18 推出 Gemini Helium，默认思考设置下达到 Hydrogen 的最高智能分数、输出 token 减少逾 40%，输入 1.50 美元/输出 7.50 美元每百万 token。",
+   "next_watch": "第三方基准复核",
+   "sources": [
+    {
+     "outlet": "Google",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+     "tier": 1
+    }
+   ],
+   "issue_url": "/issues/20261218-20261224/dashboard.html#AI-10",
+   "item_url": "/items/20261218-20261224-ai-10/"
+  }
+ ]
+}

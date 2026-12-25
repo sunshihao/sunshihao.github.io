@@ -1,0 +1,40 @@
+{
+ "slug": "us-ai-chip-export-bill",
+ "title": "芯片出口管制法案两院过关，签署未定",
+ "first_issue": "20261218-20261224",
+ "last_issue": "20261218-20261224",
+ "updates": [
+  {
+   "issue": "20261218-20261224",
+   "uid": "20261218-20261224-fp-02",
+   "entry_id": "FP-02",
+   "also_ids": [
+    "FP-06",
+    "TECH-02",
+    "AI-07",
+    "FM-04"
+   ],
+   "headline": "美众院331-0通过芯片出口管制包 送交特朗普",
+   "event_at": "2026-12-21T21:33:00Z",
+   "category": "foreign_politics",
+   "delta": "推进",
+   "delta_note": "众院 331-0 通过芯片出口管制包，送签与否未定",
+   "summary": "众院 12-21 以 331-0 通过《出口管制现代化法案》（参院 12-20 一致同意），按性能分档限制对华 AI 芯片、禁止先进设备出口、要求芯片加装位置追踪；12-22 特朗普称对是否签署“We'll see”，中国商务部警告反制；ASML 与欧盟反对 MATCH Act 的域外执行，12-22 纳指收跌 1.08%。",
+   "next_watch": "特朗普是否签署；荷兰、日本 150 天执行细节",
+   "sources": [
+    {
+     "outlet": "Office of the Clerk, U.S. House of Representatives",
+     "url": "https://clerk.house.gov/Votes/2026382",
+     "tier": 1
+    },
+    {
+     "outlet": "Roll Call",
+     "url": "https://rollcall.com/2026/12/21/chips-export-package-cleared-for-trumps-signature/",
+     "tier": 3
+    }
+   ],
+   "issue_url": "/issues/20261218-20261224/dashboard.html#FP-02",
+   "item_url": "/items/20261218-20261224-fp-02/"
+  }
+ ]
+}

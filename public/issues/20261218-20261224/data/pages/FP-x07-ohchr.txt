@@ -1,0 +1,25 @@
+URL: https://www.ohchr.org/en/press-releases/2026/12/iran-one-year-after-brutal-protest-crackdown-repression-intensifying-un-fact
+TITLE: Iran: One year after brutal protest crackdown, repression intensifying, UN Fact-Finding Mission says
+
+# Iran: One year after brutal protest crackdown, repression intensifying, UN Fact-Finding Mission says
+## Related
+“A complete and transparent accounting of those killed is essential for families urgently seeking answers and justice for their loved ones, and for the people of Iran, who have a right to the truth,” said Max du Plessis, an expert member of the Fact-Finding Mission. “Survivors, human rights defenders and civil society must be commended for courageously documenting violations, demanding accountability and transparency and mobilizing to end unpunished repression.
+
+...
+
+“We condemn Iran’s instrumentalization of hostilities to further deepen the crack-down on its own people. Impunity of those responsible for repression during successive waves of protests and the total lack of credible investigations and access to justice, truth and reparations only perpetuates increasingly brutal cycles of violence.” said Sara Hossain, Chair of the Fact-Finding Mission.
+“Given the lack of prospect of effective justice and accountability within Iran, Member States should pursue third-state accountability including by applying the principle of universal jurisdiction, while ensuring humanitarian pathways and emergency support to victims.”
+
+...
+
+## Tags
+```json
+{
+    "@context": "https://schema.org",
+    "@graph": [
+        {
+            "@type": "NewsArticle",
+            "@id": "https://www.ohchr.org/en/press-releases/2026/12/iran-one-year-after-brutal-protest-crackdown-repression-intensifying-un-fact",
+            "headline": "Iran: One year after brutal protest crackdown, repression intensifying, UN Fact-Finding Mission says",
+            "name": "Iran: One year after brutal protest crackdown, repression intensifying, UN Fact-Finding Mission says",
+```

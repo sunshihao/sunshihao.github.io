@@ -1,0 +1,30 @@
+{
+ "slug": "micron-q1fy27",
+ "title": "美光财报后 12-18 收跌约 6%",
+ "first_issue": "20261218-20261224",
+ "last_issue": "20261218-20261224",
+ "updates": [
+  {
+   "issue": "20261218-20261224",
+   "uid": "20261218-20261224-fm-09",
+   "entry_id": "FM-09",
+   "also_ids": [],
+   "headline": "美光财报后12-18收跌约6%，AI需求指引未打消疑虑",
+   "event_at": "2026-12-18T21:00:00Z",
+   "category": "foreign_markets",
+   "delta": "首次",
+   "delta_note": "美光 12-18 收跌约 6%",
+   "summary": "美光 12-17 盘后发布财报，12-18 收盘跌约 6%，本季度累计跌 24%，CEO 称看不到供应何时能追上需求。",
+   "next_watch": "HBM 供给与下一季指引",
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html",
+     "tier": 2
+    }
+   ],
+   "issue_url": "/issues/20261218-20261224/dashboard.html#FM-09",
+   "item_url": "/items/20261218-20261224-fm-09/"
+  }
+ ]
+}

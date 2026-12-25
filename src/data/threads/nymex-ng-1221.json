@@ -1,0 +1,30 @@
+{
+ "slug": "nymex-ng-1221",
+ "title": "NYMEX 1 月天然气 12-21 结算 3.4990 美元，跌 2.02%",
+ "first_issue": "20261218-20261224",
+ "last_issue": "20261218-20261224",
+ "updates": [
+  {
+   "issue": "20261218-20261224",
+   "uid": "20261218-20261224-fut-10",
+   "entry_id": "FUT-10",
+   "also_ids": [],
+   "headline": "NYMEX 1月天然气12-21结算3.4990美元 跌2.02%",
+   "event_at": "2026-12-21T19:30:00Z",
+   "category": "futures",
+   "delta": "首次",
+   "delta_note": "NYMEX 天然气 12-21 结算 3.4990 美元",
+   "summary": "NYMEX 1 月天然气合约 12-21 结算 3.4990 美元/百万英热，跌 7.20 美分，连续三日下跌。",
+   "next_watch": "库存与天气",
+   "sources": [
+    {
+     "outlet": "Dow Jones Newswires (via Morningstar)",
+     "url": "https://www.morningstar.com/news/dow-jones/202612215500/front-month-nymex-natural-gas-fell-202-to-settle-at-34990-data-talk",
+     "tier": 2
+    }
+   ],
+   "issue_url": "/issues/20261218-20261224/dashboard.html#FUT-10",
+   "item_url": "/items/20261218-20261224-fut-10/"
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "slug": "comex-gold-1223",
+ "title": "现货金 12-23 报 3,607.30 美元，期金收 3,618.60 美元",
+ "first_issue": "20261218-20261224",
+ "last_issue": "20261218-20261224",
+ "updates": [
+  {
+   "issue": "20261218-20261224",
+   "uid": "20261218-20261224-fut-06",
+   "entry_id": "FUT-06",
+   "also_ids": [],
+   "headline": "金价近一月低点 现货3,607.30美元 期金收3,618.60美元",
+   "event_at": "2026-12-23T18:30:00Z",
+   "category": "futures",
+   "delta": "首次",
+   "delta_note": "金价近一个月低点",
+   "summary": "现货黄金 12-23 涨 0.3% 至 3,607.30 美元/盎司，COMEX 2 月期金收 3,618.60 美元/盎司。",
+   "next_watch": "1 月议息加息概率",
+   "sources": [
+    {
+     "outlet": "CNBC/Reuters",
+     "url": "https://www.cnbc.com/2026/12/23/gold-price-today-federal-reserve-metals.html",
+     "tier": 2
+    },
+    {
+     "outlet": "MINKABU (NY金終値)",
+     "url": "https://fx.minkabu.jp/news/387994",
+     "tier": 4
+    }
+   ],
+   "issue_url": "/issues/20261218-20261224/dashboard.html#FUT-06",
+   "item_url": "/items/20261218-20261224-fut-06/"
+  }
+ ]
+}

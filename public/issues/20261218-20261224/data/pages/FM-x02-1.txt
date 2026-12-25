@@ -1,0 +1,107 @@
+# (no title)
+URL: https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf
+
+December 18, 2026
+Bank of Japan
+
+## Change in the Guideline for Money Market Operations
+
+1. At the Monetary Policy Meeting held today, the Policy Board of the Bank of Japan decided, by a 7-2 majority vote, to set the following guideline for money market operations for the intermeeting period:
+
+[Note]
+
+The Bank will encourage the uncollateralized overnight call rate to remain at around 1.5 percent.1
+
+2. In accordance with the change in the guideline for money market operations, the Bank decided, by a 7-2 majority vote, to change the interest rates applied to its measures.2 [Note]
+
+(1) Interest rate applied to the complementary deposit facility
+
+The interest rate applied to the complementary deposit facility (the interest rate applied to current account balances held by financial institutions at the Bank, excluding required reserve balances) will be 1.5 percent.
+
+(2) Basic loan rate3
+
+The basic loan rate applicable under the complementary lending facility will be 1.75
+
+percent.
+
+3. Japan's economy has recovered moderately, although some weakness has been seen in part, partly due to the impact of the situation in the Middle East (see Attachment). Regarding the outlook, Japan's economy is expected to continue growing moderately. This is because, although the impact of the situation in the Middle East is expected to push down economic activity, the economy is likely to be underpinned by factors such as the government's various measures, in addition to an increase in global AI-related demand. On the price front, the rate of increase in the producer price index (PPI) has continued to be high on a year-on-year basis,
+
+1 The new guideline for money market operations will be effective from December 21, 2026.
+2 The new interest rate applied to the complementary deposit facility and the new basic loan rate will be effective from December 21, 2026.
+3 The basic loan rate is stipulated in Article 15, paragraph 1, item (ii) of the Bank of Japan Act. The basic discount rate in item (i) in the same paragraph also will be 1.75 percent (discounting of bills is currently suspended).
+
+1
+
+reflecting the impact of the expansion in AI-related demand, in addition to high crude oil prices and the depreciation of the yen. The year-on-year rate of increase in the consumer price index (CPI, all items less fresh food) has been rising, as upward pressure on prices in business-to-business transactions has been clearly spreading to consumer prices and moves to pass on wage increases to selling prices have been continuing. In this situation, underlying CPI inflation has been at a level that is generally consistent with the price stability target of 2 percent, and is expected to remain at around that level as the Bank adjusts the degree of monetary accommodation. As explained, Japan's economic activity and prices have been developing generally in line with the baseline scenario presented in the October 2026 *Outlook for Economic Activity and Prices*.
+
+While there are various risks to the baseline scenario, attention continues to be warranted on the impact that factors such as the situation in the Middle East, developments surrounding AI, and developments in foreign exchange rates have on Japan's economic activity and prices. As for underlying CPI inflation, there is a risk that medium- to long-term inflation expectations will rise and underlying CPI inflation will deviate upward to a level above the price stability target of 2 percent, given that firms' behavior has been shifting more toward raising wages and prices and there are various factors that could drive up prices.
+
+With regard to Japan's financial conditions, real interest rates have remained at low levels, mainly in the short-term zone, firms' and other entities' demand for funds has increased, and financial institutions' lending attitudes have remained proactive. Moreover, issuance conditions for CP and corporate bonds have remained favorable. In light of these developments as well as recent developments in asset markets, such as stock and foreign exchange markets, Japan's financial conditions have been accommodative.
+
+In view of the aforementioned developments in economic activity and prices, risks, as well as financial conditions, the Bank judged it appropriate to adjust the degree of monetary accommodation from the perspective of sustainable and stable achievement of the price stability target of 2 percent. Accommodative financial conditions are expected to be maintained after the change in the policy interest rate.
+
+4. As for the future conduct of monetary policy, given that underlying CPI inflation has been at a level that is generally consistent with the price stability target of 2 percent and financial conditions have been accommodative, the Bank will continue to raise the policy interest rate and adjust the degree of monetary accommodation, in response to developments in economic activity and prices as well as financial conditions. In this regard, it will consider the timing and
+
+2
+
+pace of adjustment, while examining the likelihood of realizing the baseline scenario of the outlook for economic activity and prices and the risks to the outlook, including the impact of factors such as the situation in the Middle East, developments surrounding AI, and developments in foreign exchange rates. In particular, the perspective of stabilizing underlying CPI inflation at a level around 2 percent becomes important in order to keep the risk of underlying CPI inflation deviating upward to a level above the price stability target of 2 percent from materializing and thereby exerting an adverse impact on the economy afterward. With the price stability target of 2 percent, the Bank will conduct monetary policy as appropriate from the perspective of sustainable and stable achievement of the target.
+
+[Note] Voting for the action: UEDA Kazuo, HIMINO Ryozo, UCHIDA Shinichi, TAKATA Hajime, TAMURA Naoki, KOEDA Junko, and MASU Kazuyuki. Voting against the action: ASADA Toichiro and SATO Ayano. Asada Toichiro dissented, considering that, in order to examine a little more the cumulative effects of past rate hikes on economic activity and prices that emerge with a time lag, it was desirable for the Bank to maintain the guideline for money market operations this time. Sato Ayano dissented, considering that both upside and downside uncertainties regarding economic activity and prices have increased recently, and in order to carefully examine the cumulative effects of past adjustments to the degree of accommodation in financial conditions, it was desirable for the Bank to maintain the current monetary policy.
+
+3
+
+Attachment
+
+## Economic Activity and Prices in Japan: Current Situation and Outlook
+
+1. Japan's economy has recovered moderately, although some weakness has been seen in part, partly due to the impact of the situation in the Middle East. Overseas economies have grown moderately on the whole, although some weakness has been seen in part. Exports have increased moderately, against the backdrop of a solid increase in global AI-related demand. Corporate profits have been at high levels, and business sentiment has also remained at a favorable level. Under these circumstances, business fixed investment has been on a moderate increasing trend, despite being affected by a rise in construction costs. Private consumption has been resilient against the background of an improvement in the employment and income situation, despite the impact of factors such as price increases. Housing investment has been on a declining trend. Public investment has continued to be more or less flat. Meanwhile, labor market conditions have remained tight. Financial conditions have been accommodative. On the price front, despite factors such as the effects of the government's measures to reduce the household burden of higher energy prices, the year-on-year rate of increase in the consumer price index (CPI, all items less fresh food) has been rising, being at around 2.5 percent recently, due to the effects of a rise in import prices and other factors, with moves to pass on wage increases to selling prices continuing. Inflation expectations have been at around 2 percent.
+
+2. Japan's economy is expected to continue growing moderately. This is because, although the rise in energy and raw material prices since early spring reflecting the impact of the situation in the Middle East is expected to push down economic activity, the economy is likely to be underpinned by factors such as the government's various measures and accommodative financial conditions, in addition to an increase in global AI-related demand. Japan's economic growth rate is likely to rise moderately thereafter, since it is projected that the adverse effects of high energy and raw material prices will wane and that a virtuous cycle from income to spending will gradually intensify. The year-on-year rate of increase in the CPI (all items less fresh food) is likely to accelerate to a level clearly above 2 percent. This is because, with moves to pass on wage increases to selling prices continuing, the rise in crude oil prices is expected to push up prices, mainly of energy and goods, and the rise in the prices of semiconductors and other items, reflecting the increase in global AI-related demand, and the depreciation of the yen are likely to lead to an increase in prices, mainly of durable goods. Thereafter, with the waning of the effects of high crude oil prices, the rate of increase is expected to decline toward
+
+4
+
+around 2 percent in the second half of the projection period of the October 2026 *Outlook for Economic Activity and Prices*. Meanwhile, with a sense of labor shortage continuing to be strong, the mechanism in which wages and prices rise moderately in interaction with each other has been operating, and medium- to long-term inflation expectations have been at around 2 percent. In this situation, underlying CPI inflation has been at a level that is generally consistent with the price stability target of 2 percent, and is expected to remain at around that level as the Bank adjusts the degree of monetary accommodation.
+
+3. There are various risks to the outlook. It is necessary to continue to pay attention to the impact of factors such as the situation in the Middle East, developments surrounding AI, and developments in foreign exchange rates on Japan's economic activity and prices.
+
+5
+
+## Reference
+
+Meeting hours:
+Thursday, December 17: 14:00-15:59
+Friday, December 18: 9:00-11:46
+
+Policy Board members present:
+
+UEDA Kazuo, Chairman (Governor)
+HIMINO Ryozo (Deputy Governor)
+UCHIDA Shinichi (Deputy Governor)
+TAKATA Hajime
+TAMURA Naoki
+KOEDA Junko
+MASU Kazuyuki
+ASADA Toichiro
+SATO Ayano
+
+[Others present]
+December 17
+From the Ministry of Finance:
+
+NAKAYAMA Mitsuteru, Deputy Vice-Minister for Policy Planning and Coordination (14:00-15:59)
+
+From the Cabinet Office:
+TSUTSUMI Masahiko, Director-General for Economic and Fiscal Management (14:00-15:59)
+
+December 18
+From the Ministry of Finance:
+
+SHINDO Kanehiko, State Minister of Finance (9:00-11:26, 11:34-11:46)
+
+From the Cabinet Office:
+TANIGAWA Tomu, State Minister of Cabinet Office (9:00-11:26, 11:34-11:46)
+
+Release dates and times:
+
+Change in the Guideline for Money Market Operations -- Friday, December 18 at 11:53 Summary of Opinions -- Monday, December 28 at 8:50
+Minutes of the Monetary Policy Meeting -- Wednesday, January 27, 2027 at 8:50

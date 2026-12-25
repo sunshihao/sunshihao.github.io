@@ -1,0 +1,42 @@
+# OpenAI is loosening restrictions on its models for cybersecurity pros | TechCrunch
+URL: https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/
+Published: 2026-12-21
+Author: Tim Fernholz
+
+OpenAI is loosening restrictions on its models for cybersecurity pros | TechCrunch
+
+Image Credits: Jakub Hałun / Wikimedia Commons (opens in a new window) under a CC BY-SA 4.0 (opens in a new window) license.
+
+# OpenAI is loosening restrictions on its models for cybersecurity pros
+
+ Tim Fernholz 
+
+1:35 PM PST · December 21, 2026
+
+OpenAI released an updated cybersecurity-focused model Monday for select teams participating in its Daybreak Red program, a tier for vetted defenders, and said it’s relaxing some of the guardrails that have kept security professionals from using its existing models effectively.
+
+ln OpenAI’s evaluation, the new model, GPT-6.2 Cyber, scored higher than GPT-6.3 Astra, Google’s Gemini Titanium, and Anthropic’s Claude Mythos 5.2 on ExploitBench Plus, which tests whether a model can turn a known software flaw into a working attack on part of Google’s Chrome browser.
+
+OpenAI said that its latest model can operate with very little human direction and that an early precursor to GPT-6.2 Cyber uncovered “multiple vulnerabilities in a major mobile operating system.” The company also said GPT-6.2 Cyber and OpenAI’s GPT-6.3 Astra “each uncovered Windows kernel vulnerabilities worth more than $1 million in estimated bounties on DeepBinary.” (The kernel is the core of an operating system.)
+
+The new tool arrives as cybersecurity professionals face significant strain from a flood of new exploit attempts enabled by LLMs. Organizations tasked with securing critical information have complained about the costs of dealing with these challenges, with JPMorgan CEO Jamie Dimon reportedly comparing paying AI companies for protection to “buying a fire extinguisher from the arsonists.”
+
+OpenAI’s representatives didn’t respond to questions about how much GPT-6.2 Cyber would cost users, although the company’s benchmark data showed that it used twice as many tokens as GPT-6.3 Astra while completing the ExploitBench Plus evaluation. In September, OpenAI pledged $1 billion in subsidized Daybreak access for under-resourced defenders like critical infrastructure operators. The company also didn’t say how much of that has been used.
+
+“We should all be wary of a world in which every time a frontier lab releases a more powerful model, a business has to pay more, just to be as secure as it was the day before,” Microsoft CEO Satya Nadella wrote on social media about the emerging dynamics of cybersecurity in the age of AI. “The rest of the economy should be able to use AI as a tool without paying an ever-increasing tax to protect itself from it as a weapon.”
+
+OpenAI also said it plans to add more organizations to Daybreak Blue, its lower-tier security partnership program, and is loosening restrictions that have prevented security experts from using its models to bolster online defenses. That addresses a common complaint from cybersecurity professionals facing off against hackers who can access open-weight models. Those may be less capable but have fewer or no restrictions on their work.
+
+The company said GPT-6.2 Cyber was designed to assist with the kind of “red-teaming,” or simulated attacks to find weak spots, that Astra typically refuses.
+
+New restrictions on cryptography research following still-vague announcements of discoveries by frontier labs have also drawn pushback from researchers. They argue that open cryptography research leads to more scrutiny and a safer environment overall. OpenAI also said it would launch a pilot program, Daybreak for Cryptography, to give hand-picked researchers access to advanced models.
+
+ 
+
+ Tim Fernholz 
+
+ Senior Reporter 
+
+ Tim Fernholz is a journalist who writes about technology, finance and public policy. He has closely covered the rise of the private space industry and is the author of Rocket Billionaires: Elon Musk, Jeff Bezos and the New Space Race. Formerly, he was a senior reporter at Quartz, the global business news site, for more than a decade, and began his career as a political reporter in Washington, D.C. You can contact or verify outreach from Tim by emailing [email protected] or via an encrypted message to tim_fernholz.21 on Signal. 
+
+© 2026 TechCrunch Media LLC.

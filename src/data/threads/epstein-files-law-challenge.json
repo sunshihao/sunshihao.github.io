@@ -1,0 +1,40 @@
+{
+ "slug": "epstein-files-law-challenge",
+ "title": "爱泼斯坦文件法遭司法部抗辩，首批诉讼已提起",
+ "first_issue": "20261218-20261224",
+ "last_issue": "20261218-20261224",
+ "updates": [
+  {
+   "issue": "20261218-20261224",
+   "uid": "20261218-20261224-fp-08",
+   "entry_id": "FP-08",
+   "also_ids": [],
+   "headline": "爱泼斯坦文件新法遭司法部抗辩 首批诉讼已提起",
+   "event_at": "2026-12-18T19:00:00Z",
+   "category": "foreign_politics",
+   "delta": "推进",
+   "delta_note": "司法部抗辩爱泼斯坦文件法，三起诉讼已提起",
+   "summary": "司法部长 Blanche 表示将就该法在法庭抗辩；新法生效 48 小时内受害者已提起两起诉讼，俄克拉何马州总检察长随后起诉，三起诉讼均将 Blanche 列为被告。",
+   "next_watch": "法院是否签发执行令",
+   "sources": [
+    {
+     "outlet": "CBS News",
+     "url": "https://www.cbsnews.com/news/blanche-says-justice-department-will-challenge-new-epstein-files-bill-in-court/",
+     "tier": 2
+    },
+    {
+     "outlet": "NPR",
+     "url": "https://www.npr.org/2026/12/21/nx-s1-6088017/epstein-trump-doj-files",
+     "tier": 3
+    },
+    {
+     "outlet": "AP",
+     "url": "https://apnews.com/article/trump-epstein-bill-unconstitutional-challenge-a0be60f3deac7462210d17fae47f2cb0",
+     "tier": 2
+    }
+   ],
+   "issue_url": "/issues/20261218-20261224/dashboard.html#FP-08",
+   "item_url": "/items/20261218-20261224-fp-08/"
+  }
+ ]
+}

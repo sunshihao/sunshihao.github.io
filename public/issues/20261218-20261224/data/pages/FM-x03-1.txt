@@ -1,0 +1,48 @@
+# SAP enters exclusive talks to buy AI business planning startup Pigment
+URL: https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html
+Published: 2026-12-22
+Author: Jordan Novet, Isabel O'Brien
+
+SAP enters exclusive talks to buy AI business planning startup Pigment
+
+# SAP looks to catch up in AI with Pigment deal. Source puts price at $3 billion
+
+Published Tue, Dec 22 2026 2:30 AM EST Updated Tue, Dec 22 2026 11:32 AM EST
+
+Jordan Novet@in/jordannovet/
+
+Isabel O'Brien@in/xisabelobrienx@xisabelobrienx
+
+Key Points
+
+- SAP is acquiring Pigment, a startup that makes software to help finance teams analyze data, including through popular chatbots.
+- The purchase price is $3 billion, according to a person briefed on the matter. 
+- It's SAP's largest deal since 2019, when it bought Qualtrics for $8 billion, before spinning it out two year later.
+
+SAP CEO Christian Klein appears at the Hannover Messe trade fair in Hannover, Germany, on April 20, 2026.
+
+Krisztian Bocsi | Bloomberg | Getty Images
+
+After spending tens of billions of dollars to build up its cloud portfolio, SAP Add To Watchlist is now opening its wallet to try and play a bigger role in artificial intelligence, entering exclusive discussions to purchase business planning software startup Pigment.
+
+Terms weren't disclosed in a statement published on Tuesday, but a person briefed on the matter who asked not to be named due to confidentiality said the purchase price is $3 billion. That makes it SAP's priciest deal since the $8 billion purchase of Qualtrics in 2019, a company that was spun out two years later in an IPO and eventually acquired by private equity. SAP declined to comment.
+
+The deal is set to close in the first half of 2027, according to the statement.
+
+SAP shares have dropped about 9% this year after tumbling 12% in 2025, pulled down by a broader selloff in legacy software, as investors worry that AI will displace much of its value. Pigment gives finance teams an agent that quickly produces answers and dashboards for analyzing corporate data. Its software connects to clients' accounting, sales and human resources programs and can serve up information through popular chatbots such as Anthropic's Add To Watchlist Claude and OpenAI's ChatGPT.
+
+In October, Pigment announced a $250 million funding round at a $2.3 billion valuation, with Nvidia Add To Watchlist committing to invest, and said it was generating over $100 million in annualized revenue. Éléonore Crespo and Romain Niccoli founded the Paris-based startup in 2019 and run it as co-CEOs, and the two would continue to lead Pigment after the acquisition. Clients include Anthropic, which ran its IPO planning on Pigment's platform, as well as Palo Alto Networks Add To Watchlist, Uber Add To Watchlist and Unilever Add To Watchlist. The company has also recently inked a deal with Meta Add To Watchlist, Crespo said. 
+
+Crespo told CNBC that SAP initially approached Pigment shortly after its funding round closed in October about a potential acquisition. The deal makes sense for Pigment as it provides access to SAP's "incredible reach," she said.
+
+"We have access now to thousands of customers," Crespo said. "We're getting credibility, trust and everything from this large SAP brand and ecosystem."
+
+SAP CEO Christian Klein told analysts in October that his company's 400 million users can use its Joule Work assistant but didn't specify how many are engaging with it. SAP first announced the Joule assistant in 2023, with management acknowledging after the first version the software needed to improve, according to a report last month from analysts at JPMorgan Chase Add To Watchlist. 
+
+The company "is now increasingly bullish on the latest release, and our recent customer and partner checks support the view that SAP's AI product is improving," the analysts wrote, upgrading their rating on the stock at the time to the equivalent of a buy. 
+
+SAP said it intends to integrate its own planning products with Pigment's offerings. 
+
+"We will discuss a lot of that post integration, post closing," said Crespo. "What I can tell you is that from a planning perspective, we are becoming SAP's enterprise platform of choice."
+
+© 2026 Versant Media, LLC. All Rights Reserved. A Versant Media Company.

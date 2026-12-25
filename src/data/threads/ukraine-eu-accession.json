@@ -1,0 +1,35 @@
+{
+ "slug": "ukraine-eu-accession",
+ "title": "欧盟对乌克兰开放全部六个入盟谈判集群",
+ "first_issue": "20261218-20261224",
+ "last_issue": "20261218-20261224",
+ "updates": [
+  {
+   "issue": "20261218-20261224",
+   "uid": "20261218-20261224-fp-09",
+   "entry_id": "FP-09",
+   "also_ids": [],
+   "headline": "欧盟对乌克兰开放全部六个入盟谈判集群",
+   "event_at": "2026-12-18T09:30:00Z",
+   "category": "foreign_politics",
+   "delta": "首次",
+   "delta_note": "欧盟对乌开放全部六个谈判集群",
+   "summary": "欧盟 12-18 开幕“绿色议程与可持续互联互通”“资源、农业与凝聚”两个集群谈判，至此六个集群全部开启；乌方仍需完成法治基准。",
+   "next_watch": "乌方 2 月底前完成法治基准",
+   "sources": [
+    {
+     "outlet": "Council of the EU (Consilium)",
+     "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/18/enlargement-eu-opens-accession-negotiations-with-ukraine-on-the-remaining-two-clusters/",
+     "tier": 1
+    },
+    {
+     "outlet": "Kyiv Independent",
+     "url": "https://kyivindependent.com/ukraine-unlocks-all-six-eu-membership-clusters-as-focus-shifts-to-rule-of-law-reforms",
+     "tier": 3
+    }
+   ],
+   "issue_url": "/issues/20261218-20261224/dashboard.html#FP-09",
+   "item_url": "/items/20261218-20261224-fp-09/"
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "slug": "shell-silicon-ranch",
+ "title": "壳牌 14.6 亿美元向 Apollo 出售 Silicon Ranch 持股",
+ "first_issue": "20261218-20261224",
+ "last_issue": "20261218-20261224",
+ "updates": [
+  {
+   "issue": "20261218-20261224",
+   "uid": "20261218-20261224-fm-06",
+   "entry_id": "FM-06",
+   "also_ids": [],
+   "headline": "壳牌14.6亿美元向Apollo出售Silicon Ranch持股",
+   "event_at": "2026-12-22T13:00:00Z",
+   "category": "foreign_markets",
+   "delta": "首次",
+   "delta_note": "壳牌 14.6 亿美元出售 Silicon Ranch",
+   "summary": "壳牌 12-22 签约把所持 Silicon Ranch 全部股权售予 Apollo 管理的基金，对价 14.6 亿美元，预计带来约 12.8 亿美元净值。",
+   "next_watch": "2027 上半年交割",
+   "sources": [
+    {
+     "outlet": "Shell",
+     "url": "https://www.shell.com/news-and-insights/newsroom/news-and-media-releases/2026/shell-signs-agreement-to-sell-shareholding-in-solar-developer-silicon-ranch-corporation.html",
+     "tier": 1
+    },
+    {
+     "outlet": "Apollo",
+     "url": "https://ir.apollo.com/news-events/press-releases/detail/665/apollo-funds-to-acquire-strategic-minority-interest-in",
+     "tier": 1
+    }
+   ],
+   "issue_url": "/issues/20261218-20261224/dashboard.html#FM-06",
+   "item_url": "/items/20261218-20261224-fm-06/"
+  }
+ ]
+}

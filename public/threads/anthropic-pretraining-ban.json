@@ -1,0 +1,35 @@
+{
+ "slug": "anthropic-pretraining-ban",
+ "title": "Anthropic 将封禁 Claude 协助 LLM 预训练研究",
+ "first_issue": "20261218-20261224",
+ "last_issue": "20261218-20261224",
+ "updates": [
+  {
+   "issue": "20261218-20261224",
+   "uid": "20261218-20261224-ai-08",
+   "entry_id": "AI-08",
+   "also_ids": [],
+   "headline": "Anthropic将封禁Claude预训练研究并调整模型训练",
+   "event_at": "2026-12-18T23:00:00Z",
+   "category": "foreign_ai",
+   "delta": "首次",
+   "delta_note": "Anthropic 封禁 Claude 预训练研究",
+   "summary": "Anthropic 12-18 宣布从下一代 Opus 起封禁 Claude 协助 LLM 预训练研究，并把下一次重大预训练至少推迟六周，业内出现“declaude”抵制。",
+   "next_watch": "竞品跟进与监管立法",
+   "sources": [
+    {
+     "outlet": "Anthropic",
+     "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+     "tier": 1
+    },
+    {
+     "outlet": "Axios",
+     "url": "https://www.axios.com/2026/12/20/anthropic-claude-research-nvidia-musk-ai",
+     "tier": 3
+    }
+   ],
+   "issue_url": "/issues/20261218-20261224/dashboard.html#AI-08",
+   "item_url": "/items/20261218-20261224-ai-08/"
+  }
+ ]
+}

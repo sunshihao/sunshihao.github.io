@@ -1,0 +1,35 @@
+{
+ "slug": "ftc-roblox-lawsuit",
+ "title": "FTC 与两州起诉 Roblox 及其 CEO",
+ "first_issue": "20261218-20261224",
+ "last_issue": "20261218-20261224",
+ "updates": [
+  {
+   "issue": "20261218-20261224",
+   "uid": "20261218-20261224-tech-05",
+   "entry_id": "TECH-05",
+   "also_ids": [],
+   "headline": "FTC与两州起诉Roblox及CEO，指控侵蚀儿童安全与隐私",
+   "event_at": "2026-12-22T17:00:00Z",
+   "category": "foreign_tech",
+   "delta": "首次",
+   "delta_note": "FTC 与两州起诉 Roblox 及 CEO",
+   "summary": "FTC 与宾州、犹他州 12-22 在犹他州联邦法院起诉 Roblox 及 CEO David Baszucki，指控其未保护儿童、就安全功能欺骗家长并违反 COPPA。",
+   "next_watch": "诉状解封与和解谈判",
+   "sources": [
+    {
+     "outlet": "U.S. Federal Trade Commission",
+     "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-sue-roblox-putting-children-risk-online-sexual-predation-deceiving-users-about-safety",
+     "tier": 1
+    },
+    {
+     "outlet": "BBC News",
+     "url": "https://www.bbc.com/news/articles/c6zxxg4n80wvo",
+     "tier": 2
+    }
+   ],
+   "issue_url": "/issues/20261218-20261224/dashboard.html#TECH-05",
+   "item_url": "/items/20261218-20261224-tech-05/"
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+# FDA Approves ZENDDMYA™ (anitocabtagene autoleucel), or anito-cel, a Single Infusion CAR T-Cell Therapy for Relapsed or Refractory Multiple Myeloma
+Food and Drug Administration (FDA) has granted accelerated approval for ZENDDMYA™ (anitocabtagene autoleucel) or "anito-cel," a next-generation BCMA-directed CAR T-cell therapy, for adult patients with relapsed or refractory multiple myeloma (RRMM) after three or more prior lines of therapy, including a proteasome inhibitor, an
+
+...
+
+* Rates of severe (Grade ≥3) cytokine release syndrome (CRS) and immune effector cell-associated neurotoxicity syndrome (ICANS) were low across pivotal study, and no cases of immune effector cell-associated enterocolitis have been observed to date.
+* Across clinical studies, anito-cel achieved a 98% first-pass manufacturing success rate and a 100% patient manufacturing success rate.
+“For people with multiple myeloma, controlling the disease has historically come with difficult trade-offs, from serious side effects to the ongoing burden of treatment. Today’s approval gives us the opportunity to shift that reality,” said Daniel O’Day, Chairman and Chief Executive Officer of Gilead Sciences.
+“With ZENDDMYA, we can offer a single infusion; deep, durable responses; and a differentiated safety profile, with no cases of delayed neurotoxicity or immune effector cell-associated enterocolitis observed.
+
+...
+
+The FDA’s decision was based on overall response rate (ORR) and complete response (CR) rate from the pivotal Phase 2 iMMagine-1 study, which evaluated ZENDDMYA in adults with RRMM who had already tried three or more prior treatments and were no longer responding to their most recent therapy.
+Continued approval for the approved indication may be contingent on verification and description of clinical benefit in a confirmatory trial. Updated results were presented at the ASH 2026 Annual Meeting and published in [_The_ _New England Journal of
+
+...
+
+Lee Moffitt Cancer Center & Research Institute, primary investigator of the iMMagine-1 study. “In iMMagine-1, many patients achieved deep responses, and the longer follow-up helps us understand how durable those responses can potentially be.
+
+...
+
+“People living with relapsed or refractory multiple myeloma often face several treatment decisions over the course of their disease,” said Heather Cooper Ortner, President and CEO of the International Myeloma Foundation. “We’re encouraged that ZENDDMYA gives eligible patients another option to discuss with their doctor.
+
+...
+
+Multiple myeloma (MM) is a type of hematological cancer in which diseased plasma cells proliferate and accumulate in the bone marrow, crowding out healthy blood cells and causing bone lesions, loss of bone density, and bone fractures.
+
+...
+
+Please see full [Prescribing Information](https://cts.businesswire.com/ct/CT?id=smartlink&url=https%3A%2F%2Fwww.gilead.com%2F-%2Fmedia%2Ffiles%2Fpdfs%2Fmedicines%2Foncology%2Fzenddmya%2Fzenddmya-pi.pdf&esheet=54656970&newsitemid=20261221184212&lan=en-US&anchor=Prescribing+Information&index=2&md5=1efae815879b4aa34150e55d78e78370) , including
+
+...
+
+ZENDDMYA is a BCMA-directed, autologous CAR T-cell therapy and the first approved cell therapy to utilize a compact binder known as the D-Domain. The small, stable D-Domain binder enables high CAR expression without tonic signaling and is designed to target myeloma cells and then release from the BCMA target.
+ZENDDMYA is indicated in the U.S. for the treatment of adult patients with relapsed or refractory multiple myeloma after three or more prior lines of therapy including a proteasome inhibitor, an immunomodulatory agent, and an anti-CD38 monoclonal antibody.
+
+...
+
+* [facebook-icon](https://www.facebook.com/sharer/sharer.php?u=https://www.gilead.com/news/news-details/2026/fda-approves-zenddmya-anitocabtagene-autoleucel-or-anito-cel-a-single-infusion-car-t-cell-therapy-for-relapsed-or-refractory-multiple-myeloma)
+*

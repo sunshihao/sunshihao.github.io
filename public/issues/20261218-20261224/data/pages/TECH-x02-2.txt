@@ -1,0 +1,48 @@
+# Singapore appoints inspector to probe Megaspeed in Nvidia chip scandal | AFP.com
+URL: https://www.afp.com/en/singapore-appoints-inspector-probe-megaspeed-nvidia-chip-scandal
+Published: 2026-12-21
+Author: AFP
+
+Singapore appoints inspector to probe Megaspeed in Nvidia chip scandal | AFP.com
+
+# Singapore appoints inspector to probe Megaspeed in Nvidia chip scandal
+
+ By AFP 
+
+Published on December 21, 2026 at 10:00
+
+ Megaspeed International is at the centre of allegations that advanced AI chips made by Nvidia were diverted to China in breach of Washington's export restrictions — Taryn NG / AFP 
+
+ Singapore has appointed an inspector to investigate Megaspeed and three other companies, the government said Monday, widening a probe into suspected AI chip diversion to China in a scandal that has embroiled Nvidia boss Jensen Huang.
+
+US tech giant Nvidia, Singapore-based cloud computing firm Megaspeed and a network of other companies are facing mounting probes, including US congressional hearings, over the suspected circumvention of US export controls for advanced semiconductors.
+
+Singapore police and customs authorities have been investigating Megaspeed since February 2025 over possible violations of domestic laws involving false declarations in the purchase of servers and other related offences.
+
+The appointment of the inspector will broaden the scope of investigations to include the companies' business activities, financial dealings and management, the Ministry of Finance said in a statement.
+
+"In recent weeks, further allegations have emerged, including through the news and US Congressional hearings, on Megaspeed, as well as various companies associated with the suspected illicit movement of advanced semiconductors through a network of transactions," the ministry said.
+
+It said financial statements filed by Megaspeed with Singapore's Accounting and Corporate Regulatory Authority this month showed a substantial increase in its revenue and assets in the financial year 2025, which raised questions about the scope and scale of its activities and those of related entities.
+
+The documents, obtained by AFP, showed Megaspeed reporting assets of $8.8 billion in its 2025 financial year, up from $3.14 billion in 2024 and $32.89 million in 2023.
+
+Revenues came in at $849.12 million in 2025, up from $106.45 million in 2024 and zero in 2023, according to the filings.
+
+Megaspeed International is at the centre of allegations that advanced AI chips made by Nvidia were diverted to China in breach of Washington's export restrictions.
+
+The scandal has put a spotlight on Nvidia chief Huang over his affair with former Megaspeed executive Alice Huang, whom US intelligence authorities believed to be a Chinese spy.
+
+The three other companies named in the latest investigation are Monster Investment, Aurica and Luxuriate Your Life, all based in Singapore.
+
+- 'Broad powers' -
+
+Coordinating Minister for National Security K. Shanmugam said in an interview with state broadcaster CNA that the inspector "will have broad powers" to carry out the probe, which "will go well beyond what a criminal investigation will do".
+
+US authorities last month added Singapore to a list of countries where chips have a higher than normal risk of diversion, but Shanmugam said the city-state does not have a role in this.
+
+Megaspeed only uses Singapore to book its transactions -- which is legal -- but the chips are shipped to countries where the company operates data centres, according to Shanmugam, who is also the interior minister.
+
+"Megaspeed has an office here. Singapore is a banking financial hub, so it books the transaction through Singapore. But the chips go straight to the data centres that Megaspeed has (in other countries)," he said, according to an interview transcript released by his office.
+
+"Megaspeed has no data centres in Singapore. You need these chips to be in the data centres and servers in the data centres."

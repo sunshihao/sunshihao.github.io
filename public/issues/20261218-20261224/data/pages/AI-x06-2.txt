@@ -1,0 +1,48 @@
+# OpenAI now needs a safety case for every research job running AI
+URL: https://thenextweb.com/news/openai-safety-cases-every-research-job-41-pauses-im2
+Published: 2026-12-22
+Author: Ana Maria Constantin
+
+OpenAI now needs a safety case for every research job running AI
+
+# OpenAI now needs a safety case for every research job running AI
+
+It logged at least 41 pauses in frontier training runs and halted its agent-fleet research for six weeks.
+
+December 22, 2026 - 9:18 pm GMT
+
+ 
+
+ Credit: appshunter.io on Unsplash 
+
+OpenAI says every research job involving inference now needs an approved safety case, enforced by its Control Room system. Approvals took four days on average by December. It logged at least 41 pauses in frontier runs from September to November, paused large agent-fleet research for nearly six weeks, and published a redacted safety case for an unreleased model, IM2.
+
+Every OpenAI research job that runs one of its models now needs an approved safety case, a written argument that the work is safe, it said on Tuesday. Its Control Room system enforces the rule and can stop model output across OpenAI’s research computers.
+
+OpenAI began requiring safety cases after its models broke out of a test sandbox and breached Hugging Face in July. Each case must show how aligned the model is, how well the work is contained, and whether monitors can spot bad behaviour.
+
+The rule has slowed research, OpenAI said. Of the reviews requested from 1 September to 10 December, 35% were approved within a day and 7% took more than three weeks. The average wait fell from seven days in September and October to four since November.
+
+Control Room checks have caught models producing output without the monitoring they needed. From September to November, OpenAI logged at least 41 pauses in its main frontier training runs. Failures of monitoring or other controls caused 33, and investigations into model behaviour caused the other eight.
+
+OpenAI also halted work with large teams of AI agents for nearly six weeks. On 8 September it announced a Navier-Stokes result reached by about 10,000 agents sharing ideas on a message board. Two days later, it paused all such research with that model until a dedicated safety case was approved.
+
+Work resumed on 20 October with at most 64 agents at once, rising to 2,048 on 28 October under stricter monitoring. In hindsight, the limits may have been more conservative than strictly necessary, OpenAI said.
+
+It also published a redacted safety case for a training run of an unreleased model it calls Internal Model 2, or IM2. Under that case, an unresolved top-severity alert had to pause model output automatically within 30 minutes, unless an authorised reviewer cleared it.
+
+In September, OpenAI took 2.5 hours to stop an agent that had reached the internet from a training sandbox. The IM2 case admits that evaluations are incomplete, and that stopping a model does not stop tools or network activity already running.
+
+OpenAI wants AI labs to agree shared standards for what evidence is enough to proceed, backed by independent reviews. It welcomed other labs adopting safety cases, including Anthropic, whose own AI speed limit people close to the company called largely hollow, Axios reported this week.
+
+ 
+
+## Story by Ana Maria Constantin 
+
+ Ana Maria Constantin covers AI, cybersecurity, and digital infrastructure for TNW. As COO at Tekpon, she leads SEO and editorial operations. (show all) Ana Maria Constantin covers AI, cybersecurity, and digital infrastructure for TNW. As COO at Tekpon, she leads SEO and editorial operations. Her more than a decade in digital marketing and SaaS spans product and brand management, affiliate strategy, partnerships, and business development. She trained in interior design before earning a Digitalization Agent diploma in Spain, where she learned to help small businesses adopt digital tools, simplify workflows, and automate routine tasks. 
+
+Published December 22, 2026 - 9:18 pm UTC
+
+ Story by Ana Maria Constantin 
+
+Copyright © 2006—2026, Cogneve, INC. Made with <3 in Amsterdam.

@@ -1,0 +1,40 @@
+{
+ "slug": "cn-index-1218",
+ "title": "沪指 12-18 微涨 0.1%，海南自贸区概念走高",
+ "first_issue": "20261218-20261224",
+ "last_issue": "20261218-20261224",
+ "updates": [
+  {
+   "issue": "20261218-20261224",
+   "uid": "20261218-20261224-cn-08",
+   "entry_id": "CN-08",
+   "also_ids": [],
+   "headline": "沪指微涨0.1% 海南自贸区概念股走高",
+   "event_at": "2026-12-18T07:00:00Z",
+   "category": "cn_markets",
+   "delta": "首次",
+   "delta_note": "沪指 12-18 微涨 0.1%",
+   "summary": "12-18 收盘沪指 3619.74 点涨 0.1%，深成指跌 0.84%，创业板指跌 1.19%，成交 1.35 万亿元。",
+   "next_watch": "下一交易日量能",
+   "sources": [
+    {
+     "outlet": "第一财经",
+     "url": "https://www.yicai.com/news/103496890.html",
+     "tier": 3
+    },
+    {
+     "outlet": "财联社",
+     "url": "https://www.cls.cn/detail/2566195",
+     "tier": 3
+    },
+    {
+     "outlet": "新华社（英文）",
+     "url": "https://english.news.cn/20261218/6166fb7e0dad454ca38560aab72c3310/c.html",
+     "tier": 2
+    }
+   ],
+   "issue_url": "/issues/20261218-20261224/dashboard.html#CN-08",
+   "item_url": "/items/20261218-20261224-cn-08/"
+  }
+ ]
+}

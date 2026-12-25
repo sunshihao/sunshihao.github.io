@@ -1,0 +1,40 @@
+{
+ "slug": "starship-flight-16",
+ "title": "星舰 Flight 16 首次完整回收轨道级火箭",
+ "first_issue": "20261218-20261224",
+ "last_issue": "20261218-20261224",
+ "updates": [
+  {
+   "issue": "20261218-20261224",
+   "uid": "20261218-20261224-tech-01",
+   "entry_id": "TECH-01",
+   "also_ids": [],
+   "headline": "星舰Flight 16首次完整回收轨道级火箭，飞船与助推器双捕获",
+   "event_at": "2026-12-22T19:45:00Z",
+   "category": "foreign_tech",
+   "delta": "首次",
+   "delta_note": "星舰首次完整回收飞船与助推器",
+   "summary": "SpaceX 星舰第 16 次试飞中，超重助推器 12-21 被发射塔机械臂捕获，Ship 43 飞船于 12-22 坠返并被捕获，首次完整回收轨道级火箭，同时部署 24 颗 Starlink V3 卫星。",
+   "next_watch": "2027 年初佛罗里达首飞",
+   "sources": [
+    {
+     "outlet": "CBS News",
+     "url": "https://cbsnews.com/news/spacex-launches-starship-to-orbit-in-latest-test-of-worlds-most-powerful-rocket",
+     "tier": 2
+    },
+    {
+     "outlet": "Scientific American",
+     "url": "https://www.scientificamerican.com/article/spacex-catches-the-entire-starship-on-flight-16-sparking-a-new-era-for-spaceflight",
+     "tier": 3
+    },
+    {
+     "outlet": "Space.com",
+     "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-ship-landing-holy-grail-of-rocketry-success",
+     "tier": 3
+    }
+   ],
+   "issue_url": "/issues/20261218-20261224/dashboard.html#TECH-01",
+   "item_url": "/items/20261218-20261224-tech-01/"
+  }
+ ]
+}

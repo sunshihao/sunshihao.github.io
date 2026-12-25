@@ -1,0 +1,40 @@
+{
+ "slug": "shfe-rebar-1224",
+ "title": "上期所螺纹钢 rb2705 12-24 结算 2,975 元/吨",
+ "first_issue": "20261218-20261224",
+ "last_issue": "20261218-20261224",
+ "updates": [
+  {
+   "issue": "20261218-20261224",
+   "uid": "20261218-20261224-fut-09",
+   "entry_id": "FUT-09",
+   "also_ids": [],
+   "headline": "上期所螺纹钢rb2705 12-24结算2,975元/吨 成交94.5万手",
+   "event_at": "2026-12-24T07:00:00Z",
+   "category": "futures",
+   "delta": "首次",
+   "delta_note": "螺纹钢 12-24 结算 2,975 元",
+   "summary": "螺纹钢 rb2705 12-24 收盘 2,958 元/吨、结算 2,975 元/吨，较前结算涨 12 元。",
+   "next_watch": "淡季成交",
+   "sources": [
+    {
+     "outlet": "上海期货交易所（%s 日行情）2026-12-24",
+     "url": "https://www.shfe.com.cn/data/tradedata/future/dailydata/kx20261224.dat",
+     "tier": 1
+    },
+    {
+     "outlet": "上海期货交易所（%s 日行情）2026-12-23",
+     "url": "https://www.shfe.com.cn/data/tradedata/future/dailydata/kx20261223.dat",
+     "tier": 1
+    },
+    {
+     "outlet": "上海期货交易所（%s 日行情）2026-12-18",
+     "url": "https://www.shfe.com.cn/data/tradedata/future/dailydata/kx20261218.dat",
+     "tier": 1
+    }
+   ],
+   "issue_url": "/issues/20261218-20261224/dashboard.html#FUT-09",
+   "item_url": "/items/20261218-20261224-fut-09/"
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+URL: https://www.npr.org/2026/12/21/nx-s1-6087207/congress-nvidia-china-export-control-bill
+TITLE: Here’s what’s in the new bill limiting Nvidia chip sales to China : NPR
+
+# Here’s what’s in the new bill limiting Nvidia chip sales to China : NPR
+URL: https://www.npr.org/2026/12/21/nx-s1-6087207/congress-nvidia-china-export-control-bill
+Published: 2026-12-21
+Author: Maham Javaid
+
+Here’s what’s in the new bill limiting Nvidia chip sales to China : NPR
+
+ Here’s what’s in the new bill limiting Nvidia chip sales to China The legislation clamps down on selling advanced chips to U.S. adversaries, requires location trackers on those chips and restricts the sale of advanced chipmaking equipment. 
+
+# Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill
+
+ December 21, 2026 5:29 PM ET Heard on Morning Edition 
+
+ Maham Javaid 
+
+#### Congress just made it harder to sell Nvidia chips to China. Here’s what’s in the bill
+
+ An Nvidia AI supercomputer is displayed at the Ronald Reagan Building and International Trade Center for Nvidia's GTC developer conference in Washington, DC, on Dec. 1, 2026. Brendan Smialowski/AFP via Getty Images hide caption 
+
+ Brendan Smialowski/AFP via Getty Images 
+
+Congress has taken its first concrete actions in response to the growing scandal involving the artificial intelligence chipmaker Nvidia by tightening the rules that control the sharing of sensitive technology.
+
+After a weekend vote by the Senate, the House voted unanimously on Monday to clamp down on the number and types of chips sold to international customers, to add trackers to those chips and to put restrictions on exporting advanced chipmaking equipment.
+
+### How Nvidia has tried to influence congressional regulation
+
+Sen. Elizabeth Warren, D-Mass. said the bills making up this package have been circulating for a year and a half. She told NPR in an interview that lawmakers were close to approving them when "Jensen Huang and Nvidia came to Washington and somehow managed with their lobbying to kill the bills," referring to the company's past efforts to influence policy and regulation in Washington D.C.
+
+But the effort to put strong controls on exports of advanced AI chips only regained momentum after Huang owned up to multiple affairs, including one with a woman suspected of having links with a Chinese intelligence agency, and admitted to Congress that some of Nvidia's most advanced chips were being diverted to China.
+
+### Lawmakers call Nvidia scandal 'a counterintelligence catastrophe' after hearing
+
+"The Senate passed the strongest package of export controls of all time, including my Overwatch bill, which will stop our best chips from going to China," Sen. Jim Banks, R-Ind., posted on X on Sunday.
+
+The bills were initially added to the annual defense authorization bill. After that legislation was voted down three times this month, lawmakers split the export controls bills into a separate measure known as the Export Controls Modernization Act. 
+
+The bill now heads to President Trump for his signature.
+
+Nvidia did not immediately respond to a request for comment about congressional passage of the new export control bill.
+
+Here's what you need to know about the different elements of the package:
+
+### Bans sales of advanced AI chips to China and other companies 
+
+Exports of the most advanced AI chips to China and other countries of concern are banned under the new law. For less powerful chips, the Commerce Department, which approves the sales of sensitive technologies, must give Congress 15 days notice before approving export licenses.
+
+"[This bill] is about making sure that Congress can have oversight over the administration's own decisions," said Emily Kilcrease, a former deputy assistant U.S. trade representative who is now a senior fellow and director with the bipartisan Center for a New American Security. "They don't trust the administration. They want to make sure that controls are put on and stay on."
+
+The bill limits the sales of the most advanced American chips to U.S. adversaries, including China, Russia, Iran and North Korea for at least 18 months. after which chip thresholds can be adjusted, and requires the Commerce department to notify Congress before export licenses for such sales are made. The law also makes it the Commerce Department's responsibility to make sure chips don't end up in countries of concern.
+
+In the newest version of the bill, a carve out was made for Lenovo, a global tech corporation founded in Beijing that also has a U.S. headquarters, said a congressional staffer who was not authorized to speak publicly about the bill. The carve out does not permit Lenovo to export advanced chips to China.
+
+### Chip tracking technology
+
+The bill also offers a technological solution for chip diversion and smuggling by requiring that a device to track the chip's location be added In the last few weeks, both Commerce Secretary Howard Lutnick and Nvidia's Jensen Huang have endorsed this approach during congressional hearings as a way to ensure that Nvidia chips can't be diverted to China.
+
+### In combative Senate Banking Committee hearing, Lutnick defends his approach to Nvidia
+
+But there are limitations to this technology, said Rakesh Kumar, an electrical and computer engineering professor at the University of Illinois. He is skeptical about trackers on chips which only help once a chip is activated. "Just because you have a tracker on something doesn't mean it can't end up where you don't want it to end up."
+
+### Restrictions on chipmaking equipment and other export controls
+
+The legislation blocks the sale of advanced chipmaking equipment to companies based in China, Russia, Iran, North Korea and other U.S. adversaries and encourages allied countries to do the same.
+
+Kilcrease said there's long been a gap between U.S. export controls on the equipment used to make semiconductors and other countries' rules and that this legislation tries to close that gap by encouraging the Netherlands, Japan and other U.S. allies to stop selling this equipment to China.
+
+The bill also prohibits foreign countries from training their AI models with U.S. models, a process known as distillation. The legislation would allow the federal government to impose export controls and sanctions against foreign companies that attempt to distill their models without permission.
+
+Companies that run afoul of export control rules also face increased civil penalties of up to $1.2 million.
+
+Kilcrease said that new controls could go a long way to addressing chip smuggling and diversion by creating a "chilling effect on the commercial actors that might otherwise get involved," but that it is still tough to completely eliminate chip smuggling.
+
+"This stuff does make a big difference when it comes to the overall AI race," she said, adding that Congress also needs to focus on giving more resources to the Bureau of Industry and Security, the Commerce Department agency that oversees export controls.
+
+Kumar, who has long argued that export controls have backfired, said that after being cut off from Nvidia's hardware, Chinese companies are being forced to build their own AI chips and may be encouraging China to catch up faster with the U.S. technologically. He also said that U.S. restrictions on chip sales to China have also cost American companies access to the Chinese market and made it more difficult for the U.S. to work with China on AI safety.

@@ -1,0 +1,35 @@
+{
+ "slug": "us-china-trade-truce",
+ "title": "美中把贸易休战延长六个月至 2027-07-10",
+ "first_issue": "20261218-20261224",
+ "last_issue": "20261218-20261224",
+ "updates": [
+  {
+   "issue": "20261218-20261224",
+   "uid": "20261218-20261224-fm-01",
+   "entry_id": "FM-01",
+   "also_ids": [],
+   "headline": "美中把贸易休战延长六个月至2027年7月10日",
+   "event_at": "2026-12-23T21:05:00Z",
+   "category": "foreign_markets",
+   "delta": "首次",
+   "delta_note": "美中贸易休战延至 2027-07-10",
+   "summary": "美国财长 Bessent 与贸易代表 Greer 12-23 联合宣布，把原定 2027-01-10 到期的美中贸易休战再延六个月至 2027-07-10。",
+   "next_watch": "延期后关税与稀土条款的执行",
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
+     "tier": 2
+    },
+    {
+     "outlet": "POLITICO",
+     "url": "https://www.politico.com/news/2026/12/23/us-china-agree-to-six-month-extension-of-trade-truce-01227067",
+     "tier": 3
+    }
+   ],
+   "issue_url": "/issues/20261218-20261224/dashboard.html#FM-01",
+   "item_url": "/items/20261218-20261224-fm-01/"
+  }
+ ]
+}

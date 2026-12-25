@@ -1,0 +1,35 @@
+{
+ "slug": "us-ndaa-senate-stall",
+ "title": "参院 56-42 未推进国防授权法案，65 年来首次",
+ "first_issue": "20261218-20261224",
+ "last_issue": "20261218-20261224",
+ "updates": [
+  {
+   "issue": "20261218-20261224",
+   "uid": "20261218-20261224-fp-03",
+   "entry_id": "FP-03",
+   "also_ids": [],
+   "headline": "参院56-42未推进国防授权法案 65年首次",
+   "event_at": "2026-12-20T06:00:00Z",
+   "category": "foreign_politics",
+   "delta": "首次",
+   "delta_note": "参院未推进 NDAA，65 年来首次",
+   "summary": "参院 12-20 凌晨以 56 对 42 未能推进约 1 万亿美元国防政策法案，未达 60 票门槛，终结 65 年连续通过纪录；民主党要求附加对伊动武限制条款。",
+   "next_watch": "新一届国会是否重提 NDAA",
+   "sources": [
+    {
+     "outlet": "AP",
+     "url": "https://apnews.com/article/senate-approve-defense-bill-ndaa-iran-war-a05558a7b161da1850f05771858df0cc",
+     "tier": 2
+    },
+    {
+     "outlet": "Politico",
+     "url": "https://www.politico.com/news/2026/12/20/senate-dems-block-last-minute-push-to-pass-pentagon-bill-01222117",
+     "tier": 3
+    }
+   ],
+   "issue_url": "/issues/20261218-20261224/dashboard.html#FP-03",
+   "item_url": "/items/20261218-20261224-fp-03/"
+  }
+ ]
+}

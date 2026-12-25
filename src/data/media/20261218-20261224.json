@@ -1,0 +1,74 @@
+{
+ "issue": "20261218-20261224",
+ "issue_no": 9,
+ "date": "2026-12-25",
+ "stats": "精选 21 条",
+ "audit_stats": "60 条 · 6 类 · T1/T2 100% · 89 家媒体 · 127 个来源链接",
+ "summary": "国会两院通过芯片出口管制法案，特朗普称对是否签署「走着瞧」，中国警告反制；欧洲领导人呼吁延长俄乌圣诞停火，克宫称未讨论。",
+ "storage": "assets/img/20261218-20261224/；封面固定 hero.jpg，其余 card-<类目>.svg；每张图在此登记 credit / link / caption；HTML 内一律相对路径，禁止热链。",
+ "hero": {
+  "src": "assets/img/20261218-20261224/hero.jpg",
+  "credit": "Getty Images / CNBC",
+  "link": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
+  "caption": "特朗普在活动上讲话（资料照片）"
+ },
+ "gallery": [],
+ "sections": {
+  "政治": {
+   "type": "numcard",
+   "big": "331",
+   "unit": "票",
+   "label": "众院通过芯片出口管制法案的赞成票",
+   "note": "众院 12 月 21 日以 331 票赞成、0 票反对通过《出口管制现代化法案》，法案已送交总统。",
+   "src": "assets/img/20261218-20261224/card-politics.svg",
+   "credit": "见闻周刊自产 SVG",
+   "link": "https://clerk.house.gov/Votes/2026382",
+   "caption": "331 票赞成通过芯片管制法案"
+  },
+  "财经": {
+   "type": "numcard",
+   "big": "1.5",
+   "unit": "%",
+   "label": "日本央行政策利率目标",
+   "note": "日本央行 12 月 18 日把无担保隔夜拆借利率诱导目标定在 1.5% 左右，为 31 年高位。",
+   "src": "assets/img/20261218-20261224/card-fm.svg",
+   "credit": "见闻周刊自产 SVG",
+   "link": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf",
+   "caption": "政策利率升至 1.5%"
+  },
+  "科技": {
+   "type": "numcard",
+   "big": "24",
+   "unit": "颗",
+   "label": "星舰 Flight 16 部署的 Starlink V3 卫星",
+   "note": "星舰第 16 次试飞首次完整回收轨道级火箭，本次飞行部署了 24 颗 Starlink V3 卫星。",
+   "src": "assets/img/20261218-20261224/card-tech.svg",
+   "credit": "见闻周刊自产 SVG",
+   "link": "https://cbsnews.com/news/spacex-launches-starship-to-orbit-in-latest-test-of-worlds-most-powerful-rocket",
+   "caption": "星舰部署 24 颗 Starlink V3 卫星"
+  },
+  "AI": {
+   "type": "numcard",
+   "big": "57.6",
+   "unit": "%",
+   "label": "Claude Opus 5.6 的 FrontierCode 2.0 得分",
+   "note": "Anthropic 12 月 21 日发布 Claude Opus 5.6 与 Sonnet 5.6，Opus 在 FrontierCode 2.0 Main 得 57.6%。",
+   "src": "assets/img/20261218-20261224/card-ai.svg",
+   "credit": "见闻周刊自产 SVG",
+   "link": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "caption": "Opus 5.6 基准得分 57.6%"
+  },
+  "国内股市": {
+   "type": "numcard",
+   "big": "3.00",
+   "unit": "%",
+   "label": "1 年期贷款市场报价利率（LPR）",
+   "note": "12 月 LPR 报价：1 年期 3.0%、5 年期以上 3.5%，连续 19 个月未调整。",
+   "src": "assets/img/20261218-20261224/card-cn.svg",
+   "credit": "见闻周刊自产 SVG",
+   "link": "https://www.chinamoney.org.cn/chinese/rdgz/20261221/3469364.html",
+   "caption": "1 年期 LPR 报 3.0%"
+  }
+ },
+ "quotes_page": "quotes.html"
+}

@@ -1,0 +1,40 @@
+{
+ "slug": "cn-index-1224",
+ "title": "沪指 12-24 涨 0.14%，人形机器人产业链领涨",
+ "first_issue": "20261218-20261224",
+ "last_issue": "20261218-20261224",
+ "updates": [
+  {
+   "issue": "20261218-20261224",
+   "uid": "20261218-20261224-cn-02",
+   "entry_id": "CN-02",
+   "also_ids": [],
+   "headline": "A股成交缩至1.2万亿 人形机器人产业链领涨",
+   "event_at": "2026-12-24T07:00:00Z",
+   "category": "cn_markets",
+   "delta": "首次",
+   "delta_note": "沪指 12-24 涨 0.14%",
+   "summary": "12-24 收盘沪指 3583.72 点涨 0.14%，成交 1.2 万亿元刷新年内新低，人形机器人概念三十余只涨停。",
+   "next_watch": "节前量能与机器人题材",
+   "sources": [
+    {
+     "outlet": "第一财经",
+     "url": "https://www.yicai.com/brief/103505225.html",
+     "tier": 3
+    },
+    {
+     "outlet": "财联社",
+     "url": "https://www.cls.cn/detail/2571689",
+     "tier": 3
+    },
+    {
+     "outlet": "新华社（英文）",
+     "url": "https://english.news.cn/20261224/db9009a258544d76aa9aab02e2ec565e/c.html",
+     "tier": 2
+    }
+   ],
+   "issue_url": "/issues/20261218-20261224/dashboard.html#CN-02",
+   "item_url": "/items/20261218-20261224-cn-02/"
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "slug": "japan-defense-industrial-base",
+ "title": "日本内阁通过首份《防务产业基盘战略》",
+ "first_issue": "20261218-20261224",
+ "last_issue": "20261218-20261224",
+ "updates": [
+  {
+   "issue": "20261218-20261224",
+   "uid": "20261218-20261224-tech-03",
+   "entry_id": "TECH-03",
+   "also_ids": [],
+   "headline": "日本内阁通过首份防务产业基盘战略，设300人机构促出口",
+   "event_at": "2026-12-18T04:00:00Z",
+   "category": "foreign_tech",
+   "delta": "首次",
+   "delta_note": "日本首份防务产业基盘战略",
+   "summary": "日本内阁 12-18 通过修订的三份安保文件并首次制定《防务产业基盘战略》，设 300 人新机构、推动出口导向，2027—2031 财年防卫费 66 万亿日元。",
+   "next_watch": "2027 财年预算与装备出口落地",
+   "sources": [
+    {
+     "outlet": "USNI News",
+     "url": "https://news.usni.org/2026/12/23/japan-revises-security-strategies-introduces-industrial-base-strategy",
+     "tier": 3
+    },
+    {
+     "outlet": "Japan Ministry of Defense / METI",
+     "url": "https://www.mod.go.jp/atla/soubiseisaku/boueisangyou_strategy/dibs_ol_202612_en.pdf",
+     "tier": 1
+    }
+   ],
+   "issue_url": "/issues/20261218-20261224/dashboard.html#TECH-03",
+   "item_url": "/items/20261218-20261224-tech-03/"
+  }
+ ]
+}

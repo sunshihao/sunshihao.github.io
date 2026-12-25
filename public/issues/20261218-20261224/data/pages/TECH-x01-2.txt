@@ -1,0 +1,54 @@
+# House unanimously passes chip export control package after Nvidia chip-smuggling hearings - ABC News
+URL: https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252
+Published: 2026-12-21
+Author: John Parkinson, Nicholas Kerr
+
+House unanimously passes chip export control package after Nvidia chip-smuggling hearings - ABC News
+
+# House unanimously passes chip export control package after Nvidia chip-smuggling hearings
+
+The bill passed the Senate but whether Trump will sign it is in question.
+
+The U.S. Capitol stands, December 19, 2026, in Washington. Tom Brenner/Getty Images
+
+By John Parkinson and Nicholas Kerr
+
+December 21, 2026, 6:18 PM
+
+The House of Representatives on Monday afternoon unanimously passed the Export Controls Modernization Act, clearing the measure unanimously by a bipartisan vote of 331-0.
+
+Only 331 House members returned to Washington to vote on the measure and the turnout was nearly an even split: 166 Republicans and 165 Democrats while 101 lawmakers skipped the vote.
+
+The Senate unanimously passed the bill early Sunday and it now heads to President Donald Trump's desk, where its future remains uncertain.
+
+The U.S. Capitol stands, December 19, 2026, in Washington. Tom Brenner/Getty Images
+
+The White House did not respond to questions about whether Trump would sign the bill, though he told ABC News earlier this month that the White House was "studying" chip export controls moving through Congress.
+
+The package largely matches the stalled National Defense Authorization Act provisions and includes elements from several previously separate bills, including the AI OVERWATCH Act, the MATCH Act, and the Chip Security Act. 
+
+The legislation would create two tiers of chips based on performance metrics established by Congress: "restricted," which would include Nvidia's advanced Blackwell chips, and "covered," which includes the older Nvidia H200 chips, according to Nvidia's published specifications and a draft of the bill obtained by ABC News. 
+
+The Commerce Department would be barred from issuing export licenses for restricted chips to companies inside China and could issue licenses for covered chips with 15 days' notice to Congress.
+
+Unlike in the bill text of the NDAA that Congress failed to advance early Sunday morning, the new legislation would allow the department to theoretically approve some sales of restricted and covered chips to Chinese companies outside China.
+
+The bill has additional elements including cracking down on Chinese companies renting advanced U.S. chips via cloud providers, mandating that Commerce require tracking for all advanced AI data center chips being shipped to any foreign country and requiring the government to identify foreign actors that attempt to copy American AI models on an industrial scale.
+
+The House's vote comes less than a week after Commerce Secretary Howard Lutnick's testimony before the Senate Banking Committee, which drew bipartisan criticism over his department's enforcement of export controls amid an investigation into the Singapore-based Megaspeed, which was blacklisted by Commerce last month over concerns it diverted advanced Nvidia chips to China.
+
+The Senate's passage of the chip export control package drew praise from both sides of the aisle on Sunday, including from Republican Sen. Tom Cotton, the chairman of the Senate Intelligence Committee who sponsored the original bipartisan Chip Security Act.
+
+Commerce Secretary Howard Lutnick appears before the Senate Banking Committee at the Capitol in Washington, Dec. 17, 2026. Finn Gomez/Getty Images
+
+"By strengthening export enforcement, my bill would ensure our most advanced chips don't end up in the hands of America's enemies. I'm pleased the Chip Security Act passed the Senate and look forward to it becoming law," Cotton said in a statement.
+
+Democratic Sen. Elizabeth Warren similarly commended the bill, calling it a "good step forward to protect America's economic and national security," in a social media post. 
+
+Republican Sen. John Kennedy told CBS News on Sunday that the bill contained "some good laws" but warned that "they've got to be enforced and they're not being enforced."
+
+"Fifty percent of the compute by the Communist Party of China is based on Nvidia advanced chips. And they use those chips to develop the most sophisticated weapons imaginable," Kennedy said.
+
+"We're trying to find out who's responsible. But the export controls, the ban on these chips, they're not being enforced," he added, pointing specifically to the Commerce Department and Lutnick.
+
+© 2026 ABC News

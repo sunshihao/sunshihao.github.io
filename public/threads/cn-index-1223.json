@@ -1,0 +1,40 @@
+{
+ "slug": "cn-index-1223",
+ "title": "沪指 12-23 跌 0.68%，AI 硬件链重挫",
+ "first_issue": "20261218-20261224",
+ "last_issue": "20261218-20261224",
+ "updates": [
+  {
+   "issue": "20261218-20261224",
+   "uid": "20261218-20261224-cn-03",
+   "entry_id": "CN-03",
+   "also_ids": [],
+   "headline": "A股缩量普跌 沪指跌0.68% AI硬件链重挫",
+   "event_at": "2026-12-23T07:00:00Z",
+   "category": "cn_markets",
+   "delta": "首次",
+   "delta_note": "沪指 12-23 跌 0.68%",
+   "summary": "12-23 收盘沪指 3578.63 点跌 0.68%，创业板指跌 2.52%，沪深北三市成交 13190 亿元。",
+   "next_watch": "指数能否守住前低",
+   "sources": [
+    {
+     "outlet": "上海证券报·中国证券网",
+     "url": "https://www.cnstock.com/commonDetail/846470",
+     "tier": 3
+    },
+    {
+     "outlet": "财联社",
+     "url": "https://www.cls.cn/detail/2570534",
+     "tier": 3
+    },
+    {
+     "outlet": "新华社（英文）",
+     "url": "https://english.news.cn/20261223/c1e75acc8f034590b602c629f62176ea/c.html",
+     "tier": 2
+    }
+   ],
+   "issue_url": "/issues/20261218-20261224/dashboard.html#CN-03",
+   "item_url": "/items/20261218-20261224-cn-03/"
+  }
+ ]
+}

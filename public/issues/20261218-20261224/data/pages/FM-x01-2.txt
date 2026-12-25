@@ -1,0 +1,361 @@
+# Stock market news for Dec. 22, 2026
+URL: https://www.cnbc.com/2026/12/21/stock-market-today-live-updates.html
+Published: 2026-12-21
+Author: Sean Conlon, Hugh Leask, Jenny Lee, Tanaya Macheel
+
+Stock market news for Dec. 22, 2026
+
+Updated Tue, Dec 22 2026 4:21 PM EST
+
+# Nasdaq drops 1% to end four-day rally as chips sell off on export restrictions measure
+
+Sean Conlon
+
+Hugh Leask
+
+Jenny Lee
+
+Tanaya Macheel
+
+Traders work at the New York Stock Exchange, Dec. 22, 2026. NYSE
+
+The Nasdaq Composite Add To Watchlist fell on Tuesday and snapped a four-day winning streak as investors moved out of chip stocks amid concerns over export restrictions.
+
+The tech-heavy Nasdaq slumped 1.08% to end at 24,745.98. The S&P 500 Add To Watchlist lost 0.42% to close at 7,318.07, while the Dow Jones Industrial Average Add To Watchlist was down 18.6 points, or 0.04%, to 49,781.23.
+
+Chip stocks moved lower after their recent gains, with the VanEck Semiconductor ETF (SMH) Add To Watchlist shedding 4%. Advanced Micro Devices Add To Watchlist fell more than 5%, while Intel Add To Watchlist was down nearly 4%. Broadcom Add To Watchlist declined more than 2%, and Micron Technology Add To Watchlist dropped around 3%. Qualcomm Add To Watchlist pulled back 2%.
+
+Nvidia Add To Watchlist shares were also under pressure, sliding 4%. On Tuesday, S&P Global ratings cut the chipmaker's long-term credit rating to AA- from AA, saying that "potential export-control violations and ongoing investigations pose downside credit risks." It also noted "deficiencies in executive oversight."
+
+Chip stocks' retreat comes after the Senate over the weekend unanimously approved legislation aimed at curbing China's access to advanced American artificial intelligence technology. Then, on Monday, the House passed the package of chip export control bills, which now heads to President Donald Trump's desk.
+
+The legislation "could shrink the [Total Addressable Market] for US pick-and-shovel companies, create a compute glut (as data centers are forced to sever ties with mainland customers, and ratchet up trade tensions with China," said Vital Knowledge's Adam Crisafulli.
+
+Investors are now looking ahead to Wednesday's personal consumption expenditures price index report for clues on the Federal Reserve's next monetary policy move. Central bankers are widely expected to hike rates by a quarter percentage point in January, bringing the Fed funds target range to 4.25% to 4.5%.
+
+Traders' concerns surrounding AI valuations and the prospect of higher interest rates are key headwinds for the market after the four-day rally. While Horizon Investments' Scott Ladner still has not ruled out the possibility of a Santa Claus rally within the last five trading days this year and the first two in 2027, it's definitely not a base-case scenario, he said.
+
+"This fourth quarter has been a lot about the market trying to deal with inflection points, and markets hate inflection points," the chief investment officer said, pointing to a moderation in the pace of growth in capital expenditures as a key example.
+
+"We're going through the process of price discovery right now," he continued. "It's going to be sloppy."
+
+The major averages are coming off of a winning session, fueled by a rally in tech stocks. The blue-chip Dow rose more than 200 points, or 0.5%. The S&P 500 jumped about 0.7%, and the tech-heavy Nasdaq gained 0.5%.
+
+Tue, Dec 22 2026 4:08 PM EST
+
+## Stocks end in the red
+
+U.S. equities ended Tuesday's session with losses.
+
+The S&P 500 declined 0.42% to finish at 7,318.07, while the Nasdaq Composite moved down 1.08% to 24,745.98. The Dow Jones Industrial Average lost 18.60 points, or 0.04%, to close at 49,781.23.
+
+— Sean Conlon
+
+Tue, Dec 22 2026 3:43 PM EST
+
+## Holiday spending is slowing ahead of Christmas, Wolfe says
+
+People visit a store at Bryan Park decorated for Christmas on December 2, 2026, in New York City. 
+
+KHemaz | Getty Images News | Getty Images
+
+Consumer spending has cooled in the final stretch before Christmas, according to Wolfe Research's analysis of credit card data.
+
+"Card data has slowed into year-end, but hasn't fallen 'off a cliff,'" according to Wolfe.
+
+The firm expects an extra shopping day between Super Saturday and Christmas this year to help lift last-minute sales. Its visits to more than 50 stores across Chicago and Dallas-Fort Worth also showed retailers stepping up promotions. 
+
+"Weather is the wildcard as warmer temperatures and major storms could weigh on final demand, particularly in cold-weather categories," Wolfe notes.
+
+— Deena Zaidi
+
+Tue, Dec 22 2026 3:12 PM EST
+
+## Five Below’s squishy toy craze could lose steam in 2027, Wolfe says
+
+A Five Below store in Denver, Colorado, US, on Wednesday, Aug. 26, 2026. 
+
+Chet Strange | Bloomberg | Getty Images
+
+Wolfe Research is growing more cautious on Five Below Add To Watchlist heading into 2027, citing rising inventory, slowing new customer growth and mounting competition in squishy toys.
+
+"Our latest store checks suggest that inventory is building and new customer growth has downticked. New competitors are emerging as squish availability improves across retail, reducing FIVE's edge," Wolfe's senior research analyst Spencer Hanus wrote Tuesday.
+
+Hanus estimates the toy craze and the extra traffic it generates account for roughly $2.50 in earnings per share.
+
+— Deena Zaidi
+
+Tue, Dec 22 2026 2:49 PM EST
+
+## BTIG thinks the rally may lose steam
+
+BTIG's chief market technician Jonathan Krinsky thinks that the risk/reward in the market remains poor, and that the market's recent rally may have run out of steam. 
+
+"We are still using ~7400 as a level that we don't expect to be exceeded," Krinsky wrote in a Tuesday note, referring to levels of the S&P 500 Add To Watchlist. "However, given the current environment, even a break above 7400 should not be construed as the be-all and end-all, and downside has been invalidated."
+
+Limiting the room higher for the market is the Federal Reserve, which Krinsky believes won't deviate from its path of raising rates to fight inflation. He comes to that conclusion based on 1-year inflation expectations remaining near multi-year highs. 
+
+While the S&P 500 neared 7,400 on Monday — closing at 7,349.16, up more than 6.5% over four sessions — it retreated in afternoon trading Tuesday to around 7,300, even breaking below that level at its low of the day.
+
+S&P 500 1-month. 
+
+— Davis Giangiulio
+
+Tue, Dec 22 2026 2:17 PM EST
+
+## Disney is 'AI safe' business, says Morgan Stanley
+
+Walt Disney Co. signage on the floor the New York Stock Exchange (NYSE) in New York, US, on Monday, Feb. 2, 2026. 
+
+Michael Nagle | Bloomberg | Getty Images
+
+Morgan Stanley is expecting a strong first half of 2027 for Disney Add To Watchlist. The firm reiterated its overweight rating and $153 price target, which implies 17% upside from Monday's close. 
+
+"Disney represents a rare AI-safe, quality cyclical w/ a strong catalyst path and clear momentum across the business," analyst Sean Diffley said in a note Monday. "We see a path to ~18-20x adj EPS [earnings per share] w/ Doomsday over-riding mixed reviews and lots to look fwd to in 2027 incl Ice Age & the Super Bowl in Feb and Starfighter & the Investor Day in May."
+
+While "Avengers: Doomsday" didn't meet Morgan Stanley's box office expectations, the box office is a small percentage of the entertainment company's revenues, he said. Plus, the Avengers franchise will be further monetized on Disney+ and the parks business, he added.
+
+— Michelle Fox
+
+Tue, Dec 22 2026 1:38 PM EST
+
+## iShares Semiconductor ETF moves more than 5% for 38th time this year
+
+The iShares Semiconductor ETF Add To Watchlist is falling more than 5% Tuesday, the 38th time this year that the $44.5 billion exchange-traded fund has moved more than 5%, according to the the Jefferies Trading desk.
+
+SOXX volatility has increased dramatically this year, Jefferies noted. Last year, the ETF moved more than 5% only nine times, and in 2024 only eight times. In data going back to 2018, the other peak years for the semiconductor ETF to move more than 5%, were 17 times in 2022 — the year ChatGPT was introduced — and 16 times in 2020 — the year of the Covid lockdown.
+
+The SOXX ETF in 2026
+
+— Scott Schnipper and Tom Rotunno
+
+Tue, Dec 22 2026 12:34 PM EST
+
+## S&P cuts Nvidia credit rating
+
+Vendors and visitors are seen in the NVIDIA area at the Chinese International Supply Chain Expo (CISCE) on June 26, 2026 in Beijing, China.
+
+Kevin Frayer | Getty Images News | Getty Images
+
+Nvidia's long-term credit rating was lowered by one notch to "AA-" from "AA" by S&P Global ratings on Tuesday.
+
+"NVIDIA's business and financial fundamentals remain strong but potential export-control violations and ongoing investigations pose downside credit risks," S&P said in the report.
+
+"The negative outlook reflects the evolving nature of recent developments and the potential for a downgrade if further assessment, or findings from ongoing investigations and related disclosures, indicates that NVIDIA's reputation or business prospects have been materially impaired," it added.
+
+Read more here.
+
+— Michelle Fox
+
+Tue, Dec 22 2026 11:28 AM EST
+
+## Welltower is the only S&P 500 stock to hit fresh high
+
+Cheng Xin | Getty Images
+
+Welltower Add To Watchlist was the only stock in the S&P 500 to reach a fresh high on Tuesday, as traders bid up the developer of senior housing communities. 
+
+It was recently named a "best stock" by investor Josh Brown, who called the healthcare real estate investment trust (REIT) a "perfect combination" of secular growth and defensiveness. 
+
+Shares have already outperformed this year, surging 39% in 2026, and rallying 12% just in the last three months. On Tuesday, the stock was last up a little more than 1%. 
+
+Welltower, 1-day
+
+Tue, Dec 22 2026 10:34 AM EST
+
+## Cybersecurity ETFs outperform this month
+
+Multiple cybersecurity funds are outperforming in December.
+
+After hitting all-time highs on Monday, the Global X Cybersecurity ETF (BUG) Add To Watchlist, the Amplify Cybersecurity ETF (HACK) Add To Watchlist and the First Trust NASDAQ Cybersecurity ETF (CIBR) Add To Watchlist are all higher by at least 15% month to date.
+
+Meanwhile, the S&P 500 Add To Watchlist is down 0.4% in December, while the Nasdaq-100 Add To Watchlist is up more than 1%.
+
+BUG, month-to-date
+
+— Sean Conlon and Gina Francolla
+
+Tue, Dec 22 2026 10:14 AM EST
+
+## Consumer confidence misses expectations
+
+Shoppers carry Hollister and Victoria's Secret bags at the Broadway Plaza shopping center in Walnut Creek, California, US, on Tuesday, Dec. 15, 2026. 
+
+David Paul Morris | Bloomberg | Getty Images
+
+U.S. consumer confidence weakened in December.
+
+The Conference Board's monthly survey posted a reading of 92.2. That was down from the 102.4 seen in November and below the 103.3 that economists polled by Dow Jones had expected.
+
+— Sean Conlon
+
+Tue, Dec 22 2026 9:34 AM EST
+
+## S&P 500, Nasdaq open lower
+
+The S&P 500 and Nasdaq Composite began Tuesday's session in the red.
+
+The broad market index fell 0.5% just after 9:30 a.m. ET, while the tech-heavy Nasdaq declined 1.2%.
+
+However, the Dow Jones Industrial Average added 45 points, or 0.1%.
+
+— Sean Conlon
+
+Tue, Dec 22 2026 9:13 AM EST
+
+## Where equity futures stand just before market open
+
+Here's how U.S. equity futures are faring with less than 30 minutes to go before the opening bell:
+
+- S&P 500 futures Add To Watchlist: down 0.4%.
+- Nasdaq-100 futures Add To Watchlist: down about 1.2%.
+- Dow Jones Industrial Average futures Add To Watchlist: up 30 points, or about 0.1%.
+
+— Sean Conlon
+
+Tue, Dec 22 2026 8:36 AM EST
+
+## Lam Research, Amrize and Nvidia among the stocks making premarket moves
+
+- Data center-related stocks: The group sank early Tuesday as the U.S. moved to close a loophole that allows Chinese companies to access U.S.-based AI data centers. In testimony last week before a Senate panel, Secretary of Commerce Howard Lutnick signaled the department is now moving to close the loophole. Semiconductor equipment maker Lam Research Add To Watchlist fell 6.3% and Coherent Add To Watchlist, a maker of lasers, transceivers and other optical devices used in data centers, is retreating nearly 8% premarket Tuesday.
+- Amrize: The Chicago-based building materials maker jumped nearly 6% after Elliott Investment Management disclosed a 3.26% stake on Tuesday.
+- Chips stocks: The group was sharply lower early Tuesday after Congress passed the Export Controls Modernization Act on Monday to limit China's access to advanced semiconductors. Advanced Micro Devices Add To Watchlist slid 5.5%, Nvidia Add To Watchlist fell 5.3%, Marvell Technology Add To Watchlist dropped 6% and Broadcom Add To Watchlist fell 4%.
+
+Check out CNBC's live blog here to read more about the stocks making moves before the bell.
+
+— Paulina Likos
+
+Tue, Dec 22 2026 7:56 AM EST
+
+## Santoli: Four investing themes emerging on Wall Street for 2027
+
+Mike Santoli on the set of CNBC's Fast Money on Dec. 16th, 2026.
+
+Adam Jeffery | CNBC
+
+Here is where investor opinion seems to be clustering:
+
+- "Own the AI adopters for 2027." It's understandable that this is becoming a common refrain. The AI theme has gone through several distinct phases in the past four years: Just own Nvidia, followed by the hyperscaler renaissance, giving way to the semis/AI-infrastructure bottleneck plays, more recently narrowing to cybersecurity software and Anthropic.
+- "Stay up in quality." This goes for equities and bonds, sounding both prudent and attentive to the late-cycle shadows stretching erratically across the investing landscape. A version of this view advocates for big growth stocks, which nearly everyone is noting now trade at a discount to value (depending on which benchmarks are used).
+- "The market reset in valuations and sentiment since the summer is a bullish setup for 2027." It's hard to disagree forcefully with the valuation reset part; the debate is over whether it's unwarranted.
+- "Peak hawkishness is near." Since the December Fed rate hike and the committee's raised outlook for further tightening action in 2027, commentators have been eager to call the timing and circumstances around the moment of maximum hawkishness.
+
+Read more of the latest Market Memo here.
+
+— Michael Santoli
+
+Tue, Dec 22 2026 5:32 AM EST
+
+## 10-year yield remains above 5% as investors look ahead to a key inflation gauge
+
+Traders work on the floor of the New York Stock Exchange (NYSE) in New York, US, on Monday, Dec. 21, 2026. 
+
+Michael Nagle | Bloomberg | Getty Images
+
+U.S. Treasury yields were little changed on Tuesday as investors looked ahead to a key inflation gauge amid a holiday-shortened trading week.
+
+The 10-year Treasury yield held steady, trading just above 5%. The 30-year Treasury bond was down less than a basis point at 5.393%, after rising to 5.403% on Monday. The 2-year Treasury note yield was up less than a basis point to 4.854%.
+
+One basis point is equal to 0.01%, and yields and prices move in opposite directions.
+
+10-year yield remains above 5% as investors look ahead to a key inflation gauge
+
+Tue, Dec 22 2026 3:14 AM EST
+
+## European markets open Tuesday's session in the green
+
+European stocks opened Tuesday's session in positive territory, with the Stoxx 600 Add To Watchlist benchmark advancing 0.65% shortly after 8:10 a.m. in London (3:10 a.m. E.T.). 
+
+Autos and parts led the region's sectors, adding 1.43%, while insurance stocks gained 1.39% in early dealmaking. Banks and media stocks were also up more than 1% following the opening bell.
+
+Technology names were the sole laggard, dipping 1.13%.
+
+Meanwhile, the continent's main benchmarks all traded higher. The French CAC 40 Add To Watchlist added 0.90%, followed closely by the German DAX Add To Watchlist, rising 0.85%, while the Italian FTSE MIB Add To Watchlist added 0.84%.
+
+The U.K. FTSE 100 Add To Watchlist was up 0.50%.
+
+— Hugh Leask
+
+Tue, Dec 22 2026 2:33 AM EST
+
+## South Korean stocks lead losses as Asia-Pacific markets end mixed 
+
+Asia-Pacific markets ended mixed Tuesday, with South Korean stocks leading losses in the region.
+
+Japan's Nikkei 225 fell 0.69% to close at 61,013.60, while the Topix climbed 0.30% to 3,921.51.
+
+South Korea's Kospi shed 2.21% to close at 5,173.41, while the small-cap Kosdaq fell 1.97% to 744.27.
+
+Australia's S&P/ASX 200 closed at 8,890.60.
+
+Mainland China's CSI 300 fell 0.78% to 3,956.55, while Hong Kong's Hang Seng Index was flat in its final hour of trading.
+
+— Jenny Lee
+
+Tue, Dec 22 2026 2:35 AM EST
+
+## Dutch chip giant warns MATCH Act could exacerbate shortages
+
+The ASML Holding NV headquarters in Veldhoven, Netherlands, on Nov. 14, 2025.
+
+Bloomberg | Bloomberg | Getty Images
+
+Dutch chipmaker ASML Add To Watchlist has warned that the MATCH Act could disrupt global supply chains, and impact its ability to meet servicing obligations in China.
+
+In a statement, ASML said it is reviewing the impact of the export curbs, passed by U.S. congress on Monday, on its customers.
+
+"Overall we remain concerned that the MATCH Act could weaken ASML's ability to fulfill servicing obligations in China, putting our intellectual property and expertise at risk, and potentially accelerate the development of alternatives," the semiconductor giant said. 
+
+"We are equally concerned that the Act could further disrupt global semiconductor supply chains, exacerbating existing shortages and affecting companies and industries across the United States, Europe and other economies."
+
+ASML said it still plans to increase capacity for DUV immersion in 2027 by 30% and will explore ramping up capacity for 2028 beyond the 30% increase previously communicated.
+
+— Hugh Leask
+
+Mon, Dec 21 2026 11:30 PM EST
+
+## South Korean chip stocks lead declines as Asian tech names fall
+
+Shares of South Korean chipmakers fell sharply Tuesday after the U.S. House of Representatives passed legislation aimed at tightening export controls on advanced AI chips on Monday, following Senate approval. 
+
+Samsung Electronics fell 3.34%, while memory chipmaker SK Hynix and semiconductor equipment maker Hanmi Semiconductor dropped 5.17% and 4.84%, respectively
+
+South Korean brokerage Mirae Asset Securities said in a Tuesday note that the legislation also includes provisions restricting exports of semiconductor equipment to China by U.S. allies, adding that South Korean semiconductor companies could be affected across the board.
+
+In Japan, semiconductor equipment makers Tokyo Electron Add To Watchlist and Lasertec Add To Watchlist fell 2.83% and 2.11%, respectively, while chipmaker Renesas Electronics Add To Watchlist dropped 2.97%. Tech investment giant SoftBank Group Add To Watchlist slipped 0.6%. 
+
+Taiwan's TSMC Add To Watchlist fell 2.28%.
+
+Chinese tech giants Tencent Add To Watchlist and Alibaba Add To Watchlist were down 0.4% and 2.49%, respectively, in Hong Kong.
+
+— Jenny Lee
+
+Mon, Dec 21 2026 9:54 PM EST
+
+## China's Zhifei Bio falls 7% after ending vaccine partnership with GSK
+
+Shares of Chinese vaccine maker Chongqing Zhifei Biological Products Co Add To Watchlist. fell 7.38% Tuesday, a day after the company announced that it had agreed to end its partnership with British pharmaceutical giant GSK Add To Watchlist, according to a Google translation of the company's filing. 
+
+Zhifei cited changes in the external environment and a reassessment of its business strategy in a filing. The company said it would focus on developing and commercializing its own products to boost revenue.
+
+— Jenny Lee
+
+Mon, Dec 21 2026 7:13 PM EST
+
+## Japan's Nikkei 225, South Korea's Kospi fall at open
+
+Asia-Pacific markets opened mostly lower Tuesday, bucking overnight gains on Wall Street. 
+
+Japan's Nikkei 225 fell 0.23%, while the Topix rose 0.45%. South Korea's Kospi lost 0.61%, and the small-cap Kosdaq declined 0.91%.
+
+Australia's S&P/ASX 200 rose 0.26%.
+
+Mon, Dec 21 2026 6:21 PM EST
+
+## Asia-Pacific markets set to open higher after Wall Street gains
+
+Asia-Pacific markets were set to open higher Tuesday, tracking overnight gains on Wall Street as chipmakers and cybersecurity stocks helped extend a tech-led rebound.
+
+Futures for Japan's Nikkei 225 in Chicago were at 
+
+[Showing characters 0 to 19998. Call web_fetch_exa with this URL and offset=19998 to read more.]

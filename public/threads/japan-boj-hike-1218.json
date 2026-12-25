@@ -1,0 +1,35 @@
+{
+ "slug": "japan-boj-hike-1218",
+ "title": "日本央行 12-18 加息至 1.5%，创 31 年高位",
+ "first_issue": "20261218-20261224",
+ "last_issue": "20261218-20261224",
+ "updates": [
+  {
+   "issue": "20261218-20261224",
+   "uid": "20261218-20261224-fm-02",
+   "entry_id": "FM-02",
+   "also_ids": [],
+   "headline": "日本央行加息至1.5%，创31年高位",
+   "event_at": "2026-12-18T03:00:00Z",
+   "category": "foreign_markets",
+   "delta": "推进",
+   "delta_note": "日本央行加息至 1.5%，31 年高位",
+   "summary": "日本央行 12-18 以 7 比 2 把无担保隔夜拆借利率诱导目标定在 1.5% 左右，自 12 月 21 日生效，为 31 年高位。",
+   "next_watch": "日元与 2027 年 1 月会议",
+   "sources": [
+    {
+     "outlet": "Bank of Japan",
+     "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf",
+     "tier": 1
+    },
+    {
+     "outlet": "AP",
+     "url": "https://apnews.com/article/boj-japan-yen-rate-economy-655a56fd3df89ad97fb37e604f8f859c",
+     "tier": 2
+    }
+   ],
+   "issue_url": "/issues/20261218-20261224/dashboard.html#FM-02",
+   "item_url": "/items/20261218-20261224-fm-02/"
+  }
+ ]
+}

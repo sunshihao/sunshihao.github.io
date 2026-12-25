@@ -1,0 +1,35 @@
+{
+ "slug": "eia-ng-storage-1218",
+ "title": "EIA：截至 12-18 当周天然气库存减少 101 Bcf 至 3,655 Bcf",
+ "first_issue": "20261218-20261224",
+ "last_issue": "20261218-20261224",
+ "updates": [
+  {
+   "issue": "20261218-20261224",
+   "uid": "20261218-20261224-fut-07",
+   "entry_id": "FUT-07",
+   "also_ids": [],
+   "headline": "EIA：截至12月18日当周天然气库存减少101 Bcf至3,655 Bcf",
+   "event_at": "2026-12-23T15:30:00Z",
+   "category": "futures",
+   "delta": "首次",
+   "delta_note": "EIA 库存降 101 Bcf",
+   "summary": "EIA 12-23 发布周度储气报告，截至 12-18 当周库存降至 3,655 Bcf，净减 101 Bcf。",
+   "next_watch": "冬季取暖需求",
+   "sources": [
+    {
+     "outlet": "EIA",
+     "url": "https://www.eia.gov/dnav/ng/ng_stor_wkly_s1_w.htm",
+     "tier": 1
+    },
+    {
+     "outlet": "Natural Gas Intelligence",
+     "url": "https://naturalgasintel.com/news/natural-gas-storage-surplus-widens-despite-seasons-first-triple-digit-pull/",
+     "tier": 3
+    }
+   ],
+   "issue_url": "/issues/20261218-20261224/dashboard.html#FUT-07",
+   "item_url": "/items/20261218-20261224-fut-07/"
+  }
+ ]
+}
