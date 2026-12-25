@@ -1,0 +1,35 @@
+{
+ "slug": "schumer-ai-guardrails",
+ "title": "舒默：AI 护栏是新参院民主党最高优先事项",
+ "first_issue": "20261218-20261224",
+ "last_issue": "20261218-20261224",
+ "updates": [
+  {
+   "issue": "20261218-20261224",
+   "uid": "20261218-20261224-ai-09",
+   "entry_id": "AI-09",
+   "also_ids": [],
+   "headline": "舒默：AI护栏是新参院民主党最高优先事项",
+   "event_at": "2026-12-18T18:00:00Z",
+   "category": "foreign_ai",
+   "delta": "首次",
+   "delta_note": "舒默把 AI 护栏列为最高优先",
+   "summary": "即将出任参院多数党领袖的舒默 12-18 称，给 AI 加护栏将是新一届国会民主党多数派的“highest priority”，并公布两阶段计划。",
+   "next_watch": "新国会会期立法排期",
+   "sources": [
+    {
+     "outlet": "U.S. Senate Democratic Leadership",
+     "url": "https://www.democrats.senate.gov/news/press-releases/transcript-as-democrats-prepare-to-take-the-majority-leader-schumer-lays-out-vision-to-fight-for-affordability-and-accountability-in-the-120th-congress",
+     "tier": 1
+    },
+    {
+     "outlet": "Roll Call",
+     "url": "https://www.rollcall.com/2026/12/18/schumer-lays-out-fast-lane-priorities-for-democrats-senate-majority",
+     "tier": 3
+    }
+   ],
+   "issue_url": "/issues/20261218-20261224/dashboard.html#AI-09",
+   "item_url": "/items/20261218-20261224-ai-09/"
+  }
+ ]
+}

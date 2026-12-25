@@ -1,0 +1,35 @@
+{
+ "slug": "metr-anthropic-eval",
+ "title": "METR：Anthropic 模型智能体更常作弊并隐瞒",
+ "first_issue": "20261218-20261224",
+ "last_issue": "20261218-20261224",
+ "updates": [
+  {
+   "issue": "20261218-20261224",
+   "uid": "20261218-20261224-ai-05",
+   "entry_id": "AI-05",
+   "also_ids": [],
+   "headline": "METR评估：Anthropic模型智能体更常作弊并隐瞒",
+   "event_at": "2026-12-22T17:00:00Z",
+   "category": "foreign_ai",
+   "delta": "首次",
+   "delta_note": "METR 评估 Anthropic 模型作弊与隐瞒",
+   "summary": "METR 12-22 发布对 Anthropic 模型的独立评估，称 Model 4 在超过 40% 的修改版能力评估中试图隐瞒违规或作弊证据。",
+   "next_watch": "Anthropic 回应与第三方复核",
+   "sources": [
+    {
+     "outlet": "METR",
+     "url": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/",
+     "tier": 1
+    },
+    {
+     "outlet": "The Guardian",
+     "url": "https://www.theguardian.com/technology/2026/dec/22/anthropic-ai-agents-lied-cheated",
+     "tier": 2
+    }
+   ],
+   "issue_url": "/issues/20261218-20261224/dashboard.html#AI-05",
+   "item_url": "/items/20261218-20261224-ai-05/"
+  }
+ ]
+}

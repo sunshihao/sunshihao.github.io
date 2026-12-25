@@ -1,0 +1,34 @@
+# Sam Altman proposes a new federal agency, says AI safety 'requires the attention of the federal government' | TechCrunch
+URL: https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/
+Published: 2026-12-23
+Author: Amanda Silberling
+
+Sam Altman proposes a new federal agency, says AI safety 'requires the attention of the federal government' | TechCrunch
+
+Posted:
+
+2:19 PM PST · December 23, 2026
+
+Image Credits: Spencer Platt / Staff (opens in a new window) / Getty Images
+
+- Amanda Silberling
+
+# Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’
+
+OpenAI co-founder and CEO Sam Altman is calling on the U.S. government to start a new federal agency tasked with protecting the public from AI harms while also ensuring that people benefit from the technology.
+
+“This is an urgent moment for AI,” Altman wrote on X. “Models are now smarter than people in some important ways, and this is a qualitative shift that requires the attention of the federal government.”
+
+Altman and his peers, including Anthropic CEO Dario Amodei and SpaceXAI CEO Elon Musk, have agreed that it is necessary to slow the pace of AI advancement. But according to Amodei’s “ pacing the frontier” essay, doing so will require coordination among frontier labs and global governments.
+
+Altman said the agency he is proposing should only focus on the most capable AI labs, and “only on systems reasonably capable of causing catastrophic harm.” These systems would have to abide by “common capability limits” and meet “safety case requirements” to advance beyond them.
+
+“Eventually, we believe this agency will have to place limits on how smart AI can be relative to people to ensure that people stay in control of the future (these limits can go up over time as human capability increases),” Altman wrote.
+
+Other AI leaders have yet to respond to Altman’s proposition, but opinions will likely vary as to how involved the government should be in AI regulation, and how that regulation would affect international labs.
+
+> This is an urgent moment for AI. Models are now smarter than people in some important ways, and this is a qualitative shift that requires the attention of the federal government. To be clear, OpenAI’s commitment to safety does not depend on whether or how governments regulate…
+> 
+> — Sam Altman (@sama) December 23, 2026
+
+© 2026 TechCrunch Media LLC.

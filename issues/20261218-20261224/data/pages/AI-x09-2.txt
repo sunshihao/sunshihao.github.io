@@ -1,0 +1,35 @@
+# China warns of countermeasures if US proceeds with AI export controls passed by Congress
+## China warns of countermeasures if US proceeds with AI export controls passed by Congress
+1 of 3 | The House has approved legislation designed to prevent foreign adversaries from gaining access to American companies’ most advanced computer chips. The vote comes after congressional hearings that examined how advanced chips from Nvidia have made their way into China. (AP video produced by Diego Medrano)
+
+...
+
+[?body=China%20warns%20of%20countermeasures%20if%20US%20proceeds%20with%20AI%20export%20controls%20passed%20by%20Congress%0A%0Ahttps%3A%2F%2Fapnews.com%2Farticle%2Fchina-us-restrictions-chips-ai-nvidia-29ab5417399aa13a38c2d23db64baa0e%3Futm_source%3DEmail%26utm_medium%3Dshare%0A%0AChina%20has%20warned%20of%20possible%20countermeasures%20to%20protect%20its%20companies%20and%20interests%20after%20the%
+20U.S.%20Congress%20passed%20a%20bill%20restricting%20the%20export%20of%20advanced%20computer%20chips%20to%20China.](mailto:?body=China%20warns%20of%20countermeasures%20if%20US%20proceeds%20with%20AI%20export%20controls%20passed%20by%20Congress%0A%0Ahttps%3A%2F%2Fapnews.com%2Farticle%2Fchina-us-restrictions-chips-ai-nvidia-29ab5417399aa13a38c2d23db64baa0e%3Futm_source%3DEmail%26utm_medium%3Dshare%0A
+%0AChina%20has%20warned%20of%20possible%20countermeasures%20to%20protect%20its%20companies%20and%20interests%20after%20the%20U.S.%20Congress%20passed%20a%20bill%20restricting%20the%20export%20of%20advanced%20computer%20chips%20to%20China.)
+* [X](https://twitter.com/intent/tweet?url=https%3A%2F%2Fapnews.com%2Farticle%2Fchina-us-restrictions-chips-ai-nvidia-29ab5417399aa13a38c2d23db64baa0e%3Futm_source%3Dtwitter%26utm_medium%3Dshare&text=China%20warns%20of%20countermeasures%20if%20US%20proceeds%20with%20AI%20export%20controls%20passed%20by%20Congress)
+* LinkedIn
+* [Bluesky](https://bsky.app/intent/compose?text=https%3A%2F%2Fapnews.com%2Farticle%2Fchina-us-restrictions-chips-ai-nvidia-29ab5417399aa13a38c2d23db64baa0e%3Futm_source%3Dbluesky%26utm_medium%3Dshare%26nbsp%3B%3Cbr%3EChina%20warns%20of%20countermeasures%20if%20US%20proceeds%20with%20AI%20export%20controls%20passed%20by%20Congress)
+
+...
+
+BANGKOK (AP) — China warned of possible countermeasures to protect its companies and interests against “frantic” U.S. restrictions on artificial intelligence after Congress on Monday [passed a bill](https://apnews.com/article/chips-china-nvidia-export-controls-c9e2cf6aa5d50855eb8328f43faa74f7) that would ramp up restrictions against China and further curb its access to advanced computer chips.
+China has been rapidly catching up in [artificial intelligence](https://apnews.com/hub/artificial-intelligence) as the United States races to hold on to its AI lead. On Tuesday, Beijing said that the U.S. is “imposing frantic restrictions and barriers on cooperation in technology sectors such as artificial intelligence.”
+“Through suppression and containment, it seeks to secure a fleeting technological monopoly and obstruct the development of AI for the common good, by fostering malicious competition,” China’s Commerce Ministry said in a statement Tuesday.
+The ministry called for the U.S. to back off its course of “overstretching the concept of ‘national security,’” or China would take action to protect its interests.
+The legislative package could require exported advanced U.S. chips to include geographic verification mechanisms and raise penalties for breaches of export controls, among other requirements.
+It would also further curb China’s access to chipmaking equipment made by Dutch semiconductor machine maker ASML, the industry’s leader, which triggered the European Union to [express its regret](https://apnews.com/article/asml-match-act-china-chips-nvidia-semiconductor-ba1fe950c5155986810fb0067e1c94e3) . The legislation now awaits U.S. President Donald Trump’s signature.
+
+...
+
+Trump and other U.S. politicians have repeatedly stressed the importance for the country to lead in AI, but Trump also reportedly has said he is open to [cooperating on chips](https://apnews.com/article/g20-trump-xi-china-chips-lutnick-6a3237aa5d5662e831e13795d972e7eb) with Beijing.
+
+...
+
+The proposed law comes on top of existing U.S. export restrictions that already ban China from directly receiving the world’s most cutting-edge AI chips. The U.S.
+in November also [issued rules](https://apnews.com/article/nvidia-export-controls-chips-china-remote-access-60f868d3bb430b85a8657b27d421096e) effectively restricting entities, including Chinese companies, from gaining access to advanced, remote computing power through third-country data centers using more advanced Nvidia chips, including in Southeast Asia.
+China has [taken action](https://apnews.com/article/china-export-restrictions-ai-chips-solar-us-5ac381c0c6d6628bbea2e0da7d855a5b) in response to previous U.S. measures, restricting exports of certain powerful AI models with specific world-leading capabilities.
+Read More
+Chinese developers training advanced AI models remain reliant on access to Nvidia chips in many cases, analysts say.
+The U.S. government has also moved to further restrict the ability of Chinese AI firms to “distill” from U.S. models and has accused Chinese AI labs of large-scale extraction of capabilities from those models, though Beijing [has dismissed](https://apnews.com/article/us-china-ai-models-anthropic-trump-0f6ca61301630134607551b1dab0d632) those allegations.
+Faced with increased export controls by the U.S., Chinese AI developers could face delays in AI advancements, including new model rollouts, some analysts believe.

@@ -1,0 +1,35 @@
+{
+ "slug": "brent-1223",
+ "title": "布伦特 2 月合约 12-23 结算 90.65 美元，跌 3.46%",
+ "first_issue": "20261218-20261224",
+ "last_issue": "20261218-20261224",
+ "updates": [
+  {
+   "issue": "20261218-20261224",
+   "uid": "20261218-20261224-fut-05",
+   "entry_id": "FUT-05",
+   "also_ids": [],
+   "headline": "特朗普称无立即攻伊计划 布伦特2月合约结算90.65美元跌3.46%",
+   "event_at": "2026-12-23T19:30:00Z",
+   "category": "futures",
+   "delta": "首次",
+   "delta_note": "布伦特 12-23 回落至 90.65 美元",
+   "summary": "特朗普称无立即对伊朗动武计划，ICE 布伦特 2 月合约 12-23 结算 90.65 美元跌 3.25 美元，WTI 结算 81.29 美元。",
+   "next_watch": "EIA 库存与 OPEC+ 反应",
+   "sources": [
+    {
+     "outlet": "CNBC/Reuters",
+     "url": "https://www.cnbc.com/2026/12/23/oil-price-today-wti-brent-hormuz.html",
+     "tier": 2
+    },
+    {
+     "outlet": "Xinhua (via The Star)",
+     "url": "https://www.thestar.com.my/news/world/2026/12/24/crude-futures-settle-lower",
+     "tier": 2
+    }
+   ],
+   "issue_url": "/issues/20261218-20261224/dashboard.html#FUT-05",
+   "item_url": "/items/20261218-20261224-fut-05/"
+  }
+ ]
+}

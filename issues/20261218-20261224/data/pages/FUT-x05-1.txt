@@ -1,0 +1,28 @@
+# Weekly Working Gas in Underground Storage
+URL: https://www.eia.gov/dnav/ng/ng_stor_wkly_s1_w.htm
+
+Weekly Working Gas in Underground Storage
+
+| Weekly Working Gas in Underground Storage |
+| --- |
+| (Billion Cubic Feet) |
+
+Period:
+
+| Download Series History Definitions, Sources & Notes | | | | | | | |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Region | 11/13/26 | 11/20/26 | 11/27/26 | 12/04/26 | 12/11/26 | 12/18/26 | View History |
+| Total Lower 48 States | 3,882 | 3,858 | 3,834 | 3,811 | 3,756 | 3,655 | 2010-2026 |
+| East | 938 | 919 | 915 | 904 | 894 | 872 | 2010-2026 |
+| Midwest | 1,128 | 1,117 | 1,104 | 1,085 | 1,064 | 1,025 | 2010-2026 |
+| Mountain | 265 | 264 | 259 | 256 | 247 | 239 | 2010-2026 |
+| Pacific | 303 | 302 | 299 | 297 | 290 | 281 | 2010-2026 |
+| South Central | 1,248 | 1,256 | 1,257 | 1,269 | 1,260 | 1,238 | 2010-2026 |
+| Salt | 323 | 332 | 341 | 351 | 356 | 356 | 2010-2026 |
+| Nonsalt | 925 | 924 | 916 | 918 | 905 | 882 | 2010-2026 |
+
+| - = No Data Reported; -- = Not Applicable; NA = Not Available; W = Withheld to avoid disclosure of individual company data. |
+| --- |
+| Notes: This table tracks U.S. natural gas inventories held in underground storage facilities. The weekly stocks generally are the volumes of working gas as of the report date. Changes in reported stock levels reflect all events affecting working gas in storage, including injections, withdrawals, and reclassifications between base and working gas, including information on estimated measures of sampling variability for the most current published estimates of weekly stocks and their net changes. See Definitions, Sources, and Notes link above for more information on this table. |
+| Release Date: 12/23/2026 |
+| Next Release Date: 12/31/2026 |

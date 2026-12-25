@@ -1,0 +1,64 @@
+# Chips export package cleared for Trump's signature | Roll Call
+URL: https://rollcall.com/2026/12/21/chips-export-package-cleared-for-trumps-signature/
+Published: 2026-12-21
+Author: Allison Mollenkamp
+
+Chips export package cleared for Trump's signature | Roll Call
+
+## Chips export package cleared for Trump's signature
+
+### Bill combines measures that seek to counter China AI push
+
+ House Foreign Affairs Chairman Brian Mast, R-Fla., talks with reporters outside a meeting of the Republican Study Committee in the Capitol on Sept. 2. (Tom Williams/CQ Roll Call) 
+
+By Allison Mollenkamp 
+
+Posted December 21, 2026 at 6:40pm
+
+An artificial intelligence chip export restrictions package is headed to the president’s desk after the House passed the measure with overwhelming bipartisan support on Monday.
+
+The bill would institute new limits on which advanced chips can be exported and seeks to stop China from getting certain chip manufacturing equipment. It passed the Senate early by unanimous consent Sunday morning. The vote in the House was 331-0.
+
+Introduced by Senate Intelligence Chairman Tom Cotton, R-Ark., the legislation combines several bills that were also included in the now-stalled fiscal 2027 National Defense Authorization Act.
+
+As prospects for the defense measure waned, supporters looked for a new avenue to pass the export controls. They found it in the separate package that was taken up by the House under suspension of the rules, which prohibits amendments and requires a two-thirds majority to pass. 
+
+During floor debate, House Foreign Affairs Chairman Brian Mast, R-Fla., urged support for the bill. is His committee advanced many of its components on a bipartisan basis.
+
+“These export control measures are not designed to punish innovation or undermine American businesses,” Mast said, adding that, “These export controls make sure that China can't buy the best chips, that they can't steal or smuggle them because we know where they go, and that they can't remotely access chips.”
+
+Mast underlined the utility of AI chips for military purposes.
+
+“Make no mistake, China wants these chips,” Mast said. “Yes, they want them for peaceful purposes, but they also want them for very dangerous reasons as well,” including hacking and potentially creating bioweapons.
+
+## ‘Serious compliance failures’
+
+Urgency around chip export controls has increased in recent weeks after Nvidia Corp. CEO Jensen Huang admitted to an affair with a former executive at a Singaporean data center firm. The woman, Alice Huang, is reported to have ties to Chinese intelligence, and her former company, Megaspeed, is alleged to have diverted chips to China.
+
+Incoming House Foreign Affairs chairman and current ranking member Gregory W. Meeks, D-N.Y., said that Jensen Huang’s closed-door testimony before the Foreign Affairs Committee and the Select Committee on the Chinese Communist Party earlier this month “exposed his company's serious compliance failures.”
+
+The bill includes a version of legislation known as the "AI OVERWATCH Act," which would require the Commerce Department’s Bureau of Industry and Security to mandate licenses for the export of certain powerful AI chips to countries of concern.
+
+While a previous version of the bill would have banned exports above a certain performance level, the new language would implement a “presumption of denial” policy for those chips, a more flexible restriction that Commerce could waive.
+
+Meeks called the license requirement, which also requires notification to Congress, a “good start,” though he said he would like to see a full ban on exporting even the lower-level chips to China.
+
+The larger bill also contains a measure known as the "MATCH Act." That legislation would require BIS to work with allied suppliers of semiconductor manufacturing equipment to implement export controls aimed at preventing the equipment from going to China, and subject those firms to new U.S. controls if they did not comply.
+
+U.S. allies "have raised real concerns about being asked to act without enough consultation and without an understanding of their laws," Meeks said. “Those concerns are legitimate, and we must do more to address them."
+
+The MATCH section of the bill also codifies language that would make the export controls apply to remotely accessible chips, closing what critics said was a loophole in Commerce Department policy until an interim rule change last month.
+
+The export control package also contains legislation known as the "Chip Security Act," which would require chip security mechanisms to verify that certain semiconductors aren’t diverted to China. In testimony last week, Commerce Secretary Howard Lutnick said his department plans to implement a similar rule.
+
+The bill also includes a version of a bill Meeks sponsored that would set timelines for the evaluation of export license applications (HR 8289). Another portion of the bill draws from a measure that would establish an export control officer program.
+
+The export control package would also increase civil penalties for specific violations and set a 10-year statute of limitations on prosecutions of certain infractions
+
+Late last week, several AI-safety focused groups wrote to House and Senate leadership urging passage of the Chip Security, MATCH and OVERWATCH bills.
+
+One of those groups was Americans for Responsible Innovation. The nonprofits’ president and CEO, Brad Carson, praised the export control package after it passed the House.
+
+“America’s lead in artificial intelligence is the product of generations of ingenuity, ambition, and investment," Carson said in a statement. "Today, Congress rose to the occasion and took a historic step toward preserving that lead for years to come."
+
+CQ and Roll Call are part of FiscalNote, a leading provider of political and business risk solutions. Copyright 2026 CQ and Roll Call. All rights reserved.

@@ -1,0 +1,35 @@
+{
+ "slug": "iran-un-report",
+ "title": "联合国调查团：伊朗借战事加大对异见镇压",
+ "first_issue": "20261218-20261224",
+ "last_issue": "20261218-20261224",
+ "updates": [
+  {
+   "issue": "20261218-20261224",
+   "uid": "20261218-20261224-fp-04",
+   "entry_id": "FP-04",
+   "also_ids": [],
+   "headline": "联合国调查团：伊朗借战事加大对异见镇压",
+   "event_at": "2026-12-23T12:00:00Z",
+   "category": "foreign_politics",
+   "delta": "首次",
+   "delta_note": "联合国报告伊朗借战事镇压异见",
+   "summary": "联合国伊朗独立国际事实调查团 12-23 警告，伊朗以对外敌对为借口加大镇压，逾 130 人面临死刑。",
+   "next_watch": "普遍管辖权与死刑执行",
+   "sources": [
+    {
+     "outlet": "UN News",
+     "url": "https://news.un.org/feed/view/en/story/2026/12/1169062",
+     "tier": 1
+    },
+    {
+     "outlet": "The National",
+     "url": "https://www.thenationalnews.com/news/gulf/2026/12/24/iran-using-war-as-pretext-to-intensify-crackdown-un-fact-finding-mission-says",
+     "tier": 3
+    }
+   ],
+   "issue_url": "/issues/20261218-20261224/dashboard.html#FP-04",
+   "item_url": "/items/20261218-20261224-fp-04/"
+  }
+ ]
+}

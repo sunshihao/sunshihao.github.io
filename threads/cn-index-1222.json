@@ -1,0 +1,40 @@
+{
+ "slug": "cn-index-1222",
+ "title": "双创指数 12-22 跌超 3%，CPO 与半导体重挫",
+ "first_issue": "20261218-20261224",
+ "last_issue": "20261218-20261224",
+ "updates": [
+  {
+   "issue": "20261218-20261224",
+   "uid": "20261218-20261224-cn-04",
+   "entry_id": "CN-04",
+   "also_ids": [],
+   "headline": "双创指数跌超3% CPO、半导体板块重挫",
+   "event_at": "2026-12-22T07:00:00Z",
+   "category": "cn_markets",
+   "delta": "首次",
+   "delta_note": "双创指数 12-22 跌超 3%",
+   "summary": "12-22 收盘沪指 3603.06 点跌 0.59%，创业板指跌 3.4%，科创综指跌 3.8%，成交 1.43 万亿元。",
+   "next_watch": "AI 硬件链止跌",
+   "sources": [
+    {
+     "outlet": "第一财经",
+     "url": "https://www.yicai.com/news/103501452.html",
+     "tier": 3
+    },
+    {
+     "outlet": "澎湃新闻",
+     "url": "https://www.thepaper.cn/newsDetail_forward_34760749",
+     "tier": 3
+    },
+    {
+     "outlet": "新华社（英文）",
+     "url": "https://english.news.cn/20261222/cbdf978fe7844a589e6daf137a5dc5ef/c.html",
+     "tier": 2
+    }
+   ],
+   "issue_url": "/issues/20261218-20261224/dashboard.html#CN-04",
+   "item_url": "/items/20261218-20261224-cn-04/"
+  }
+ ]
+}

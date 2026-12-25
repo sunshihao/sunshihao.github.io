@@ -1,0 +1,56 @@
+# Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack - SecurityWeek
+URL: https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/
+Published: 2026-12-22
+Author: Eduard Kovacs
+
+Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack - SecurityWeek
+
+# Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack
+
+OpenAI’s new GPT-6.2 Cyber model assisted the investigation into CVE-2026-145459, a flaw that can lead to arbitrary code execution.
+
+ 
+
+By
+
+Eduard Kovacs
+
+ | December 22, 2026 (2:06 AM ET) 
+
+ 
+
+Apple on Monday released iOS and iPadOS updates to patch a zero-day vulnerability that appears to have been exploited in the wild. 
+
+The zero-day, tracked as CVE-2026-145459, affects the operating systems’ MobileBackup component. Its exploitation can lead to arbitrary code execution when a malicious SQLite database is processed. 
+
+“Apple is aware of a report that this issue may have been exploited in an extremely sophisticated attack against specific targeted individuals on versions of iOS before iOS 27.3,” Apple said in its advisory. 
+
+The tech giant did not share any details on the attack. The company credited Maddie Stone of OpenAI and Bill Marczak of The Citizen Lab at the University of Toronto’s Munk School. Stone is a prominent cybersecurity researcher, known for her work at Google Project Zero and Threat Analysis Group. 
+
+Stone was more direct than Apple about exploitation, describing the flaw on X as an in-the-wild zero-day. The researcher noted that OpenAI’s new GPT-6.2 Cyber model had assisted the investigation. 
+
+While no spyware link has been confirmed, Marczak and Stone were also credited in 2023 for iOS zero-days used in an attempt to deliver commercial spyware.
+
+A patch for CVE-2026-145459 is included in iOS 27.3.1 and iPadOS 27.3.1. Advisories published the same day for older iOS and iPadOS versions do not list the CVE and do not say whether those versions are affected. 
+
+Apple published 15 new advisories on Monday, covering just two other vulnerabilities. 
+
+The most widespread of the two is CVE-2026-114015, a certificate validation issue in BoringSSL that appears in every advisory. An attacker with privileged network access could exploit it to intercept traffic. iOS, iPadOS, macOS, tvOS, watchOS, visionOS, Safari, HomeView, and HomePod are affected. 
+
+Apple credited Substrate for that flaw and also acknowledged later reports, including from OpenAI Codex Security and Anthropic Research. 
+
+The third, CVE-2026-145443, is a WebKit bug that could let websites learn a user’s IP address even with Private Relay enabled. Talal Haj Bakry and Tommy Mysk of Mysk reported it. 
+
+The WebKit fix is included in the 27.3.1 releases of iOS, iPadOS, macOS Golden Gate, Safari, visionOS, and HomeView. 
+
+Apple does not mention exploitation of CVE-2026-114015 or CVE-2026-145443. 
+
+The latest updates come roughly a week after Apple patched nearly 350 vulnerabilities, including a flaw exploited against Chrome users. 
+
+ 
+
+ Written By Eduard Kovacs 
+
+Eduard Kovacs (@EduardKovacs) is senior managing editor at SecurityWeek. He worked as a high school IT teacher before starting a career in journalism in 2011. Eduard holds a bachelor’s degree in industrial informatics and a master’s degree in computer techniques applied in electrical engineering.
+
+Copyright © 2026 SecurityWeek ®, a Wired Business Media Publication. All Rights Reserved.

@@ -1,0 +1,50 @@
+# Anthropic Claude Opus 5.6, Sonnet 5.6; OpenAI announces GPT-6.2 Cyber
+URL: https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html
+Published: 2026-12-21
+Author: Ashley Capoot
+
+Anthropic Claude Opus 5.6, Sonnet 5.6; OpenAI announces GPT-6.2 Cyber
+
+# Anthropic and OpenAI announce new models as safety debate intensifies
+
+Published Mon, Dec 21 2026 2:30 PM EST Updated Mon, Dec 21 2026 5:51 PM EST
+
+Ashley Capoot@/in/ashley-capoot/
+
+Key Points
+
+- Anthropic introduced two new AI models, Claude Opus 5.6 and Claude Sonnet 5.6, that are better at coding and professional work. 
+- OpenAI announced a new cybersecurity model, GPT-6.2 Cyber, after unveiling GPT-Ada earlier in the day.
+- The launches come as debates over how to safely deploy AI models continue to rock Silicon Valley. 
+
+OpenAI CEO Sam Altman, left, and Anthropic CEO Dario Amodei. Heather Diehl | Charly Triballeau | AFP | Getty Images
+
+Anthropic and OpenAI both announced new artificial intelligence models on Monday, as debates over how to safely build and deploy the technology continue to roil the tech sector. 
+
+OpenAI introduced GPT-6.2 Cyber, which the company said is the best model for "finding exploits, patching associated bugs, and red-teaming the robustness of its own patches," according to a blog post. The model is rolling out through Daybreak Red, OpenAI's approval-based cyber program that grants teams access to purpose-trained models for security testing, vulnerability research and exploit validation.
+
+Earlier on Monday, OpenAI said it was making a model called GPT-Ada available to select companies and researchers through a new program called Voyager. The program is intended to help organizations solve "longstanding problems," and OpenAI said that GPT-Ada has "already been transformative" internally.
+
+Anthropic Add To Watchlist, meanwhile, unveiled two new models. Claude Opus 5.6 is a better collaborator than its predecessor and excels at coding, healthcare and legal work, Anthropic said. Claude Sonnet 5.6 is the new default model for Anthropic's free users, and it is better at handling repetitive work like checking spreadsheets and inboxes, according to a blog post. 
+
+The flurry of releases lands as Anthropic is facing backlash for new safeguards that it announced on Friday. Anthropic co-founder Sam McCandlish said its next model would block requests for help with pretraining, the first stage of building a large language model. Anthropic wants to limit the spread of techniques that could let others build powerful models without safeguards. 
+
+"We expect this approach to be unpopular, and we know it's already frustrated some of our customers," McCandlish wrote in a blog post. "But we think it's the right thing to do for safety, and an important way to reduce the risks of accelerating AI development." 
+
+Tech executives including SpaceX CEO Elon Musk and Hugging Face CEO Clément Delangue criticized the decision on social media, arguing that blocking pretraining research could have far-reaching and harmful consequences. 
+
+"In the past, the blast radius of these 'safeguards' has been way too large, creating issues even for AI or other work that is not directly competitive with Anthropic," Musk, whose AI company competes with Anthropic, wrote in a post on X. "Pretty much anything in the future that uses software will also use AI, so this policy risks negatively affecting anyone doing technology development if not carefully managed."
+
+U.S. lawmakers, meanwhile, have been pressing AI companies like Anthropic and OpenAI to implement more guardrails and safety measures. As Democrats prepare to take over Congress in January, many have said that regulating AI will be a top priority, which Anthropic has welcomed.
+
+The debate over AI safety has also burst into mainstream pop culture. Actor Timothée Chalamet, during the final moments of his "Saturday Night Live" guest host appearance over the weekend, urged "those who are actually in power with this thing" to place guardrails on the technology, adding that "we don't all want to f------ die."
+
+Anthropic said Monday that both Opus 5.6 and Sonnet 5.6 are equipped with stronger safeguards, but the protections against advanced AI research and development apply only to Opus 5.6. Each model will also include Anthropic's existing biology and cyber safeguards, as well as new protections to prevent cryptanalysis and misuse in visual outputs.
+
+The company said it will be overly cautious to start, which means some harmless queries could trigger the safeguards. Anthropic will work to reduce improper flags over time, and security and biology teams can apply for greater permissions through its verification programs. 
+
+Anthropic on Monday also updated Claude's "constitution," a document that the company uses to guide how it trains its models to behave. Most of the changes are intended to refine and clarify the constitution, Anthropic said, but it did add a new section about how Claude should handle "autonomous work in collaboration with many other AI agents."
+
+"We want Claude to be helpful and honest, to care about the people it helps, and, above all, to be safe and trustworthy," Anthropic said in a blog post. "The constitution sets out these standards and explains our reasoning."
+
+© 2026 Versant Media, LLC. All Rights Reserved. A Versant Media Company.

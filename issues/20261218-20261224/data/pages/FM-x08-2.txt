@@ -1,0 +1,91 @@
+# Personal Income and Outlays, November 2026 | U.S. Bureau of Economic Analysis (BEA)
+URL: https://www.bea.gov/news/2026/personal-income-and-outlays-November-2026
+Published: 2026-12-23
+
+Personal Income and Outlays, November 2026 | U.S. Bureau of Economic Analysis (BEA)
+
+EMBARGOED UNTIL RELEASE AT 8:30 a.m. EST, Wednesday, December 23, 2026
+
+ BEA 26—57 
+
+# Personal Income and Outlays, November 2026 
+
+Personal income increased $94.3 billion (0.3 percent at a monthly rate) in November, according to estimates released today by the U.S. Bureau of Economic Analysis (BEA). Disposable personal income (DPI)—personal income less personal current taxes—increased $85.6 billion (0.3 percent), and personal consumption expenditures (PCE) increased $89.2 billion (0.4 percent).
+
+Personal outlays—the sum of PCE, personal interest payments, and personal current transfer payments—increased $96.0 billion in November. Personal saving was $1.04 trillion, and the personal saving rate—personal saving as a percentage of DPI—was 4.2 percent.
+
+The increase in current-dollar personal income in November primarily reflected increases in compensation, proprietors' income, and personal income receipts on assets that were partly offset by a decrease in government social benefits.
+
+The $89.2 billion increase in current-dollar PCE in November reflected increases of $18.8 billion in spending on goods and $70.4 billion in spending on services.
+
+Real PCE increased $57.6 billion (0.3 percent at a monthly rate) in November.
+
+From the preceding month, the PCE price index for November increased 0.1 percent. Excluding food and energy, the PCE price index increased 0.2 percent.
+
+From the same month one year ago, the PCE price index for November increased 3.8 percent. Excluding food and energy, the PCE price index increased 3.4 percent from one year ago.
+
+| Personal Income and Related Measures [Percent change from preceding month] | | |
+| --- | --- | --- |
+| | October | November |
+| Current-dollar personal income | 0.8 | 0.3 |
+| Current-dollar DPI | 0.8 | 0.3 |
+| Real DPI | 0.5 | 0.3 |
+| Current-dollar PCE | 0.2 | 0.4 |
+| Real PCE | -0.1 | 0.3 |
+| PCE price index | 0.3 | 0.1 |
+| PCE price index excluding food and energy | 0.3 | 0.2 |
+
+For definitions, statistical conventions, updates to personal income and outlays, and more information about these statistics, visit “ Additional Information.”
+
+Next release: January 28, 2027, at 8:30 a.m. EST Personal Income and Outlays, Decemember 2026
+
+The full release schedule for 2027 is available on BEA's website.
+
+As part of ongoing efforts to modernize and streamline news release packages, BEA will no longer produce identical versions of this news release in both PDF and HTML formats. Starting in January 2027, this news release will be posted to the website in HTML only.
+
+## Technical Notes
+
+### Changes in personal income and outlays for November
+
+The November increase of $94.3 billion in personal income primarily reflected increases in compensation, proprietors' income, and personal income receipts on assets that were partly offset by a decrease in government social benefits.
+
+- Within compensation, the increase was led by private wages and salaries based on U.S. Bureau of Labor Statistics’ (BLS) Current Employment Statistics (CES).
+- Within proprietors’ income, the increase was led by nonfarm.
+- Within personal income receipts on assets, the increase was led by personal interest income.
+- The decrease in government social benefits was led by other social benefits. In October, there were one-time payments associated with the Medicare Improvement Fund premium rebate. For more information, refer to Medicare Improvement Fund Premium Rebate Frequently Asked Questions.
+
+### Revisions to personal income
+
+Estimates have been updated for July through October. Revisions to compensation reflected updated BLS CES data on employment, hours, and earnings. Revisions to farm proprietors’ income reflected data from the U.S. Department of Agriculture’s December Farm Income Forecast. Revisions to nonfarm proprietors' income mainly reflected revised BLS Producer Price Index data.
+
+Note. With the next release, today’s data will be superseded, and the links above will reflect the latest data. The original data featured in this release can then be accessed in BEA’s Data Archive.
+
+### Additional Information 
+
+- Personal Income 
+
+ Lisa Mataloni 
+
+ 301-278-9083 
+
+ piniwd@bea.gov 
+
+- PCE 
+
+ Harvey Davis 
+
+ (301) 278-9719 (%28301%29278-9719) 
+
+ pce@bea.gov 
+
+- Media 
+
+ Connie O'Connell 
+
+ 301-278-9003 
+
+ Connie.OConnell@bea.gov 
+
+Page last modified on 12/23/26
+
+#### Bureau of Economic Analysis 4600 Silver Hill Road • Suitland, MD 20746

@@ -1,0 +1,35 @@
+{
+ "slug": "apple-mobilebackup-0day",
+ "title": "苹果修补 MobileBackup 零日并称遭“极复杂攻击”利用",
+ "first_issue": "20261218-20261224",
+ "last_issue": "20261218-20261224",
+ "updates": [
+  {
+   "issue": "20261218-20261224",
+   "uid": "20261218-20261224-tech-08",
+   "entry_id": "TECH-08",
+   "also_ids": [],
+   "headline": "苹果修补MobileBackup零日，公告称遭“极复杂攻击”利用",
+   "event_at": "2026-12-21T18:00:00Z",
+   "category": "foreign_tech",
+   "delta": "首次",
+   "delta_note": "苹果修补 MobileBackup 零日",
+   "summary": "苹果 12-21 发布 iOS 27.3.1 修补 CVE-2026-145459，公告称该问题可能已在针对特定个人的极复杂攻击中被利用。",
+   "next_watch": "攻击者归属与是否需额外补丁",
+   "sources": [
+    {
+     "outlet": "Apple Support",
+     "url": "https://support.apple.com/en-us/150281",
+     "tier": 1
+    },
+    {
+     "outlet": "SecurityWeek",
+     "url": "https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/",
+     "tier": 3
+    }
+   ],
+   "issue_url": "/issues/20261218-20261224/dashboard.html#TECH-08",
+   "item_url": "/items/20261218-20261224-tech-08/"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+A Super Heavy Starship first-stage booster sits in the clutches of giant mechanical arms on a launch tower at SpaceX's Starbase facility in South Texas. SpaceX’s Super Heavy booster for its Starship rocket settles into the “chopstick” mechanical arms of its launch tower at Starbase in South Texas after a successful midair catch during Flight 16 on December 21, 2026.
+
+...
+
+At 2:45 P.M. EST on Tuesday, the upper stage of SpaceX’s Starship plunged from the sky over South Texas, relit its engines and swiveled into the giant mechanical arms of the launch tower it had left a day earlier.
+
+...
+
+# On supporting science journalism
+The only disposable part of this Starship flight— [the program’s 16th](https://www.spacex.com/launches/starship-flight-16) —was its payload of satellites; after being delivered to orbit, they will eventually reenter and burn up in Earth’s atmosphere.
+Starship’s 16th test flight got off to a rocky start, lifting off a day late after a leak in the pad’s propellant-loading system scrubbed a launch attempt on Sunday. Then, at 4:13 P.M. EST on Monday, Super Heavy’s 33 engines propelled the enormous vehicle away from Starbase, SpaceX’s launch complex on the Texas coast. Less than three minutes later the two stages separated, and the booster began the flight home.
+
+...
+
+Even before today’s catch, SpaceX has been touting Starship’s ambitious next steps. “This vehicle, it’s operational,” said Kiko Dontchev, the company’s vice president of launch, during a webcast on Monday, “and it’s time to really start to scale.”
+A Starship launch from NASA’s Kennedy Space Center Florida could come in January, according to SpaceX CEO Elon Musk. Musk has previously forecast weekly Starship flights in the first half of 2027. In all of 2026, Starship flew five times.
+The most consequential test should come in orbit sometime in the next few months, when SpaceX plans to launch two Starships and pass very cold propellant from one to the other. No one has ever attempted to refuel in space at such a scale, and NASA’s Artemis lunar missions may depend on it. A Starship bound for the moon must first fuel up in Earth orbit via multiple tanker flights and propellant transfers from other Starships.
+
+...
+
+The stakes extend well beyond the moon. Sending a kilogram to low-Earth orbit on a Falcon 9 costs [roughly $3,000](https://orbitalradar.com/space-economy/launch-cost-trends) . A study published this year in _PNAS Nexus_ [estimated](https://academic.oup.com/pnasnexus/article/5/7/pgag217/8732400) that a fully reusable Starship would bring that down to around $1,000, and Musk has said $100 to $200 per kg is possible.
+
+...
+
+None have yet flown, but fulfilling the conditions of the FCC’s license would require SpaceX averaging hundreds of Starmind satellite deployments every day by the 2030s—a launch cadence only feasible via Starship.

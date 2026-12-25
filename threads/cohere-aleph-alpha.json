@@ -1,0 +1,35 @@
+{
+ "slug": "cohere-aleph-alpha",
+ "title": "Cohere 与 Aleph Alpha 完成合并",
+ "first_issue": "20261218-20261224",
+ "last_issue": "20261218-20261224",
+ "updates": [
+  {
+   "issue": "20261218-20261224",
+   "uid": "20261218-20261224-ai-04",
+   "entry_id": "AI-04",
+   "also_ids": [],
+   "headline": "Cohere与Aleph Alpha完成合并",
+   "event_at": "2026-12-23T14:00:00Z",
+   "category": "foreign_ai",
+   "delta": "首次",
+   "delta_note": "Cohere 与 Aleph Alpha 合并完成",
+   "summary": "Cohere 12-23 宣布与德国 Aleph Alpha 的业务合并完成，合并后逾 1000 名员工、总部多伦多与柏林，德国政府考虑入股。",
+   "next_watch": "德国政府入股与客户迁移",
+   "sources": [
+    {
+     "outlet": "Cohere",
+     "url": "https://cohere.com/blog/cohere-and-aleph-alpha-complete-business-combination",
+     "tier": 1
+    },
+    {
+     "outlet": "The Globe and Mail",
+     "url": "https://www.theglobeandmail.com/business/technology/article-cohere-ai-merger-aleph-alpha-december-23",
+     "tier": 2
+    }
+   ],
+   "issue_url": "/issues/20261218-20261224/dashboard.html#AI-04",
+   "item_url": "/items/20261218-20261224-ai-04/"
+  }
+ ]
+}

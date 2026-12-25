@@ -1,0 +1,250 @@
+# Vision for Japan’s Defense Industrial Base
+URL: https://www.mod.go.jp/atla/soubiseisaku/boueisangyou_strategy/dibs_ol_202612_en.pdf
+
+Provisional
+Translation
+
+## Defense Industrial Base Strategy (Outline)
+
+December 2026
+Ministry of Defense
+Ministry of Economy, Trade
+and Industry
+
+## Chapter 1. Introduction
+
+## ■ Approach to Formulating the Strategy
+
+✓ The National Security Strategy and National Defense Strategy define the defense industrial base as “in effect, defense capability itself” and emphasize the need to ensure sustained operational capabilities, respond to new ways of warfare, and realize a virtuous cycle between defense and economy. To give concrete form to these priorities, Japan has formulated its first Defense
+Industrial Base Strategy (hereinafter referred to as the “Strategy”).
+
+✓ The Strategy aims to set out a medium- to long-term vision for Japan’s defense industrial base, going beyond what to research, develop, and procure, and how to do so. To realize this vision, the Strategy sets out the government’s roles, measures, including those to promote domestic
+production, and approaches to public-private cooperation, with the aim of encouraging the
+government and the defense industry to take concrete actions.
+
+✓ The defense industry protect the lives of the Japanese people. To transform such important
+industry, Japan will broaden participation in the defense industry and establish a new “defense industrial ecosystem” by strengthening cooperation with non-defense industries, startups,
+National Research and Development Agencies, financial institutions, and other entities. At the same time, Japan will transform an industry model centered on domestic demand, placing greater emphasis on the transfer of defense equipment/technology and dual-use markets. Furthermore, the Strategy explicitly states a need for industry restructuring to improve the efficiency of the defense industrial base and enhance its international competitiveness.
+
+1
+
+**Chapter 1. Introduction**
+
+✓ The Strategy has been expanded to incorporate, in addition to the initiatives that the Ministry of Defense (MOD) has independently undertaken to date focusing on the defense production and technology base closely related to the procurement of defense equipment and other items, the establishment and operation of a new incorporated administrative agency (the “Agency”) as well as various new initiatives to be jointly promoted by the MOD and the Ministry of Economy, Trade and Industry (METI) through the Agency, covering the entire defense-related industrial base.
+
+✓ As cooperation from the defense industry is essential to implementing the Strategy, the public and private sectors will continue to exchange views at a high level, while ensuring appropriate progress management based on key performance indicators (KPIs※), including the dual-use market, the domestic sourcing ratio in supply chains for defense equipment and other items, and the value of defense equipment transfers, and continuously reviewing the Strategy. Japan will also implement measures to mitigate reputational risks faced by businesses.
+
+✓ The MOD and METI will work closely together, using the Strategy as a common guideline, and cooperate with other relevant ministries and agencies to realize a resilient and vibrant defense industrial base that enables both the transformation of defense capabilities and the strengthening of economic capabilities. The MOD and the Agency, in close cooperation with METI, will serve as the key player in industrial policy and the anchor tenant, providing strong support to industries at every stage, with strategic areas for crisis management investment and growth investment in mind.
+
+2
+
+## Chapter 2. Challenges to Date and Government Responses
+
+**1**．**Major Challenges**
+✓ The limited scale of the transfer of defense equipment/technology had been one contributing
+
+factor to high-mix, low-volume production, with both revenue and profits remaining low.
+
+✓ Since the latter half of the 2010s, a series of major companies had withdrawn from the defense industry, affecting the operational availability of defense equipment.
+
+✓ Japan has seen cybersecurity challenges become increasingly serious, alongside growing demand for technologies developed by startups, National Research and Development Agencies, and
+others.
+
+**2. Measures Taken under the Three Strategic Documents of 2022**
+✓ Japan defined the defense production and technology base as “in effect, defense capability itself” and build up the necessary defense capabilities.
+✓ The MOD introduced Quality, Cost, and Delivery (QCD) framework that can raise profit margins to a maximum of 10%, as well as a cost fluctuation adjustment rate.
+✓ The ministry also provided financial and other supports for “specified initiatives,” including strengthening supply chain resilience, improving manufacturing process efficiency, and
+facilitating business succession.
+✓ Japan created an environment conducive to appropriate transfers of defense through successive revisions to the Three Principles on Transfer of Defense Equipment and Technology and their Implementation Guidelines.
+✓ Japan established the Defense Innovation Science and Technology Institute and introduced a
+
+system for enabling a sole source contract with a startup.
+
+3
+
+## Chapter 3. Lessons Learned from Russia’s Aggression against Ukraine and Other Conflicts
+
+**1. Ensuring Sustained Operational Capabilities**
+✓ Given a possibility of prolonged large-scale aggression, stockpiling ammunition is insufficient. It is essential for Japan to be able to continuously produce necessary defense equipment and other items, taking into account expected losses, and to maintain and repair deployed defense equipment to keep it operational.
+
+**2. Responding to New Ways of Warfare**
+✓ It is important for the defense industry to become adaptable and flexibille in rapidly developing new defense equipment and enhancing the capabilities of existing equipment.
+✓ Agile development will support a rapid innovation cycle to maintain operational advantage as battlefield conditions change.
+✓ Japan will shift toward a “high-low mix” of defense systems to ensure that the costs borne by Japan do not exceed those imposed on an adversary.
+
+**3. Realizing a Virtuous Cycle between Defense and Economy**
+✓ A broad industry base is essential for both “the capability to continue producing” and “the
+capability to continue adapting.” Ukraine’s ability to continue developing and producing defense equipment is supported by its manufacturing base, domestic and international supply chains, and IT personnel.
+
+4
+
+**Chapter 4. Vision for Japan's Defense Industrial Base**
+
+**1. Ensuring Sustained Operational Capabilities**
+✓ Transforming the defense industrial base “from Zero to Positive,” by ensuring the ability to continuously produce necessary defense equipment and other items and increase production even during contingencies, while maintaining and repairing deployed defense equipment to keep it operational.
+✓ Restructuring the defense industrial base to improve efficiency and profitability and build
+international competitiveness; establishing primarily domestic supply chains capable of
+continuously and reliably supplying critical materials and parts; and developing mutually
+complementary supply chains with allies and like-minded countries in areas where domestic supply is difficult.
+✓ Establishing production capacity in the allies and like-minded countries as key to sustained
+operational capabilities; shifting toward a development and production system where transfer is always a possibility, away from one where a transfer is an exception; and vigorously promoting the transfer of defense equipment/technology.
+
+**2. Responding to New Ways of Warfare**
+✓ Japan will shift from “long-term, linear, and sequential development” to “short-term, multi-track, and step-change development” to promote a transformation in the ways of warfare and create new advantages, unconstrained by existing force structure.
+✓ Japan will actively leverage cutting-edge technologies from National Research and Development Agencies, universities, startups, civilian companies, and other entities.
+✓ Agile development, modularization, and other measures will enable Japan to field highly capable defense equipment much faster.
+✓ Japan will pursue research, development, and mass production that enable asymmetric approaches
+
+to impose costs on an adversary in all operational situations.
+
+5
+
+**Chapter 4. Vision for Japan's Defense Industrial Base**
+
+**3. Realizing a Virtuous Cycle between Defense and Economy**
+✓ Japan will realize a virtuous cycle in which investment in defense strengthens economic and technological capabilities, while improving the quality and quantity of defense-equipment. ✓ In cutting-edge fields such as artificial intelligence (AI) and unmanned assets, the MOD will provide anchor tenancy and ongoing assistance and serve as a testbed that is difficult for the private sector to replicate, helping attract private investment and accelerate growth.
+✓ Japan will strengthen its industrial base in peacetime, including supply chains for materials, minerals, and electronic components, as well as human resources and R&D infrastructure, to meet the surging demand for defense equipment during contingencies.
+
+**4. Key Performance Indicators (KPIs) for Transforming the Defense Industrial Base**
+
+1. Expand the domestic dual-use market size to approximately 13 trillion yen by FY2035.
+
+2. Raise the domestic sourcing share of defense equipment-supply chains to approximately 75% by FY2035.
+
+3. Increase the value of defense equipment transfers to approximately 1 trillion yen by FY2035.
+
+4. Raise the share of defense-sector sales accounted for by small and medium-sized enterprises and startups to approximately 10% by FY2035.
+
+6
+
+# Vision for Japan’s Defense Industrial Base
+
+● **Japan’s defense industrial base must deliver both “Sustained Operational Capability” (the capability to continue**
+**producing) and “Responding to 'New Ways of Warfare'” (the capability to continue adapting).**
+
+● **This requires promoting domestic production and fundamentally transforming the government’s approach to**
+**industrial policy.**
+
+Concept diagram showing a shift from peacetime optimization to surge production and continued adaptation, with increasing speed of technology adoption and production capacity.
+
+- Before
+ - Optimized for peacetime demand and “existing ways of warfare”
+ - Illustration: drone, satellite, and computer.
+- After
+ - Surge production in contingencies, keep producing, and keep evolving
+ - Illustration: factory, tanks, a map of Japan, a drone, and a ship.
+- Speed of Technology Adoption: upward arrow.
+- Production Capacity: rightward arrow.
+- A curved arrow points from the Before section toward the After section.
+
+| | Before | After |
+| --- | --- | --- |
+| **Sustained Operational Capability (Capability to Continue Producing)** | **From negative (decline) to zero (recovery)** • **Prevent supplier withdrawal** • **Optimized for peacetime demand** • **Build efficiency-oriented supply chains** | **From zero (recovery) to positive (expansion)** • **Shift to a system with reserve production capacity for contingencies** • **Active use of affordable, mass-produced equipment, including COTS products** • **Support and leverage new market entrants** • **Promote domestic production, including critical components** |
+| **Transfer of Defense Equipment and Technology** | **Transfers as an exception when capacity permits** • **Limited transfers under the Three Principles on Transfers of Defense Equipment and Technology** • **Designed for domestic requirements** • **A passive approach driven by partner countries’ needs** | **Build a development and production systems premised on the possibility of transfers and capture new markets** • **Use reserve production capacity and promote transfers through an all- Japan effort** • **Align development with international standards.** • **Enable production/MRO by allies and like-minded countries including licensing** |
+| **Responding to “New Ways of Warfare” (Capability to Continue Adapting)** | **Long-term, linear and sequential development** • **Centered around existing firms and large-scale high- end equipment** • **Too much focus on delivery of the final product** | **Strengthen Self Defense Forces capabilities: short-term, multi-track, and step-change development** • **Leverage advanced technologies from National Research and Development Agencies, universities and startups** • **Develop and update rapidly through agile approaches** • **Make procurement rules flexible to support these approaches** |
+
+7
+
+# Realizing a Virtuous Cycle between Defense and Economy
+
+◆ **Emphasizing Economic Strength as a Prerequisite for Defense Capability**
+In an era when economic and technological capabilities directly determine defense capability, defense transformation cannot be achieved without
+restoring and strengthening Japan’s economy.
+
+◆ **A Key Element Supporting Japan’s Path to Success**
+Priority fields for responding to new ways of warfare, including AI, unmanned assets, space, and cyber, align with strategic areas for crisis-management
+and growth investment.
+
+◆ **Realizing a Virtuous Cycle between Defense and Economy ～The MOD as a Key Player in Industrial Policy～**
+Investment in defense will strengthen the economic and technological capabilities, improve the quality and quantity of defense equipment, and enhance
+sustained operational capabilities.
+
+## Strengthen Japan’s Comprehensive Response and Deterrence Capability
+
+To this end, Japan will establish a new framework capable of implementing bold and unprecedented measures, including the establishment of a new
+incorporated administrative agency to strengthen the defense industry.
+
+## The MOD and the Agency will act as industrial policy players and anchor tenants to provide strong end-to-end support
+
+Concept diagram showing a virtuous cycle between defense and economic/technological capability, supported by an incorporated administrative agency.
+
+- Defense Capability
+ - 1. Boost R&D and production activities
+ - Provide substantial funding through enhanced R&D by the MOD and support measures implemented by the Agency
+ - Improve companies’ credibility, attract private capital and create innovation through ongoing assistance, matching, and track-record building for startups
+ - Provide hard-to-replicate testbeds, including demonstrations at SDF facilities and access to operational data, and promote spin-off of developed technologies
+- Economic and Technological Capability
+ - 2. Strengthen and develop industry
+ - Secure production technology base and supply chains with future procurement in mind; accelerate deployment and reduce overseas dependence
+ - Promote entry by SMEs
+ - Develop equipment with transfer in mind and capture overseas demand, including through a Japanese version of FMS
+ - Create both initial and sustained demand through the introduction of advanced equipment
+- 3. Strengthen defense capability steadily and continuously
+ - Secure technological advantage by leveraging commercial technologies, including spin-on
+ - Ensure stable supply of equipment supporting defense transformation
+ - Build reserve production capacity used in peacetime for commercial production and equipment transfers, and available for surge production during contingencies
+- Establishing a New Incorporated Administrative Agency to Strengthen the Defense Industry
+- Arrows connect Defense Capability → Economic and Technological Capability → Defense Capability, forming a cycle.
+
+8
+
+**Chapter 5. Ensuring Sustained Operational Capabilities: Challenges and Directions for Future Initiatives**
+
+**1. The Need to Continue and Strengthen** “**From Negative (decline) to Zero (recovery)**” **Initiatives**
+
+(1) Strengthening Support for Capital Investment
+✓ Providing support for capital investment by new market entrants and funding to upgrade ammunition disposal facilities.
+
+(2) Ensuring More Effective Information Security
+✓ Providing financial support for physical and personnel security measures, implementing risk-based security measures, and sharing cyber-related information between the public and private sectors.
+
+(3) Improving the Environment for New Market Entry and Business Expansion
+✓ Promoting cooperation among small and medium-sized enterprises, including by encouraging the establishment of industry associations, and mitigating reputational risks.
+
+(4) Addressing the Risk of Parts Obsolescence
+✓ Strengthening the identification of and response to supply chain risks, including through
+alternative designs, and expanding the use of Commercial Off-The-Shelf (COTS) components.
+
+9
+
+**Chapter 5. Ensuring Sustained Operational Capabilities: Challenges and Directions for Future Initiatives**
+
+**2. The Need to Introduce Initiatives to Move** “**From Zero to Positive**”
+
+(1) Securing Reserve Production Capacity
+✓ Improving the predictability of defense demand through dialogue with businesses at the vice-ministerial and director-general levels on future defense build-up plans and other matters, subject to information security obligations.
+✓ Providing loans and grants for capital investment and establishing a new Government~~-~~Owned, Contractor-Operated (GOCO) framework, under which the Agency will acquire and own
+facilities and equipment on a long-term and stable basis.
+✓ Introducing measures to strengthen the supply base by improving businesses' cash flow, and promoting domestic production through offset requirements for foreign-made defense
+equipment (e.g., attritable unmanned assets)
+
+(2) Establishing Equity Investment Schemes to Facilitate Industry Restructuring
+✓ Establishing equity investment schemes to facilitate necessary restructuring and consolidation in sectors such as ammunition and explosives, aircraft, and naval vessels.
+
+(3) Establishing a Framework for Identifying Supply Chain Bottlenecks and Implementing Countermeasures
+
+(4) Developing Institutional Arrangements to Support Procurement During Contingencies
+✓ Establishing a public-private consultation framework to share an understanding in peacetime of anticipated contract terms and conditions during contingencies.
+✓ Strengthening institutional capacity and human resources to support procurement during contingencies.
+✓ Considering measures to establish a foundation for continued production during contingencies, including the protection, resilience, and redundancy of facilities; securing parts, materials, and other supplies; ensuring safety through the provision of information and other measures; and
+
+examining possible arrangements for compensation. 10
+
+**Chapter 5. Ensuring Sustained Operational Capabilities: Challenges and Directions for Future Initiatives**
+
+**3. The Changing Role of the Transfer of Defense Equipment and Technology: The Need for Transfers to Support Sustained Operational Capabilities**
+✓ Repositioning the transfer of defense equipment/technology as a core means of supporting sustained operational capabilities
+
+(1) Establishing Systems for Equipment Development and Production Premised on a Possibility of Transfer
+✓ Considering specifications based on overseas needs, ensuring conformity with international standards (e.g., standards used by NATO countries), and thoroughly applying the Modular Open Systems Approach (MOSA)
+✓ Strengthening human resources for international joint development and production,
+including through increased personnel assignments to international organizations and other entities and systematic career management.
+
+(2) Supporting Project Development of the Transfer of Defense Equipment and Technology
+✓ Supporting project development, including through needs assessments, the use of overseas diplomatic missions, and business matching support.
+✓ Providing ongoing assistance to small and medium-sized suppliers and other businesses in contract negotiations, contract, drafting, application of security measures, and export
+controls.
+
+(3) Strengthening Proposal 
+
+[Showing characters 0 to 19992. Call web_fetch_exa with this URL and offset=19992 to read more.]

@@ -1,0 +1,80 @@
+# ASML and EU condemn new US bans on chipmaking equipment for China — warn servicing curbs could worsen chip shortages and put IP at risk | Tom's Hardware
+URL: https://www.tomshardware.com/tech-industry/semiconductors/asml-and-eu-condemn-new-us-bans-on-chipmaking-equipment-for-china-warn-servicing-curbs-could-worsen-chip-shortages-and-put-ip-at-risk
+Published: 2026-12-22
+Author: Anton Shilov
+
+ASML and EU condemn new US bans on chipmaking equipment for China — warn servicing curbs could worsen chip shortages and put IP at risk | Tom's Hardware
+
+# ASML and EU condemn new US bans on chipmaking equipment for China — warn servicing curbs could worsen chip shortages and put IP at risk
+
+ By Anton Shilov 
+
+ Published 22 December 2026 
+
+ASML and European Commission issue statements on U.S. Match Act. 
+
+ (Image credit: ASML) 
+
+ASML on Tuesday warned that the Multilateral Alignment of Technology Controls on Hardware (MATCH) Act approved by the U.S. Congress could jeopardize its intellectual property, accelerate development of rival lithography systems in China, and worsen existing semiconductor shortages. Meanwhile, the European Commission criticized the U.S. attempt to impose extraterritorial export controls on its allies. For now, ASML does not intend to alter its production expansion plans and expects its earnings targets to be met given an abundance of orders.
+
+"We remain concerned that the MATCH Act could weaken ASML's ability to fulfill servicing obligations in China, putting our intellectual property and expertise at risk, and potentially accelerate the development of alternatives," the statement by ASML reads. "We are equally concerned that the Act could further disrupt global semiconductor supply chains, exacerbating existing shortages and affecting companies and industries across the United States, Europe and other economies."
+
+Under existing Dutch export regulations and the Wassenaar Arrangement, ASML cannot supply extreme ultraviolet (EUV) lithography systems to China and needs export licenses to ship its TWINSCAN NXT:1970i and more advanced deep ultraviolet (DUV) immersion lithography systems to the country. However, less advanced immersion scanners, such as the NXT:1965i and its predecessors, as well as dry ArF, KrF, and i-line lithography systems, can generally be supplied without individual export licenses, subject to end-user and end-use restrictions.
+
+The MATCH Act seeks to effectively cut off Chinese-owned fabs from immersion lithography equipment and, perhaps more importantly, could severely restrict ASML's ability to service hundreds of machines already installed in China. Dry lithography systems would generally remain outside the scope of the new equipment restrictions, though fab-specific limitations could still apply. However, congressional approval of the legislation does not immediately change what ASML can ship to China, as its implementation involves negotiations between the U.S. and its allies.
+
+Perhaps the biggest concern for ASML is that restrictions on maintenance of its equipment could inadvertently help China develop competitive lithography systems. Earlier this month, a semiconductor lithography expert known as @lithos_graphein warned that Beijing could hand over service contracts for over 350 ASML immersion scanners installed in mainland China to state-owned Shanghai Aishengna Electronic Technology Group, even if the U.S. does not ultimately prohibit ASML from servicing these machines.
+
+Such a move could give the Chinese lithography specialist access to experienced engineers, sophisticated hardware, and vast amounts of machine telemetry and production data that are instrumental in the development of competitive immersion scanners. Shanghai Aishengna reportedly started production of its own immersion DUV systems earlier this year, though their capabilities remain considerably behind those of ASML's machines.
+
+Despite the uncertainty over its Chinese business, ASML still plans to increase its DUV immersion scanner production capacity by 30% in 2027 due to strong global demand. Furthermore, the company is now mulling a more aggressive capacity expansion for 2028 than the previously announced 30% increase.
+
+Meanwhile, European Commission President Ursula von der Leyen urged Washington to reach an agreement with the EU before the legislation takes effect, as both sides share an interest in the protection of sensitive technologies and fair competition.
+
+"The EU and the US are strong partners in trade and security and the EU shares the policy goals of ensuring economic security and preventing technological leakage," the statement by the EC reads. "However, extraterritorial export control measures run counter to this principle and cannot be considered an appropriate approach between close partners. […] There is still time for the EU and the U.S. to engage before the MATCH Act enters into force. […] The EU will continue to oppose any implementation of the bill that would harm the EU and its Member States."
+
+ Anton Shilov Contributing Writer
+
+Anton Shilov is a contributing writer at Tom’s Hardware. Over the past couple of decades, he has covered everything from CPUs and GPUs to supercomputers and from modern process technologies and latest fab tools to high-tech industry trends.
+
+ 6 Comments Comment from the forums 
+
+- endocine 
+
+ "could jeopardize its intellectual property, accelerate development of rival lithography systems in China" The rationale that it could jeopardize IP is a bit weak, China is full scale state sponsor of IP theft and reverse engineering 
+
+ Reply 
+- throwaway1488 
+
+ given china everything bubble already popped, its a futile endeavor 
+
+ Reply 
+- alexw404 
+
+ Screw the Americans. It's not their business what European companies are selling to whom. ASML should just continue to sell to China. 
+
+ Reply 
+- KennyRedSocks 
+
+> "We remain concerned that the MATCH Act could... potentially accelerate the development of alternatives,"
+
+ We can only hope. 
+
+ Reply 
+- Why_Me 
+
+> alexw404 said:
+> 
+> Screw the Americans. It's not their business what European companies are selling to whom. ASML should just continue to sell to China.
+
+Until the Europe pays for their own defense instead of the US taxpayer Europe will be expected to obey. 
+
+ Reply 
+- BoxmenSEO 
+
+ Export bans don't stop ASML from selling plenty of older DUV gear to China anyway, so they're clearly worried about losing the long-term service and upgrade revenue. Once Chinese fabs are forced to build domestic replacements out of necessity, ASML doesn't get those customers back. 
+
+ Reply 
+- View All 6 Comments 
+
+© Future US, Inc. Full 7th Floor, 130 West 42nd Street, New York, NY 10036.

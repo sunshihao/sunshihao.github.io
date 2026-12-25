@@ -1,0 +1,82 @@
+# ASML caught in crossfire of AI chip export bill, vows to push back
+URL: https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html
+Published: 2026-12-23
+Author: Katie Tarasov
+
+ASML caught in crossfire of AI chip export bill, vows to push back
+
+# ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia
+
+Published Wed, Dec 23 2026 11:24 AM EST Updated Wed, Dec 23 2026 12:10 PM EST
+
+Katie Tarasov@KatieTarasov
+
+Key Points
+
+- ASML, based in Europe, is caught up in U.S. legislative efforts to crack down on AI chip sales to China in the fallout of the Nvidia scandal. 
+- The Netherlands-based company says it’s trying to protect its machines in China, which cost up to $100 million each.
+- ASML shares fell 3% on Tuesday and are now down 21% in the fourth quarter alongside a broader selloff in AI infrastructure. 
+
+The ASML Holding NV headquarters in Veldhoven, Netherlands, on Nov. 14, 2025.
+
+Bloomberg | Bloomberg | Getty Images
+
+As a European company that plays a critical role in advanced chipmaking worldwide, ASML Add To Watchlist is bristling after U.S. lawmakers passed legislation putting it at the center of a clampdown on artificial intelligence chip exports to China. 
+
+ASML is now plotting the next steps in its pushback plan.
+
+Based in the Netherlands, the maker of the world's most powerful lithography machines aims to lobby U.S. lawmakers to change the implementation mechanisms in the MATCH Act so that it can protect its equipment already in China, according to a person with knowledge of the matter. Both chambers of Congress passed the package of chip control bills unanimously on Sunday and Monday. 
+
+The specific change ASML is seeking has to do with the company's ability to service its $100 million machines, said the person, who asked not to be named because the plan hasn't been made public. The company will also push for the ability to seek licenses on a case-by-case basis, rather than a blanket ban on sales.
+
+ASML employs a small team in Washington that lobbied extensively ahead of the vote, but those efforts to date have failed. An ASML spokesperson told CNBC that a number of lawmakers were sympathetic to the company's position on the MATCH Act, but because it was bundled together with Nvidia-related export controls, voting against it was politically impractical.
+
+Nvidia Add To Watchlist has been embroiled in scandal since CEO Jensen Huang's affair with an alleged Chinese spy spilled into the public view early last month. 
+
+As written, the MATCH Act would stop ASML from selling some of its less advanced chipmaking machines into China or from servicing its existing equipment. Should the bill be signed into law by President Donald Trump or through a congressional override of a presidential veto, there would be a 150-day window for allies to align on rules before it takes effect. ASML hopes to use that period to loudly make its case for altering the rules related to the servicing piece of the bill. 
+
+"That's their best hope," Jordan Klein, an analyst at Mizuho Securities, told CNBC in an interview. Klein said ASML could potentially succeed in gaining the ability to negotiate approvals on a case-by-case basis.
+
+ASML shares fell 3% on Tuesday and are now down 21% in the fourth quarter alongside a broader selloff in AI infrastructure. 
+
+Trump, who has been a major ally of Huang and was instrumental in his reinstatement as Nvidia CEO, told the Wall Street Journal on Tuesday that the bill could harm the U.S. chip industry if it becomes law.
+
+Earlier in the day, Bernd Lange, chair of the European Parliament's international trade committee, told CNBC's " Squawk Box Europe" the effort is an "extraterritorial measure" that's unacceptable. He said separately in a statement that the U.S. has crossed a "red line" with the proposals as Europe's sovereignty is "nonnegotiable."
+
+Klein said that while the U.S. appears to be telling a foreign country "what they can and can't do" with vital technology, "the rules are changing as the game's being played."
+
+The Dutch government said Monday it will continue to oppose the legislation, and the European trade commissioner is expected to fly to Washington in January to engage with U.S. officials on the matter.
+
+### 'The bigger risk'
+
+ASML is the only company in the world that makes the extreme ultraviolet lithography, or EUV, machines required for projecting and printing circuit designs on the most advanced microchips made by Nvidia, Advanced Micro Devices Add To Watchlist, Apple Add To Watchlist, Google Add To Watchlist and others. The highest-end EUV machines can cost upward of $400 million and are already restricted from being sold to China.
+
+ASML's deep ultraviolet, or DUV, immersion machines are used to make slightly less advanced microchips and are largely allowed to be sold in China, though some types have required an export license since 2024. 
+
+Klein estimates ASML has been able to license and ship about 90 of those machines each year and has approximately 345 in the country.
+
+More than worrying about future sales to China, Klein said the "bigger risk" to ASML is the lost revenue from maintenance deals. 
+
+"That's very profitable captive business that no one else could get, because they're the only ones who can service, support, manage and upgrade these tools," Klein said.
+
+President and CEO of ASML Christophe Fouquet, speaks at Semafor's "Silicon Valley and The World" conference in Menlo Park, California, on Nov. 16, 2026.
+
+Godofredo A. Vasquez | Afp | Getty Images
+
+ASML said in October that it expects China to account for around 20% of total net sales for 2026, down from 29% in 2025. The company says the risks of stopping maintenance go far deeper than lost revenue.
+
+A spokesperson told CNBC that its equipment is so complex that it employs a field engineer on-site at all times after installation. If the MATCH Act eliminates that continuous oversight from ASML, the company warns that it could open the door for bad actors to study its machines closely enough to copy its technology.
+
+"Overall we remain concerned that the MATCH Act could weaken ASML's ability to fulfill servicing obligations in China, putting our intellectual property and expertise at risk, and potentially accelerate the development of alternatives," ASML said in a statement on Tuesday.
+
+ASML said it also has big questions about how the MATCH Act will be implemented. 
+
+The bill calls for 150 days of negotiations between the U.S., the Netherlands and Japan to iron out enforcement details. Japan is home to Nikon, ASML's only competitor in advanced DUV immersion tools.
+
+Until the bill becomes law and the negotiation window closes, ASML says the vote "does not in itself introduce immediate changes" to operations, and that it still intends to increase DUV immersion capacity by 30% in 2027 due to strong global demand.
+
+Klein would prefer to see ASML "assume the worst" in its forward-looking guidance.
+
+"Investors are just going to say, until I know, I'm assuming it's a lot worse than you think because you just keep holding the line kind of like Nvidia," Klein said. "Stocks just don't work well when that happens."
+
+© 2026 Versant Media, LLC. All Rights Reserved. A Versant Media Company.

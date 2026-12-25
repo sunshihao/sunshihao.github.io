@@ -1,0 +1,44 @@
+# OpenAI’s Altman warns AI has reached a turning point, urges stronger federal oversight
+Open AI CEO Sam Altman speaks at the OpenAI DevDay 2026 conference, Tuesday, Sept. 29, 2026, in San Francisco. (AP Photo/Jeff Chiu, File)
+
+...
+
+Add AP News on Google Add AP News as your preferred source to see more of our stories on Google. Share
+Comments
+Share
+
+...
+
+[?body=OpenAI%27s%20Altman%20warns%20AI%20has%20reached%20a%20turning%20point%2C%20urges%20stronger%20federal%20oversight%0A%0Ahttps%3A%2F%2Fapnews.com%2Farticle%2Fsam-altman-openai-safety-legislation-3d10f19c663c16ac63dac554bcf4830f%3Futm_source%3DEmail%26utm_medium%3Dshare%0A%0AOpenAI%20CEO%20Sam%20Altman%20is%20urging%20federal%20oversight%20of%20the%20AI%20industry%2C%20highlighting%20that%20AI%20
+now%20surpasses%20humans%20in%20some%20areas.](mailto:?body=OpenAI%27s%20Altman%20warns%20AI%20has%20reached%20a%20turning%20point%2C%20urges%20stronger%20federal%20oversight%0A%0Ahttps%3A%2F%2Fapnews.com%2Farticle%2Fsam-altman-openai-safety-legislation-3d10f19c663c16ac63dac554bcf4830f%3Futm_source%3DEmail%26utm_medium%3Dshare%0A%0AOpenAI%20CEO%20Sam%20Altman%20is%20urging%20federal%20oversight%20of%2
+0the%20AI%20industry%2C%20highlighting%20that%20AI%20now%20surpasses%20humans%20in%20some%20areas.)
+
+...
+
+[OpenAI](https://apnews.com/article/openai-daughter-ai-eim1-872f0e7ed6e61a5b9e47910426a00bf8) CEO Sam Altman continues to call for more comprehensive federal oversight of the [artificial intelligence](https://apnews.com/hub/artificial-intelligence) industry, writing in a social media post that the technology can now outperform humans in some key areas.
+His latest appeal for stronger government oversight comes at a fraught moment for the industry, as mounting concerns about the rapid pace of AI’s development collide with the competitive pressure on the leading American companies to outpace each other and [Chinese rivals](https://apnews.com/article/ai-2026-openai-anthropic-nvidia-china-9e7280d9b3469d7b750004b305ece7e8) .
+“This is an urgent moment for AI,” Altman wrote Wednesday. “Models are now smarter than people in some important ways, and this is a qualitative shift that requires the attention of the federal government.”
+While reiterating his [proposal of a federal agency](https://apnews.com/article/ai-regulation-trump-congress-openai-14e2ef3f802a02e266c9feddda746e7a) to help regulate AI, Altman said “OpenAI’s commitment to safety does not depend on whether or how governments regulate AI.” The company has “substantially slowed the rate of our capability improvement to focus on safety and security” on its own
+initiative, Altman said.
+“The American people and our industry as a whole would benefit from clear direction from the federal government as superintelligence comes into the world,” Altman said.
+He appeared to be using a term that has previously referred to AI that is more intelligent or capable than humans, rather than the terminology [favored by the Trump administration](https://apnews.com/article/trump-super-intelligence-rebrand-ai-diplomats-02123c7bf18c692a12b2b3e3b9ce30c5) .
+Altman and OpenAI President Greg Brockman were in Washington, D.C., earlier this month to [pitch lawmakers on creating this federal agency](https://apnews.com/article/ai-regulation-trump-congress-openai-14e2ef3f802a02e266c9feddda746e7a) that would work with a similar new international body, but keep the U.S. at the forefront of AI technology.
+In his post on Wednesday, Altman said the agency he envisions would have a dual mandate: to protect people from the “serious harms AI could cause,” and to ensure that all people have “abundant access to the technology and its benefits.”
+
+...
+
+Altman listed several key tenets of his proposal for the agency, including that it should place limits on “how smart AI can be relative to people to ensure that people stay in control of the future.” He also said the agency should focus “exclusively on the handful of companies” that are developing the most advanced AI systems, and only on “systems reasonably capable of causing catastrophic harm.”
+The alarm bells about the speed at which AI models’ capabilities are advancing have been sounding for months.
+
+...
+
+Safety advocates say AI development remains too rapid, and a November report from the independent monitoring group METR found that Anthropic is developing its AI systems around [twice as quickly](https://apnews.com/article/anthropic-metr-ai-claude-acceleration-9cf8c590ffc1abdb489179bdccc69c23) as it was a year ago.
+Neel Nanda, a former researcher at Google DeepMind whose [recent resignation and warning about AI safety](https://apnews.com/article/google-engineer-resigns-neel-nanda-jeff-klingner-fd1a6e106b8c44c65e6a79ed0a0fbab1) drew global attention, said Thursday that he agrees with the “urgent need for standards, safety cases and a federal agency on AI.” Establishing those safety standards could be
+
+...
+
+“There is so much we don’t understand about this technology, we don’t know how to reliably measure safety, we don’t understand which safety techniques robustly work or not, and if the models are unsafe they may try to trick our safety tests,” he said in a written comment to The Associated Press.
+
+...
+
+Leaders from OpenAI, Anthropic, Google, Meta and a handful of other prominent tech companies signed [an accord with President Donald Trump](https://apnews.com/article/trump-ai-anthropic-musk-595796511f110fc006cca0d01329733e) on AI regulation in September.

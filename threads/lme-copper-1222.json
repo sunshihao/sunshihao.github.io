@@ -1,0 +1,40 @@
+{
+ "slug": "lme-copper-1222",
+ "title": "LME 三个月期铜 12-22 收 11,943 美元/吨",
+ "first_issue": "20261218-20261224",
+ "last_issue": "20261218-20261224",
+ "updates": [
+  {
+   "issue": "20261218-20261224",
+   "uid": "20261218-20261224-fut-08",
+   "entry_id": "FUT-08",
+   "also_ids": [],
+   "headline": "LME三个月期铜12-22收11,943美元/吨 跌59美元",
+   "event_at": "2026-12-22T17:00:00Z",
+   "category": "futures",
+   "delta": "首次",
+   "delta_note": "LME 铜 12-22 收 11,943 美元",
+   "summary": "LME 三个月期铜 12-22 收 11,943 美元/公吨，跌 59 美元，受芯片出口管制与 AI 交易降温压制。",
+   "next_watch": "智利矿端扰动",
+   "sources": [
+    {
+     "outlet": "時報新聞（富聯網）",
+     "url": "https://money-link.com.tw/RealtimeNews/NewsContent.aspx?PU=0033&SN=6399572001",
+     "tier": 3
+    },
+    {
+     "outlet": "Reuters (via Business Recorder)",
+     "url": "https://www.brecorder.com/news/40454814/copper-slips-below-12000-as-us-chip-curbs-revive-ai-jitters",
+     "tier": 2
+    },
+    {
+     "outlet": "文华财经（CRA 国际转载）",
+     "url": "https://www.crainternational.com.cn/infor/view?id=115509",
+     "tier": 4
+    }
+   ],
+   "issue_url": "/issues/20261218-20261224/dashboard.html#FUT-08",
+   "item_url": "/items/20261218-20261224-fut-08/"
+  }
+ ]
+}

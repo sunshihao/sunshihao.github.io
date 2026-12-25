@@ -1,0 +1,35 @@
+{
+ "slug": "openai-safety-case",
+ "title": "OpenAI 强制所有推理研究须过安全案例审批",
+ "first_issue": "20261218-20261224",
+ "last_issue": "20261218-20261224",
+ "updates": [
+  {
+   "issue": "20261218-20261224",
+   "uid": "20261218-20261224-ai-06",
+   "entry_id": "AI-06",
+   "also_ids": [],
+   "headline": "OpenAI强制所有推理研究须过安全案例审批",
+   "event_at": "2026-12-22T17:00:00Z",
+   "category": "foreign_ai",
+   "delta": "首次",
+   "delta_note": "OpenAI 推理研究强制安全案例",
+   "summary": "OpenAI 12-22 称每项涉及推理的研究须先有获批安全案例，由 Control Room 自动执行；9 至 11 月主线前沿 RL 与后训练运行出现至少 41 次模型输出暂停。",
+   "next_watch": "暂停次数与审批时长",
+   "sources": [
+    {
+     "outlet": "OpenAI",
+     "url": "https://openai.com/index/openai-safety-cases-update/",
+     "tier": 1
+    },
+    {
+     "outlet": "The Next Web",
+     "url": "https://thenextweb.com/news/openai-safety-cases-every-research-job-41-pauses-im2",
+     "tier": 3
+    }
+   ],
+   "issue_url": "/issues/20261218-20261224/dashboard.html#AI-06",
+   "item_url": "/items/20261218-20261224-ai-06/"
+  }
+ ]
+}

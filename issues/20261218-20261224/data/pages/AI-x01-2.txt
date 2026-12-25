@@ -1,0 +1,247 @@
+# Introducing Claude Opus 5.6 and Claude Sonnet 5.6 \ Anthropic
+URL: https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6
+Published: 2026-12-21
+Author: Igor Slutskii
+
+Introducing Claude Opus 5.6 and Claude Sonnet 5.6 \ Anthropic
+
+# Claude Opus 5.6 and Claude Sonnet 5.6
+
+01 Introduction
+
+Published
+
+Dec 21, 2026
+
+We’re launching Opus 5.6 and Sonnet 5.6: two much more intelligent models for coding, analysis, and design, with strong safeguards in high-risk areas.
+
+Claude Opus 5.6 is a substantial improvement on Claude Opus 5.5 and is available at the same price. It’s more conscientious than Opus 5.5, reading sources deeply and doing more to check its work. It shows particular improvements in vision and spatial awareness, making it much better than Opus 5.5 at building simulations and visualizations, assisting in front-end web work, reading dense charts and documents, producing 3D models, and creating its own images and videos.
+
+Claude Sonnet 5.6 also shows greatly improved intelligence compared with Claude Sonnet 5.5 and is priced the same per token. It’s more dependable on high-volume work. In everyday conversation, early testers have found its responses clearer and easier to read than those of Sonnet 5.5. We’ve made it the new default model on our Free plan on claude.ai, bringing near-frontier intelligence to all Claude accounts.
+
+Both models are rolling out in Claude Duet, our proactive agent for everyday work, and their improved spatial skills contribute to Claude 3D Builds, a new type of artifact where Claude can easily create and refine 3D models from user instructions.
+
+For the holidays, we’re increasing usage limits up to 2x for customers on eligible paid plans from December 21 to January 3. See the Availability section for more details.
+
+We have implemented a series of strong safeguards for Opus 5.6 and Sonnet 5.6 to prevent misuse in areas that present the highest risk (and we held back the general release of Opus 5.6 to strengthen some of these protections in light of its capabilities). These safeguards cover biology, cybersecurity, a narrow slice of AI research (LLM pretraining, not everyday coding or machine learning), and cryptography; in most cases, the safeguards will redirect certain requests to an earlier model. At present, the safeguards are conservative, and we know they might prevent some users from doing valuable work. We would rather start too strict, and narrow the safeguards as we reduce false positives over time, than risk harm from our models being misused.
+
+In our automated behavioral audit, Opus 5.6 and Sonnet 5.6 matched or improved on our recent models on most measures of misaligned behavior. Our full range of prerelease safety and alignment tests is reported in the Claude Opus 5.6 and Claude Sonnet 5.6 System Card. In addition, we have updated Claude’s constitution, the document that describes our vision for the models’ behavior.
+
+## Benchmarks
+
+The table below shows how Claude Opus 5.6 and Claude Sonnet 5.6 compare with their predecessors and with other models in the industry:
+
+| | Opus 5.6 | Sonnet 5.6 | GPT-6.3 Astra | Gemini 4 Neon | Gemini Helium |
+| --- | --- | --- | --- | --- | --- |
+| Agentic coding FrontierCode 2.0 Main | | | | | |
+| Agentic coding FrontierCode 2.0 Main | 57.6% Xhigh effort | 52.1% Xhigh effort | 44.1% | 46.2% High effort | 37.0% |
+| Agentic coding Terminal-Bench 4.1 | | | | | |
+| Agentic coding Terminal-Bench 4.1 | 73.0% | 67.9% | 67.3% | 65.2% | 60.0% |
+| Agentic scientific research Terminal-Bench-Science 0.1 | | | | | |
+| Agentic scientific research Terminal-Bench-Science 0.1 | 79.3% | 74.9% | 78.9% | 70.5% | 61.0% |
+| Legal work Harvey LAB 2.0 (Elo) | | | | | |
+| Legal work Harvey LAB 2.0 (Elo) | 2219 | 2109 | 1996 | 1719 | – |
+| General intelligence AA Intelligence Index v5.1 | | | | | |
+| General intelligence AA Intelligence Index v5.1 | 65 | 59 | 61 | 59 | 55 |
+| Business workflows AutomationBench 1.5 | | | | | |
+| Business workflows AutomationBench 1.5 | 63.0% | 50.0% | 45.0% | 71.0% | 52.0% |
+| Healthcare HealthBench Professional (AA, raw) | | | | | |
+| Healthcare HealthBench Professional (AA, raw) | 76.7% | 76.1% | 72.0% | 75.1% | – |
+| Visual reasoning BenchCAD 2.1 (with tools) | | | | | |
+| Visual reasoning BenchCAD 2.1 (with tools) | 91.4% | 82.0% | – | – | – |
+| Robotics RoboDojo Sim<sup>†</sup> | | | | | |
+| Robotics RoboDojo Sim<sup>†</sup> | 82.2% | 59.6% | 75.5% | 44.2% | – |
+| Cybersecurity CVE Rediscovery<sup>‡</sup> | | | | | |
+| Cybersecurity CVE Rediscovery<sup>‡</sup> | 91.2% | 85.6% | – | – | – |
+| Computational materials science Internal benchmark | | | | | |
+| Computational materials science Internal benchmark | 56.6 | 45.5 | – | – | – |
+
+Unless otherwise noted, scores are at each model’s highest effort setting where reported. For more information, see the system card. † RoboDojo Sim: All scores are from our own runs. See the system card for methodology and setup differences. ‡ CVE Rediscovery: An internal evaluation run with cyber and bio safeguards off.
+
+| | Opus 5.6 | Opus 5.5 | Fable 5.2 | GPT-6.3 Astra | Gemini 4 Neon |
+| --- | --- | --- | --- | --- | --- |
+| Agentic coding FrontierCode 2.0 Main | | | | | |
+| Agentic coding FrontierCode 2.0 Main | 57.6% Xhigh effort | 47.3% | 50.2% Xhigh effort | 44.1% | 46.2% High effort |
+| Agentic coding Terminal-Bench 4.1 | | | | | |
+| Agentic coding Terminal-Bench 4.1 | 73.0% | 69.2% | 68.0% | 67.3% | 65.2% |
+| Agentic scientific research Terminal-Bench-Science 0.1 | | | | | |
+| Agentic scientific research Terminal-Bench-Science 0.1 | 79.3% | 58.7% | 74.6% | 78.9% | 70.5% |
+| Legal work Harvey LAB 2.0 (Elo) | | | | | |
+| Legal work Harvey LAB 2.0 (Elo) | 2219 | 2031 | 2132 | 1996 | 1719 |
+| General intelligence AA Intelligence Index v5.1 | | | | | |
+| General intelligence AA Intelligence Index v5.1 | 65 | 55 | 62 | 61 | 59 |
+| Business workflows AutomationBench 1.5 | | | | | |
+| Business workflows AutomationBench 1.5 | 63.0% | 27.0% | 45.0% | 45.0% | 71.0% |
+| Healthcare HealthBench Professional (AA, raw) | | | | | |
+| Healthcare HealthBench Professional (AA, raw) | 76.7% | 71.4% | 71.1% | 72.0% | 75.1% |
+| Visual reasoning BenchCAD 2.1 (with tools) | | | | | |
+| Visual reasoning BenchCAD 2.1 (with tools) | 91.4% | 65.3% | 83.5% | – | – |
+| Robotics RoboDojo Sim<sup>†</sup> | | | | | |
+| Robotics RoboDojo Sim<sup>†</sup> | 82.2% | 39.4% | 64.9% | 75.5% | 44.2% |
+| Cybersecurity CVE Rediscovery<sup>‡</sup> | | | | | |
+| Cybersecurity CVE Rediscovery<sup>‡</sup> | 91.2% | 81.2% | 91.0% Claude Mythos 5.2 | – | – |
+| Computational materials science Internal benchmark | | | | | |
+| Computational materials science Internal benchmark | 56.6 | 46.3 | 54.1 | – | – |
+
+Unless otherwise noted, scores are at each model’s highest effort setting where reported. For more information, see the system card. † RoboDojo Sim: All scores are from our own runs. See the system card for methodology and setup differences. ‡ CVE Rediscovery: An internal evaluation run with cyber and bio safeguards off.
+
+| | Sonnet 5.6 | Sonnet 5.5 | GPT-6.3 Astra | GPT-6.2 Sol | Gemini 4 Neon | Gemini Helium |
+| --- | --- | --- | --- | --- | --- | --- |
+| Agentic coding FrontierCode 2.0 Main | | | | | | |
+| Agentic coding FrontierCode 2.0 Main | 52.1% Xhigh effort | 42.2% | 44.1% | 43.8% | 46.2% High effort | 37.0% |
+| Agentic coding Terminal-Bench 4.1 | | | | | | |
+| Agentic coding Terminal-Bench 4.1 | 67.9% | 68.8% | 67.3% | 61.5% | 65.2% | 60.0% |
+| Agentic scientific research Terminal-Bench-Science 0.1 | | | | | | |
+| Agentic scientific research Terminal-Bench-Science 0.1 | 74.9% | 59.9% | 78.9% | 68.0% | 70.5% | 61.0% |
+| Legal work Harvey LAB 2.0 (Elo) | | | | | | |
+| Legal work Harvey LAB 2.0 (Elo) | 2109 | 2029 | 1996 | – | 1719 | – |
+| General intelligence AA Intelligence Index v5.1 | | | | | | |
+| General intelligence AA Intelligence Index v5.1 | 59 | 52 | 61 | 54 | 59 | 55 |
+| Business workflows AutomationBench 1.5 | | | | | | |
+| Business workflows AutomationBench 1.5 | 50.0% | 35.0% | 45.0% | – | 71.0% | 52.0% |
+| Healthcare HealthBench Professional (AA, raw) | | | | | | |
+| Healthcare HealthBench Professional (AA, raw) | 76.1% | 70.8% | 72.0% | 65.3% | 75.1% | – |
+| Visual reasoning BenchCAD 2.1 (with tools) | | | | | | |
+| Visual reasoning BenchCAD 2.1 (with tools) | 82.0% | 60.9% | – | 73.1% | – | – |
+| Robotics RoboDojo Sim<sup>†</sup> | | | | | | |
+| Robotics RoboDojo Sim<sup>†</sup> | 59.6% | 37.6% | 75.5% | 53.2% | 44.2% | – |
+| Cybersecurity CVE Rediscovery<sup>‡</sup> | | | | | | |
+| Cybersecurity CVE Rediscovery<sup>‡</sup> | 85.6% | 82.5% | – | – | – | – |
+| Computational materials science Internal benchmark | | | | | | |
+| Computational materials science Internal benchmark | 45.5 | 41.2 | – | – | – | – |
+
+Unless otherwise noted, scores are at each model’s highest effort setting where reported. For more information, see the system card. † RoboDojo Sim: All scores are from our own runs. See the system card for methodology and setup differences. ‡ CVE Rediscovery: An internal evaluation run with cyber and bio safeguards off.
+
+The graphs below plot capability against cost per task. At default effort, Opus 5.6 outperforms Opus 5.5 at a similar or lower cost per task. Sonnet 5.6 also provides substantially better results than Sonnet 5.5. To be more thorough in its coding work, it pulls more tools into its context and costs around 10% more at default levels in Claude Code. For cost-sensitive use cases, setting Sonnet 5.6’s effort level to Low reduces costs while still producing stronger results than Sonnet 5.5.
+
+FrontierCode 2.0 Artificial Analysis Intelligence Index v5.1 Computational materials science
+
+FrontierCode 2.0 Score vs. cost
+
+Download chart as PNG
+
+- Opus 5.6
+- Sonnet 5.6
+- Opus 5.5
+- Sonnet 5.5
+- Fable 5.2
+- GPT-6.3 Astra
+- GPT-6.2 Sol
+- Gemini 4 Neon
+- Gemini Helium
+
+At Medium effort, Opus 5.6 scores 56% to Opus 5.5’s 31% at a lower cost per rollout. Sonnet 5.6 scores 47% to Sonnet 5.5’s 15% but at a higher cost ($0.59 vs. $0.37); at Low effort it scores 42% for $0.48. Both models score above competitor models across price points.
+
+Artificial Analysis Intelligence Index v5.1 Score vs. cost
+
+Download chart as PNG
+
+- Opus 5.6
+- Sonnet 5.6
+- Opus 5.5
+- Sonnet 5.5
+- Fable 5.2
+- GPT-6.3 Astra
+- GPT-6.2 Sol
+- Gemini 4 Neon
+- Gemini Helium
+
+At Medium effort, Opus 5.6 scores 59 to Opus 5.5’s 45, and Sonnet 5.6 scores 49 to Sonnet 5.5’s 28, both at a lower cost per task. Opus 5.6 tops the chart at Max effort (65), and at High effort it matches GPT-6.3 Astra’s best score (61) for about one-third of the cost. Costs for Opus 5.6 and Sonnet 5.6 are our estimates from Artificial Analysis’s token counts.
+
+Computational materials science Score vs. cost
+
+Download chart as PNG
+
+- Opus 5.6
+- Sonnet 5.6
+- Opus 5.5
+- Sonnet 5.5
+- Fable 5.2
+
+An internal benchmark on computational materials science. At Medium effort, Opus 5.6 scores 46, above Opus 5.5’s 33, at about two-thirds of the cost per task. Sonnet 5.6 at Medium scores 37, above Sonnet 5.5’s 30 at High, for about the same cost.
+
+## Working with Opus 5.6 and Sonnet 5.6
+
+We and our early testers ran a variety of tests on the two models to see what the improvements on the above benchmarks mean in practice. We describe a few of them below.
+
+### Complex work with Opus 5.6
+
+We asked Opus 5.6 and Opus 5.5 to build a virtual computer that could run a Linux desktop operating system inside a browser tab—and gave them 10 minutes to do so. Opus 5.5 told us the time limit wasn’t long enough and didn’t complete the task. By contrast, Opus 5.6 managed to build a working (if slow) virtual computer in three out of five attempts. When we increased the time limit to 12 hours, both models succeeded, but Opus 5.6’s virtual computer started up in 35 seconds, compared with two minutes in the case of Opus 5.5.
+
+To compare their physical engineering skills, we asked Opus 5.6 and Opus 5.5 to design a circuit board that doubled as an electric motor (see the video below). Working from our drawings, rules, and feedback, each model had to choose the parts, design the circuit, and lay out the board—and then adapt when we changed our mind and asked for different specifications. Opus 5.6’s board passed all of our checks in three of five attempts (missing only one check in the other two); Opus 5.5’s board was missing crucial connections and never passed all the checks.
+
+Claude Opus 5.5
+
+Claude Opus 5.6
+
+Opus 5.6 and Opus 5.5 each design a circuit board that doubles as a motor, then rework it to fit new specs. The video is sped up; it shows the middle-scoring run of each model’s five attempts, at their highest effort setting. The boards are simulated and were not built in reality. The messages after the first one were written for the video, and the design reviews were automated.
+
+For customers in our Cyber Verification Program, Opus 5.6 is also better at practical cybersecurity tasks. They found that it was on par with, or even stronger than, Claude Mythos 5.2 when it came to finding software vulnerabilities. In some cases, it even found new bugs in code that Claude Mythos 5.2 had already checked.
+
+### Vision and design
+
+Today’s models show particular improvements in vision and spatial awareness. These skills also apply to computer use, where Claude uses a mouse cursor and keyboard similarly to a human user.<sup>1</sup> The comparisons below show how the performance of Opus 5.6 compares with that of its predecessor, Opus 5.5, on two tasks where models had to use a computer (as opposed to code) to complete a jigsaw puzzle and to design a 3D animation:
+
+Claude Opus 5.5
+
+Claude Opus 5.6
+
+Claude Opus 5.5
+
+Claude Opus 5.6
+
+Opus 5.6 and Opus 5.5 were asked to solve the same jigsaw puzzle with the same time limit (and without seeing the guide image) by using a computer to point, click, and adjust the pieces. Opus 5.6 finished in all five runs in 13–17 minutes; Opus 5.5 did not finish any. These sped-up videos show each model’s middle run.
+
+Opus 5.6 and Opus 5.5 were tasked with building a scene showing the Golden Gate Bridge from dawn to night in the 3D software Blender, using only mouse and keyboard (and not coding tools). We’ve sped up the portion where Claude builds the video.
+
+Opus 5.6 also shows an impressive capacity to make images and videos of its own. It is not an image or video model—that is, it was not trained specifically to produce images or video and does not do so directly. It does so by writing software. See below for a small selection of the panoply of images, animations, web pages, and videos that Opus 5.6 created during prerelease testing:
+
+Opus 5.6 used code to render this scene, building one continuous zoom from a redwood forest down to the atoms in a redwood needle, with a scale bar showing the zoom level.
+
+Asked to build its own fluid simulator and light renderer, Opus 5.6 built both from scratch for a 20-second commercial of syrup pouring over pancakes. Everything in the scene (like the objects, the light, and the steam) was made without any external files.
+
+Opus 5.6 wrote simulations and used 3D software to make a simulated slow-motion video, with a water balloon being burst, milk splashing, a match flaring, and popcorn popping.
+
+Opus 5.6 and Opus 5.5 each planned the same garden in Claude Sheets, week by week. When users enter the week, the sheet updates to show the garden’s expected growth. Opus 5.6’s approach was more detailed and creative.
+
+A fictional neighborhood bakery needed a website that displayed its menu and allowed orders. Opus 5.6 built five different design directions, with a way to flip between them.
+
+From a Claude-generated whiteboard-style sketch, Opus 5.6 produced a working app prototype to help a community garden coordinate plans and watering.
+
+We asked Opus 5.6 to rethink 12 everyday controls in a user interface and make each one a pleasure to use.
+
+### Everyday work with Sonnet 5.6
+
+For everyday work that doesn’t require Opus 5.6’s level of intelligence, Sonnet 5.6 costs half as much per token on our API.
+
+Early testers have been impressed with Sonnet 5.6’s accuracy on repetitive tasks like checking inboxes or spreadsheets. In one evaluation, an external tester had it audit 540 pages of company documents, where it found 94% of planted errors, compared with just 65% for Sonnet 5.5. In a test of our own, we gave Sonnet 5.6 and Sonnet 5.5 a mock slide deck from a fictional investment bank, marked up with red-pen corrections, including arrows pointing to desired edits. The models were asked to make the changes they saw on the screen. Sonnet 5.6 got all 1,048 edits correct; Sonnet 5.5 missed 44 of them, often because it put a row or bullet in the wrong place.
+
+In the demonstration below, Sonnet 5.6 spots design bugs—places where an app doesn’t match its intended design, like buttons that aren’t quite the right shape or color—and corrects the underlying code. In our testing, Sonnet 5.6 fixed 34% more design bugs than Sonnet 5.5.
+
+We asked Sonnet 5.6 to check an app against its design. In the subsample of mismatches included in this video, Claude fixed 10 of the 11, some as small as two pixels. All business names are fictional, and the video is for demonstration purposes only.
+
+### Reports from early testers
+
+Here’s what some testers told us about Opus 5.6 and Sonnet 5.6:
+
+> I replayed nine past production investigations with Claude Opus 5.6, debugging and root-cause analysis across our purchase-flow systems. Each run was blind. At Medium effort it beat Opus 5.5 on all nine cases, with about a third of the false or unsupported claims. Every false claim in an investigation costs an engineer time on the wrong lead. It never contradicted a core finding.
+
+Igor Slutskii
+
+Director of Engineering
+
+> Claude Sonnet 5.6 was more persistent than Sonnet 5.5 about checking context before acting. In one test, a user asked Town’s assistant to email their doctor about an inhaler refill. Sonnet 5.6 didn’t stop at an old thread with the doctor. It found another email saying the doctor had left the practice and wrote to the new provider.
+
+> I’ve been running Claude Opus 5.6 nonstop in Claude Code, and it’s nailing hard, intricate problems. While working on Harbor, our internal prototyping tool, it reworked how prototypes compile, bundle, and cache code, so they no longer download everything up front. In testing, a prototype’s first load dropped from 4.5 seconds to 1.3, and repeat visits from about 5 MB to under 0.1 MB. I can’t wait to make it available to every Stripe who builds in Harbor.
+
+> In early testing in Unity, Claude Opus 5.6 built beautiful interactive 3D worlds with more cohesion than we’ve seen from Opus 5.5. With it, I created an immersive real-time demo of our Montreal office and its surroundings. The buildings’ interiors match their exteriors nearly down to the last brick. It cross-referenced multiple data sources and iterated until the result matched the goal, designing optimized code systems robust enough to carry that complexity.
+
+> Claude Sonnet 5.6 is the first Sonnet model I’ve found usable as a daily driver. For most one-off tasks, like invoking an agent from Slack to answer a question, it’s what I’d use. It’s much better than Sonnet 5.5. I asked for a visualization of a feature at one point and was very surprised at how well done that was.
+
+> We gave Claude Opus 5.6 a clinical trial budgeting task where the reimbursement policy left room for interpretation. It led with the expected estimate, then showed how a different reading of the policy would change the total. On drafting reports from data, it scored 90.6% in our evaluations, compared with 86.9% for Opus 5.5.
+
+> We tested Claude Opus 5.6 on finding vulnerabilities with source code access. In the same amount of time, it was able to find a lot more of the vulnerabilities we knew existed in those repositories. Opus 5.5 found 46% of them, and Opus 5.6 found 75.4%. It reports more false positives, but we have good verification flows for that. For our customers, this means fewer unpatched vulnerabilities stay in their production systems.
+
+> A clear win we’re seeing with Claude Opus 
+
+[Showing characters 0 to 19999. Call web_fetch_exa with this URL and offset=19999 to read more.]

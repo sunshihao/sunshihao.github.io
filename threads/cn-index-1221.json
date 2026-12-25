@@ -1,0 +1,35 @@
+{
+ "slug": "cn-index-1221",
+ "title": "沪指 12-21 涨 0.12%，网络安全板块爆发",
+ "first_issue": "20261218-20261224",
+ "last_issue": "20261218-20261224",
+ "updates": [
+  {
+   "issue": "20261218-20261224",
+   "uid": "20261218-20261224-cn-06",
+   "entry_id": "CN-06",
+   "also_ids": [],
+   "headline": "沪指涨0.12% 网络安全板块爆发 超4700股上涨",
+   "event_at": "2026-12-21T07:00:00Z",
+   "category": "cn_markets",
+   "delta": "首次",
+   "delta_note": "沪指 12-21 涨 0.12%",
+   "summary": "12-21 收盘沪指 3624.26 点涨 0.12%，创业板指涨 1.15%，成交 1.37 万亿元，超 4700 股上涨。",
+   "next_watch": "量能能否延续",
+   "sources": [
+    {
+     "outlet": "第一财经",
+     "url": "https://www.yicai.com/brief/103499470.html",
+     "tier": 3
+    },
+    {
+     "outlet": "中新经纬（中新网）",
+     "url": "http://www.chinanews.com.cn/cj/2026/12-21/10752358.shtml",
+     "tier": 2
+    }
+   ],
+   "issue_url": "/issues/20261218-20261224/dashboard.html#CN-06",
+   "item_url": "/items/20261218-20261224-cn-06/"
+  }
+ ]
+}

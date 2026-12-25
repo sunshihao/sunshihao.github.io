@@ -1,0 +1,35 @@
+{
+ "slug": "us-pce-nov",
+ "title": "11 月 PCE 同比 3.8%，核心 3.4% 创三年新高",
+ "first_issue": "20261218-20261224",
+ "last_issue": "20261218-20261224",
+ "updates": [
+  {
+   "issue": "20261218-20261224",
+   "uid": "20261218-20261224-fm-03",
+   "entry_id": "FM-03",
+   "also_ids": [],
+   "headline": "11月PCE同比3.8%，核心3.4%创三年新高",
+   "event_at": "2026-12-23T13:30:00Z",
+   "category": "foreign_markets",
+   "delta": "首次",
+   "delta_note": "11 月核心 PCE 3.4% 创三年新高",
+   "summary": "BEA 12-23 公布 11 月 PCE 同比 3.8%、核心 3.4%，核心为三年新高；数据公布后 10 年期美债收益率升破 5.02%。",
+   "next_watch": "1 月议息与加息定价",
+   "sources": [
+    {
+     "outlet": "U.S. Bureau of Economic Analysis",
+     "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-November-2026",
+     "tier": 1
+    },
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
+     "tier": 2
+    }
+   ],
+   "issue_url": "/issues/20261218-20261224/dashboard.html#FM-03",
+   "item_url": "/items/20261218-20261224-fm-03/"
+  }
+ ]
+}

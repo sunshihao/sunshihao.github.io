@@ -1,0 +1,35 @@
+{
+ "slug": "asml-match-act-pushback",
+ "title": "ASML 警告 MATCH 法案危及在华设备服务，欧盟反对域外管制",
+ "first_issue": "20261218-20261224",
+ "last_issue": "20261218-20261224",
+ "updates": [
+  {
+   "issue": "20261218-20261224",
+   "uid": "20261218-20261224-tech-06",
+   "entry_id": "TECH-06",
+   "also_ids": [],
+   "headline": "ASML警告MATCH法案危及在华设备服务，欧盟反对域外管制",
+   "event_at": "2026-12-22T14:00:00Z",
+   "category": "foreign_tech",
+   "delta": "首次",
+   "delta_note": "ASML 与欧盟反对 MATCH 法案域外执行",
+   "summary": "ASML 12-22 声明称 MATCH 法案可能削弱其在中国履行设备服务义务的能力并危及知识产权；欧盟委员会与荷兰政府表示反对域外管制，法案设 150 天窗口供美荷日敲定执行细节。",
+   "next_watch": "150 天窗口内的美荷日谈判",
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html",
+     "tier": 2
+    },
+    {
+     "outlet": "Tom's Hardware",
+     "url": "https://www.tomshardware.com/tech-industry/semiconductors/asml-and-eu-condemn-new-us-bans-on-chipmaking-equipment-for-china-warn-servicing-curbs-could-worsen-chip-shortages-and-put-ip-at-risk",
+     "tier": 3
+    }
+   ],
+   "issue_url": "/issues/20261218-20261224/dashboard.html#TECH-06",
+   "item_url": "/items/20261218-20261224-tech-06/"
+  }
+ ]
+}

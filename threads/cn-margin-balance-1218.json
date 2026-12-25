@@ -1,0 +1,35 @@
+{
+ "slug": "cn-margin-balance-1218",
+ "title": "11 月底以来 A 股融资余额累计增加近 900 亿元",
+ "first_issue": "20261218-20261224",
+ "last_issue": "20261218-20261224",
+ "updates": [
+  {
+   "issue": "20261218-20261224",
+   "uid": "20261218-20261224-cn-09",
+   "entry_id": "CN-09",
+   "also_ids": [],
+   "headline": "11月底以来A股融资余额累计增加近900亿元",
+   "event_at": "2026-12-18T00:30:00Z",
+   "category": "cn_markets",
+   "delta": "延续",
+   "delta_note": "融资余额连续三周增加",
+   "summary": "截至 12-17 融资余额 2.204 万亿元，较 11-30 的 2.172 万亿元增长约 320 亿元；11-22 融资保证金比例下限降至 80% 后累计增加近 900 亿元。",
+   "next_watch": "两融余额与杠杆水平",
+   "sources": [
+    {
+     "outlet": "新华财经",
+     "url": "https://www.cnfin.com/gs-lb/detail/20261218/4510967_1.html",
+     "tier": 2
+    },
+    {
+     "outlet": "证券时报",
+     "url": "https://www.stcn.com/article/detail/4388832.html",
+     "tier": 3
+    }
+   ],
+   "issue_url": "/issues/20261218-20261224/dashboard.html#CN-09",
+   "item_url": "/items/20261218-20261224-cn-09/"
+  }
+ ]
+}

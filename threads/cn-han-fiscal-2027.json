@@ -1,0 +1,35 @@
+{
+ "slug": "cn-han-fiscal-2027",
+ "title": "韩文秀：2027 年实施更加积极有效的财政政策",
+ "first_issue": "20261218-20261224",
+ "last_issue": "20261218-20261224",
+ "updates": [
+  {
+   "issue": "20261218-20261224",
+   "uid": "20261218-20261224-cn-01",
+   "entry_id": "CN-01",
+   "also_ids": [],
+   "headline": "韩文秀：2027年实施更加积极有效的财政政策",
+   "event_at": "2026-12-20T07:00:00Z",
+   "category": "cn_markets",
+   "delta": "首次",
+   "delta_note": "韩文秀谈 2027 年财政与化债时间表",
+   "summary": "中央财办副主任韩文秀 12-20 在第 18 届中国经济年会表示 2027 年实施更加积极有效的财政政策，地方隐性债务 2028 年底前清零、融资平台 2027 年 6 月底前退出。",
+   "next_watch": "2027 年预算与两会定调",
+   "sources": [
+    {
+     "outlet": "中国政府网（新华社稿）",
+     "url": "https://www.gov.cn/zhengce/202612/content_7089432.htm",
+     "tier": 1
+    },
+    {
+     "outlet": "第一财经",
+     "url": "https://www.yicai.com/news/103498300.html",
+     "tier": 3
+    }
+   ],
+   "issue_url": "/issues/20261218-20261224/dashboard.html#CN-01",
+   "item_url": "/items/20261218-20261224-cn-01/"
+  }
+ ]
+}

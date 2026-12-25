@@ -1,0 +1,35 @@
+{
+ "slug": "claude-opus-sonnet-56",
+ "title": "Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6",
+ "first_issue": "20261218-20261224",
+ "last_issue": "20261218-20261224",
+ "updates": [
+  {
+   "issue": "20261218-20261224",
+   "uid": "20261218-20261224-ai-01",
+   "entry_id": "AI-01",
+   "also_ids": [],
+   "headline": "Anthropic发布Claude Opus 5.6与Sonnet 5.6",
+   "event_at": "2026-12-21T19:30:00Z",
+   "category": "foreign_ai",
+   "delta": "首次",
+   "delta_note": "Anthropic 发布 Opus 5.6 与 Sonnet 5.6",
+   "summary": "Anthropic 12-21 发布 Claude Opus 5.6 与 Sonnet 5.6，Opus 5.6 在 FrontierCode 2.0 Main 得 57.6%、Terminal-Bench 4.1 得 73.0%，Sonnet 5.6 成为免费版默认模型。",
+   "next_watch": "第三方基准与防护评估",
+   "sources": [
+    {
+     "outlet": "Anthropic",
+     "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+     "tier": 1
+    },
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html",
+     "tier": 2
+    }
+   ],
+   "issue_url": "/issues/20261218-20261224/dashboard.html#AI-01",
+   "item_url": "/items/20261218-20261224-ai-01/"
+  }
+ ]
+}

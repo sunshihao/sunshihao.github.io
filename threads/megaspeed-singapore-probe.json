@@ -1,0 +1,35 @@
+{
+ "slug": "megaspeed-singapore-probe",
+ "title": "新加坡委任稽查员扩大调查 Megaspeed 及三家关联公司",
+ "first_issue": "20261218-20261224",
+ "last_issue": "20261218-20261224",
+ "updates": [
+  {
+   "issue": "20261218-20261224",
+   "uid": "20261218-20261224-tech-10",
+   "entry_id": "TECH-10",
+   "also_ids": [],
+   "headline": "新加坡委任稽查员扩大调查Megaspeed及其三家关联公司",
+   "event_at": "2026-12-21T04:00:00Z",
+   "category": "foreign_tech",
+   "delta": "首次",
+   "delta_note": "新加坡委任稽查员查 Megaspeed 关联公司",
+   "summary": "新加坡财政部 12-21 宣布委任稽查员调查 Megaspeed 及 Monster Investment、Aurica、Luxuriate Your Life，内政部长称稽查员拥有“broad powers”。",
+   "next_watch": "稽查结果与实体清单扩容",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "url": "https://www.nbcnews.com/business/corporations/singapore-launches-new-probe-megaspeed-company-center-nvidia-scandal-rcna615727",
+     "tier": 2
+    },
+    {
+     "outlet": "AFP",
+     "url": "https://www.afp.com/en/singapore-appoints-inspector-probe-megaspeed-nvidia-chip-scandal",
+     "tier": 2
+    }
+   ],
+   "issue_url": "/issues/20261218-20261224/dashboard.html#TECH-10",
+   "item_url": "/items/20261218-20261224-tech-10/"
+  }
+ ]
+}

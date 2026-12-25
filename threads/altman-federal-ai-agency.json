@@ -1,0 +1,35 @@
+{
+ "slug": "altman-federal-ai-agency",
+ "title": "奥尔特曼提议设联邦 AI 监管机构",
+ "first_issue": "20261218-20261224",
+ "last_issue": "20261218-20261224",
+ "updates": [
+  {
+   "issue": "20261218-20261224",
+   "uid": "20261218-20261224-ai-03",
+   "entry_id": "AI-03",
+   "also_ids": [],
+   "headline": "奥尔特曼提议设联邦AI监管机构",
+   "event_at": "2026-12-23T22:19:00Z",
+   "category": "foreign_ai",
+   "delta": "首次",
+   "delta_note": "奥尔特曼提议联邦 AI 监管机构",
+   "summary": "OpenAI CEO 奥尔特曼 12-23 在 X 发文呼吁新设联邦 AI 监管机构，主张只聚焦少数开发最强系统的公司，并设“common capability limits”与安全案例要求。",
+   "next_watch": "是否进入新国会立法",
+   "sources": [
+    {
+     "outlet": "AP",
+     "url": "https://apnews.com/article/sam-altman-openai-safety-legislation-3d10f19c663c16ac63dac554bcf4830f",
+     "tier": 2
+    },
+    {
+     "outlet": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+     "tier": 3
+    }
+   ],
+   "issue_url": "/issues/20261218-20261224/dashboard.html#AI-03",
+   "item_url": "/items/20261218-20261224-ai-03/"
+  }
+ ]
+}

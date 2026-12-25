@@ -1,0 +1,24 @@
+{
+  "brief_date": "2026-12-25",
+  "issue": "20261218-20261224",
+  "issue_no": 9,
+  "as_of": "2026-12-25T10:30:00+08:00",
+  "timezone": "Asia/Shanghai",
+  "trigger": "用户口头请求：生成 2026-12-18 至 2026-12-24 的见闻周刊（第 9 期）",
+  "coverage": {
+    "start_local": "2026-12-18T00:00:00+08:00",
+    "end_local": "2026-12-24T23:59:59+08:00",
+    "start_utc": "2026-12-17T16:00:00Z",
+    "end_utc": "2026-12-24T15:59:59Z"
+  },
+  "spotlights": [],
+  "note": "window_days 取 7.8（now=12-25 10:30 CST 时距起点 7.44 天，按当日傍晚 7.75 向上取一位小数）；event_at 仍须自检不超过 coverage.end_utc。美股 12-24 提前收盘 13:00 ET = 18:00Z 已越过边界，只能写 12-18 至 12-23 的收盘。",
+  "categories": {
+    "foreign_politics": {"label": "国外政治", "quota": 10, "window_days": 7.8, "min_tier12_share": 0.6, "region_policy": "foreign_only"},
+    "foreign_markets": {"label": "国外财经/股市", "quota": 10, "window_days": 7.8, "min_tier12_share": 0.6, "region_policy": "foreign_only"},
+    "foreign_tech": {"label": "国外科技", "quota": 10, "window_days": 7.8, "min_tier12_share": 0.6, "region_policy": "foreign_only"},
+    "foreign_ai": {"label": "国外 AI", "quota": 10, "window_days": 7.8, "min_tier12_share": 0.6, "region_policy": "foreign_only"},
+    "cn_markets": {"label": "国内股市", "quota": 10, "window_days": 7.8, "min_tier12_share": 0.6, "region_policy": "any"},
+    "futures": {"label": "期货/大宗商品", "quota": 10, "window_days": 7.8, "min_tier12_share": 0.6, "region_policy": "any"}
+  }
+}

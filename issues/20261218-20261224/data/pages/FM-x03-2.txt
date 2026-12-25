@@ -1,0 +1,56 @@
+# SAP to Acquire Pigment | SAP News Center
+URL: https://news.sap.com/2026/12/sap-to-acquire-pigment-deliver-autonomous-enterprise-planning
+Published: 2026-12-22
+Author: SAP News
+
+SAP to Acquire Pigment | SAP News Center
+
+# Entering into Exclusive Negotiations with Pigment Shareholders: SAP to Acquire Pigment to Deliver Autonomous Enterprise Planning
+
+ by SAP News 
+
+ December 22, 2026 
+
+WALLDORF and PARIS— SAP SE (NYSE: SAP) and Pigment today announced they have entered exclusive discussions for SAP to acquire Pigment, an AI-native enterprise planning platform.
+
+The planned transaction is subject to consultation with Pigment’s works council as well as customary closing conditions, including regulatory approvals. Under these conditions, closing can be expected for the first half of 2027. Terms of the planned transaction were not disclosed.
+
+The planned acquisition represents a significant step toward SAP’s vision of the Autonomous Enterprise, where AI agents not only help businesses understand what is happening in real time, but also anticipate what comes next, provide intelligent responses and support the execution of decisions across the enterprise. In organizations worldwide, lines of business still plan in disconnected systems and in rigid periodic cycles, and rely on data that rarely speaks the same language. When disruption strikes, whether a sudden demand shift, a supply shock or a regulatory change, companies have difficulty responding at the speed demanded by the moment. Bringing Pigment into SAP will help customers overcome these shortcomings.
+
+The acquisition is designed to connect the core disciplines of enterprise planning—finance, supply chain, HR, spend and sales—and financial consolidation on a single, AI-native platform deeply integrated into SAP Autonomous Suite and SAP Business AI Platform. Together, SAP and Pigment aim to close the gap between planning and execution, enabling organizations to sense change, model scenarios in real time and act decisively with full enterprise governance. This will establish AI-driven enterprise planning as a core capability of SAP’s Business AI strategy with Pigment being closely connected to SAP Business Data Cloud and Joule.
+
+“With Pigment, we are leapfrogging traditional enterprise planning and accelerating toward a new era of AI-driven decision-making,” said Christian Klein, CEO of SAP SE. “By combining Pigment’s AI-native planning platform with SAP’s business context, we aim to fundamentally transform how autonomous enterprises anticipate, decide and act.”
+
+Following completion of the transaction, Pigment is intended to become SAP’s enterprise planning platform of choice, while continuing to support open, multi-vendor connectivity across customers’ existing technology landscapes. SAP is expected to integrate its planning solutions with Pigment’s planning portfolio, ensuring a non-disruptive adoption path for SAP customers. SAP Analytics Cloud and SAP Integrated Business Planning will continue to be core parts of SAP’s enterprise planning solutions. Together, the two companies will deliver enterprise-wide, real-time forecasting, scenario analysis, long-range strategic planning and AI-assisted model building.
+
+Pigment’s platform is built on Graphite, its patent-pending compute engine, which supports thousands of concurrent AI agents operating on a single governed business model at enterprise scale with deterministic, fully traceable results. Pigment’s agentic AI capabilities are embedded natively in every workflow, not bolted on. Its AI agents work collaboratively with teams on live data, governed permissions and business context to build models, surface insights, detect anomalies, generate forecasts and produce reports. Pigment’s customer base spans both global enterprises, including Unilever, Siemens, Danone, Snowflake and ServiceNow, as well as AI-forward leaders such as Anthropic, ElevenLabs and Uber.
+
+“We built Pigment on a simple belief: business planning should move at the speed of the business, not months behind it,” said Eléonore Crespo and Romain Niccoli, Co-CEOs and Co-Founders of Pigment. “Today, our AI-native platform and agents already help the world’s most ambitious enterprises model, forecast and adapt in real time. Joining forces with SAP takes that vision to a new level. By uniting Pigment’s autonomous planning engine with SAP’s operational data and execution at global scale, we are closing the gap between planning and action and enabling organizations everywhere to sense what is changing, decide with confidence and act as one connected, autonomous enterprise.”
+
+The impact of autonomous, AI-native enterprise planning is most visible when organizations are under pressure. For example, when responding to drastic price changes, a CFO equipped with Pigment’s agents can immediately assess the full cost impact across every product line, model margin scenarios across affected regions and surface recommended pricing adjustments, compressing work that previously took a finance team days into seconds.
+
+It also helps, for example, to navigate supply chain shocks: When a key supplier signals a production delay, a supply chain leader can instantly model downstream impacts on inventory, production schedules and customer commitments across geographies, automatically generating alternative sourcing scenarios with full financial visibility in real time, shrinking decision cycles from weeks to hours.
+
+Pigment’s co-CEOs will continue to lead the business within SAP, accelerating its product road map with SAP’s global scale and resources. Pigment’s portfolio will remain available to their customers.
+
+Visit the SAP News Center. Get SAP news via LinkedIn and Bluesky.
+
+### About Pigment
+
+Pigment is an AI business planning and performance management platform. Built for the complexity of modern enterprises, Pigment combines dynamic modeling with autonomous AI agents and an intuitive UX, to help teams make intelligent decisions with speed and clarity. Across finance, sales, supply chain and other business functions, teams at companies like Unilever, Snowflake and Anthropic use Pigment every day to anticipate change, plan and act with confidence. Try Pigment for free for 14 days at www.pigment.com.
+
+### About SAP
+
+As a global leader in enterprise applications and business AI, SAP (NYSE: SAP) stands at the nexus of business and technology. For over 50 years, organizations have trusted SAP to bring out their best by uniting business-critical operations spanning finance, procurement, HR, supply chain and customer experience. For more information, visit www.sap.com.
+
+Note to editors: To preview and download broadcast-standard stock footage and press photos digitally, please visit www.sap.com/photos. On this platform, you can find high resolution material for your media channels.
+
+For customers interested in learning more about SAP products: Global Customer Center: +49 180 534-34-24 United States Only: 1 (800) 872-1SAP (1-800-872-1727)
+
+For more information, press only: Aimée Leabon, SAP, +1 (212) 653-9600, aimee.leabon@sap.com, ET Marcus Winkler, SAP, +49 151 571 18 691, marcus.winkler@sap.com, CET Daniel Reinhardt, SAP, +49 151 168 10 157, daniel.reinhardt@sap.com, CET SAP Press Room (SAP%20Press%20Room); press@sap.com Press@pigment.com
+
+© 2026 SAP SE. All rights reserved.
+
+ United States +1-800-872-1727 (+18008721727) 
+
+© 2026 SAP SE or an SAP affiliate company. All rights reserved.

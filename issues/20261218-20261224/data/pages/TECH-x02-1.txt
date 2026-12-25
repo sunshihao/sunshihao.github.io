@@ -1,0 +1,76 @@
+# Singapore launches new probe into Megaspeed, company at center of Nvidia scandal
+URL: https://www.nbcnews.com/business/corporations/singapore-launches-new-probe-megaspeed-company-center-nvidia-scandal-rcna615727
+Published: 2026-12-21
+Author: Steve Kopack
+
+Singapore launches new probe into Megaspeed, company at center of Nvidia scandal
+
+# Singapore launches new probe into Megaspeed, company at center of Nvidia scandal
+
+The probe will be led by an inspector granted “statutory powers to examine the affairs of Megaspeed and other companies with some connections to Megaspeed.”
+
+The Megaspeed International office in Singapore. Tarynb Ng / AFP via Getty
+
+Dec. 20, 2026, 11:10 PM EST / Updated Dec. 20, 2026, 11:22 PM EST
+
+By Steve Kopack
+
+Singapore on Sunday said it will launch a new investigation into Megaspeed, the company at the center of the scandal involving its former CEO’s affair with Nvidia CEO Jensen Huang and allegations surrounding the smuggling of Nvidia AI chips into China.
+
+The new investigation will use previously untapped legal authorities in the case.
+
+“We decided to appoint an inspector who will have full powers to go in and look at records, talk to everyone and get a complete picture of its operations,” K. Shanmugam, Singapore’s minister of home affairs, told CBS’ “60 Minutes” in an interview that aired Sunday night.
+
+Shanmugam also said that Singapore was prepared to “change the law where necessary ... to make sure that protection” of American AI chips is ensured.
+
+In a statement shared with NBC News after the interview, the Singaporean government said it had appointed an inspector who was granted “statutory powers to examine the affairs of Megaspeed and other companies with some connections to Megaspeed.”
+
+“The investigation by the inspector will complement the authorities’ ongoing investigations on potential criminal offences under Singapore’s laws, by examining the companies’ broader affairs, which could include its business activities, financial dealings and management, using the investigative powers” under Singapore’s laws, the statement continued.
+
+Megaspeed became a front-page name in November, when the Financial Times reported that the U.S. government believed Alice Huang had a romantic relationship with Huang. The two executives are not related.
+
+U.S. intelligence agencies believe that Alice Huang was a Chinese intelligence asset, people familiar with the matter have told NBC News. She has not been able to be reached for comment and has not been seen publicly recently.
+
+News of the affair rocked the chip industry and quickly led to Huang’s short-lived resignation from Nvidia. The executive returned to the C-suite after President Donald Trump pressured Nvidia’s board of directors to reinstate him.
+
+The investigation would not be the first review of the Singapore-based firm. 
+
+Singaporean authorities first investigated Megaspeed in February 2025. Alice Huang was the firm’s CEO at the time. She “was investigated for suspected involvement in the possible offences,” which included “potential false declarations in relation to the purchase of servers,” authorities said last month.
+
+There are few companies as critical to the trajectory of the global AI boom than Nvidia, whose chips are currently among the most in-demand component for data centers and AI model developers. As a result of their cutting-edge performance, Nvidia’s chips are highly sought after by countries, such as China, where they are currently banned under U.S. export control laws. 
+
+In public testimony before the Senate, Huang admitted to the affair, which he said began in late 2024 and lasted until earlier this year.
+
+Nvidia, Huang and Megaspeed face other wide-ranging questions from lawmakers about how the CEO of what was then the United States’ most valuable company became entangled with someone accused of spying for China.
+
+Huang, who testified before multiple House committees behind closed doors and in public before the Senate, has repeatedly said that he did not completely understand the espionage risk Nvidia faced and frustrated lawmakers with his apparent lack of knowledge about key parts of Nvidia’s global operations, including in Asia.
+
+Likewise, Commerce Secretary Howard Lutnick, who separately testified to the Senate Banking Committee in public Thursday also frustrated lawmakers as he broadly brushed off any responsibility for the smuggling of Nvidia’s AI chips to China.
+
+Chip “smuggling to China is always happening,” Lutnick told senators, but he said his department tries its best to stop it.
+
+The Commerce Department only added Megaspeed to its trade blacklist in mid-November. On Friday, it added another one of Megaspeed’s affiliate companies to that list, known as the Entity List.
+
+Lutnick, in his Senate testimony, stated that Alice Huang was expected to be indicted by U.S. authorities “very soon,” but later comments from Attorney General Todd Blanche downplayed that likelihood. 
+
+Megaspeed has repeatedly denied any wrongdoing. The Justice Department in early December indicted a Chinese man with allegedly working on behalf of Megaspeed to divert servers containing Nvidia chips into China.
+
+The issues engulfing Nvidia are unlikely to fade any time soon. Nvidia said Dec. 9 that “Government entities, including the SEC, the U.S. Departments of Justice and Commerce, and multiple state authorities, are investigating matters related to Megaspeed, or other former or current NVIDIA customers, export control compliance, Mr. Huang’s relationships, decisions, and actions, our internal controls, our Board of Directors’ decisions with regard to Mr. Huang and its oversight of NVIDIA, and/or our public disclosures.”
+
+On Wednesday, a source told NBC News that New York Attorney General Letitia James had also sent a subpoena to Nvidia in November, seeking information about what its board and senior leadership knew about Huang’s dealings with Megaspeed.
+
+In an interview Sunday on NBC’s “Meet the Press,” Sen. Tim Scott, R-S.C., who convened the Lutnick and Huang hearings, said he would continue to pursue the questions surrounding Nvidia and Megaspeed. 
+
+Scott on Friday called on Nvidia’s board of directors and its top lawyer to come testify. Scott is also requesting testimony from Treasury Secretary Scott Bessent and U.S. Trade Representative Jamieson Greer, who generally take the lead on China trade issues within the Trump administration.
+
+“The more we drill into this issue ... the more we’ll have all the facts to piece together the puzzle of truth,” Scott said. “And once we see that truth, we should hold whomever we need to as responsible.”
+
+Trump, who met with Chinese President Xi Jinping last week, said he brought up the Nvidia issue in their discussions.
+
+“They felt it was too bad,” Trump told Reuters.
+
+Steve Kopack Steve.Kopack@nbc.com
+
+Steve Kopack is a senior reporter at NBC News covering business and the economy.
+
+© 2026 NBCUniversal Media, LLC

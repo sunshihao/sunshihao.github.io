@@ -1,0 +1,96 @@
+# US Consumer Confidence
+URL: https://www.conference-board.org/topics/consumer-confidence/
+Published: 2026-12-01
+
+The Consumer Confidence Survey® reflects prevailing business conditions and likely developments for the months ahead. This monthly report details consumer attitudes, buying intentions, vacation plans, and consumer expectations for inflation, stock prices, and interest rates. Data are available by age, income, 9 regions, and top 8 states.
+
+## US Consumer Confidence Retreated in December
+
+### Latest Press Release
+
+Updated: Tuesday, December 22, 2026 
+
+Overall confidence partially retraced November’s surge, dipping to just above October levels
+
+The Conference Board Consumer Confidence Index<sup>®</sup> declined by 10.2 points to 92.2 (1985=100) in December, down from 102.4 in November. The Present Situation Index—based on consumers’ assessment of current business and labor market conditions—fell by 11.4 points to 119.9. The Expectations Index—based on consumers’ short-term outlook for income, business, and labor market conditions—fell by 9.2 points to 73.8. The survey period for this month’s preliminary results was December 1-16.
+
+“Consumer confidence nearly reversed the upswing seen in November,” said Fergus McCormick, Senior Economist, Global Indicators, The Conference Board. “This probably reflected equity market losses, higher interest rates signaled by the Fed, persistent inflation, and perceptions of weakening employment growth. Offsetting these factors were falling gas prices, which likely provided some purchasing power relief. November’s reading was likely affected by optimism following the elections among Democrats and Independents. In December, the headline index adjusted back towards the previous trend, especially among Independents.”
+
+In December, consumers were asked an open-ended question about what most influenced their views of the US economy. Amongst their write-in responses, consumers continued to indicate frustration with high prices and rising costs, and commonly mentioned war and geopolitical conflict. Comments about financial markets ticked up slightly, along with comments about interest rates, politics, and the labor market. 
+
+Assessments of the present situation and expectations for conditions six months from now both deteriorated. The fall in confidence was led by weaker perceptions of present and future labor market conditions as well as softer appraisals of business conditions. Meanwhile, consumers remained optimistic regarding their incomes and personal finances. Expectations for household income held steady, and respondents expected their families’ financial situation would improve.
+
+In the Present Situation Index, net views of current business conditions—the share of respondents saying conditions are “good” versus “bad”—slipped by 3.0 percentage points to +2.1%. Perceptions of current employment conditions were less favorable but remained in positive territory, with the labor market differential—the share of consumers saying jobs are “plentiful” minus the share saying jobs are “hard to get”—falling by 6.3 ppts to +5.9%.
+
+In the Expectations Index, net expectations for business conditions fell back into negative territory, dipping by 4.7 ppts to –2.2%. Net expectations for the labor market were notably less optimistic, decreasing by 7.1 ppts to –9.1%. Net expectations for household income held steady at +6.2%.
+
+On a six-month moving average basis, only those aged 55 and over recorded an increase in confidence. Confidence was largely unchanged across household incomes, though households with a reported income of $125,000 or more saw a slight improvement. Confidence fell across all political affiliations, though the decline was sharpest among Independents and Republicans remained the most confident overall.
+
+Consumers were slightly less optimistic about their Family’s Current Financial Situation in December. Views of their Family’s Future Financial Situation over the next six months improved somewhat. Asked to assess the likelihood of a US recession over the next 12 months, the share of consumers citing “somewhat likely” as an answer advanced, while those saying “very likely” or “already in one” decreased. (These measures are not included in calculating the Consumer Confidence Index<sup>®</sup>).
+
+Consumers’ average 12-month inflation expectations declined for a third consecutive month in December but remained elevated at 5.4%. Consumers expected even higher interest rates over the next 12 months. More consumers expected stock prices to increase rather than decrease over the next year. However, the differential shrunk, potentially a response to the market downturn in the first half of December.
+
+Regarding purchasing plans, consumers are contemplating buying slightly fewer durable goods. Plans to purchase autos and homes decreased in December, both on a month-over-month and a six-month moving average basis. Planned spending on other durable goods softened across the board.
+
+Expected spending on services over the next six months increased slightly. The top areas for planned spending on services remained restaurants, bars, take-out; streaming, internet, mobile services; utilities; health care; and beauty, personal care. However, anticipated spending on restaurants, bars, and take-out has eased over the last year while plans for necessities like utilities and health care have increased. Meanwhile, planned spending over the next six months increased for some inexpensive luxuries—including streaming services and beauty and personal care.
+
+Vacation plans pulled back in December, with 40.3% of consumers considering a vacation in the next six months, down from 45.0% in November. Compared to November, more consumers planned visits to foreign countries but fewer planned domestic vacations.
+
+Present Situation
+
+Consumers’ views of current business conditions were less positive in December:
+
+- 19.3% of consumers said business conditions were “good,” down from 22.0% in November.
+- 17.2% said business conditions were “bad,” up from 16.9%.
+
+Consumers’ views of the labor market also worsened in December:
+
+- 26.3% of consumers said jobs were “plentiful,” down from 30.1% in November.
+- 20.4% of consumers said jobs were “hard to get,” up from 17.9%.
+
+Expectations Six Months Hence 
+
+Consumers were less hopeful about future business conditions in December:
+
+- 16.8% of consumers expected business conditions to improve, down from 19.3% in November.
+- 19.0% expected business conditions to worsen, up from 16.8%.
+
+Consumers were notably more negative about the labor market outlook in December:
+
+- 14.9% of consumers expected more jobs to be available, down from 17.6% in November.
+- 24.0% expected fewer jobs, up from 19.6%.
+
+Consumers’ assessments of their income prospects held steady in December:
+
+- 18.9% of consumers expected their income to increase, up slightly from 18.6% in November.
+- 12.7% expected their income to decline, also up slightly from 12.4%.
+
+Dana M. Peterson, Allen Li, and Anna Larsen made significant contributions.
+
+The monthly Consumer Confidence Survey®, based on an online sample, is conducted for The Conference Board by Toluna, a technology company that delivers real-time consumer insights and market research through its innovative technology, expertise, and panel of over 36 million consumers. The cutoff date for the preliminary results was December 16.
+
+Source: December 2026 Consumer Confidence Survey<sup>®</sup>
+
+The Conference Board
+
+The Conference Board publishes the Consumer Confidence Index<sup>®</sup> at 10 a.m. ET on the last Tuesday of every month. Subscription information and the technical notes to this series are available on The Conference Board website: https://www.conference-board.org/data/consumerdata.cfm.
+
+About The Conference Board
+
+The Conference Board is the Member-driven think tank that delivers Trusted Insights for What's Ahead<sup>®</sup>®. Founded in 1916, we are a nonpartisan, not-for-profit organization holding 501 (c) (3) tax-exempt status in the United States. TCB.org l Learn about Membership
+
+The next release is Tuesday, January 26th at 10 AM ET.
+
+For further information contact:
+
+Joe DiBlasi at +781.308.7935 jdiblasi@tcb.org jdiblasi@tcb.org
+
+Jonathan Liu at + jliu@tcb.org jliu@tcb.org
+
+© The Conference Board 2026.
+
+- North America +1 212 759 0900 customer.service@tcb.org
+- EMEA +32 2 675 5405 brussels@tcb.org
+- Asia Singapore | +65 8298 3403 service.ap@tcb.org
+
+© 2026 The Conference Board Inc. All rights reserved. The Conference Board and torch logo are registered trademarks of The Conference Board.
